@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voynich-visual-language-lab"
+version = "0.3.0"
+description = "Image-first workflow for Voynich glyph annotation and multilingual comparison"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.31", "Pillow>=10.0", "numpy>=1.26", "opencv-python-headless>=4.8", "regex>=2023.0"]
+
+[project.scripts]
+voynichlab = "voynichlab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["voynichlab*"]

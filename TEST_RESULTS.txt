@@ -1,0 +1,15 @@
+test_parse_v2 (test_core.IIIFTests.test_parse_v2) ... ok
+test_parse_v3 (test_core.IIIFTests.test_parse_v3) ... ok
+test_build_registry_merges_by_iso_crosswalk_and_preserves_unmatched (test_core.RegistryTests.test_build_registry_merges_by_iso_crosswalk_and_preserves_unmatched) ... ok
+test_corpus_index_keeps_language_without_imported_text (test_core.RegistryTests.test_corpus_index_keeps_language_without_imported_text) ... ok
+test_atlas_and_render (test_core.RenderTests.test_atlas_and_render) ... ok
+test_mapping_fit_runs_with_page_holdout (test_core.RenderTests.test_mapping_fit_runs_with_page_holdout) ... ok
+test_graphemes_keep_combining_marks (test_core.UnicodeTests.test_graphemes_keep_combining_marks) ... ok
+test_spaces_are_preserved_as_boundaries (test_core.UnicodeTests.test_spaces_are_preserved_as_boundaries) ... ok
+test_assemble_reviewed_glyphs (test_core.VisionTests.test_assemble_reviewed_glyphs) ... ok
+test_line_and_component_proposals (test_core.VisionTests.test_line_and_component_proposals) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.026s
+
+OK
