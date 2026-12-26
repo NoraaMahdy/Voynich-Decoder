@@ -98,7 +98,7 @@ def _js_divergence(a: Counter, b: Counter) -> float:
     total_a, total_b = sum(a.values()), sum(b.values())
     if total_a == 0 or total_b == 0:
         return 1.0
-    keys = set(a) | set(b)
+    keys = sorted(set(a) | set(b), key=repr)  # deterministic: set order made scores non-reproducible
     divergence = 0.0
     for key in keys:
         p = a.get(key, 0) / total_a
