@@ -1,0 +1,210 @@
+Miklós BODOR [miklOŝ], laŭ hungarlingve kutima nomordo Bodor Miklós estis hungardevena rumania-usonana kemiisto, farmakologo, profesoro, membro (ekstera (1995)) de Hungara Scienca Akademio. En Usono li estas konarta kiel Nicholas Bodor.
+Miklós Bodor [1] Arkivigite je 2016-08-19 per la retarkivo Wayback Machine naskiĝis la 1-an de februaro 1939 en Satu Mare.
+
+
+== Biografio ==
+Miklós Bodor apartenis al la hungara minoritato en Rumanio. Li akiris kemian diplomon en Universitato Babeș-Bolyai en Cluj, li ankaŭ doktoriĝis antaŭ la Rumana Scienca Akademio. Post siaj studoj li laboris en la sama urbo en farmakologia esplora instituto. En 1968 li pasis jaron en Usono, kie lia laboro estis tiel sukcesa, ke post la hejmenveno li denove vojaĝis al Aŭstino. Baldaŭ li laboris en esplora instituto en Kansaso, poste li havis inviton al universitato en Miami. Iom poste li estis nomumita katedrestro, en 1984 li ricevis la titolon "Sciencisto de Florido". Li ricevis japanan, hungarajn kaj usonajn premiojn inter 1988-2012.
+
+
+== Fontoj ==
+hungarlingva intervjuo
+hungarlingva biografieto kun foto
+
+Messina Centrale estas la ĉefa fervoja stacio de la urbo Mesino, kaj unu el la plej gravaj kaj plej okupataj el la sicilia reto.
+
+
+== Bildgalerio ==
+
+
+== Vidu ankaŭ ==
+Mesino
+Tramtransporto en Mesino
+
+
+== Eksteraj ligiloj ==
+
+Messina Centrale ĉe "RFI"
+
+János Balázs [jAnoŝ balAĵ], laŭ hungarlingve kutima nomordo Balázs János estis hungara pentristo.
+
+János Balázs [1] naskiĝis la 22-an de decembro 1904 en Magyaregres, li mortis la 2-an de marto 1927 en Kaposvár.
+
+
+== Biografio ==
+János Balázs estis edukita en Kaposár ekde 1914, lia talento malkaŝiĝis jam dum la lernojaroj. Ekde 1921 li konfesis sin pentristo. Liaj simbolaj instruistoj estis Aurél Bernáth kaj József Rippl-Rónai. En 1923 li pentradis 3 monatojn en Pécs ekzemple kun István Csók. En la sekva jaro li rajtis frekventi Belartan Altlernejon helpe de rektoro Károly Lyka, ja Balázs ne havis abiturienton. li lernis nur 4 monatojn de Oszkár Glatz, poste pro financaj problemoj li reiris al Kaposvár. Li mortis tre juna pro tuberkulozo. Li postrestis 650 pentraĵojn, desegnaĵojn.
+
+
+== Lia sola grupa ekspozicio ==
+Kaposvár (1923)
+
+
+== Postmortaj ekspozicioj ==
+Budapeŝto (1940)
+Kaposvár (1950, 1977, 1999, 2005)
+
+
+== Elektitaj pentraĵoj ==
+Csodálatos halászat (1921, vidu la bildon!)
+Tájkép nyírfákkal (1922)
+Golgota (1923, vidu la bildon!)
+Pipás önarckép (1923, vidu la supran bildon!)
+Szegényes csendélet (1923, lia ĉefverko)
+Ady: Fekete zongora (1924)
+Kalapos önarckép (1924)
+Önarckép (1924)
+Töröcskei erdőrészlet (1924)
+Ülő akt
+Csendélet tányérral és bögrével (1925, vidu la bildon!)
+Kaposvári látkép kutyás emberrel (1926)
+Kórházi csendélet (1926)
+
+
+== Memorigiloj ==
+pentrista klubo de Kaposvár prenis la nomon János Balázs en 1953
+strato en Kaposvár
+
+
+== Fontoj ==
+hungarlingva biografio kun bildo Arkivigite je 2018-02-05 per la retarkivo Wayback Machine
+hungarlingva biografio
+hungarlingva biografio (la koncerna teksto estas legebla pli malsupre) Arkivigite je 2012-06-19 per la retarkivo Wayback Machine
+
+Juhani ALARANTA (naskiĝinta la 20-a de julio 1948 en Merijärvi) estas finna politikisto. Lia partio estas Finnlanda Centro. Li estis membro de la finnlanda parlamento en 1983–1999. Alaranta estas memorata ekzemple pri tio, ke kiel membro de parlamento li malhelpis forigon de la termino "moko kontraŭ dio". En 1988 li estis unu el la prezidantelektantoj el la lasta tia finnlanda prezidanta baloto, kie oni uzis elektantojn (finne valitsijamies). Alaranta estas ankaŭ konservativa lestadiana pastro. En la 1970-aj jaroj li estis vikario en  Paavola. En 2001–2008 li regis konservativan lestadianan biblian lernejon en Ranua. Li havas ok gefilojn, el kiuj la plej aĝa estas Johannes Alaranta. Juhani Alaranta estas en geedzeco ekde 1974.
+
+En informadiko, la FM-indekso estas kompaktiga plenteksta subĉena indekso bazata sur la transformo de Burrows–Wheeler, kun kelkaj similecoj al la sufiksa tabelo. Ĝin kreis Paolo Feraĝina kaj Ĝovani Mandzini, kiuj priskribis ĝin kiel oportunisma datumstrukturo ĉar ĝi permesas kompaktigi la enigan tekston kaj samtempe permesi solvi rapide subĉenajn serĉojn. La literojn «FM» devenas de la priskribo «Plenateksta indekso en eta spaco» (angle Full-text index in Minute space), sed ankaŭ reprezentas la inicialojn de la du aŭtoroj.
+Oni povas ĝin uzi por efike trovi la nombron de aperoj de ŝablono ene de la kunpremita teksto, tiel kiel trovi la pozicion de ĉiu apero. La tempo por la kompletigo, tiel kiel la postulata spaco sur disko, havas sublineara komplekseco laŭ la grando de la eniga datumo.
+La originalaj aŭtoroj elpensis plibonigojn kompare al la originala dezajno kaj nomis ĝin «FM-Indekso versio 2». Kiel kroma plibonigo, la alfabeto-amika FM-indekso, kombinas la uzon de kompatigo kaj de arboj Wavelet signife malpliigas la uzadon de spaco por grandaj alfabetoj.
+La FM-indekso estis adoptita, inter aliaj, en bioinformadiko.
+
+
+== Enkonduko ==
+Uzante indekson estas ofta strategio por efike serĉi grandan korpon de teksto. Ĉiufoje kiam la teksto estas pli granda ol kio akcepteble konvenas enteni ene de ĉefa memoro de komputilo, oni bezonas kompaktigi ne nur la tekston sed ankaŭ la indekson. Kiam la FM-indekso ekaperis, en la scienca literatura oni jam proponis plurajn solvojn kiuj estis bazitaj sur tradiciaj kompaktigaj metodoj. Kontraste, la FM-indekso estas  kompaktiga mem-indekso, kiu signifas, ke ĝi kompaktigas la datumojn kaj indeksas ilin samtempe.
+
+
+== Strukturo de la FM-indekso ==
+Oni kreas FM-indekson prenante la transformon de Burrows–Wheeler (BWT) de la eniga teksto. Ekzemple, la BWT de la ĉeno T = "abracadabra$" estas "ard$rcaaaabb", kaj ĉi tie ĝi estas reprezentata de la matrico M kie ĉiu vico estas rotacio de la teksto; La vicoj estas ordigitaj laŭ la alfabeta ordo. La transformo respondas al la lasta kolumno kun etikedo L.
+
+La BWT mem permesas iom da kompaktigo; ekzemple, per movo-al-fronto kaj per la kodo de Huffman, sed la transformo havas eĉ pli da uzoj. La vicoj en la matrico estas esence la ordigitaj sufiksoj de la teksto kaj la unua kolumno F el la matrico dividas similecojn kun sufiksaj tabeloj. La rilato inter la sufiksa tabelo kaj la BWT estas la koro de la FM-indekso.
+
+
+== Kalkulu ==
+La operacio kalkulu konsideras ŝablonon P[1..p] kaj eligas la nombron de aperoj de tiu skemo en la originala teksto T. Ĉar la vicoj de la matrico M estas ordigitaj kaj ĝi enhavas ĉiun sufikson de T, la aperoj de la ŝablono P estos ĉiu apud la alia en ununura kontinua intervalo. La operacio ripetiĝas iteracie super la ŝablono. Por ĉiu karaktro en la skemo, oni trovas la intervalon kiu enhavas la karaktron kiel sufikso. Ekzemple, por kalkuli la nombro de aperoj de bra ene de abracadabra, oni procedas kiel jenas:
+
+Oni unue serĉas la karaktron a, t.e., la lasta karaktro de la ŝablono. La komenca intervalo estas agordata kiel [C[a] + 1..C[a+1]] = [2..6]. Ĉi tiu intervalo super L reprezentas ĉiun karaktron de T kiu havas sufiksan komencante kun a.
+La sekvanta serĉenda karaktro estas «r». La nova intervalo estas C[r] + Aperoj(r, komenco-1) + 1..C[r] + Aperoj(r, fino)] = [10 + 0 + 1..10 + 2] = [11..12], se komenco estas la indekso de la komenco de la intervalo kaj fino estas la fino. Ĉi tiu intervalo super L korespondas al ĉiuj karaktroj de T kiuj havas sufiksojn komencantaj kun ra.
+La lasta serĉenda karaktro estas b. La nova intervalo estas [C[b] + Aperoj(b, komenco-1) + 1..C[b] + Aperoj(b, fino)] = [6 + 0 + 1..6 + 2] = [7..8]. Ĉi tiu intervalo super L korespondas al ĉiuj karaktroj kiuj havas sufikson komencanta kun bra. Post pasi super la tuta ŝablono, oni povas diri, ke la kalkula samas al la dimensio de la intervalo, t.e., 8 - 7 + 1 = 2.
+Se la intervalo iĝas malplena aŭ la intervalaj limoj transiras ĉiun la alian antaŭ ol la tuta ŝablono estas kontrolata, tio signifas, ke la ŝablono nenie okazas en T. Ĉar Aperoj(c, k) povas esti elfarata en konstanta tempo, la kalkulo povas kompletiĝi en lineara tempo laŭ la longeco de la skemo: O(p) tempo.
+
+
+== Trovu ==
+La operacio nome trovu prenas kiel enigo indekson de karaktro en L kaj eligas ties pozicion i en T. Ekzemple, trovu(7) = 8. Por eltrovi ĉiun aperon de ŝablono, unue la intervalo de karaktro estas trovenda kies sufikso estas la ŝablono en la sama maniero laŭ kiu la operacio kalkulu trovas la intervalon. Tiam, eblas trovi la pozicion de ĉiu karaktro en la intervalo.
+Por mapi indekson en L al indekso en T, subaro da indeksoj en L estas asociitaj kun pozicio en T. Se L[j] havas pozicion asociita kun ĝi, trovu(j) estas simplega. Se ĝi ne estas asociita, la ĉeno estas sekvita kun LF(i) ĝis rilata indekso estas trovita. Asociante taŭgan nombron de indeksoj, oni povas kalkuli supran limigon. Trovu povas trovi occ aperojn de ŝablono P[1..p] en teksto T[1..u] en O(p + aperoj logε u) tempo kun po O(Hk(T)+log⁡log⁡ulogϵu) bitoj por eniga simbolo por ajna k ≥ 0.
+
+
+== Aplikoj ==
+
+
+=== legado de mapo de DNA ===
+La FM-indekso estis sukcese (>2000 citaĵoj) aplikita por aproksimi ĉenan serĉon/sinsekvan vicigon; vidu Bowtie bowtie-bio.sourceforge.net/index.shtml
+
+
+== Referencoj ==
+
+En tiu ĉi artikolo estas uzita traduko de teksto el vikipedia artikolo FM-index angle.
+
+21454 Chernoby estas asteroido de la asteroida zono malkovrita la 20-an de aprilo 1998 en la kadro la kampanjo "LINEAR" (Lincoln Near-Earth Asteroid Research) elde la situejo de Socorro de la Laboratorio Lincoln (Nov-Meksiko, Usono).
+
+
+== Nomo ==
+Ĝi estis nomita en honoro de Grant Fabian Chernoby, kiu gajnis la duan rangon en la Intel International Science and Engineering Fair de 2006 pro sia projekto en teamo pri konduta kaj socia sciencoj. Li estis lernanto ĉe la Lake Brantley High School de Altamonte Springs (Florido, Usono).
+
+
+== Eksteraj ligiloj ==
+Parametroj kaj simulado de orbito ĉe JPL Small-Body Database Lookup angle
+Objekto ĉe Minor Planet Center angle
+Objekto ĉe Space Reference angle
+
+Tamás Ádám [tamAŝ], laŭ hungarlingve kutima nomordo Ádám Tamás estis hungara aktoro, reĝisoro. Lia origina nomo estis Nagy Sándor Tamás.
+Sándor Tamás Nagy naskiĝis la 23-an de majo 1952 en Győr, li mortis la 6-an de septembro 2018 en Budapeŝto.
+
+
+== Biografio ==
+Tamás Ádám akiris aktoran diplomon en Altlernejo pri Teatro kaj Filmo en 1976. Lia plej grava instruisto estis Zsuzsa Simon. En la jaro 1977 li ricevis rolojn en Teatro Kisfaludy, inter 1978-1985 en Teatro Szigligeti (Szolnok). Li estis ankaŭ reĝisoro inter 1986-1990 en Teatro Radnóti. En la 1990-aj jaroj li estis televizia aktoro, baldaŭ ekde 2010 en Nacia Teatro (Szeged) li estis aktoro kaj reĝisoro. Lia filo iĝis muzikisto.
+
+
+== Liaj teatraj roloj (elekto) ==
+Imre Madách: La tragedio de l' homo - Ádám
+William Shakespeare:
+Reĝo Lear grafo de Kent
+Kiel plaĉas al vi - Corinnus
+Troilo kaj Kresido - Diomedes
+Hamleto - Horatio
+Romeo kaj Julieta - Tybald
+Ferenc Molnár: Liliom - Ficsur
+Anton Pavloviĉ Ĉeĥov: Tri fratinoj - Ĉebutikin
+Jenő Heltai: Naftalin - Laboda Péter
+
+
+== Liaj filmaj roloj (elekto) ==
+Linda (1989) - bruligisto
+Família Kft. (serio 1991–1999) - kuracisto
+Jóban Rosszban (2016)
+
+
+== Elektitaj reĝisoraĵoj ==
+Arthur Miller: Az ügynök halála
+Molière: Tartufo
+Jaroslav Hašek: La travivaĵoj de la brava soldato Ŝvejk dum la mondmilito
+Ŝekspiro: Othello
+
+
+== Elektitaj kostumaj laboroj ==
+Molière: Tartufo
+Dušan Kovačević: Radovan la 3-a
+
+
+== Elektitaj dekoraciaj laboroj ==
+Molière: Tartufo
+August Strindberg: La patro
+András Sütő: Káin és Ábel
+
+
+== Fontoj ==
+hungarlingva biografio
+hungarlingva biografio
+[1]
+
+
+== Referencoj ==
+
+Per Bolund (naskiĝis la 3-an de julio 1971 en la luterana paroĥo Hässelby de Stokholmo, Svedio, do nun 55-jara) estas sveda biologo kaj politikisto por la sveda Ekologia Partio La Verduloj (svede Miljöpartiet de Gröna, mallonge MP). Sian altlernejan edukon li akiris en la universitato de Stokholmo. Interalie de julio ĝis novembro 2021 li estis la vicĉefministro kaj la ministro pri medio kaj klimato en la tria kabineto de la ĉefministro Stefan Löfven.
+Per Bolund finis sian ministerian taskon en novembro 2021 lige kun la Verda Partio kiu forlasis la registaron post kiam la opozicio venkis en buĝeta referendumo.
+
+Radianta Lotuso estas romano verkita de J. D. Degreef kaj tradukita el la nederlanda al Esperanto de P. van de Vijver. Ĝi estis ciferece reeldonita de CLIBRO en 2003. La libro estas aventura rakonto plena de misteroj, kiu portas la leganton de Tibeto al Egipto kaj reen.
+Ĝi estis unu el kvinopa libroserio Ideala Esperanto-Biblioteko de Esperanto-fako en nederlanda eldonejo Helmond. Unue publikigita en 1935.
+
+
+== Intrigο ==
+
+La rakonto komenciĝas kun George Camphuis, nederlanda hidraŭlika inĝeniero, kiu ĵus finis okmonatan laboron pri irigacio ĉe la rivero Sangpo en Tibeto [cite: 9, 18, 30]. Li miras pri sia elekto por la tasko, estante juna kaj nesperta [cite: 18], sed akceptas la klarigon, ke la tibeta registaro preferis nederlandanon pro politikaj kialoj [cite: 19, 20]. Dum sia restado, lia moviĝo estas limigita, kaj li lernas malmulte pri la mistera lando [cite: 32, 33, 34].
+Ĵus antaŭ lia planita foriro, Camphuis ricevas neatenditan inviton viziti la Dalai-lamaon en Lhasa, la sankta ĉefurbo [cite: 37, 38], honoro malofte donita al okcidentanoj [cite: 38]. Post deksep-taga vojaĝo [cite: 46], li alvenas al Lhasa kaj estas gastigita en la "Domo de la Sekreta Vivo" [cite: 72], simpla kaj iom karcera loĝejo ene de la Palaco Potala [cite: 67, 68]. Dum sia unua nokto tie, li aŭdas misteran krion en la angla lingvo: "Al Erment, tagvojaĝon sude de Thebe" [cite: 101, 106], frazo kiu lin hantos.
+La sekvan tagon, Camphuis estas akceptita de la Dalai-lamao [cite: 122], kiu surprize bone parolas la francan [cite: 150]. La reganto demandas lin pri lia kono de Egipto ("El Masr")  [cite: 160, 161] kaj pri lia patro, fama egiptologo [cite: 163, 165]. Tiam, la Dalai-lamao proponas al Camphuis novan mision: vojaĝi al Egipto por serĉi misteran objekton nomatan 'Radianta Lotuso' [cite: 155, 168, 237, 240]. Li montras al Camphuis tri antikvajn papirusojn [cite: 171, 176]. Du el ili estas partoj de la egipta Libro de Mortintoj [cite: 182]. La tria, skribita en hieratika skribo [cite: 172, 190], postulas deĉifradon.
+Camphuis tradukas la trian papiruson kaj malkovras, ke ĝi mencias 'Radiantan Lotuson' – objekton "kies brilo egalas tiun de la tago"  [cite: 206, 210] – kiu estis sekrete transportota al faraona tombo fare de paraŝito (kadavro-malfermisto) nomata Noeme [cite: 206, 222]. La teksto sugestas, ke la objekto, eble valora juvelo [cite: 211, 232], estis kaŝita en la Seti-domo apud Thebe [cite: 207]. La papiruso tamen estas nekompleta [cite: 208, 212]. La Dalai-lamao informas Camphuis, ke la duan, kompletigan papiruson posedas viro nomata Amèn Hoeï, balzamisto en Erment, Egipto  [cite: 240, 255] – la preciza loko menciita en la nokta krio [cite: 256]. Camphuis akceptas la mision trovi la duan papiruson kaj la juvelon [cite: 238, 245].
+Camphuis ekvojaĝas al Egipto akompanate de lamao Wuangji, silenta kaj neparolema kunulo [cite: 260, 261]. Survoje, en la Dzjilipla-montpasejo, li vidas monumenton al angla majoro, Edward Pike, kiu "pereis en Tibeto" en 1904 [cite: 271, 272]. La reago de Wuangji al demandoj pri Pike estas suspektinde evitema [cite: 274, 275, 276].
+Dum la ŝipvojaĝo al Kairo, Camphuis rimarkas misteran ĉinon komunikantan kun Wuangji [cite: 299, 301]. Li poste revidas la saman ĉinon ekster sia hotelo en Kairo [cite: 316]. Wuangji donas nekredindan klarigon pri la ĉeesto de la ĉino [cite: 325], pliigante la suspektojn de Camphuis [cite: 327]. Camphuis aranĝas renkontiĝon kun beduena ŝejĥo, Hussein ebn Ahmed [cite: 338, 343], por vojaĝi al Erment. La ŝejĥo konfirmas, ke Amèn Hoeï estas konata kiel sorĉisto kaj balzamisto loĝanta sola en la Nekropolo de Erment [cite: 381, 382]. Dum la preparoj en Kairo, Camphuis rimarkas, ke la mistera ĉino sekrete renkontiĝas kun Wuangji kaj poste sekvas la renkontiĝon de Hussein [cite: 395, 396, 398, 342].
+Alveninte al la Nekropolo de Erment, terura kaj izolita loko [cite: 417, 418, 425], Camphuis renkontas Amèn Hoeï, la balzamiston [cite: 447], kiu vivas inter tomboj kaj mumioj [cite: 457, 507, 508]. Hoeï konfirmas la aŭtentikecon de la unua papiruso  [cite: 471] kaj rivelas ŝokan informon: la papiruso origine apartenis al majoro Edward Pike, la anglo menciita sur la monumento [cite: 478, 480]. Pike estis amiko de la patro de Hoeï kaj ricevis la papiruson kiel donacon, kun la intenco reveni por kune serĉi 'Radiantan Lotuson', sed li neniam revenis [cite: 478]. Camphuis nun komprenas, ke la Dalai-lamao akiris la papiruson kaj la notlibreton de Pike post lia mistera morto en Tibeto [cite: 484].
+Hoeï posedas la duan papiruson  [cite: 495, 496] kaj proponas kunlabori en la serĉado anstataŭ vendi ĝin [cite: 499]. La kompleta teksto konfirmas la kaŝlokon en la Seti-domo apud Thebe, 69 futojn de la baseno de Horuso [cite: 535]. Dum la restado ĉe Hoeï, Camphuis konstatas la profundan solecon kaj la haŝiŝ-dependecon de la balzamisto [cite: 387, 630].
+La grupo, nun gvidata de Hoeï, vojaĝas al la ruinoj de Thebe [cite: 413]. Dum la beduenoj helpas forigi rubon, Camphuis kaj Hoeï sukcesas lokalizi la precizan lokon indikitan de la papirusoj [cite: 719, 728]. Post peniga fosado, ili malkovras kaŝitan kripton [cite: 766, 767]. Tamen, la fermŝtono de la kripto montras signojn de antaŭa malfermo [cite: 771, 772], sugestante ke la enhavo eble jam estis forrabita [cite: 774]. Interne, ili trovas nur malgrandan kesteton  [cite: 783] enhavantan Schebti-statuetojn kaj strangan, mumiigitan serpenton [cite: 791, 794, 797]. La vera trezoro ŝajnas foresti. Tamen, sur la muroj de la kripto, Amèn Hoeï malkovras hieroglifajn surskribojn [cite: 802].
+La deĉifrado de la surskriboj alportas novan, ŝokan revelacion: 'Radianta Lotuso' ne estas juvelo, sed la titolo donita al juna egipta princino, Asah Nefert [cite: 808]. La surskribo rakontas, ke ŝia korpo estis sekrete movita de ŝia origina tombo al nova loko proksime de la tombo de ŝia reĝa frato, la faraono, apud la "Rokoj de Ptah" en la Valo de la Reĝoj, proksime de la nuna Luksoro [cite: 839, 847, 848, 849]. Wuangji rifuzas kredi tion, insistante ke la Kandsur-profetaĵo parolas pri sankta juvelo kaj akuzas Camphuis pri trompo [cite: 863, 864, 865, 871].
+Suspektoj plu kreskas kiam Camphuis denove vidas Wuangji renkontiĝi kun la mistera figuro kaŝita en la tendo de la edzino de Hussein [cite: 965, 966, 972]. Li fine kaptas la "edzinon", kiu montriĝas esti la ĉino, Lu Tszang, soldato de la Potala-gvardio [cite: 990, 997, 1010]. Hussein konfesas, ke li estis pagita por kaŝe transporti la ĉinon, kiu spionis Camphuis laŭ ordono de la Dalai-lamao [cite: 1019, 1020, 1021, 1022].
+La grupo vojaĝas al Luksoro [cite: 956]. Camphuis konsultas Profesoron Ami Agha, eminentan egiptologon [cite: 1050, 1051]. Agha konfirmas, ke 'Radianta Lotuso' estis princino Asah Nefert  [cite: 1092] kaj ke ŝia tombo, kune kun tiu de ŝia edzo, la fama faraono Tuth-Ankh-Amon, jam estis malkovrita antaŭ jaroj proksime de la Rokoj de Ptah [cite: 1100, 1140, 1146, 1149]. La serĉado de Camphuis do estis vana dekomence. Profesoro Agha ankaŭ konfirmas, ke Majoro Pike estis murdita en Tibeto, ne simple pereis [cite: 1064, 1066], kaj ke la tibeta registaro kaŝis la veron [cite: 1066, 1281]. Li suspektas, ke la murdo rilatas al la papiruso [cite: 1161].
+Dum la revojaĝo, Camphuis vizitas Doktoron Glen Housting en Kalkuta, amikon de Pike [cite: 1245, 1258]. Housting rakontas la detalojn pri la brita komisiono de 1904, la sakrilegio de Pike detruante "sanktan muron" [cite: 1284, 1289, 1291], kaj la postan oficialan tibetan version pri lia morto en vilaĝa tumulto, kiun la amikoj de Pike neniam kredis [cite: 1305]. Housting estas konvinkita, ke la lamaoj instigis la murdon [cite: 1281, 1310]. Li avertas Camphuis pri la danĝeroj en Tibeto, suspektante ke la lamaoj nun malfidas lin [cite: 1350, 1351], kaj insistas, ke lia servisto, Tom Hutley, akompanu lin [cite: 1363, 1364]. La suspektoj de Housting konfirmiĝas kiam la hotelĉambro de Camphuis estas traserĉita [cite: 1376, 1377].
+Reveninte al Lhasa, Camphuis kaj Hutley estas denove kondukitaj al la Domo de la Sekreta Vivo [cite: 1428]. Dum la nokto, ili denove aŭdas la misteran voĉon kriantan la anglajn vortojn pri Erment [cite: 1477, 1481, 1508, 1509]. Esplorante, ili konstatas ke la voĉo venas de malantaŭ la muro kun la malgrandaj aperturoj [cite: 1513]. Ili konkludas ke la malliberulo estas neniu alia ol Majoro Pike mem, vivanta sed freneziĝinta post preskaŭ 30 jaroj da enkarcerigo [cite: 1521, 1526, 1527].
+Ilia malkovro estas rimarkita, kaj ili estas atakitaj kaj paralizitaj per tibeta tekniko [cite: 1532, 1533]. Kiam Camphuis estas pridemandata de la Dalai-lamao, la situacio iĝas streĉa. La Dalai-lamao konfesas, ke Pike estis malliberigita kiel puno pro la sakrilegio  [cite: 1682, 1694, 1699] kaj ke li proponis la papiruson interŝanĝe por libereco [cite: 1683, 1686], sed la lamaoj timis lin liberigi [cite: 1691]. Li ankaŭ konfirmas, ke Pike freneziĝis antaŭ dudek jaroj  [cite: 1701] kaj estis enmasonita en sian ĉelon, neniam vidinte la sunlumon depost 1904 [cite: 1719, 1729].
+Tom Hutley sukcesas liberiĝi kaj kaŭzas eksplodon per ĵetgrenado en la korto [cite: 1647, 1655], terurante la tibetanojn [cite: 1656]. Profitante el la ĥaoso, Camphuis postulas liberigon de Pike kaj sekuran foriron [cite: 1715]. La muro de la ĉelo de Pike estas malkonstruita [cite: 1745, 1763], rivelante teruran vidon: Pike estas vivanta sed degenerinta, nuda, malpura, simila al skeleto [cite: 1770, 1771, 1772]. Ili purigas lin kaj vestas lin [cite: 1810, 1811, 1815].
+Camphuis, Hutley, kaj la mense perdita Pike forlasas Tibeton, eskortataj ĝis la limo fare de nemalafablaj Tasji-lamao kaj la gvardiestro [cite: 1820, 1830]. Pike nur kapablas ripeti la frazon: "Al Erment, tagvojaĝon sude de Thebe" [cite: 1839].
+En Kalkuta, la reveno de Pike kaŭzas sensacion [cite: 1840], sed la brita registaro evitas konflikton kun Tibeto [cite: 1842, 1843]. Pike estas deklarita neresanigebla [cite: 1848]. Camphuis estas honorita pro sia rolo en la savo [cite: 1850, 1853], sed la plena vero pri la agoj de la tibeta registaro restas plejparte kaŝita pro politikaj interesoj.
+
+
+== Akcepto ==
+Ivo Lapenna en sia Esperanto en Perspektivo en ĉapitro pri la tradukoj el la nederlanda tute prisilentas la serion, eble opiniante la librojn kiĉaj kaj negravaj. Tamen Karolo Piĉ en siaj verkoj esprimas opinion, ke vivanta lingvo bezonas ne nur majstroverkojn, sed ankaŭ popularan facilan beletran legaĵon por ordinaraj homoj. Fakte la libroj de la serio estas sufiĉe streĉa legaĵo, ĉe kiu la leganto ripozas kaj samtempe fiksas sian scion de la internacia lingvo.

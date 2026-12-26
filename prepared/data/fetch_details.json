@@ -1,0 +1,1130 @@
+[
+  {
+    "iso": "epo",
+    "name": "Esperanto",
+    "glottocode": "espe1235",
+    "intended_script": "Latn",
+    "recorded_top_script": "Latn",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://eo.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://eo.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (eo.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 23089,
+    "words": 3618,
+    "chars": 22686,
+    "sha256": "2df63c75654febb840338ee748be6da60c836980105937fdd34d401499a13078",
+    "status": "ok",
+    "dominant": [
+      [
+        "LATIN",
+        16767
+      ],
+      [
+        "GREEK",
+        3
+      ]
+    ],
+    "extra": [
+      "Miklós Bodor",
+      "Messina Centrale (stacidomo)",
+      "János Balázs (pentristo, 1904)",
+      "Juhani Alaranta",
+      "FM-indekso",
+      "21454 Chernoby",
+      "Tamás Ádám (aktoro)",
+      "Per Bolund",
+      "Radianta Lotuso"
+    ]
+  },
+  {
+    "iso": "uig",
+    "name": "Uighur",
+    "glottocode": "uigh1240",
+    "intended_script": "Arab",
+    "recorded_top_script": "Arab",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://ug.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://ug.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (ug.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 38183,
+    "words": 2657,
+    "chars": 20821,
+    "sha256": "349034a9f84fd7e862c5511d642ce7f0ec69c51299fe8f421486215bd17b508e",
+    "status": "ok",
+    "dominant": [
+      [
+        "ARABIC",
+        17124
+      ],
+      [
+        "LATIN",
+        69
+      ],
+      [
+        "CJK",
+        2
+      ]
+    ],
+    "extra": [
+      "33. ئامېرىكىدىكى ئازەرىنىڭ زارى",
+      "ھۈجەيرە پەردىسى",
+      "سالىجان شەرىپوف",
+      "«يەرشارى دەرۋازىسى» تەشەببۇسى",
+      "ئالوي ۋېرا",
+      "ئۇيغۇرلاردىكى نان مەدەنىيىتى",
+      "تەگلىك",
+      "بەشكېرەم يېزىسى",
+      "ناۋا يېزىسى"
+    ]
+  },
+  {
+    "iso": "rus",
+    "name": "Russian",
+    "glottocode": "russ1263",
+    "intended_script": "Cyrl",
+    "recorded_top_script": "Cyrl",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://ru.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://ru.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (ru.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 34916,
+    "words": 2832,
+    "chars": 20214,
+    "sha256": "a2ce92b3e2675598384ce93f5b81c829b5eb2155b05e9f182434523ebff02749",
+    "status": "ok",
+    "dominant": [
+      [
+        "CYRILLIC",
+        14167
+      ],
+      [
+        "LATIN",
+        992
+      ],
+      [
+        "ARABIC",
+        11
+      ]
+    ],
+    "extra": [
+      "Анагности, Димитер",
+      "Хуссейни, Хуссейн",
+      "Мартин (хоккейный клуб)",
+      "Фурудгох (Раштский район)",
+      "Pleione formosana",
+      "Кошкуль, Фридрих Германович фон",
+      "Бадалов, Карэн Карлосович",
+      "Хилково (Псковская область)",
+      "Бочачер, Марк Наумович",
+      "Даугавпилс (станция)"
+    ]
+  },
+  {
+    "iso": "ell",
+    "name": "Modern Greek",
+    "glottocode": "mode1248",
+    "intended_script": "Grek",
+    "recorded_top_script": "Grek",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://el.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://el.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (el.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 30857,
+    "words": 2674,
+    "chars": 18155,
+    "sha256": "d0f2e813072495fdaa4a88e8001040604c9a4b3346710637c2b3435360e4d3db",
+    "status": "ok",
+    "dominant": [
+      [
+        "GREEK",
+        12689
+      ],
+      [
+        "LATIN",
+        1973
+      ]
+    ],
+    "extra": [
+      "Σταυρός Καρδίτσας",
+      "Γαμικός λέβης",
+      "Θήρα (αποβατικό)",
+      "Διάταγμα για την Ειρήνη",
+      "Κλάρενς Μπράουν",
+      "2170 Λευκορωσία",
+      "Δηλωτικός προγραμματισμός",
+      "Ανθοϊάματα Μπαχ",
+      "Deep Zone Project"
+    ]
+  },
+  {
+    "iso": "heb",
+    "name": "Modern Hebrew",
+    "glottocode": "hebr1245",
+    "intended_script": "Hebr",
+    "recorded_top_script": "Hebr",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://he.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://he.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (he.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 26150,
+    "words": 2616,
+    "chars": 15549,
+    "sha256": "39a956a5d526f598290b84b0c8d63c24e740d26a80a43acbdc701018e70355f6",
+    "status": "ok",
+    "dominant": [
+      [
+        "HEBREW",
+        10523
+      ],
+      [
+        "LATIN",
+        1009
+      ]
+    ],
+    "extra": [
+      "ז'אקו ואן דורמל",
+      "אלווין ראלף ברלקמפ",
+      "You Know I'm No Good",
+      "אדואר אלכסנדר דה פומיאן",
+      "בולקיזה",
+      "אמיר זיו",
+      "איירה זקס"
+    ]
+  },
+  {
+    "iso": "san",
+    "name": "Sanskrit",
+    "glottocode": "sans1269",
+    "intended_script": "Deva",
+    "recorded_top_script": "Deva",
+    "recorded_source": "DCAD-2000",
+    "recorded_url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/san_Deva/fineweb-2_000001_keep.jsonl [range 0-131071]",
+    "method": "dcad",
+    "url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/san_Deva/fineweb-2_000001_keep.jsonl",
+    "license": "DCAD-2000 - see source",
+    "source": "DCAD-2000 (Hugging Face openbmb/DCAD-2000)",
+    "bytes": 89462,
+    "words": 4093,
+    "chars": 33489,
+    "sha256": "3448ca14d02c57670aa465c21371d26210d925cb7f6726959f6a5a293aee2a76",
+    "status": "ok",
+    "dominant": [
+      [
+        "DEVANAGARI",
+        16684
+      ],
+      [
+        "LATIN",
+        666
+      ],
+      [
+        "KANNADA",
+        4
+      ]
+    ],
+    "extra": [
+      "9 DCAD records"
+    ]
+  },
+  {
+    "iso": "tir",
+    "name": "Tigrinya",
+    "glottocode": "tigr1271",
+    "intended_script": "Ethi",
+    "recorded_top_script": "Ethi",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://ti.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://ti.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (ti.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 35596,
+    "words": 3148,
+    "chars": 15048,
+    "sha256": "f38512926fe1266a1448214e090606435c620c5121475f481d1dc687a00dacff",
+    "status": "ok",
+    "dominant": [
+      [
+        "ETHIOPIC",
+        9927
+      ],
+      [
+        "LATIN",
+        706
+      ],
+      [
+        "CYRILLIC",
+        46
+      ]
+    ],
+    "extra": [
+      "መቐለ 70 እንደርታ ኤፍ.ሲ",
+      "ከሚካል ሪኣክሽን",
+      "ኢትዮጵያ",
+      "ፌስቡክ",
+      "ግብረሰዶማዊ ዝንባለ",
+      "ሳሞአኛ",
+      "ኣመሪካ",
+      "ሓንጎል",
+      "ንግዲ",
+      "ዝብእን ወኻርያን",
+      "ሃንሺን ታይገርስ",
+      "2026 ምርጫ ቡልጋርያ",
+      "ISO 3166-1",
+      "ምሕዋስ ክሪሚያ",
+      "ኢንዶኔስያ",
+      "ኮምሽን ዶብ ኤርትራን ኢትዮጵያን",
+      "ምጽናት ዓሌት ዩክሬናውያን",
+      "ብተመሃሮ ቤት ትምህርቲ ቡሰንሁስ",
+      "ኲናት ኣብ ዶንባስ",
+      "ፖለቲካዊ ዓፈና ምዃኑ’ዩ"
+    ]
+  },
+  {
+    "iso": "kat",
+    "name": "Georgian",
+    "glottocode": "nucl1302",
+    "intended_script": "Geor",
+    "recorded_top_script": "Latn",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://ka.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://ka.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (ka.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 78289,
+    "words": 3776,
+    "chars": 30552,
+    "sha256": "fc3f7a1f18e1b19d9eedf83b677a58c803ef5880d2611693c39e65e474d2610b",
+    "status": "ok",
+    "dominant": [
+      [
+        "GEORGIAN",
+        23682
+      ],
+      [
+        "LATIN",
+        1074
+      ],
+      [
+        "ARMENIAN",
+        13
+      ]
+    ],
+    "extra": [
+      "Sabaton",
+      "ედმუნდ რენდოლფი",
+      "კვების ნორმა (ცხოველის)",
+      "აქ, ჩვენთან",
+      "ლევონ მალხაზიანი",
+      "აზოტის დიოქსიდი",
+      "რენი",
+      "ბჰუტანის დრო",
+      "კოვა-ლიმის ოლქი",
+      "პინეგა (მდინარე)",
+      "კოპორაკეს რაიონი",
+      "ახცუს ქედი",
+      "საერთაშორისო რეაქცია 2016 წლის თურქეთის სახელმწიფო გადატრიალების მცდელობაზე"
+    ]
+  },
+  {
+    "iso": "hye",
+    "name": "Eastern Armenian",
+    "glottocode": "nucl1235",
+    "intended_script": "Armn",
+    "recorded_top_script": "Armn",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://hy.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://hy.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (hy.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 41436,
+    "words": 3021,
+    "chars": 23391,
+    "sha256": "8cf40addda9cd91de5b54c2f8472ae170b5364be51b648ed3883a992228e422a",
+    "status": "ok",
+    "dominant": [
+      [
+        "ARMENIAN",
+        17660
+      ],
+      [
+        "LATIN",
+        765
+      ],
+      [
+        "CYRILLIC",
+        40
+      ]
+    ],
+    "extra": [
+      "1782",
+      "1370",
+      "Աշխարհի ամենաշատ այցելվող թանգարանների ցանկ (2014)",
+      "Զալուժանի (Սամբորի շրջան)",
+      "Ռոլլա (նկար, Ժերվե)",
+      "Էդգար Վիրապյան",
+      "Ջոն Հարվարդ",
+      "Բլեյն շրջան (Այդահո)",
+      "BBC Worldwide",
+      "Վիքիպեդիայի արգելափակումը Վենեսուելայում (2019)",
+      "Շիրակի ջրանցք",
+      "Շողակաթ (համայնք)",
+      "Կահալա (գյուղ, Կուուսալու շրջան)",
+      "Կարինա Մարույամա",
+      "Մեծ Վինլա",
+      "Համո Օհանջանյան"
+    ]
+  },
+  {
+    "iso": "cmn",
+    "name": "Mandarin Chinese",
+    "glottocode": "mand1415",
+    "intended_script": "Hani",
+    "recorded_top_script": "Hani",
+    "recorded_source": "bible_ebible",
+    "recorded_url": "https://ebible.org/cmnswcb/GEN01.htm",
+    "method": "wiki",
+    "url": "https://zh.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (zh.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 22826,
+    "words": 958,
+    "chars": 9787,
+    "sha256": "605d4899cbf92bdca09af93dc721e00e21975b648fd32461c9bb79ab45d2249e",
+    "status": "ok",
+    "dominant": [
+      [
+        "CJK",
+        5636
+      ],
+      [
+        "LATIN",
+        1105
+      ],
+      [
+        "GREEK",
+        6
+      ]
+    ],
+    "extra": [
+      "不幸的幸會",
+      "拉克西酒",
+      "钝化",
+      "閬中銅鐘",
+      "狭花柱属",
+      "高皓正"
+    ]
+  },
+  {
+    "iso": "kor",
+    "name": "Korean",
+    "glottocode": "kore1280",
+    "intended_script": "Hang",
+    "recorded_top_script": "Hang",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://ko.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://ko.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (ko.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 25938,
+    "words": 2745,
+    "chars": 12360,
+    "sha256": "7cef0033cd9c6dac685929899a2b5bf2ec378460bb57879480235266f6ea9779",
+    "status": "ok",
+    "dominant": [
+      [
+        "HANGUL",
+        6677
+      ],
+      [
+        "LATIN",
+        904
+      ],
+      [
+        "CJK",
+        56
+      ]
+    ],
+    "extra": [
+      "일본국 헌법 제38조",
+      "군부 (연체동물)",
+      "시우라촌",
+      "클라우디오 비갈리",
+      "5가지 성격 특성 요소",
+      "자문 의사",
+      "릭 웨이크먼",
+      "박동혁 (1979년)",
+      "리스너즈",
+      "린웨이쥔",
+      "캐리앤 모스"
+    ]
+  },
+  {
+    "iso": "bzi",
+    "name": "Bisu",
+    "glottocode": "bisu1244",
+    "intended_script": "Thai",
+    "recorded_top_script": "Thai",
+    "recorded_source": "DCAD-2000",
+    "recorded_url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/bzi_Thai/fineweb-2_000001_keep.jsonl [range 0-131071]",
+    "method": "dcad",
+    "url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/bzi_Thai/fineweb-2_000001_keep.jsonl",
+    "license": "DCAD-2000 - see source",
+    "source": "DCAD-2000 (Hugging Face openbmb/DCAD-2000)",
+    "bytes": 53342,
+    "words": 3368,
+    "chars": 20420,
+    "sha256": "49b5214aedae0cdad9e0f3afc810f9cd742f4d9d61387dae2cacb80558a51906",
+    "status": "ok",
+    "dominant": [
+      [
+        "THAI",
+        12713
+      ]
+    ],
+    "extra": [
+      "3 DCAD records"
+    ]
+  },
+  {
+    "iso": "ben",
+    "name": "Bengali",
+    "glottocode": "beng1280",
+    "intended_script": "Beng",
+    "recorded_top_script": "Beng",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://bn.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://bn.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (bn.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 54314,
+    "words": 2831,
+    "chars": 20374,
+    "sha256": "ce0d6bb278af59522e506e6ff9697e2a14fc33f3b5ce030f8662b024ba7a2c92",
+    "status": "ok",
+    "dominant": [
+      [
+        "BENGALI",
+        10175
+      ],
+      [
+        "LATIN",
+        8
+      ]
+    ],
+    "extra": [
+      "মতিউর রহমান মল্লিক",
+      "ডিসেম্বর ২০২৬ বান্দরবান হামলা",
+      "সিলেট কেন্দ্রীয় শহীদ মিনার",
+      "চট্টগ্রাম মেডিকেল কলেজ"
+    ]
+  },
+  {
+    "iso": "tam",
+    "name": "Tamil",
+    "glottocode": "tami1289",
+    "intended_script": "Taml",
+    "recorded_top_script": "Taml",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://ta.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://ta.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (ta.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 55801,
+    "words": 2676,
+    "chars": 22544,
+    "sha256": "e6b67f3917e40e6aa9daf2fc7410348aa3ace4136236d8cfb583b05a33f53f8f",
+    "status": "ok",
+    "dominant": [
+      [
+        "TAMIL",
+        9772
+      ],
+      [
+        "LATIN",
+        1549
+      ],
+      [
+        "THAI",
+        12
+      ]
+    ],
+    "extra": [
+      "டிரெவர் கார்வி",
+      "ஆசா பட்டர்பீல்ட்",
+      "ஆங்கிலேய மேக்பை",
+      "தண்டாங்கோரை",
+      "2020-இல் இலங்கை",
+      "வைரத் துறைமுகம் சட்டமன்றத் தொகுதி",
+      "செனோய் மக்கள்",
+      "வல்லநாடு திருகண்டீஸ்வரர் கோயில்",
+      "மின்னிரைச்சல்",
+      "4-குளோரோபென்சோநைட்ரைல்",
+      "அகாமனிசியப் பேரரசு",
+      "செம்பட்டி ஊராட்சி",
+      "புதுக்கோட்டை ஊராட்சி (திருச்சிராப்பள்ளி)",
+      "காப்புலிங்கம்பட்டி ஊராட்சி",
+      "துரை கிருஷ்ணமூர்த்தி (சிதம்பரம்)",
+      "தொண்டி உந்திபூத்த பெருமாள் கோயில்",
+      "நியூட்டனின் இரண்டாம் விதி",
+      "அயூத்தியா இராச்சியம்",
+      "செயிண்ட்-பால், ரீயூனியன்"
+    ]
+  },
+  {
+    "iso": "tel",
+    "name": "Telugu",
+    "glottocode": "telu1262",
+    "intended_script": "Telu",
+    "recorded_top_script": "Telu",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://te.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://te.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (te.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 64919,
+    "words": 3522,
+    "chars": 25744,
+    "sha256": "05c6573ec96c71ab6b2a3fd2c60a1ff43a72368d7474322814bfd7d7f4f4ee81",
+    "status": "ok",
+    "dominant": [
+      [
+        "TELUGU",
+        10862
+      ],
+      [
+        "LATIN",
+        673
+      ]
+    ],
+    "extra": [
+      "మహిమ భట్ట",
+      "ఇంగ్రిడ్ క్రోనిన్-నైట్",
+      "నరసరామయ్యపల్లె",
+      "భారత దేశ విద్యా వ్యవస్థ - చరిత్ర",
+      "జె. ఎ. ఆర్. ఆనంద్",
+      "ఖేమ్రాజ కల్లాలి",
+      "2024 వేసవి పారాలింపిక్ క్రీడలులో భారత దేశం"
+    ]
+  },
+  {
+    "iso": "kan",
+    "name": "Kannada",
+    "glottocode": "nucl1305",
+    "intended_script": "Knda",
+    "recorded_top_script": "Knda",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://kn.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://kn.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (kn.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 56549,
+    "words": 2656,
+    "chars": 21413,
+    "sha256": "b0278d54b04bc73c4af5b2f7a4efe5b70a1405e4a636fc7191a86f064c05e0b7",
+    "status": "ok",
+    "dominant": [
+      [
+        "KANNADA",
+        10363
+      ],
+      [
+        "LATIN",
+        153
+      ],
+      [
+        "CYRILLIC",
+        23
+      ]
+    ],
+    "extra": [
+      "ಯೆನಿಸೇ ನದಿ",
+      "ಕೆಂಧಿಕೊಲ್ಹುಧೂ",
+      "ಅರ್ಚಕ ವೆಂಕಟೇಶ",
+      "ಉಚ್ಚಿ ಪಿಳ್ಳ್ಯಾರ್ ದೇವಸ್ಥಾನ, ರಾಕ್ಫೋರ್ಟ್",
+      "ಜಾಪಾಳ",
+      "ವಂಡರ್ ಆಫ್ ದಿ ಸೀಸ್"
+    ]
+  },
+  {
+    "iso": "guj",
+    "name": "Gujarati",
+    "glottocode": "guja1252",
+    "intended_script": "Gujr",
+    "recorded_top_script": "Gujr",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://gu.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://gu.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (gu.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 51304,
+    "words": 3220,
+    "chars": 19913,
+    "sha256": "324f000ee30438276105fadc3e55c964bf2d85321bf4ec36bf0dd8ac2a956f47",
+    "status": "ok",
+    "dominant": [
+      [
+        "GUJARATI",
+        9454
+      ],
+      [
+        "LATIN",
+        226
+      ],
+      [
+        "TAMIL",
+        7
+      ]
+    ],
+    "extra": [
+      "નાના સુરકા (તા. સિહોર)",
+      "પોરબંદર અભયારણ્ય",
+      "મેલાન (તા. જામજોધપુર)",
+      "ઇન્દિરા પોઇન્ટ",
+      "ધોલીવાવ (તા.નાંદોદ)",
+      "બામણગામ (તા.આંકલાવ)",
+      "બાદિયાન",
+      "લક્ઝેમ્બર્ગનો રાષ્ટ્રધ્વજ",
+      "હરિપુરા (તા. ધંધુકા)",
+      "કરચકા",
+      "ઝેર"
+    ]
+  },
+  {
+    "iso": "mya",
+    "name": "Burmese",
+    "glottocode": "nucl1310",
+    "intended_script": "Mymr",
+    "recorded_top_script": "Mymr",
+    "recorded_source": "DCAD-2000",
+    "recorded_url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/mya_Mymr/mala_000002_keep.jsonl [range 0-131071]",
+    "method": "dcad",
+    "url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/mya_Mymr/mala_000002_keep.jsonl",
+    "license": "DCAD-2000 - see source",
+    "source": "DCAD-2000 (Hugging Face openbmb/DCAD-2000)",
+    "bytes": 83348,
+    "words": 3208,
+    "chars": 32434,
+    "sha256": "bb083b24b88c741f79f5386c3be2016e7e5f06effe96e914c557d1f87d59c9a1",
+    "status": "ok",
+    "dominant": [
+      [
+        "MYANMAR",
+        10981
+      ],
+      [
+        "LATIN",
+        2721
+      ]
+    ],
+    "extra": [
+      "236 DCAD records"
+    ]
+  },
+  {
+    "iso": "dzo",
+    "name": "Dzongkha",
+    "glottocode": "dzon1239",
+    "intended_script": "Tibt",
+    "recorded_top_script": "Tibt",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://dz.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://dz.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (dz.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 172090,
+    "words": 2677,
+    "chars": 60774,
+    "sha256": "7bc09bee43f3d43666f49cce2a304a1d086988d902b3e94ed3ca4bfae3c66182",
+    "status": "ok",
+    "dominant": [
+      [
+        "TIBETAN",
+        27587
+      ],
+      [
+        "LATIN",
+        1788
+      ],
+      [
+        "OSAGE",
+        1
+      ]
+    ],
+    "extra": [
+      "རྡོ་གནམ་གྱི་ཀ་བ།",
+      "བྱམས་པ་ལྷ་ཁང་",
+      "བེལ་ཇིཡམ",
+      "འབྲུག་ཨོ་ལིམ་པིག་ཚོགས་པ།",
+      "ཨར་མི་ནི་ཡ",
+      "འཇིགས་མེད་འོད་ཟེར་ཕྲིན་ལས།",
+      "ལྷ་ཤིང་ལྗོན་པའི་རྩེ་ནས། ༼རྫོང་ཁའི་ཞབས་ཁྲ།༽",
+      "ཀོ་ལོན།",
+      "ཤ་ཨ་ལམ། མ་ལེ་ཤི་ཡ།",
+      "བདེ་བ་ཅན་གྱི་སྨོན་ལམ།",
+      "འབྲུག་གི་སྐུ་ཚབ་དོན་གཅོད་ཀྱི་ཐོ།",
+      "བར་ཆད་ལམ་སེལ་མ།",
+      "སུརཌཔོས་པལ་ཊཱལསྒྲ་བཀག་པ།",
+      "བི་ཟི་ནིསི་བྷུ་ཊན།",
+      "སྒང་སྟེང་གསང་སྔགས་ཆོས་གླིང་",
+      "བྱམས་པ་ལྷ་ཁང་།",
+      "དཀོན་མཆོག་རྗེས་དྲན་གྱི་མདོ།"
+    ]
+  },
+  {
+    "iso": "div",
+    "name": "Dhivehi",
+    "glottocode": "dhiv1236",
+    "intended_script": "Thaa",
+    "recorded_top_script": "Thaa",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://dv.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://dv.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (dv.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 45183,
+    "words": 2803,
+    "chars": 24746,
+    "sha256": "99aa0579c042659bce157684a7137165c991ad3e0c78c1ba358c5c78d37632e2",
+    "status": "ok",
+    "dominant": [
+      [
+        "THAANA",
+        10254
+      ],
+      [
+        "LATIN",
+        399
+      ],
+      [
+        "ARABIC",
+        8
+      ]
+    ],
+    "extra": [
+      "ފަރަހް ޚާން",
+      "ބިގް އަޕް ކްލޭޝް",
+      "ބެރެބެދި ރައިވެރިމަސް",
+      "ދަނޑި އަލުވި",
+      "ތިމަރަ ވައި",
+      "ސައިބޯނި މަސް",
+      "ކާތަކެތި ހެފުން",
+      "އެޕްރީލް 7",
+      "ޖޫން 14",
+      "ބަނގު ރާ",
+      "ވެޓިކަން ސިޓީ",
+      "ޗިސްމޭގެ ޖިސްމު",
+      "އާކޯއްޓޭ މަތިގެ",
+      "އޮކްސިޓޯސިން",
+      "ސުލްޠާން މުޙައްމަދު (ދެވަނަ)",
+      "ރާޖެންދްރަ ޕްރަސާދު",
+      "ބަލްބޯ ޔުރެތުރަލް ގްލޭންޑް",
+      "އެމެރިކާގެ ވާޖިން ޖަޒީރާ",
+      "ޑޯޕަމީން",
+      "އަލްއުސްތާޛު ޢަބްދުﷲ ސަޢީދު",
+      "ޙުސައިން ޝަރީފް",
+      "ސަންތި ލޫސިއާ",
+      "ފޭދޫ (ށ. އަތޮޅު)",
+      "ރުވާންޑާ"
+    ]
+  },
+  {
+    "iso": "nqo",
+    "name": "N'Ko",
+    "glottocode": "nkoa1234",
+    "intended_script": "Nkoo",
+    "recorded_top_script": "Nkoo",
+    "recorded_source": "wikimedia_sitematrix_wikipedia_wikisource",
+    "recorded_url": "https://nqo.wikipedia.org/w/api.php (random article extract)",
+    "method": "wiki",
+    "url": "https://nqo.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2",
+    "license": "CC BY-SA",
+    "source": "Wikipedia (nqo.wikipedia.org) random article extracts via MediaWiki API",
+    "bytes": 30105,
+    "words": 3026,
+    "chars": 16789,
+    "sha256": "23ce97e60f25a9e54eabaee196c36a8ec0f5558811030a93784dc37e82965670",
+    "status": "ok",
+    "dominant": [
+      [
+        "NKO",
+        9214
+      ]
+    ],
+    "extra": [
+      "ߜ߭ߎ߬ߜ߭ߎ߬ߖߌ߬",
+      "ߖߌ߬ߣߍ߬ ߞߊ߲ߕߌ߮ ߟߎ߫",
+      "ߒ ߧߴߊ߬ ߝߍ߬ ߞߊ߬ ߞߊ߬ߙߊ߲ ߞߍ߫ ߞߏ߬ߣߌ߲߬",
+      "ߓߘߍ߬ߓߘߍ߬ߟߌ",
+      "ߞߛߊߡߊߛߌ߬"
+    ]
+  },
+  {
+    "iso": "chr",
+    "name": "Cherokee",
+    "glottocode": "cher1273",
+    "intended_script": "Cher",
+    "recorded_top_script": "Cher",
+    "recorded_source": "DCAD-2000",
+    "recorded_url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/chr_Cher/fineweb-2_000001_keep.jsonl [range 0-131071]",
+    "method": "dcad",
+    "url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/chr_Cher/fineweb-2_000001_keep.jsonl",
+    "license": "DCAD-2000 - see source",
+    "source": "DCAD-2000 (Hugging Face openbmb/DCAD-2000)",
+    "bytes": 60813,
+    "words": 4927,
+    "chars": 26719,
+    "sha256": "c5d7b9a2a43f424d75f3df1000f530c214e4bab84f864b21f1e40571930ba25a",
+    "status": "ok",
+    "dominant": [
+      [
+        "CHEROKEE",
+        17006
+      ],
+      [
+        "LATIN",
+        3638
+      ],
+      [
+        "ARABIC",
+        13
+      ]
+    ],
+    "extra": [
+      "2 DCAD records"
+    ]
+  },
+  {
+    "iso": "cop",
+    "name": "Coptic",
+    "glottocode": "copt1239",
+    "intended_script": "Copt",
+    "recorded_top_script": "Copt",
+    "recorded_source": "DCAD-2000",
+    "recorded_url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/cop_Copt/fineweb-2_000001_keep.jsonl [range 0-131071]",
+    "method": "dcad",
+    "url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/cop_Copt/fineweb-2_000001_keep.jsonl",
+    "license": "DCAD-2000 - see source",
+    "source": "DCAD-2000 (Hugging Face openbmb/DCAD-2000)",
+    "bytes": 53296,
+    "words": 3321,
+    "chars": 21224,
+    "sha256": "d93393a7c737d60863cd57195379d174b962cf234858af0271354b0e637a3c37",
+    "status": "ok",
+    "dominant": [
+      [
+        "COPTIC",
+        15407
+      ]
+    ],
+    "extra": [
+      "3 DCAD records"
+    ]
+  },
+  {
+    "iso": "aii",
+    "name": "Assyrian Neo-Aramaic",
+    "glottocode": "assy1241",
+    "intended_script": "Syrc",
+    "recorded_top_script": "Syrc",
+    "recorded_source": "DCAD-2000",
+    "recorded_url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/aii_Syrc/fineweb-2_000001_keep.jsonl [range 0-131071]",
+    "method": "dcad",
+    "url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/aii_Syrc/fineweb-2_000001_keep.jsonl",
+    "license": "DCAD-2000 - see source",
+    "source": "DCAD-2000 (Hugging Face openbmb/DCAD-2000)",
+    "bytes": 51941,
+    "words": 3525,
+    "chars": 28480,
+    "sha256": "5bad9288bbf92170d7861bc025bf686539fa0e0cbd1f8f015cb91a9357b88108",
+    "status": "ok",
+    "dominant": [
+      [
+        "SYRIAC",
+        14851
+      ],
+      [
+        "LATIN",
+        1028
+      ],
+      [
+        "ARABIC",
+        62
+      ]
+    ],
+    "extra": [
+      "7 DCAD records"
+    ]
+  },
+  {
+    "iso": "crk",
+    "name": "Plains Cree",
+    "glottocode": "plai1258",
+    "intended_script": "Cans",
+    "recorded_top_script": "Cans",
+    "recorded_source": "DCAD-2000",
+    "recorded_url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/crk_Cans/fineweb-2_000001_keep.jsonl [range 0-131071]",
+    "method": "dcad",
+    "url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/crk_Cans/fineweb-2_000001_keep.jsonl",
+    "license": "DCAD-2000 - see source",
+    "source": "DCAD-2000 (Hugging Face openbmb/DCAD-2000)",
+    "bytes": 67897,
+    "words": 3743,
+    "chars": 25907,
+    "sha256": "097d027f842bf0bee3156b41c872460c89bd947187ace4bc89b123b3d8b0b537",
+    "status": "ok",
+    "dominant": [
+      [
+        "CANADIAN",
+        20981
+      ],
+      [
+        "LATIN",
+        302
+      ]
+    ],
+    "extra": [
+      "7 DCAD records"
+    ]
+  },
+  {
+    "iso": "mvf",
+    "name": "Peripheral Mongolian",
+    "glottocode": "peri1253",
+    "intended_script": "Mong",
+    "recorded_top_script": "Mong",
+    "recorded_source": "DCAD-2000",
+    "recorded_url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/mvf_Mong/mala_000001_keep.jsonl [range 0-131071]",
+    "method": "dcad",
+    "url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/mvf_Mong/mala_000001_keep.jsonl",
+    "license": "DCAD-2000 - see source",
+    "source": "DCAD-2000 (Hugging Face openbmb/DCAD-2000)",
+    "bytes": 57636,
+    "words": 3276,
+    "chars": 21500,
+    "sha256": "dfcb9e92bd6ba5d5400498131fb3cc84c6c0fbb24e240289f1bc914e205de4a5",
+    "status": "ok",
+    "dominant": [
+      [
+        "MONGOLIAN",
+        17449
+      ]
+    ],
+    "extra": [
+      "8 DCAD records"
+    ]
+  },
+  {
+    "iso": "brb",
+    "name": "Brao",
+    "glottocode": "lave1249",
+    "intended_script": "Khmr",
+    "recorded_top_script": "Khmr",
+    "recorded_source": "DCAD-2000",
+    "recorded_url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/brb_Khmr/mala_000001_keep.jsonl [range 0-131071]",
+    "method": "dcad",
+    "url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/brb_Khmr/mala_000001_keep.jsonl",
+    "license": "DCAD-2000 - see source",
+    "source": "DCAD-2000 (Hugging Face openbmb/DCAD-2000)",
+    "bytes": 42538,
+    "words": 3841,
+    "chars": 17176,
+    "sha256": "5164005bc0774b859192403f8a0bd83558c69a5c48b2e901b0424833e9295eb7",
+    "status": "ok",
+    "dominant": [
+      [
+        "KHMER",
+        6857
+      ]
+    ],
+    "extra": [
+      "4 DCAD records"
+    ]
+  },
+  {
+    "iso": "kjg",
+    "name": "Khmu",
+    "glottocode": "khmu1256",
+    "intended_script": "Laoo",
+    "recorded_top_script": "Laoo",
+    "recorded_source": "DCAD-2000",
+    "recorded_url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/kjg_Laoo/mala_000001_keep.jsonl [range 0-131071]",
+    "method": "dcad",
+    "url": "https://huggingface.co/datasets/openbmb/DCAD-2000/resolve/main/kjg_Laoo/mala_000001_keep.jsonl",
+    "license": "DCAD-2000 - see source",
+    "source": "DCAD-2000 (Hugging Face openbmb/DCAD-2000)",
+    "bytes": 49079,
+    "words": 3357,
+    "chars": 19755,
+    "sha256": "75452daeeb28ad25a1d5a8b31c5e119d4c55aabbe51b62377686a6c123e4acd1",
+    "status": "ok",
+    "dominant": [
+      [
+        "LAO",
+        10502
+      ],
+      [
+        "LATIN",
+        141
+      ]
+    ],
+    "extra": [
+      "5 DCAD records"
+    ]
+  },
+  {
+    "iso": "juy",
+    "name": "Juray",
+    "glottocode": "jura1242",
+    "intended_script": "Orya",
+    "recorded_top_script": "Orya",
+    "recorded_source": "bible_ebible",
+    "recorded_url": "https://ebible.org/juy/MAT01.htm",
+    "method": "ebible",
+    "url": "https://ebible.org/juy/MAT01.htm",
+    "license": "eBible.org - see source",
+    "source": "eBible.org",
+    "bytes": 75865,
+    "words": 3588,
+    "chars": 28415,
+    "sha256": "ff74bf63d8ba7ecfeaaccda7422bea4d876b67a39046970b63b6b1b6be846b4a",
+    "status": "ok",
+    "dominant": [
+      [
+        "ORIYA",
+        11976
+      ],
+      [
+        "LATIN",
+        25
+      ]
+    ],
+    "extra": [
+      "https://ebible.org/juy/MAT01.htm",
+      "https://ebible.org/juy/MAT02.htm",
+      "https://ebible.org/juy/MAT03.htm",
+      "https://ebible.org/juy/MAT04.htm",
+      "https://ebible.org/juy/MAT05.htm"
+    ]
+  }
+]

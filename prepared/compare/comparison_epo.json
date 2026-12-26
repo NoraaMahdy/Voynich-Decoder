@@ -1,0 +1,34 @@
+{
+  "language_id": "epo",
+  "model": "grapheme_to_glyph_many_to_one",
+  "source_files": [
+    "../prepare-missing/corpora/epo/epo.txt"
+  ],
+  "source_grapheme_types_total": 93,
+  "source_grapheme_types_mapped": 93,
+  "source_token_coverage": 1.0,
+  "target_glyph_inventory": 159,
+  "target_pages_total": 12,
+  "training_pages": [
+    "f10r",
+    "f1v",
+    "f20v",
+    "f2r",
+    "f49v",
+    "f57r",
+    "f5v",
+    "f66v",
+    "f99v"
+  ],
+  "held_out_pages": [
+    "f101v",
+    "f33r",
+    "f87r"
+  ],
+  "training_js_divergence": 0.912658772358387,
+  "held_out_js_divergence": 0.914874935092004,
+  "random_untrained_mapping_baseline_mean": 0.9585428113029717,
+  "random_baseline_note": "Diagnostic only; not a p-value and not a matched optimized null model.",
+  "mapping_csv": "../prepare-missing/compare/mapping_epo.csv",
+  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ لا تثبت اللغة ولا الترجمة ولا صحة فرضية الإحلال."
+}
