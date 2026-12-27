@@ -52,11 +52,16 @@ def cmd_download_pages(args):
 
 
 def cmd_propose(args):
-    lines, components = vision.propose_page(args.image, args.page_id, args.output, _parse_region(args.region))
+    lines, components, excluded = vision.propose_page(args.image, args.page_id, args.output, _parse_region(args.region),
+                                                      text_regions=not args.no_text_regions)
     out = Path(args.output)
     vision.write_csv(out / "line_proposals.csv", lines)
     vision.write_csv(out / "component_annotations.csv", components)
+    vision.write_csv(out / "excluded_components.csv", excluded)
     print(json.dumps({"lines": len(lines), "components": len(components),
+                      "excluded_components": len(excluded),
+                      "excluded_reason": "outside_auto_text_region" if excluded else None,
+                      "text_regions": "off" if args.no_text_regions else "auto",
                       "annotations_csv": str(out / "component_annotations.csv"),
                       "note": "المكونات مقترحات قصّ وليست رموزًا مؤكدة؛ راجعيها يدويًا."}, ensure_ascii=False, indent=2))
 
@@ -64,23 +69,29 @@ def cmd_propose(args):
 def cmd_propose_folder(args):
     root = Path(args.images)
     out = Path(args.output)
-    all_lines, all_components = [], []
+    all_lines, all_components, all_excluded = [], [], []
     files = sorted([p for p in root.rglob("*") if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".tif", ".tiff"}])
     if args.limit:
         files = files[:args.limit]
     for index, path in enumerate(files, start=1):
         page_id = path.stem
         try:
-            lines, components = vision.propose_page(path, page_id, out)
+            lines, components, excluded = vision.propose_page(path, page_id, out,
+                                                              text_regions=not args.no_text_regions)
             all_lines.extend(lines)
             all_components.extend(components)
+            all_excluded.extend(excluded)
         except Exception as exc:
             print(f"WARN {path}: {exc}")
         if index % 10 == 0:
             print(f"processed {index}/{len(files)} images")
     vision.write_csv(out / "line_proposals.csv", all_lines)
     vision.write_csv(out / "component_annotations.csv", all_components)
+    vision.write_csv(out / "excluded_components.csv", all_excluded)
     print(json.dumps({"images": len(files), "lines": len(all_lines), "components": len(all_components),
+                      "excluded_components": len(all_excluded),
+                      "excluded_reason": "outside_auto_text_region" if all_excluded else None,
+                      "text_regions": "off" if args.no_text_regions else "auto",
                       "annotations_csv": str(out / "component_annotations.csv")}, ensure_ascii=False, indent=2))
 
 
@@ -192,12 +203,16 @@ def build_parser():
     p.add_argument("--page-id", required=True)
     p.add_argument("--output", default="data/annotations")
     p.add_argument("--region", help="اختياري: x,y,width,height")
+    p.add_argument("--no-text-regions", action="store_true",
+                   help="إيقاف استبعاد المكونات خارج مناطق النص المكتشفة آليًا (الافتراضي: الاستبعاد شغال)")
     p.set_defaults(func=cmd_propose)
 
     p = sub.add_parser("propose-folder", help="معالجة كل الصور الموجودة في مجلد")
     p.add_argument("--images", default="data/pages")
     p.add_argument("--output", default="data/annotations")
     p.add_argument("--limit", type=int)
+    p.add_argument("--no-text-regions", action="store_true",
+                   help="إيقاف استبعاد المكونات خارج مناطق النص المكتشفة آليًا (الافتراضي: الاستبعاد شغال)")
     p.set_defaults(func=cmd_propose_folder)
 
     p = sub.add_parser("assemble-sequences", help="بناء تسلسل الرموز المحايدة بعد المراجعة اليدوية")

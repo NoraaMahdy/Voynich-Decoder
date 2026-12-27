@@ -9,6 +9,8 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw
 
+from .auto_regions import detect_text_regions
+
 
 def _open_gray(path: str | Path) -> np.ndarray:
     image = cv2.imread(str(path), cv2.IMREAD_GRAYSCALE)
@@ -129,21 +131,45 @@ def make_contact_sheet(image_path: str | Path, boxes: list[tuple[int, int, int, 
 
 
 def propose_page(image_path: str | Path, page_id: str, output_dir: str | Path,
-                 region: tuple[int, int, int, int] | None = None) -> tuple[list[dict], list[dict]]:
+                 region: tuple[int, int, int, int] | None = None,
+                 text_regions: bool = True) -> tuple[list[dict], list[dict], list[dict]]:
+    """Propose lines/components, excluding components outside automatically
+    detected text regions (auto_regions) by default. Excluded components are
+    returned separately with their reason, never silently dropped. Pass
+    text_regions=False (--no-text-regions) for the old unfiltered behaviour."""
     gray = _open_gray(image_path)
     line_boxes = detect_line_boxes(gray, region=region)
-    all_lines, all_components = [], []
+    rects = []
+    if text_regions:
+        page_comps = [{"x": x, "y": y, "width": w, "height": h}
+                      for x, y, w, h in _glyph_components(_ink_binary(gray))]
+        rects = detect_text_regions(page_comps, gray.shape[1], gray.shape[0])
+    all_lines, all_components, excluded = [], [], []
     out = Path(output_dir)
     for line_idx, box in enumerate(line_boxes, start=1):
         line_id = f"L{line_idx:03d}"
         x, y, w, h = box
-        all_lines.append({"page_id": page_id, "line_id": line_id, "x": x, "y": y, "width": w, "height": h,
-                          "image_path": str(Path(image_path).resolve()), "review_status": "unreviewed"})
         components = component_proposals(gray, box)
+        if text_regions:
+            kept = []
+            for cx, cy, cw, ch in components:
+                if any(r.contains_centre(cx + cw / 2, cy + ch / 2) for r in rects):
+                    kept.append((cx, cy, cw, ch))
+                else:
+                    excluded.append({"page_id": page_id, "line_id": line_id,
+                                     "x": cx, "y": cy, "width": cw, "height": ch,
+                                     "reason": "outside_auto_text_region"})
+            components = kept
+            if not components:
+                continue
+        all_lines.append({"page_id": page_id, "line_id": line_id, "x": x, "y": y, "width": w, "height": h,
+                          "image_path": str(Path(image_path).resolve()), "review_status": "unreviewed",
+                          "text_regions": len(rects) if text_regions else "off",
+                          "excluded_components": sum(1 for e in excluded if e["line_id"] == line_id)})
         sheet_path = out / "contact_sheets" / f"{page_id}_{line_id}.jpg"
         crop_dir = out / "glyph_crops" / page_id / line_id
         all_components.extend(make_contact_sheet(image_path, components, sheet_path, page_id, line_id, crop_dir))
-    return all_lines, all_components
+    return all_lines, all_components, excluded
 
 
 def write_csv(path: str | Path, rows: list[dict]) -> None:
