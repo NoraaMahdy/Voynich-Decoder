@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import csv
+import os
 import shutil
 from collections import defaultdict
 from pathlib import Path
@@ -8,17 +9,70 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 
-def build_atlas(components_csv: str | Path, atlas_dir: str | Path) -> dict[str, int]:
+def index_tree(root: str | Path) -> dict[str, Path]:
+    """One walk of a tree, keyed by path relative to root (no per-file stats)."""
+    base = Path(root)
+    index: dict[str, Path] = {}
+    if not base.is_dir():
+        return index
+    for dirpath, _dirnames, filenames in os.walk(base):
+        for name in filenames:
+            full = Path(dirpath) / name
+            try:
+                index[full.relative_to(base).as_posix()] = full
+            except ValueError:
+                continue
+    return index
+
+
+def _resolve_crop(crop_path: str, index: dict[str, Path]) -> Path | None:
+    """Resolve a recorded crop_path against an index keyed from the crop base.
+
+    Recorded paths carry prefixes from the machine that produced them
+    (../prepare-missing/proposals/...), so a bare Path(...).exists() check drops
+    every row and the atlas comes out empty without saying so.
+    """
+    raw = (crop_path or "").strip().replace("\\", "/")
+    if not raw:
+        return None
+    direct = Path(raw)
+    if direct.is_absolute():
+        return direct if direct.is_file() else None
+    parts = Path(raw).parts
+    if "proposals" in parts:
+        idx = parts.index("proposals")
+        hit = index.get("/".join(parts[idx:]))
+        if hit is not None:
+            return hit
+    return index.get(os.path.normpath(raw))
+
+
+def build_atlas(components_csv: str | Path, atlas_dir: str | Path,
+                crops_root: str | Path | None = None) -> dict[str, int]:
     """Copy one real, reviewed crop per neutral glyph ID into the visual glyph atlas."""
+    csv_path = Path(components_csv)
+    bases = []
+    if crops_root:
+        bases.append(Path(crops_root))
+    bases.extend([Path.cwd(), csv_path.resolve().parent, csv_path.resolve().parent.parent])
+    index: dict[str, Path] = {}
+    for base in bases:
+        for key, value in index_tree(base).items():
+            index.setdefault(key, value)
     candidates: dict[str, list[tuple[int, Path]]] = defaultdict(list)
-    with Path(components_csv).open(encoding="utf-8-sig", newline="") as handle:
+    skipped = 0
+    with csv_path.open(encoding="utf-8-sig", newline="") as handle:
         for row in csv.DictReader(handle):
             glyph_id = (row.get("glyph_id") or "").strip()
             status = (row.get("review_status") or "").strip().lower()
-            crop = Path((row.get("crop_path") or "").strip())
-            if glyph_id and status in {"reviewed", "verified", "checked"} and crop.exists():
-                area = int(row.get("width", 1)) * int(row.get("height", 1))
-                candidates[glyph_id].append((area, crop))
+            if not glyph_id or status not in {"reviewed", "verified", "checked"}:
+                continue
+            crop = _resolve_crop(row.get("crop_path") or "", index)
+            if crop is None:
+                skipped += 1
+                continue
+            area = int(row.get("width") or 1) * int(row.get("height") or 1)
+            candidates[glyph_id].append((area, crop))
     out = Path(atlas_dir)
     out.mkdir(parents=True, exist_ok=True)
     counts = {}
@@ -29,6 +83,8 @@ def build_atlas(components_csv: str | Path, atlas_dir: str | Path) -> dict[str, 
         destination = out / f"{glyph_id}.png"
         shutil.copyfile(source, destination)
         counts[glyph_id] = len(items)
+    if skipped:
+        print(f"WARN {skipped} reviewed rows had no crop on disk and were skipped")
     return counts
 
 
