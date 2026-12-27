@@ -130,17 +130,54 @@ def make_contact_sheet(image_path: str | Path, boxes: list[tuple[int, int, int, 
     return records
 
 
+def load_rectangles(path: str | Path) -> dict[str, list[tuple[float, float, float, float]]]:
+    """Load per-page text rectangles from CSV: page_id,x,y,width,height.
+
+    A page may have several rows (several rectangles). Values in [0, 1] are
+    fractions of the image size; larger values are pixels. Returns
+    {page_id: [(x, y, width, height), ...]} in file order."""
+    rects: dict[str, list[tuple[float, float, float, float]]] = {}
+    with Path(path).open(encoding="utf-8-sig", newline="") as handle:
+        reader = csv.DictReader(handle)
+        required = {"page_id", "x", "y", "width", "height"}
+        if not required.issubset(reader.fieldnames or []):
+            raise ValueError("rectangles CSV must contain page_id,x,y,width,height")
+        for row in reader:
+            page = (row.get("page_id") or "").strip()
+            if not page:
+                continue
+            rects.setdefault(page, []).append(
+                (float(row["x"]), float(row["y"]), float(row["width"]), float(row["height"])))
+    return rects
+
+
+def _rect_contains(rect: tuple[float, float, float, float], cx: float, cy: float,
+                   img_w: int, img_h: int) -> bool:
+    x, y, w, h = rect
+    if max(abs(x), abs(y), abs(w), abs(h)) <= 1.0:  # fractions of image size
+        x, w = x * img_w, w * img_w
+        y, h = y * img_h, h * img_h
+    return x <= cx <= x + w and y <= cy <= y + h
+
+
 def propose_page(image_path: str | Path, page_id: str, output_dir: str | Path,
                  region: tuple[int, int, int, int] | None = None,
-                 text_regions: bool = True) -> tuple[list[dict], list[dict], list[dict]]:
-    """Propose lines/components, excluding components outside automatically
-    detected text regions (auto_regions) by default. Excluded components are
-    returned separately with their reason, never silently dropped. Pass
-    text_regions=False (--no-text-regions) for the old unfiltered behaviour."""
+                 text_regions: bool = True,
+                 rectangles: dict[str, list[tuple[float, float, float, float]]] | None = None
+                 ) -> tuple[list[dict], list[dict], list[dict]]:
+    """Propose lines/components, excluding components outside text regions.
+
+    If `rectangles` (from load_rectangles) has rows for this page, those
+    rectangles decide (reason outside_rectangle_file); pages without rows
+    fall back to automatically detected regions (auto_regions, reason
+    outside_auto_text_region). Excluded components are returned separately
+    with their reason, never silently dropped. Pass text_regions=False
+    (--no-text-regions) for the old unfiltered behaviour."""
     gray = _open_gray(image_path)
     line_boxes = detect_line_boxes(gray, region=region)
+    file_rects = (rectangles or {}).get(page_id) if text_regions else None
     rects = []
-    if text_regions:
+    if text_regions and not file_rects:
         page_comps = [{"x": x, "y": y, "width": w, "height": h}
                       for x, y, w, h in _glyph_components(_ink_binary(gray))]
         rects = detect_text_regions(page_comps, gray.shape[1], gray.shape[0])
@@ -153,18 +190,25 @@ def propose_page(image_path: str | Path, page_id: str, output_dir: str | Path,
         if text_regions:
             kept = []
             for cx, cy, cw, ch in components:
-                if any(r.contains_centre(cx + cw / 2, cy + ch / 2) for r in rects):
+                if file_rects:
+                    inside = any(_rect_contains(r, cx + cw / 2, cy + ch / 2,
+                                                 gray.shape[1], gray.shape[0]) for r in file_rects)
+                    reason = "outside_rectangle_file"
+                else:
+                    inside = any(r.contains_centre(cx + cw / 2, cy + ch / 2) for r in rects)
+                    reason = "outside_auto_text_region"
+                if inside:
                     kept.append((cx, cy, cw, ch))
                 else:
                     excluded.append({"page_id": page_id, "line_id": line_id,
                                      "x": cx, "y": cy, "width": cw, "height": ch,
-                                     "reason": "outside_auto_text_region"})
+                                     "reason": reason})
             components = kept
             if not components:
                 continue
         all_lines.append({"page_id": page_id, "line_id": line_id, "x": x, "y": y, "width": w, "height": h,
                           "image_path": str(Path(image_path).resolve()), "review_status": "unreviewed",
-                          "text_regions": len(rects) if text_regions else "off",
+                          "text_regions": (f"file:{len(file_rects)}" if file_rects else len(rects)) if text_regions else "off",
                           "excluded_components": sum(1 for e in excluded if e["line_id"] == line_id)})
         sheet_path = out / "contact_sheets" / f"{page_id}_{line_id}.jpg"
         crop_dir = out / "glyph_crops" / page_id / line_id

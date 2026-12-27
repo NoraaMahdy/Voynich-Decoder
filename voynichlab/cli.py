@@ -52,16 +52,18 @@ def cmd_download_pages(args):
 
 
 def cmd_propose(args):
+    rectangles = vision.load_rectangles(args.rectangles) if args.rectangles else None
     lines, components, excluded = vision.propose_page(args.image, args.page_id, args.output, _parse_region(args.region),
-                                                      text_regions=not args.no_text_regions)
+                                                      text_regions=not args.no_text_regions,
+                                                      rectangles=rectangles)
     out = Path(args.output)
     vision.write_csv(out / "line_proposals.csv", lines)
     vision.write_csv(out / "component_annotations.csv", components)
     vision.write_csv(out / "excluded_components.csv", excluded)
     print(json.dumps({"lines": len(lines), "components": len(components),
                       "excluded_components": len(excluded),
-                      "excluded_reason": "outside_auto_text_region" if excluded else None,
-                      "text_regions": "off" if args.no_text_regions else "auto",
+                      "excluded_reason": excluded[0]["reason"] if excluded else None,
+                      "text_regions": "off" if args.no_text_regions else ("file" if rectangles and args.page_id in rectangles else "auto"),
                       "annotations_csv": str(out / "component_annotations.csv"),
                       "note": "المكونات مقترحات قصّ وليست رموزًا مؤكدة؛ راجعيها يدويًا."}, ensure_ascii=False, indent=2))
 
@@ -69,6 +71,7 @@ def cmd_propose(args):
 def cmd_propose_folder(args):
     root = Path(args.images)
     out = Path(args.output)
+    rectangles = vision.load_rectangles(args.rectangles) if args.rectangles else None
     all_lines, all_components, all_excluded = [], [], []
     files = sorted([p for p in root.rglob("*") if p.suffix.lower() in {".jpg", ".jpeg", ".png", ".tif", ".tiff"}])
     if args.limit:
@@ -77,7 +80,8 @@ def cmd_propose_folder(args):
         page_id = path.stem
         try:
             lines, components, excluded = vision.propose_page(path, page_id, out,
-                                                              text_regions=not args.no_text_regions)
+                                                              text_regions=not args.no_text_regions,
+                                                              rectangles=rectangles)
             all_lines.extend(lines)
             all_components.extend(components)
             all_excluded.extend(excluded)
@@ -90,8 +94,8 @@ def cmd_propose_folder(args):
     vision.write_csv(out / "excluded_components.csv", all_excluded)
     print(json.dumps({"images": len(files), "lines": len(all_lines), "components": len(all_components),
                       "excluded_components": len(all_excluded),
-                      "excluded_reason": "outside_auto_text_region" if all_excluded else None,
-                      "text_regions": "off" if args.no_text_regions else "auto",
+                      "excluded_reasons": sorted({e["reason"] for e in all_excluded}) or None,
+                      "text_regions": "off" if args.no_text_regions else ("file+auto" if rectangles else "auto"),
                       "annotations_csv": str(out / "component_annotations.csv")}, ensure_ascii=False, indent=2))
 
 
@@ -205,6 +209,9 @@ def build_parser():
     p.add_argument("--region", help="اختياري: x,y,width,height")
     p.add_argument("--no-text-regions", action="store_true",
                    help="إيقاف استبعاد المكونات خارج مناطق النص المكتشفة آليًا (الافتراضي: الاستبعاد شغال)")
+    p.add_argument("--rectangles", help="ملف CSV بمستطيلات نص لكل صفحة: page_id,x,y,width,height "
+                                         "(أكتر من مستطيل للصفحة مسموح؛ القيم 0-1 كسور من حجم الصورة، الأكبر بكسل؛ "
+                                         "الصفحة اللي مالهاش صفوف يفضل الكشف الآلي لها)")
     p.set_defaults(func=cmd_propose)
 
     p = sub.add_parser("propose-folder", help="معالجة كل الصور الموجودة في مجلد")
@@ -213,6 +220,9 @@ def build_parser():
     p.add_argument("--limit", type=int)
     p.add_argument("--no-text-regions", action="store_true",
                    help="إيقاف استبعاد المكونات خارج مناطق النص المكتشفة آليًا (الافتراضي: الاستبعاد شغال)")
+    p.add_argument("--rectangles", help="ملف CSV بمستطيلات نص لكل صفحة: page_id,x,y,width,height "
+                                         "(أكتر من مستطيل للصفحة مسموح؛ القيم 0-1 كسور من حجم الصورة، الأكبر بكسل؛ "
+                                         "الصفحة اللي مالهاش صفوف يفضل الكشف الآلي لها)")
     p.set_defaults(func=cmd_propose_folder)
 
     p = sub.add_parser("assemble-sequences", help="بناء تسلسل الرموز المحايدة بعد المراجعة اليدوية")
