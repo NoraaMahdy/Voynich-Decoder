@@ -77,10 +77,14 @@ def _count_text(path: Path) -> tuple[int, int, str]:
     return words, chars, digest
 
 
-def index_corpora(corpus_root: str | Path, registry_csv: str | Path, output_csv: str | Path) -> dict[str, Any]:
+def index_corpora(corpus_root: str | Path, registry_csv: str | Path | None, output_csv: str | Path) -> dict[str, Any]:
     root = Path(corpus_root)
-    with Path(registry_csv).open(encoding="utf-8-sig", newline="") as handle:
-        registry = list(csv.DictReader(handle))
+    registry_path = Path(registry_csv) if registry_csv else None
+    if registry_path is not None and registry_path.exists():
+        with registry_path.open(encoding="utf-8-sig", newline="") as handle:
+            registry = list(csv.DictReader(handle))
+    else:
+        registry = []
     folder_lookup: dict[str, list[dict[str, str]]] = {}
     for record in registry:
         for key in (record.get("record_id", ""), record.get("record_id", "").replace(":", "_"), record.get("iso639_3", ""), record.get("glottolog_id", "")):
@@ -99,7 +103,10 @@ def index_corpora(corpus_root: str | Path, registry_csv: str | Path, output_csv:
     for folder_id, files in sorted(files_by_language.items()):
         matched = folder_lookup.get(folder_id, [])
         if not matched:
-            matched = [{"record_id": f"unmapped:{folder_id}", "name": "", "iso639_3": "", "glottolog_id": ""}]
+            if registry:
+                matched = [{"record_id": f"unmapped:{folder_id}", "name": "", "iso639_3": "", "glottolog_id": ""}]
+            else:
+                matched = [{"record_id": folder_id, "name": "", "iso639_3": folder_id, "glottolog_id": ""}]
         for record in matched:
             for path in files:
                 words, chars, digest = _count_text(path)

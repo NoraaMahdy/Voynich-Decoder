@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 from . import __version__
-from . import corpora, iiif, registry, render, vision
+from . import corpora, gate, iiif, registry, render, vision
 from .compare import fit_language_mapping
 
 
@@ -137,7 +137,9 @@ def cmd_compare(args):
 
 
 def cmd_compare_all(args):
-    registry_path = Path(args.registry)
+    registry_path = Path(args.registry) if args.registry else None
+    if registry_path is None or not registry_path.exists():
+        raise SystemExit(f"سجل اللغات مطلوب لمقارنة كل اللغات ومش موجود: {args.registry}; استخدمي --registry")
     with registry_path.open(encoding="utf-8-sig", newline="") as handle:
         records = list(csv.DictReader(handle))
     root = Path(args.corpora)
@@ -242,20 +244,21 @@ def build_parser():
     p.set_defaults(func=cmd_registry)
 
     p = sub.add_parser("download-corpora", help="تنزيل نصوص من قائمة مصادر موثقة")
-    p.add_argument("--sources", default="data/corpus_sources.csv")
+    p.add_argument("--sources", default="prepared/data/corpus_sources.csv")
     p.add_argument("--output", default="data/corpora")
     p.set_defaults(func=cmd_download_corpora)
 
     p = sub.add_parser("index-corpora", help="فهرسة النصوص وإظهار تغطية جميع اللغات")
-    p.add_argument("--corpora", default="data/corpora")
-    p.add_argument("--registry", default="data/language_registry/language_registry.csv")
+    p.add_argument("--corpora", default="prepared/corpora")
+    p.add_argument("--registry", default="data/language_registry/language_registry.csv",
+                   help="سجل اللغات Glottolog/ISO؛ لو الملف مش موجود يتم الفهرس بمعرّفات المجلدات (iso639-3)")
     p.add_argument("--output", default="data/language_registry/corpus_index.csv")
     p.set_defaults(func=cmd_index_corpora)
 
     p = sub.add_parser("compare", help="تجربة نموذج إحلال استكشافي للغة واحدة")
     p.add_argument("--language-id", required=True)
-    p.add_argument("--corpora", default="data/corpora")
-    p.add_argument("--glyph-sequences", default="data/glyph_sequences.csv")
+    p.add_argument("--corpora", default="prepared/corpora")
+    p.add_argument("--glyph-sequences", default="prepared/glyph_sequences.csv")
     p.add_argument("--output", default="results")
     p.add_argument("--steps", type=int, default=600)
     p.add_argument("--max-source-symbols", type=int, default=128)
@@ -263,14 +266,21 @@ def build_parser():
     p.set_defaults(func=cmd_compare)
 
     p = sub.add_parser("compare-all", help="تشغيل المقارنة لكل سجل لغة له نص مستورد")
-    p.add_argument("--registry", default="data/language_registry/language_registry.csv")
-    p.add_argument("--corpora", default="data/corpora")
-    p.add_argument("--glyph-sequences", default="data/glyph_sequences.csv")
+    p.add_argument("--registry", default="data/language_registry/language_registry.csv",
+                   help="سجل اللغات؛ مطلوب لهذا الأمر")
+    p.add_argument("--corpora", default="prepared/corpora")
+    p.add_argument("--glyph-sequences", default="prepared/glyph_sequences.csv")
     p.add_argument("--output", default="results/all_languages")
     p.add_argument("--steps", type=int, default=300)
     p.add_argument("--max-source-symbols", type=int, default=128)
     p.add_argument("--seed", type=int, default=20261226)
     p.set_defaults(func=cmd_compare_all)
+
+    p = sub.add_parser("gate", help="بوابة الجواب المعروف: حلال مقلوب مقابل الحلال الحالي على شفرات معروفة")
+    p.add_argument("--current", action="store_true", help="تشغيل الحلال الحالي متعدد-إلى-واحد بدل المقلوب")
+    p.add_argument("--output-dir", default="results")
+    p.set_defaults(func=lambda args: gate.main(
+        (["--current"] if args.current else []) + ["--output-dir", args.output_dir]))
 
     p = sub.add_parser("render", help="تمثيل نص لغوي بصور الرموز الفعلية وفق خريطة مرشحة")
     p.add_argument("--text", required=True)

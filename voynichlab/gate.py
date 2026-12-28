@@ -10,8 +10,8 @@ defects fixed:
   - success threshold declared in LOCK.md before running
 
 Usage:
-  python gate.py                 # inverted solver, 4 languages x 5 seeds
-  python gate.py --current       # current many-to-one solver, same ciphers
+  python -m voynichlab.cli gate            # inverted solver, 4 languages x 5 seeds
+  python -m voynichlab.cli gate --current  # current many-to-one solver, same ciphers
 """
 from __future__ import annotations
 
@@ -27,9 +27,8 @@ from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
-BASE = HERE.parent  # code-check-20261226/
-sys.path.insert(0, str(BASE / "v03-fixed"))
-from voynichlab.compare import SPACE, source_tokens  # noqa: E402
+BASE = HERE.parent  # repository root
+from .compare import SPACE, source_tokens  # noqa: E402
 
 LANGUAGES = ["epo", "rus", "ell", "kat"]
 SEEDS = [1, 2, 3, 4, 5]
@@ -38,7 +37,7 @@ RESTARTS = 3
 
 
 def load_split(lang: str):
-    path = BASE / "prepare-missing" / "corpora" / lang / f"{lang}.txt"
+    path = BASE / "prepared" / "corpora" / lang / f"{lang}.txt"
     raw = path.read_bytes()
     text = raw.decode("utf-8", errors="replace").lower()
     tokens = source_tokens(text)
@@ -150,10 +149,10 @@ def run_inverted():
 
 def run_current():
     """Current many-to-one solver (fit_language_mapping) on the same ciphers."""
-    from voynichlab.compare import fit_language_mapping
+    from .compare import fit_language_mapping
     rows = []
-    work = HERE / "current-work"
-    work.mkdir(exist_ok=True)
+    work = BASE / "results" / "gate-current-work"
+    work.mkdir(parents=True, exist_ok=True)
     for lang in LANGUAGES:
         path, sha, train, test = load_split(lang)
         seed = SEEDS[0]
@@ -196,12 +195,20 @@ def run_current():
     return rows
 
 
-if __name__ == "__main__":
+def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--current", action="store_true")
-    args = ap.parse_args()
+    ap.add_argument("--output-dir", default=str(BASE / "results"))
+    args = ap.parse_args(argv)
     rows = run_current() if args.current else run_inverted()
-    name = "results-current.json" if args.current else "results-inverted.json"
-    (HERE / name).write_text(json.dumps(rows, ensure_ascii=False, indent=2),
-                             encoding="utf-8")
-    print("wrote", name)
+    name = "gate-results-current.json" if args.current else "gate-results-inverted.json"
+    out = Path(args.output_dir)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / name).write_text(json.dumps(rows, ensure_ascii=False, indent=2),
+                            encoding="utf-8")
+    print("wrote", out / name)
+    return rows
+
+
+if __name__ == "__main__":
+    main()

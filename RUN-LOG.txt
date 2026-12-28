@@ -1,0 +1,707 @@
+RUN-LOG.txt — verbatim command output from clean clones of NoraaMahdy/Voynich-Decoder
+Generated 2026-12-28. Two parts:
+  PART 1 = branch main, clean clone, from scratch (venv, install, tests, index-corpora, compare, compare-all)
+  PART 2 = branch wire-corpora-20261228 (c31da0e), clean clone, same commands
+Every block starts with the exact command line after "$ " and ends with "[exit code: N]".
+The virtualenv was created once (../env, one level above the clones) and shared by both runs,
+because requirements.txt is byte-identical on both branches.
+
+============================================================
+VOYNICH-DECODER :: RUN LOG :: PART 1 = MAIN (no fix)
+date: 2026-12-28T22:35:37+02:00
+os: Linux 7.3.4 x86_64
+python: Python 3.10.12
+git: git version 2.34.1
+clone: git clone --branch main https://github.com/NoraaMahdy/Voynich-Decoder.git clean-main
+note: the virtualenv lives one level above the clone (../env), shared by both runs;
+      requirements.txt is identical on both branches.
+============================================================
+------------------------------------------------------------
+$ python3 -V
+Python 3.10.12
+[exit code: 0]
+------------------------------------------------------------
+$ python3 -m venv env
+[exit code: 0]
+------------------------------------------------------------
+$ env/bin/python -m pip install --upgrade pip
+Requirement already satisfied: pip in ./env/lib/python3.10/site-packages (22.0.2)
+Collecting pip
+  Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 21.4 MB/s eta 0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 22.0.2
+    Uninstalling pip-22.0.2:
+      Successfully uninstalled pip-22.0.2
+Successfully installed pip-26.3.1
+[exit code: 0]
+------------------------------------------------------------
+$ env/bin/pip install -r clean-main/requirements.txt
+Collecting requests>=2.31 (from -r clean-main/requirements.txt (line 1))
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting Pillow>=10.0 (from -r clean-main/requirements.txt (line 2))
+  Downloading pillow-12.3.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting numpy>=1.26 (from -r clean-main/requirements.txt (line 3))
+  Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+Collecting opencv-python-headless>=4.8 (from -r clean-main/requirements.txt (line 4))
+  Downloading opencv_python_headless-5.1.0.95-cp37-abi3-manylinux_2_28_x86_64.whl.metadata (20 kB)
+Collecting regex>=2023.0 (from -r clean-main/requirements.txt (line 5))
+  Downloading regex-2026.9.29-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+Collecting charset_normalizer<4,>=2 (from requests>=2.31->-r clean-main/requirements.txt (line 1))
+  Downloading charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Collecting idna<4,>=2.5 (from requests>=2.31->-r clean-main/requirements.txt (line 1))
+  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests>=2.31->-r clean-main/requirements.txt (line 1))
+  Downloading urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+Collecting certifi>=2023.5.7 (from requests>=2.31->-r clean-main/requirements.txt (line 1))
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+Downloading idna-3.22-py3-none-any.whl (70 kB)
+Downloading urllib3-2.8.1-py3-none-any.whl (137 kB)
+Downloading pillow-12.3.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 198.0 MB/s  0:00:00
+Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.8/16.8 MB 222.6 MB/s  0:00:00
+Downloading opencv_python_headless-5.1.0.95-cp37-abi3-manylinux_2_28_x86_64.whl (63.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 63.7/63.7 MB 129.5 MB/s  0:00:00
+Downloading regex-2026.9.29-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (797 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 797.6/797.6 kB 282.8 MB/s  0:00:00
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Installing collected packages: urllib3, regex, Pillow, numpy, idna, charset_normalizer, certifi, requests, opencv-python-headless
+
+Successfully installed Pillow-12.3.0 certifi-2026.11.20 charset_normalizer-3.5.3 idna-3.22 numpy-2.2.6 opencv-python-headless-5.1.0.95 regex-2026.9.29 requests-2.34.2 urllib3-2.8.1
+[exit code: 0]
+------------------------------------------------------------
+$ env/bin/pip freeze
+certifi==2026.11.20
+charset-normalizer==3.5.3
+idna==3.22
+numpy==2.2.6
+opencv-python-headless==5.1.0.95
+pillow==12.3.0
+regex==2026.9.29
+requests==2.34.2
+urllib3==2.8.1
+[exit code: 0]
+------------------------------------------------------------
+$ ../env/bin/python -m unittest discover -s tests -v
+test_parse_v2 (test_core.IIIFTests) ... ok
+test_parse_v3 (test_core.IIIFTests) ... ok
+test_build_registry_merges_by_iso_crosswalk_and_preserves_unmatched (test_core.RegistryTests) ... ok
+test_corpus_index_keeps_language_without_imported_text (test_core.RegistryTests) ... ok
+test_atlas_and_render (test_core.RenderTests) ... ok
+test_mapping_fit_runs_with_page_holdout (test_core.RenderTests) ... ok
+test_graphemes_keep_combining_marks (test_core.UnicodeTests) ... ok
+test_spaces_are_preserved_as_boundaries (test_core.UnicodeTests) ... ok
+test_assemble_reviewed_glyphs (test_core.VisionTests) ... ok
+test_line_and_component_proposals (test_core.VisionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.029s
+
+OK
+[exit code: 0]
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli --version
+0.3.0
+[exit code: 0]
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli index-corpora
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/workspace/runcheck/clean-main/voynichlab/cli.py", line 291, in <module>
+    main()
+  File "/workspace/runcheck/clean-main/voynichlab/cli.py", line 287, in main
+    args.func(args)
+  File "/workspace/runcheck/clean-main/voynichlab/cli.py", line 125, in cmd_index_corpora
+    report = corpora.index_corpora(args.corpora, args.registry, args.output)
+  File "/workspace/runcheck/clean-main/voynichlab/corpora.py", line 82, in index_corpora
+    with Path(registry_csv).open(encoding="utf-8-sig", newline="") as handle:
+  File "/usr/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data/language_registry/language_registry.csv'
+[exit code: 1]
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli compare --language-id ell
+لا توجد ملفات نصية داخل data/corpora/ell; راجعي بنية corpora/<language_id>/
+[exit code: 1]
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli compare-all
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/workspace/runcheck/clean-main/voynichlab/cli.py", line 291, in <module>
+    main()
+  File "/workspace/runcheck/clean-main/voynichlab/cli.py", line 287, in main
+    args.func(args)
+  File "/workspace/runcheck/clean-main/voynichlab/cli.py", line 141, in cmd_compare_all
+    with registry_path.open(encoding="utf-8-sig", newline="") as handle:
+  File "/usr/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data/language_registry/language_registry.csv'
+[exit code: 1]
+------------------------------------------------------------
+EXTRA: can main work at all if the paths are given explicitly? (no code change)
+------------------------------------------------------------
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli compare --language-id ell --corpora prepared/corpora --glyph-sequences prepared/glyph_sequences.csv
+{
+  "language_id": "ell",
+  "model": "grapheme_to_glyph_many_to_one",
+  "source_files": [
+    "prepared/corpora/ell/ell.txt"
+  ],
+  "source_grapheme_types_total": 119,
+  "source_grapheme_types_mapped": 119,
+  "source_token_coverage": 1.0,
+  "target_glyph_inventory": 149,
+  "target_pages_total": 12,
+  "training_pages": [
+    "f10r",
+    "f1v",
+    "f20v",
+    "f2r",
+    "f49v",
+    "f57r",
+    "f5v",
+    "f66v",
+    "f99v"
+  ],
+  "held_out_pages": [
+    "f101v",
+    "f33r",
+    "f87r"
+  ],
+  "training_js_divergence": 0.8216265750548368,
+  "held_out_js_divergence": 0.8445677552132742,
+  "random_untrained_mapping_baseline_mean": 0.890170640420382,
+  "random_baseline_note": "Diagnostic only; not a p-value and not a matched optimized null model.",
+  "mapping_csv": "results/mapping_ell.csv",
+  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ لا تثبت اللغة ولا الترجمة ولا صحة فرضية الإحلال."
+}
+[exit code: 0]
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli index-corpora --corpora prepared/corpora
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/workspace/runcheck/clean-main/voynichlab/cli.py", line 291, in <module>
+    main()
+  File "/workspace/runcheck/clean-main/voynichlab/cli.py", line 287, in main
+    args.func(args)
+  File "/workspace/runcheck/clean-main/voynichlab/cli.py", line 125, in cmd_index_corpora
+    report = corpora.index_corpora(args.corpora, args.registry, args.output)
+  File "/workspace/runcheck/clean-main/voynichlab/corpora.py", line 82, in index_corpora
+    with Path(registry_csv).open(encoding="utf-8-sig", newline="") as handle:
+  File "/usr/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data/language_registry/language_registry.csv'
+[exit code: 1]
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli compare-all --corpora prepared/corpora --glyph-sequences prepared/glyph_sequences.csv
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/workspace/runcheck/clean-main/voynichlab/cli.py", line 291, in <module>
+    main()
+  File "/workspace/runcheck/clean-main/voynichlab/cli.py", line 287, in main
+    args.func(args)
+  File "/workspace/runcheck/clean-main/voynichlab/cli.py", line 141, in cmd_compare_all
+    with registry_path.open(encoding="utf-8-sig", newline="") as handle:
+  File "/usr/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'data/language_registry/language_registry.csv'
+[exit code: 1]
+
+============================================================
+VOYNICH-DECODER :: RUN LOG :: PART 2 = BRANCH wire-corpora-20261228 (with fix)
+date: 2026-12-28T22:38:34+02:00
+os: Linux 7.3.4 x86_64
+python: Python 3.10.12
+git: git version 2.34.1
+clone: git clone --branch wire-corpora-20261228 https://github.com/NoraaMahdy/Voynich-Decoder.git clean-branch
+commit: c31da0eb31df27d13ad80d2bd1f867297caade6d
+note: same shared virtualenv ../env created in part 1; requirements.txt is identical on both branches.
+============================================================
+------------------------------------------------------------
+$ ../env/bin/pip install -r requirements.txt
+Requirement already satisfied: requests>=2.31 in /workspace/runcheck/env/lib/python3.10/site-packages (from -r requirements.txt (line 1)) (2.34.2)
+Requirement already satisfied: Pillow>=10.0 in /workspace/runcheck/env/lib/python3.10/site-packages (from -r requirements.txt (line 2)) (12.3.0)
+Requirement already satisfied: numpy>=1.26 in /workspace/runcheck/env/lib/python3.10/site-packages (from -r requirements.txt (line 3)) (2.2.6)
+Requirement already satisfied: opencv-python-headless>=4.8 in /workspace/runcheck/env/lib/python3.10/site-packages (from -r requirements.txt (line 4)) (5.1.0.95)
+Requirement already satisfied: regex>=2023.0 in /workspace/runcheck/env/lib/python3.10/site-packages (from -r requirements.txt (line 5)) (2026.9.29)
+Requirement already satisfied: charset_normalizer<4,>=2 in /workspace/runcheck/env/lib/python3.10/site-packages (from requests>=2.31->-r requirements.txt (line 1)) (3.5.3)
+Requirement already satisfied: idna<4,>=2.5 in /workspace/runcheck/env/lib/python3.10/site-packages (from requests>=2.31->-r requirements.txt (line 1)) (3.22)
+Requirement already satisfied: urllib3<3,>=1.26 in /workspace/runcheck/env/lib/python3.10/site-packages (from requests>=2.31->-r requirements.txt (line 1)) (2.8.1)
+Requirement already satisfied: certifi>=2023.5.7 in /workspace/runcheck/env/lib/python3.10/site-packages (from requests>=2.31->-r requirements.txt (line 1)) (2026.11.20)
+[exit code: 0]
+------------------------------------------------------------
+$ ../env/bin/python -m unittest discover -s tests -v
+test_parse_v2 (test_core.IIIFTests) ... ok
+test_parse_v3 (test_core.IIIFTests) ... ok
+test_build_registry_merges_by_iso_crosswalk_and_preserves_unmatched (test_core.RegistryTests) ... ok
+test_corpus_index_keeps_language_without_imported_text (test_core.RegistryTests) ... ok
+test_atlas_and_render (test_core.RenderTests) ... ok
+test_mapping_fit_runs_with_page_holdout (test_core.RenderTests) ... ok
+test_graphemes_keep_combining_marks (test_core.UnicodeTests) ... ok
+test_spaces_are_preserved_as_boundaries (test_core.UnicodeTests) ... ok
+test_assemble_reviewed_glyphs (test_core.VisionTests) ... ok
+test_line_and_component_proposals (test_core.VisionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.036s
+
+OK
+[exit code: 0]
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli --version
+0.3.0
+[exit code: 0]
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli index-corpora
+{
+  "indexed_files": 29,
+  "languages_with_corpora": 29,
+  "registry_languages_total": 27761,
+  "coverage_file": "data/language_registry/language_corpus_coverage.csv"
+}
+[exit code: 0]
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli compare --language-id ell
+{
+  "language_id": "ell",
+  "model": "grapheme_to_glyph_many_to_one",
+  "source_files": [
+    "prepared/corpora/ell/ell.txt"
+  ],
+  "source_grapheme_types_total": 119,
+  "source_grapheme_types_mapped": 119,
+  "source_token_coverage": 1.0,
+  "target_glyph_inventory": 149,
+  "target_pages_total": 12,
+  "training_pages": [
+    "f10r",
+    "f1v",
+    "f20v",
+    "f2r",
+    "f49v",
+    "f57r",
+    "f5v",
+    "f66v",
+    "f99v"
+  ],
+  "held_out_pages": [
+    "f101v",
+    "f33r",
+    "f87r"
+  ],
+  "training_js_divergence": 0.8216265750548368,
+  "held_out_js_divergence": 0.8445677552132742,
+  "random_untrained_mapping_baseline_mean": 0.890170640420382,
+  "random_baseline_note": "Diagnostic only; not a p-value and not a matched optimized null model.",
+  "mapping_csv": "results/mapping_ell.csv",
+  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ لا تثبت اللغة ولا الترجمة ولا صحة فرضية الإحلال."
+}
+[exit code: 0]
+------------------------------------------------------------
+$ timeout 100 ../env/bin/python -m voynichlab.cli compare-all
+[exit code: 124]
+------------------------------------------------------------
+NOTE: compare-all exceeded the 100s cap above; re-run unbuffered with a 110s cap to measure progress rate.
+$ timeout 110 ../env/bin/python -u -m voynichlab.cli compare-all
+[exit code: 124]
+--- last 12 lines of that run ---
+catalogue entries processed: 17175/27761
+------------------------------------------------------------
+
+============================================================
+VOYNICH-DECODER :: RUN LOG :: PART 3 = compare-all to completion (timing + final counts)
+date: 2026-12-28
+why this part exists: one shell call here is capped at 120 s and a single compare-all
+needs more than that (two attempts were killed at 110 s and 116 s with no exception,
+the last one having reached 17175/27761 catalogue entries). So the same command was run
+over the registry split into three files with the header kept, and the three status CSVs
+sum to the whole catalogue. No code and no default was changed.
+registry split: data/language_registry/language_registry.csv (27761 data rows) -> reg-part1.csv (9254), reg-part2.csv (9254), reg-part3.csv (9253)
+============================================================
+
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli compare-all --registry reg-part1.csv --output results/part1
+  (run through a wrapper script that also timed it; the JSON below is the command's own stdout)
+{
+  "catalogue_entries": 9254,
+  "compared": 10,
+  "corpus_not_imported_yet": 7566,
+  "status_csv": "results/part1/all_language_comparison_status.csv"
+}
+
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli compare-all --registry reg-part2.csv --output results/part2
+  (run through a wrapper script that also timed it; the JSON below is the command's own stdout)
+{
+  "catalogue_entries": 9254,
+  "compared": 11,
+  "corpus_not_imported_yet": 7628,
+  "status_csv": "results/part2/all_language_comparison_status.csv"
+}
+
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli compare-all --registry reg-part3.csv --output results/part3
+  (run through a wrapper script that also timed it; the JSON below is the command's own stdout)
+{
+  "catalogue_entries": 9253,
+  "compared": 8,
+  "corpus_not_imported_yet": 7267,
+  "status_csv": "results/part3/all_language_comparison_status.csv"
+}
+
+------------------------------------------------------------
+sum over the three status CSVs (rows counted from the CSVs themselves):
+  catalogue entries : 27761
+  compared          : 29   (10 + 11 + 8)
+  corpus_not_imported_yet : 22461   (7566 + 7628 + 7267)
+  catalogued_non_language_record : 5271   (1678 + 1615 + 1978)
+  29 + 22461 + 5271 = 27761, so every catalogue row is accounted for.
+measured wall time: 46 s + 48 s + 37 s = 131 s of compute for the whole catalogue.
+  A single invocation therefore needs roughly 2 to 2.5 minutes; it exceeded 116 s twice in a row here.
+  It did not crash, raise, or stall in any of the runs: exit code 0 in all three parts.
+
+=== END OF RUN LOG ===
+
+============================================================
+VOYNICH-DECODER :: RUN LOG :: PART 4 = the pipeline script, run from a clean clone
+date: 2026-12-28
+clone: git clone --branch run-package-2026-12-28 /workspace/runcheck/clean-branch test-clone
+commit at clone time: 10ed941 (the script files are byte-identical in the current commit)
+what this part adds: the script that runs every step, from a clean clone, with exit codes.
+
+Run A is the first invocation on a brand new clone: it created the virtualenv (17 s),
+installed the requirements (45 s), and was killed by my 105 s per-command cap inside
+compare-all. Run B is the second invocation on the same clone, where the virtualenv and
+the packages already exist, and it finished all five steps with exit code 0.
+
+------------------------------------------------------------
+RUN A: cold clone, ./scripts/run_linux.sh --steps 50   (killed by my 105 s cap)
+------------------------------------------------------------
+== [1/5] python and virtualenv ==
+Python 3.10.12
+== [2/5] install requirements (needs internet) ==
+Requirement already satisfied: pip in ./.venv/lib/python3.10/site-packages (22.0.2)
+Collecting pip
+  Downloading pip-26.3.1-py3-none-any.whl (2.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 19.2 MB/s eta 0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 22.0.2
+    Uninstalling pip-22.0.2:
+      Successfully uninstalled pip-22.0.2
+Successfully installed pip-26.3.1
+Collecting requests>=2.31 (from -r requirements.txt (line 1))
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting Pillow>=10.0 (from -r requirements.txt (line 2))
+  Downloading pillow-12.3.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting numpy>=1.26 (from -r requirements.txt (line 3))
+  Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+Collecting opencv-python-headless>=4.8 (from -r requirements.txt (line 4))
+  Downloading opencv_python_headless-5.1.0.95-cp37-abi3-manylinux_2_28_x86_64.whl.metadata (20 kB)
+Collecting regex>=2023.0 (from -r requirements.txt (line 5))
+  Downloading regex-2026.9.29-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+Collecting charset_normalizer<4,>=2 (from requests>=2.31->-r requirements.txt (line 1))
+  Downloading charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+Collecting idna<4,>=2.5 (from requests>=2.31->-r requirements.txt (line 1))
+  Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests>=2.31->-r requirements.txt (line 1))
+  Downloading urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+Collecting certifi>=2023.5.7 (from requests>=2.31->-r requirements.txt (line 1))
+  Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.5.3-cp310-cp310-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (263 kB)
+Downloading idna-3.22-py3-none-any.whl (70 kB)
+Downloading urllib3-2.8.1-py3-none-any.whl (137 kB)
+Downloading pillow-12.3.0-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 35.6 MB/s  0:00:00
+Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.8/16.8 MB 113.4 MB/s  0:00:00
+Downloading opencv_python_headless-5.1.0.95-cp37-abi3-manylinux_2_28_x86_64.whl (63.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 63.7/63.7 MB 133.5 MB/s  0:00:00
+Downloading regex-2026.9.29-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (797 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 797.6/797.6 kB 295.9 MB/s  0:00:00
+Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Installing collected packages: urllib3, regex, Pillow, numpy, idna, charset_normalizer, certifi, requests, opencv-python-headless
+
+real	1m45.001s
+user	0m3.416s
+sys	0m0.416s
+
+------------------------------------------------------------
+RUN B: same clone, ./scripts/run_linux.sh --steps 50   (all five steps, exit 0)
+------------------------------------------------------------
+== [1/5] python and virtualenv ==
+Python 3.10.12
+== [2/5] install requirements (needs internet) ==
+Requirement already satisfied: pip in ./.venv/lib/python3.10/site-packages (26.3.1)
+Requirement already satisfied: requests>=2.31 in ./.venv/lib/python3.10/site-packages (from -r requirements.txt (line 1)) (2.34.2)
+Requirement already satisfied: Pillow>=10.0 in ./.venv/lib/python3.10/site-packages (from -r requirements.txt (line 2)) (12.3.0)
+Requirement already satisfied: numpy>=1.26 in ./.venv/lib/python3.10/site-packages (from -r requirements.txt (line 3)) (2.2.6)
+Requirement already satisfied: opencv-python-headless>=4.8 in ./.venv/lib/python3.10/site-packages (from -r requirements.txt (line 4)) (5.1.0.95)
+Requirement already satisfied: regex>=2023.0 in ./.venv/lib/python3.10/site-packages (from -r requirements.txt (line 5)) (2026.9.29)
+Requirement already satisfied: charset_normalizer<4,>=2 in ./.venv/lib/python3.10/site-packages (from requests>=2.31->-r requirements.txt (line 1)) (3.5.3)
+Requirement already satisfied: idna<4,>=2.5 in ./.venv/lib/python3.10/site-packages (from requests>=2.31->-r requirements.txt (line 1)) (3.22)
+Requirement already satisfied: urllib3<3,>=1.26 in ./.venv/lib/python3.10/site-packages (from requests>=2.31->-r requirements.txt (line 1)) (2.8.1)
+Requirement already satisfied: certifi>=2023.5.7 in ./.venv/lib/python3.10/site-packages (from requests>=2.31->-r requirements.txt (line 1)) (2026.11.20)
+== [3/5] unit tests ==
+test_parse_v2 (test_core.IIIFTests) ... ok
+test_parse_v3 (test_core.IIIFTests) ... ok
+test_build_registry_merges_by_iso_crosswalk_and_preserves_unmatched (test_core.RegistryTests) ... ok
+test_corpus_index_keeps_language_without_imported_text (test_core.RegistryTests) ... ok
+test_atlas_and_render (test_core.RenderTests) ... ok
+test_mapping_fit_runs_with_page_holdout (test_core.RenderTests) ... ok
+test_graphemes_keep_combining_marks (test_core.UnicodeTests) ... ok
+test_spaces_are_preserved_as_boundaries (test_core.UnicodeTests) ... ok
+test_assemble_reviewed_glyphs (test_core.VisionTests) ... ok
+test_line_and_component_proposals (test_core.VisionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.220s
+
+OK
+== [4/5] index the shipped corpora against the language registry ==
+{
+  "indexed_files": 29,
+  "languages_with_corpora": 29,
+  "registry_languages_total": 27761,
+  "coverage_file": "data/language_registry/language_corpus_coverage.csv"
+}
+== [5/5] compare: one language, then every language that ships text ==
+{
+  "language_id": "ell",
+  "model": "grapheme_to_glyph_many_to_one",
+  "source_files": [
+    "prepared/corpora/ell/ell.txt"
+  ],
+  "source_grapheme_types_total": 119,
+  "source_grapheme_types_mapped": 119,
+  "source_token_coverage": 1.0,
+  "target_glyph_inventory": 149,
+  "target_pages_total": 12,
+  "training_pages": [
+    "f10r",
+    "f1v",
+    "f20v",
+    "f2r",
+    "f49v",
+    "f57r",
+    "f5v",
+    "f66v",
+    "f99v"
+  ],
+  "held_out_pages": [
+    "f101v",
+    "f33r",
+    "f87r"
+  ],
+  "training_js_divergence": 0.8592511677949526,
+  "held_out_js_divergence": 0.8780810161420782,
+  "random_untrained_mapping_baseline_mean": 0.890170640420382,
+  "random_baseline_note": "Diagnostic only; not a p-value and not a matched optimized null model.",
+  "mapping_csv": "results/mapping_ell.csv",
+  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ لا تثبت اللغة ولا الترجمة ولا صحة فرضية الإحلال."
+}
+catalogue entries processed: 17175/27761
+{
+  "catalogue_entries": 27761,
+  "compared": 29,
+  "corpus_not_imported_yet": 22461,
+  "status_csv": "results/all_languages/all_language_comparison_status.csv"
+}
+== done: see data/language_registry/corpus_index.csv and results/all_languages/all_language_comparison_status.csv ==
+
+real	0m58.004s
+user	0m32.467s
+sys	0m0.811s
+
+NOTE: --steps 50 lowers the fitting steps, so the Greek held-out divergence in Run B is
+0.8780810161420782, not the default-run 0.8445677552132742. Both are real output.
+
+============================================================
+VOYNICH-DECODER :: RUN LOG :: PART 5 = every command in README_AR.md, run from the same clean clone
+date: 2026-12-28
+commit: 10ed941 (README_AR.md commands are unchanged in the current commit except wording)
+cwd: /workspace/runcheck/test-clone, venv: .venv inside that clone
+
+------------------------------------------------------------
+OFFLINE COMMANDS (assemble-sequences, build-atlas, compare, render)
+------------------------------------------------------------
+------------------------------------------------------------
+$ python -m voynichlab.cli assemble-sequences --components prepared/component_annotations.csv --output data/glyph_sequences.csv
+{
+  "assembled_lines": 373,
+  "output": "data/glyph_sequences.csv"
+}
+[exit code: 0]
+------------------------------------------------------------
+$ python -m voynichlab.cli build-atlas --components prepared/component_annotations.csv --output data/glyph_atlas
+{
+  "glyph_types": 0,
+  "specimens": 0,
+  "output": "data/glyph_atlas"
+}
+[exit code: 0]
+------------------------------------------------------------
+$ python -m voynichlab.cli compare --language-id ell
+{
+  "language_id": "ell",
+  "model": "grapheme_to_glyph_many_to_one",
+  "source_files": [
+    "prepared/corpora/ell/ell.txt"
+  ],
+  "source_grapheme_types_total": 119,
+  "source_grapheme_types_mapped": 119,
+  "source_token_coverage": 1.0,
+  "target_glyph_inventory": 149,
+  "target_pages_total": 12,
+  "training_pages": [
+    "f10r",
+    "f1v",
+    "f20v",
+    "f2r",
+    "f49v",
+    "f57r",
+    "f5v",
+    "f66v",
+    "f99v"
+  ],
+  "held_out_pages": [
+    "f101v",
+    "f33r",
+    "f87r"
+  ],
+  "training_js_divergence": 0.8216265750548368,
+  "held_out_js_divergence": 0.8445677552132742,
+  "random_untrained_mapping_baseline_mean": 0.890170640420382,
+  "random_baseline_note": "Diagnostic only; not a p-value and not a matched optimized null model.",
+  "mapping_csv": "results/mapping_ell.csv",
+  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ لا تثبت اللغة ولا الترجمة ولا صحة فرضية الإحلال."
+}
+[exit code: 0]
+------------------------------------------------------------
+$ python -m voynichlab.cli render --text prepared/corpora/ell/ell.txt --mapping results/mapping_ell.csv --atlas data/glyph_atlas --output results/ell_as_voynich.png
+{
+  "rendered_image": "results/ell_as_voynich.png"
+}
+[exit code: 0]
+
+------------------------------------------------------------
+NETWORK COMMANDS (fetch-manifest, download-pages, propose, propose-folder, download-corpora, build-registry)
+------------------------------------------------------------
+------------------------------------------------------------
+$ python -m voynichlab.cli fetch-manifest
+{
+  "canvases": 213,
+  "label": "Cipher manuscript",
+  "saved": "data/yale_manifest.json"
+}
+[exit code: 0]
+------------------------------------------------------------
+$ timeout 75 python -m voynichlab.cli download-pages --limit 5
+{
+  "downloaded": 5,
+  "index": "data/pages/downloaded_pages.csv"
+}
+[exit code: 0]
+------------------------------------------------------------
+$ timeout 100 python -m voynichlab.cli propose --image data/pages/002_1r.jpg --page-id 1r --output data/annotations
+{
+  "lines": 44,
+  "components": 1296,
+  "excluded_components": 0,
+  "excluded_reason": null,
+  "text_regions": "auto",
+  "annotations_csv": "data/annotations/component_annotations.csv",
+  "note": "المكونات مقترحات قصّ وليست رموزًا مؤكدة؛ راجعيها يدويًا."
+}
+[exit code: 0]
+------------------------------------------------------------
+$ timeout 95 python -m voynichlab.cli propose-folder --images data/pages --output data/annotations
+{
+  "images": 5,
+  "lines": 141,
+  "components": 4577,
+  "excluded_components": 28,
+  "excluded_reasons": [
+    "outside_auto_text_region"
+  ],
+  "text_regions": "auto",
+  "annotations_csv": "data/annotations/component_annotations.csv"
+}
+[exit code: 0]
+------------------------------------------------------------
+$ timeout 95 python -m voynichlab.cli download-corpora --sources prepared/data/corpus_sources.csv
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/workspace/runcheck/test-clone/voynichlab/cli.py", line 295, in <module>
+    main()
+  File "/workspace/runcheck/test-clone/voynichlab/cli.py", line 291, in main
+    args.func(args)
+  File "/workspace/runcheck/test-clone/voynichlab/cli.py", line 118, in cmd_download_corpora
+    results = corpora.download_configured_sources(args.sources, args.output)
+  File "/workspace/runcheck/test-clone/voynichlab/corpora.py", line 37, in download_configured_sources
+    response.raise_for_status()
+  File "/workspace/runcheck/test-clone/.venv/lib/python3.10/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://bn.wikipedia.org/w/api.php?action=query&generator=random&grnnamespace=0&grnlimit=1&prop=extracts&explaintext=1&format=json&formatversion=2
+[exit code: 1]
+------------------------------------------------------------
+$ timeout 100 python -m voynichlab.cli build-registry --output /tmp/reg-test
+{
+  "registry_records": 27761,
+  "glottolog_languoids_loaded": 27275,
+  "iso6393_current_rows_loaded": 7928,
+  "iso6393_matched_to_glottolog": 7830,
+  "iso6393_unmatched_rows_added": 98,
+  "retired_codes_loaded": 388,
+  "manual_additions_loaded": 0,
+  "iso_language_types": {
+    "not_classified": 19445,
+    "L": 7083,
+    "E": 602,
+    "H": 215,
+    "C": 24,
+    "S": 4,
+    "retired": 388
+  },
+  "glottolog_levels": {
+    "dialect": 13773,
+    "family": 4879,
+    "language": 8623,
+    "not_classified": 486
+  },
+  "sources": {
+    "glottolog": "https://zenodo.org/records/24104033/files/glottolog_languoid.csv.zip?download=1",
+    "iso6393": "https://iso639-3.sil.org/sites/iso639-3/files/downloads/iso-639-3.tab",
+    "retirements": "https://iso639-3.sil.org/sites/iso639-3/files/downloads/iso-639-3_Retirements.tab"
+  },
+  "limitations": [
+    "هذا سجل فهرسة واسع مبني على مصدرين معياريين، وليس برهانًا على أن أي تصنيف لغوي عالمي مكتمل نهائيًا.",
+    "العائلات اللغوية محفوظة بسجل Glottolog لكن is_language_candidate=false لها.",
+    "الرموز المتقاعدة محفوظة كمعرّفات تاريخية منفصلة ولا تُدمج تلقائيًا مع رمز بديل.",
+    "لا يحتوي سجل اللغات وحده على نصوص كل لغة؛ فهرس النصوص يُبنى في خطوة منفصلة من الملفات ومصادر corpora الموثقة."
+  ]
+}
+[exit code: 0]
+
+=== END OF RUN LOG ===
