@@ -32,7 +32,7 @@ urllib3==2.8.1
 ## ٢. التنصيب
 
 ```bash
-git clone --branch run-package-2026-12-28 https://github.com/NoraaMahdy/Voynich-Decoder.git
+git clone https://github.com/NoraaMahdy/Voynich-Decoder.git
 cd Voynich-Decoder
 python3 -m venv .venv
 . .venv/bin/activate
@@ -154,7 +154,7 @@ Tested versions: requests 2.34.2, Pillow 12.3.0, numpy 2.2.6, opencv-python-head
 ## Setup
 
 ```bash
-git clone --branch run-package-2026-12-28 https://github.com/NoraaMahdy/Voynich-Decoder.git
+git clone https://github.com/NoraaMahdy/Voynich-Decoder.git
 cd Voynich-Decoder
 python3 -m venv .venv
 . .venv/bin/activate

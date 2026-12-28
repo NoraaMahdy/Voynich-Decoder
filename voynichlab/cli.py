@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 
 from . import __version__
-from . import corpora, iiif, registry, render, vision
+from . import corpora, gate, iiif, registry, render, vision
 from .compare import fit_language_mapping
 
 
@@ -275,6 +275,12 @@ def build_parser():
     p.add_argument("--max-source-symbols", type=int, default=128)
     p.add_argument("--seed", type=int, default=20261226)
     p.set_defaults(func=cmd_compare_all)
+
+    p = sub.add_parser("gate", help="بوابة الجواب المعروف: حلال مقلوب مقابل الحلال الحالي على شفرات معروفة")
+    p.add_argument("--current", action="store_true", help="تشغيل الحلال الحالي متعدد-إلى-واحد بدل المقلوب")
+    p.add_argument("--output-dir", default="results")
+    p.set_defaults(func=lambda args: gate.main(
+        (["--current"] if args.current else []) + ["--output-dir", args.output_dir]))
 
     p = sub.add_parser("render", help="تمثيل نص لغوي بصور الرموز الفعلية وفق خريطة مرشحة")
     p.add_argument("--text", required=True)
