@@ -63,14 +63,16 @@ python -m pip install -r requirements.txt
 أو شغّل السكربت اللي بيعمل كل حاجة من أول خطوة لآخر مقارنة:
 
 ```bash
-./scripts/run_linux.sh              # لينكس وماك
+bash scripts/run_linux.sh              # لينكس وماك
 scripts\run_windows.bat             # ويندوز
 ```
+
+لو الملف مش متسجل executable عندك، `bash scripts/run_linux.sh` بيشتغل في كل الأحوال، أو شغّل `chmod +x scripts/run_linux.sh` مرة واحدة.
 
 السكربت بيعمل خمس خطوات: البيئة الافتراضية، تنصيب المتطلبات، الاختبارات، `index-corpora`، وبعدها `compare` و`compare-all`. اتجرب من كلون نضيف وخلص بكود خروج 0. ولو عايز تجربة سريعة من غير ما تستنى المقارنة الكاملة:
 
 ```bash
-./scripts/run_linux.sh --steps 50
+bash scripts/run_linux.sh --steps 50
 ```
 
 خد بالك: `--steps` بيقلل خطوات تحسين الخريطة، فالأرقام بتختلف. التجربة السريعة طلعت `held_out_js_divergence` = 0.8780810161420782 لليوناني، والتشغيل الافتراضي بيدّي 0.8445677552132742. الأرقام اللي في الجدول فوق كلها من التشغيل الافتراضي إلا لو مكتوب غير كده.
