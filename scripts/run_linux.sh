@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Voynich Visual Language Lab: full pipeline, from a clean clone to the last comparison.
 #
-#   ./scripts/run_linux.sh            # full run (compare-all walks all 27761 registry records)
-#   ./scripts/run_linux.sh --steps 50 # quick smoke test, fewer fitting steps (faster)
+#   bash scripts/run_linux.sh            # full run (compare-all walks all 27761 registry records)
+#   bash scripts/run_linux.sh --steps 50 # quick smoke test, fewer fitting steps (faster)
 #
 # Needs internet once, for "pip install". Everything after that reads files shipped in the repo.
 # Output: data/language_registry/, results/, results/all_languages/
