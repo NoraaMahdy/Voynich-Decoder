@@ -250,7 +250,7 @@ def build_parser():
 
     p = sub.add_parser("index-corpora", help="فهرسة النصوص وإظهار تغطية جميع اللغات")
     p.add_argument("--corpora", default="prepared/corpora")
-    p.add_argument("--registry", default=None,
+    p.add_argument("--registry", default="data/language_registry/language_registry.csv",
                    help="سجل اللغات Glottolog/ISO؛ لو الملف مش موجود يتم الفهرس بمعرّفات المجلدات (iso639-3)")
     p.add_argument("--output", default="data/language_registry/corpus_index.csv")
     p.set_defaults(func=cmd_index_corpora)
@@ -266,7 +266,8 @@ def build_parser():
     p.set_defaults(func=cmd_compare)
 
     p = sub.add_parser("compare-all", help="تشغيل المقارنة لكل سجل لغة له نص مستورد")
-    p.add_argument("--registry", default=None, help="سجل اللغات؛ مطلوب لهذا الأمر")
+    p.add_argument("--registry", default="data/language_registry/language_registry.csv",
+                   help="سجل اللغات؛ مطلوب لهذا الأمر")
     p.add_argument("--corpora", default="prepared/corpora")
     p.add_argument("--glyph-sequences", default="prepared/glyph_sequences.csv")
     p.add_argument("--output", default="results/all_languages")
