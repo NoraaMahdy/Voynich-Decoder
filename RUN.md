@@ -50,9 +50,11 @@ python -m pip install --force-reinstall --no-deps opencv-python-headless
 ## ٣. سكربت واحد لكل الخطوات
 
 ```bash
-./scripts/run_linux.sh              # لينكس وماك
+bash scripts/run_linux.sh              # لينكس وماك
 scripts\run_windows.bat             # ويندوز
 ```
+
+لو الملف مش متسجل executable عندك، `bash scripts/run_linux.sh` بيشتغل في كل الأحوال، أو شغّل `chmod +x scripts/run_linux.sh` مرة واحدة.
 
 بيعمل خمس خطوات بالترتيب: بيئة افتراضية، تنصيب المتطلبات، الاختبارات، `index-corpora`، وبعدها `compare --language-id ell` و`compare-all`. مفيش خطوة ناقصة ومفيش تفريعات.
 
@@ -164,9 +166,11 @@ If an install is interrupted, `import cv2` fails with an `ImportError` about `li
 ## One script for every step
 
 ```bash
-./scripts/run_linux.sh              # Linux and macOS
+bash scripts/run_linux.sh              # Linux and macOS
 scripts\run_windows.bat             # Windows
 ```
+
+If the script did not arrive with the executable bit set, `bash scripts/run_linux.sh` works either way, or run `chmod +x scripts/run_linux.sh` once.
 
 Five steps: virtualenv, install, tests, `index-corpora`, then `compare --language-id ell` and `compare-all`. No missing step, no branches.
 
