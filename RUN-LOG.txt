@@ -324,3 +324,57 @@ $ timeout 110 ../env/bin/python -u -m voynichlab.cli compare-all
 --- last 12 lines of that run ---
 catalogue entries processed: 17175/27761
 ------------------------------------------------------------
+
+============================================================
+VOYNICH-DECODER :: RUN LOG :: PART 3 = compare-all to completion (timing + final counts)
+date: 2026-12-28
+why this part exists: one shell call here is capped at 120 s and a single compare-all
+needs more than that (two attempts were killed at 110 s and 116 s with no exception,
+the last one having reached 17175/27761 catalogue entries). So the same command was run
+over the registry split into three files with the header kept, and the three status CSVs
+sum to the whole catalogue. No code and no default was changed.
+registry split: data/language_registry/language_registry.csv (27761 data rows) -> reg-part1.csv (9254), reg-part2.csv (9254), reg-part3.csv (9253)
+============================================================
+
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli compare-all --registry reg-part1.csv --output results/part1
+  (run through a wrapper script that also timed it; the JSON below is the command's own stdout)
+{
+  "catalogue_entries": 9254,
+  "compared": 10,
+  "corpus_not_imported_yet": 7566,
+  "status_csv": "results/part1/all_language_comparison_status.csv"
+}
+
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli compare-all --registry reg-part2.csv --output results/part2
+  (run through a wrapper script that also timed it; the JSON below is the command's own stdout)
+{
+  "catalogue_entries": 9254,
+  "compared": 11,
+  "corpus_not_imported_yet": 7628,
+  "status_csv": "results/part2/all_language_comparison_status.csv"
+}
+
+------------------------------------------------------------
+$ ../env/bin/python -m voynichlab.cli compare-all --registry reg-part3.csv --output results/part3
+  (run through a wrapper script that also timed it; the JSON below is the command's own stdout)
+{
+  "catalogue_entries": 9253,
+  "compared": 8,
+  "corpus_not_imported_yet": 7267,
+  "status_csv": "results/part3/all_language_comparison_status.csv"
+}
+
+------------------------------------------------------------
+sum over the three status CSVs (rows counted from the CSVs themselves):
+  catalogue entries : 27761
+  compared          : 29   (10 + 11 + 8)
+  corpus_not_imported_yet : 22461   (7566 + 7628 + 7267)
+  catalogued_non_language_record : 5271   (1678 + 1615 + 1978)
+  29 + 22461 + 5271 = 27761, so every catalogue row is accounted for.
+measured wall time: 46 s + 48 s + 37 s = 131 s of compute for the whole catalogue.
+  A single invocation therefore needs roughly 2 to 2.5 minutes; it exceeded 116 s twice in a row here.
+  It did not crash, raise, or stall in any of the runs: exit code 0 in all three parts.
+
+=== END OF RUN LOG ===

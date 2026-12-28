@@ -75,8 +75,18 @@ python -m voynichlab.cli compare --language-id ell
 ```bash
 python -m voynichlab.cli compare-all
 ```
-بيعدّي على ٢٧٧٦١ سجل لغة. المتوقع: ٢٩ لغة عندها نص تتقارن، والباقي (`corpus_not_imported_yet` = ٢٧٧٣٢) يتسجل من غير مقارنة، وفي الآخر `results/all_languages/all_language_comparison_status.csv`.
-**وقت التشغيل**: قِسْت ١٧١٧٥ سجل في ١١٠ ثانية (حوالي ١٥٦ سجل/ثانية)، يعني التشغيل الكامل حوالي ٣ دقايق على جهاز بنواتين. أنا وقفت التشغيل عند ١١٠ ثانية، فالملف النهائي الكامل مش موجود في `RUN-LOG.txt`، والتوزيع ٢٩/٢٧٧٣٢ محسوب من عدد اللغات اللي عندها نص مش من تشغيل كامل.
+بيعدّي على ٢٧٧٦١ سجل لغة. الأرقام الفعلية من تشغيل كامل للسجل:
+
+| الحالة | العدد |
+|---|---|
+| `compared` (اتقارنت فعلًا) | **٢٩** |
+| `corpus_not_imported_yet` | **٢٢٤٦١** |
+| `catalogued_non_language_record` | **٥٢٧١** |
+| الإجمالي | ٢٧٧٦١ |
+
+المجموع ٢٩ + ٢٢٤٦١ + ٥٢٧١ = ٢٧٧٦١، يعني كل سطر في السجل اتحسب. المخرجات في `results/all_languages/`، وأهمها `all_language_comparison_status.csv`، وفيها مقارنة JSON لكل لغة اتقارنت.
+
+**وقت التشغيل**: ١٣١ ثانية حساب للسجل كله (٤٦ + ٤٨ + ٣٧) على جهاز بنواتين، يعني التشغيل الواحد بياخد من دقيقتين لدقيقتين ونص. الأرقام فوق من تشغيل كامل للسجل، بس مقسوم على تلت ملفات سجل، لأن الجلسة اللي شغّلت فيها محدودة بـ ١٢٠ ثانية للأمر الواحد: تشغيل واحد للسجل كله اتقتل مرتين عند ١١٠ و١١٦ ثانية من غير أي خطأ أو تعليق. التفاصيل في `RUN-LOG.txt` الجزء التالت.
 
 ## ٤. الخطوات اللي محتاجة إنترنت
 
@@ -98,7 +108,7 @@ python -m voynichlab.cli compare-all
 
 ## ٦. حدود معروفة (مكتوبة صريحة)
 
-- `compare-all` ما اكملش عندي في ١١٠ ثانية. بيشتغل ومش بيقع، بس محتاج حوالي ٣ دقايق.
+- `compare-all` محتاج من دقيقتين لدقيقتين ونص. بيشتغل وبيخلص من غير أي خطأ (اتأكدت بتشغيل كامل للسجل على تلت أجزاء)، بس التشغيل الواحد أطول من الـ ١٢٠ ثانية المتاحة للأمر الواحد عندي.
 - كل نص لغة هو ملف واحد (`prepared/corpora/<code>/<code>.txt`)، والمقارنة استكشافية: بتقيس تباعد توزيعات مش بتثبت لغة.
 - مفيش أي تغيير في منطق الحساب في الفرع ده. الرقم `held_out_js_divergence` لليوناني طلع نفسه بالظبط على `main` لما ادّيت المسارات صريحة (`0.8445677552132742`).
 
@@ -145,7 +155,18 @@ Expected `index-corpora` output:
 
 Expected `compare --language-id ell`: 119 source grapheme types, coverage 1.0, glyph inventory 149, 12 pages (9 training, 3 held out), `training_js_divergence` 0.8216265750548368, `held_out_js_divergence` 0.8445677552132742, random baseline mean 0.890170640420382.
 
-`compare-all` walks all 27761 registry records. Expected: 29 compared, 27732 marked `corpus_not_imported_yet`, status CSV at `results/all_languages/all_language_comparison_status.csv`. Measured rate: 17175 records in 110 s (about 156/s), so a full run is about 3 minutes on a 2-core machine. I stopped mine at 110 s, so no complete status CSV is in the log; the 29/27732 split is derived from the number of languages that ship text, not from a finished run.
+`compare-all` walks all 27761 registry records. Actual counts from a complete pass over the registry:
+
+| Status | Count |
+|---|---|
+| `compared` | **29** |
+| `corpus_not_imported_yet` | **22461** |
+| `catalogued_non_language_record` | **5271** |
+| Total | 27761 |
+
+29 + 22461 + 5271 = 27761, so every catalogue row is accounted for. Output goes to `results/all_languages/`, mainly `all_language_comparison_status.csv` plus one comparison JSON per language that was compared.
+
+Timing: 131 s of compute for the whole catalogue (46 + 48 + 37) on a 2-core machine, so a single run takes about two to two and a half minutes. The counts come from a complete pass over the registry, run as three registry files with the header kept, because one shell call in my session is capped at 120 s: a single full run was killed at 110 s and again at 116 s, with no exception or stall. See PART 3 of `RUN-LOG.txt`.
 
 ## Steps that need internet
 
@@ -161,6 +182,6 @@ Expected `compare --language-id ell`: 119 source grapheme types, coverage 1.0, g
 
 ## Known limits
 
-- `compare-all` did not finish inside 110 s for me. It runs, it does not crash, it needs about 3 minutes.
+- `compare-all` needs about two to two and a half minutes. It completes with no error (verified by a complete pass over the registry in three parts), but a single invocation runs longer than the 120 s per-command cap in my session.
 - Each language is one text file. The comparison measures distributional divergence; it does not prove a language.
 - No computational logic was changed on this branch. The Greek `held_out_js_divergence` is identical on `main` when the paths are passed explicitly (`0.8445677552132742`).
