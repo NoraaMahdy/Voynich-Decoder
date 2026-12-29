@@ -38,7 +38,7 @@
 
 ## إعادة التوليد
 
-`bash run_all.sh` يعيد كل الأرقام في `numbers/` من الصور في `data/units/` ومن `prepared/`. ما لا يُعاد: تقرير PDF (يُبنى من HTML عبر كروم)، وقرارات التصنيف اليدوية.
+`bash run_all.sh` يعيد كل الأرقام في `numbers/` من الصور في `data/units/` ومن `prepared/`. ما لا يُعاد: تقرير PDF (يُبنى من HTML عبر WeasyPrint)، وقرارات التصنيف اليدوية.
 
 ---
 
