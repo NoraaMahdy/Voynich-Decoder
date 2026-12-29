@@ -8,7 +8,9 @@
 bash results/units/textpages/run_textpages.sh
 ```
 
-أو كل خطوة لوحدها:
+## أوامر منفصلة
+
+كل خطوة لوحدها، لو محتاج تعيد جزء معيّن:
 
 ```bash
 python3 results/units/textpages/units_textpage.py   # تقطيع وحروف مقبولة
