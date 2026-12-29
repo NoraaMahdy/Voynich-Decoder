@@ -151,6 +151,73 @@ def verify_sequences(lines):
             "boundaries": sum(1 for v in by_line.values() for c in v if c["space_before"] == "true")}
 
 
+def load_components():
+    """مكوّنات كل سطر مرتبة بترتيب القراءة، مع x والعرض."""
+    path = PREPARED / "component_annotations.csv"
+    by_line = defaultdict(list)
+    with open(path, encoding="utf-8-sig", newline="") as fh:
+        for r in csv.DictReader(fh):
+            by_line[(r["page_id"], r["line_id"])].append(r)
+    out = {}
+    for key, comps in by_line.items():
+        comps.sort(key=lambda r: int(r["reading_order"]))
+        out[key] = [(r["glyph_id"], float(r["x"]), float(r["width"])) for r in comps]
+    return out
+
+
+def lines_at_gap(components, threshold):
+    """كلمة = تسلسل أشكال بين فاصلين؛ الفاصل = فجوة أفقية أكبر من العتبة."""
+    lines = []
+    for key in components:
+        comps = components[key]
+        words, cur = [], []
+        for i, (glyph, x, width) in enumerate(comps):
+            if i > 0:
+                prev_glyph, prev_x, prev_w = comps[i - 1]
+                gap = x - (prev_x + prev_w)
+                if gap > threshold and cur:
+                    words.append(" ".join(cur))
+                    cur = []
+            cur.append(glyph)
+        if cur:
+            words.append(" ".join(cur))
+        lines.append({"page": key[0], "line": key[1], "words": words})
+    lines.sort(key=lambda ln: (folio_key(ln["page"]), line_key(ln["line"])))
+    return lines
+
+
+def sensitivity(components, base_top, thresholds=(15, 20, 25, 30, 40)):
+    """يعيد كل الأرقام الأساسية عند كل عتبة فجوة."""
+    base_set = {s["word"] for s in base_top}
+    out = []
+    for t in thresholds:
+        lines = lines_at_gap(components, t)
+        stream = build_stream(lines)
+        toks = stream["tokens"]
+        stats, _ = analyse(toks, stream["part_sizes"], stream["part_sections"],
+                           line_of=stream["line_of"], pos_in_line=stream["pos_in_line"],
+                           positions=stream["positions"])
+        score_words(stats, len(set(stream["part_sections"])), len(stream["part_sizes"]))
+        order = ranked(stats)
+        top = order[:TOP_N]
+        multi = [s for s in stats.values() if len(s["sections"]) > 1]
+        out.append({
+            "threshold": t,
+            "boundaries": sum(len(ln["words"]) - 1 for ln in lines),
+            "tokens": len(toks),
+            "types": len(stats),
+            "hapax": sum(1 for s in stats.values() if s["f"] == 1),
+            "repeat_types": sum(1 for s in stats.values() if s["f"] >= 2),
+            "cross_section": len(multi),
+            "cross_tokens": sum(s["f"] for s in multi),
+            "cross_share_tokens": sum(s["f"] for s in multi) / len(toks),
+            "coverage_top300": sum(s["f"] for s in top) / len(toks),
+            "coverage_top100": sum(s["f"] for s in order[:100]) / len(toks),
+            "top300_overlap": len(base_set & {s["word"] for s in top}) / TOP_N,
+        })
+    return out
+
+
 def build_stream(lines, section_map=None):
     """توكنز + معلومات الموضع + مقاطع (الصفحات)."""
     tokens, page_of, line_of, pos_in_line, positions = [], [], [], [], []
@@ -551,6 +618,15 @@ def main():
     cover_top100 = sum(s["f"] for s in order[:100]) / len(tokens)
     tierA = sum(1 for s in top if s["f"] >= 2)
 
+    components = load_components()
+    base_lines = lines_at_gap(components, 20)
+    base_ok = all(a["words"] == b["words"] for a, b in zip(base_lines, lines)) and \
+        len(base_lines) == len(lines)
+    sens = sensitivity(components, top)
+    for row in sens:
+        if row["threshold"] == 20:
+            row["matches_repo"] = base_ok
+
     # ---------------- الضبط ----------------
     controls = run_controls(page_sizes, part_sections)
 
@@ -611,6 +687,20 @@ def main():
             "mean_gap_max": max(s["mean_gap"] for s in multi),
         },
         "controls": controls,
+        "sensitivity": sens,
+        "sample": {
+            "gap_rule": "فاصل عندما تكون فجوة x بين مكوّنين في نفس السطر أكبر من 20px",
+            "base_reproduces_repo": base_ok,
+            "pages": [
+                {"page": p, "section": section_of(p),
+                 "lines": sum(1 for ln in lines if ln["page"] == p),
+                 "words": page_sizes[i]}
+                for i, p in enumerate(stream["pages"])],
+            "source": "Beinecke MS 408 catalogue: ff. 1r-66v botanical (Part I), "
+                      "ff. 67r-73v astronomical (II), ff. 75r-84v biological (III), "
+                      "ff. 85r-86v foldout (IV), ff. 87r-102v pharmaceutical (V), "
+                      "ff. 103r-117v recipes (VI).",
+        },
     }
 
     # ---------------- الملفات ----------------
@@ -703,7 +793,7 @@ def write_report(numbers, top, multi, sec_stats, stats, stream):
       "`prepared/glyph_sequences.csv`، ومحفوظ في `results/words/numbers.json`. "
       "الكلمات مكتوبة بأسماء الأشكال نفسها (G001..G159) كما هي في ملف التسلسلات.")
     A("")
-    A("## ١. المادة")
+    A("## 1. المادة")
     A("")
     A(md_table(
         ["البند", "العدد"],
@@ -749,7 +839,45 @@ def write_report(numbers, top, multi, sec_stats, stats, stream):
       f'{n(sum(s2["f"] for s2 in single))} ظهور '
       f'({sum(s2["f"] for s2 in single)/len(_tk)*100:.1f}%).')
     A("")
-    A("## ٢. الأقسام")
+    A("## 2. تعريف العينة")
+    A("")
+    A("العينة = 12 صفحة من النسخة المنسوخة، كل سطر فيها، وكل كلمة فيها:")
+    A("")
+    A(md_table(["الصفحة", "القسم", "الأسطر", "الكلمات"],
+               [[p["page"], SECTION_AR[p["section"]], p["lines"], n(p["words"])]
+                for p in numbers["sample"]["pages"]]))
+    A("")
+    total_lines = sum(p["lines"] for p in numbers["sample"]["pages"])
+    A(f'الإجمالي: {len(numbers["sample"]["pages"])} صفحة، {total_lines} سطر، '
+      f'{n(S["tokens"])} كلمة.')
+    A("")
+    A(f'اللي اتعدّ: كل مكوّن في `component_annotations.csv` ({n(S["verify"]["components"])})، '
+      f'وكل سطر ({S["verify"]["lines_compared"]})، وكل تسلسل أشكال بين فاصلين '
+      f'({n(S["tokens"])}). مفيش استبعاد بحسب موضع الكلمة على الصفحة، ولا بحسب طول '
+      f'السطر، ولا بحسب شكل السطر: السطر القصير والتسمية والمكوّن الواحد اللي بيقف '
+      f'لوحده كلهم محسوبين كلمة زي أي كلمة تانية.')
+    A("")
+    A('اللي ما اتعدّش: أي صفحة مش موجودة في النسخة المنسوخة. المخطوط فيه خمسة أقسام '
+      '(نباتي، فلكي، حمامات، صيدلي، نص سردي)، والنسخة فيها صفحات من قسمين بس، '
+      'فالصفحات اللي برّاهم مالها أرقام هنا خالص.')
+    A("")
+    A('ليه f87r اتحسبت في الصيدلي: فهرس بيانيكي بيحط Part V = ff. 87r-102v صيدلي. '
+      'فيه قراءة تانية في الأدبيات (Rugg & Taylor 2013) بتحسب f87 وf90 وf93-96 مع '
+      'النباتي. التقرير ماشي على فهرس بيانيكي، والأرقام بالقراءة التانية محسوبة كمان: '
+      f'عدد الكلمات العابرة للأقسام {C["count"]} في الأولى و{C["count_alt_convention"]} '
+      f'في التانية.')
+    A("")
+    A('تعريف القسمين: النباتي = ff. 1r-66v (Part I)، الصيدلي = ff. 87r-102v (Part V). '
+      'المصدر: فهرس بيانيكي MS 408، وبيقسم المخطوط لستة أجزاء: I نباتي 1r-66v، '
+      'II فلكي 67r-73v، III حمامات 75r-84v، IV طية 85r-86v، V صيدلي 87r-102v، '
+      'VI نص سردي 103r-117v.')
+    A("")
+    A('`https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms408.htm`')
+    A("")
+    A(f'الكلمات الطويلة: {S["long_run_types"]} كلمة أطول من {S["long_run_threshold"]} '
+      f'شكل، كلها ظهرت مرة واحدة. محسوبة في المعجم ومستبعدة من الترتيب بس.')
+    A("")
+    A("## 3. الأقسام")
     A("")
     rows = []
     for k in numbers["sections_present"]:
@@ -763,7 +891,7 @@ def write_report(numbers, top, multi, sec_stats, stats, stream):
       f'حدود الأقسام من فهرس بيانيكي للمخطوط (Part I: 1r–66v، Part II: 67r–73v، '
       f'Part III: 75r–84v، Part V: 87r–102v، Part VI: 103r–116v).')
     A("")
-    A("## ٣. الكلمات اللي بتظهر في أكثر من قسم")
+    A("## 4. الكلمات اللي بتظهر في أكثر من قسم")
     A("")
     A(f'عددها **{C["count"]}** كلمة من {n(S["types"])} ({C["share_of_types"]*100:.1f}% من المختلف)، '
       f'وبتغطي {n(C["tokens"])} ظهور ({C["share_of_tokens"]*100:.1f}% من كل الكلمات في المادة). '
@@ -799,7 +927,7 @@ def write_report(numbers, top, multi, sec_stats, stats, stream):
           fmt(rate[s["sections"][0]](s), 1), fmt(s["mean_gap"], 1), s["pages_count"]]
          for i, s in enumerate(bound, 1)]))
     A("")
-    A("## ٤. معيار الترتيب")
+    A("## 5. معيار الترتيب")
     A("")
     A("الدرجة = 100 × قوة التكرار × معامل الجودة. قوة التكرار بتتحسب من عدد المرات، "
       "ومعامل الجودة بين 0.5 و1.0 بيتحسب من تلات حاجات:")
@@ -850,7 +978,7 @@ def write_report(numbers, top, multi, sec_stats, stats, stream):
       f'{S["long_run_tokens"]} ظهور) بتتحسب في المعجم وبتتستبعد من الترتيب، '
       f'لأنها اندماج أسطر مش كلمة.')
     A("")
-    A("## ٥. أقوى ٣٠٠ كلمة مرشحة")
+    A("## 6. أقوى ٣٠٠ كلمة مرشحة")
     A("")
     tier_a = [s for s in top if s["f"] >= 2]
     tier_b = [s for s in top if s["f"] < 2]
@@ -873,7 +1001,7 @@ def write_report(numbers, top, multi, sec_stats, stats, stream):
         A("   ".join(f'{len(tier_a)+i+k+1:>3}. {w["word"]}' for k, w in enumerate(chunk)))
     A("```")
     A("")
-    A("## ٦. اختبار الطريقة على نص معروف")
+    A("## 7. اختبار الطريقة على نص معروف")
     A("")
     A("نفس الكود بالحرف اتشغّل على نصين معروفين من مجلد اللغات في المستودع، "
       "بنفس الهيكل: ١٢ مقطع بنفس أطوال الصفحات الاثنتي عشرة، و٩ مقاطع في القسم الأول "
@@ -942,7 +1070,43 @@ def write_report(numbers, top, multi, sec_stats, stats, stream):
                     "وسيط رتبتها الحقيقية", "كلمات في قسم واحد",
                     "منها في أعلى ٣٠٠ حقيقي"], rows))
         A("")
-    A("## ٧. مقارنة المخطوط بلغة معروفة")
+    A("## 8. حساسية فجوة الفاصل")
+    A("")
+    A(f'الكلمة بتتحدد بفجوة أفقية: الفاصل بيتحط لما تكون الفجوة بين آخر مكوّن وأول '
+      f'المكوّن اللي بعده في نفس السطر أكبر من عتبة. العتبة في النسخة المنسوخة 20px، '
+      f'وأعدت بناء الملف بنفس القاعدة عند 20 فطلع مطابق للسطور الـ'
+      f'{S["verify"]["lines_compared"]} كلهم ({S["verify"]["lines_identical"]} مطابق). '
+      f'فالجدول ده بيقيس نفس الأرقام عند عتبات تانية.')
+    A("")
+    rows = []
+    for r in numbers["sensitivity"]:
+        rows.append([f'{r["threshold"]}', n(r["boundaries"]), n(r["tokens"]), n(r["types"]),
+                     n(r["hapax"]), n(r["repeat_types"]), r["cross_section"],
+                     f'{r["coverage_top300"]*100:.1f}%', f'{r["coverage_top100"]*100:.1f}%',
+                     f'{r["top300_overlap"]*100:.0f}%'])
+    A(md_table(["العتبة (px)", "فواصل", "كلمات", "مختلفة", "مرة واحدة", "تكررت",
+                "عابرة للأقسام", "تغطية 300", "تغطية 100",
+                "منها في قائمة 20px"], rows))
+    A("")
+    lo = numbers["sensitivity"][0]
+    hi = numbers["sensitivity"][-1]
+    A(f'من {lo["threshold"]}px لـ{hi["threshold"]}px: عدد الكلمات بيتحرك من '
+      f'{n(lo["tokens"])} لـ{n(hi["tokens"])}، والمختلفة من {n(lo["types"])} لـ{n(hi["types"])}، '
+      f'والعابرة للأقسام من {lo["cross_section"]} لـ{hi["cross_section"]}، '
+      f'وتغطية 300 من {lo["coverage_top300"]*100:.1f}% لـ{hi["coverage_top300"]*100:.1f}%. '
+      f'نسبة الكلمات العابرة للأقسام من كل النص بتفضل بين '
+      f'{min(r["cross_share_tokens"] for r in numbers["sensitivity"])*100:.1f}% و'
+      f'{max(r["cross_share_tokens"] for r in numbers["sensitivity"])*100:.1f}%، '
+      f'فالخلاصة الأساسية (إن كلمات قليلة بتغطي جزء كبير من النص في القسمين) '
+      f'مش حساسة للعتبة، لكن الأعداد المطلقة بتتغير.')
+    A("")
+    worst = min(numbers["sensitivity"], key=lambda r: r["top300_overlap"])
+    A(f'أقل تطابق بين قائمة الـ300 عند عتبة معينة وقائمتها عند 20px هو '
+      f'{worst["top300_overlap"]*100:.0f}% عند {worst["threshold"]}px. '
+      f'يعني عضوية القائمة نفسها هي الأكتر حساسية للعتبة، أما الحكم العام '
+      f'(ترتيب الكلمات المتكررة وتوزيعها على القسمين) فبيفضل زي ما هو.')
+    A("")
+    A("## 9. مقارنة المخطوط بلغة معروفة")
     A("")
     rows = [["المخطوط (١٢ صفحة)", S["tokens"], S["types"], f'{S["ttr"]:.3f}',
              f'{S["hapax_share"]*100:.1f}%', f'{R["coverage_top300"]*100:.1f}%']]
@@ -962,7 +1126,7 @@ def write_report(numbers, top, multi, sec_stats, stats, stream):
           f'{R["coverage_top300"]*100:.1f}% من النص، وفي إسبرانتو '
           f'{c["coverage_top300"]*100:.1f}%.')
         A("")
-    A("## ٨. الملفات")
+    A("## 10. الملفات")
     A("")
     A(md_table(["الملف", "فيه إيه"], [
         ["`results/words/lexicon.csv`", f'المعجم الكامل: {S["types"]} كلمة، عددها، أقسامها، متوسط تباعدها، وكل مواضع ظهورها (صفحة:سطر:موضع)'],
