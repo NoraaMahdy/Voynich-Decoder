@@ -40,7 +40,7 @@
 python3 scripts/compare29.py
 ```
 
-بيشغّل نفس دالة المقارنة على الـ29 لغة بنفس الوسائط (steps=2000، max-source-symbols=128، seed=20261226) ويكتب `comparison_<lang>.json` و`log_<lang>.txt` و`mapping_<lang>.csv` في `prepared/compare-all29/` بمسارات نسبية. من كلون نضيف، الأمر بيرجّع الـ61 ملف مطابقين بالبايت للمنشورين، والتحقق ده اتعمل بعد تثبيت `regex==2026.9.29`.
+بيشغّل نفس دالة المقارنة على الـ29 لغة بنفس الوسائط (steps=2000، max-source-symbols=128، seed=20261226) ويكتب `comparison_<lang>.json` و`log_<lang>.txt` و`mapping_<lang>.csv` في `prepared/compare-all29/` بمسارات نسبية. المجلد فيه ٨٧ ملف (٢٩ comparison + ٢٩ log + ٢٩ mapping)، منهم ٦١ اتغيروا في الجولة دي (٢٩ comparison + ٢٩ log + ٣ mapping) والباقي زي ما هو. من كلون نضيف، الأمر بيرجّع الـ٦١ دول مطابقين بالبايت للمنشورين، والتحقق ده اتعمل بعد تثبيت `regex==2026.9.29`.
 
 ## تحديث ٢٩ ديسمبر ٢٠٢٦: تحذير الصياغة وتثبيت نسخة regex
 
