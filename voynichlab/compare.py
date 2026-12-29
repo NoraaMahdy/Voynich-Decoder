@@ -180,7 +180,9 @@ def fit_language_mapping(language_id: str, corpus_paths: list[str | Path], glyph
     """Fit an exploratory grapheme-to-glyph many-to-one mapping, with page-level holdout.
 
     This tests one explicit model class only. It is not a general solution for logographic,
-    abugida, syllabic, mixed, or multi-symbol encodings and cannot establish language identity.
+    abugida, syllabic, mixed, or multi-symbol encodings. What it produces is a distributional
+    divergence score, and that score is what ranks the candidate languages; it is not a reading
+    of the manuscript and not a translation.
     """
     source_sequences = read_text_files(corpus_paths)
     source_frequency = Counter(token for seq in source_sequences for token in seq if token != SPACE)
@@ -238,7 +240,7 @@ def fit_language_mapping(language_id: str, corpus_paths: list[str | Path], glyph
         "random_untrained_mapping_baseline_mean": baseline,
         "random_baseline_note": "Diagnostic only; not a p-value and not a matched optimized null model.",
         "mapping_csv": str(map_path),
-        "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ لا تثبت اللغة ولا الترجمة ولا صحة فرضية الإحلال.",
+        "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ الرقم مقياس تباعد توزيعات بيترتب بيه اللغات المرشحة، مش فك للكتاب ولا ترجمة.",
     }
     report_path = output / f"comparison_{language_id.replace(':', '_')}.json"
     report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")

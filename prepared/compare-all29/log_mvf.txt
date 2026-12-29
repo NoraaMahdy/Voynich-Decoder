@@ -2,7 +2,7 @@
   "language_id": "mvf",
   "model": "grapheme_to_glyph_many_to_one",
   "source_files": [
-    "/home/hatch/workspace/research_notes/code-check-20261226/prepare-missing/corpora/mvf/mvf.txt"
+    "prepared/corpora/mvf/mvf.txt"
   ],
   "source_grapheme_types_total": 49,
   "source_grapheme_types_mapped": 49,
@@ -29,6 +29,6 @@
   "held_out_js_divergence": 0.7339997782024078,
   "random_untrained_mapping_baseline_mean": 0.9210602544349786,
   "random_baseline_note": "Diagnostic only; not a p-value and not a matched optimized null model.",
-  "mapping_csv": "/home/hatch/workspace/research_notes/code-check-20261226/prepare-missing/compare-all29/mapping_mvf.csv",
-  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ لا تثبت اللغة ولا الترجمة ولا صحة فرضية الإحلال."
+  "mapping_csv": "prepared/compare-all29/mapping_mvf.csv",
+  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ الرقم مقياس تباعد توزيعات بيترتب بيه اللغات المرشحة، مش فك للكتاب ولا ترجمة."
 }
