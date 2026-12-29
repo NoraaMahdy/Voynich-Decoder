@@ -36,7 +36,8 @@ import numpy as np
 from PIL import Image
 from scipy import ndimage
 
-ROOT = Path(__file__).resolve().parents[1]
+# جذر المستودع: أول أب فيه prepared/ — الباكدج مكانه results/units، فالمسار مش ثابت
+ROOT = next(p for p in Path(__file__).resolve().parents if (p / "prepared").is_dir())
 OUT = ROOT / "results" / "units"
 IMAGE = ROOT / "data" / "units" / "f2r.jpg"
 BANDS = ROOT / "prepared" / "bands.csv"
