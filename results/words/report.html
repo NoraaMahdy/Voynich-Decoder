@@ -1,0 +1,528 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>كلمات المخطوط</title><style>
+    @page { size: A4; margin: 16mm 14mm 16mm 14mm; }
+    body { direction: rtl; text-align: right;
+           font-family: 'Noto Naskh Arabic','Noto Sans Arabic',serif;
+           font-size: 10.5pt; line-height: 1.65; color: #111; }
+    h1 { font-size: 19pt; margin: 0 0 10pt 0; line-height: 1.4; }
+    h2 { font-size: 13.5pt; margin: 16pt 0 6pt 0; border-bottom: 1px solid #bbb; padding-bottom: 3pt; }
+    h3 { font-size: 11.5pt; margin: 12pt 0 4pt 0; }
+    p { margin: 0 0 7pt 0; }
+    table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt 0; font-size: 8.4pt; }
+    th, td { border: 1px solid #999; padding: 2.5pt 3.5pt; text-align: center; vertical-align: middle; }
+    th { background: #ececec; font-weight: bold; }
+    tr { page-break-inside: avoid; }
+    table.keep { page-break-inside: avoid; }
+    h2, h3 { page-break-after: avoid; }
+    thead { display: table-header-group; }
+    code { font-family: 'DejaVu Sans Mono',monospace; font-size: 8.6pt;
+           direction: ltr; unicode-bidi: embed; white-space: nowrap; }
+    pre { direction: ltr; text-align: left; background: #f4f4f4; padding: 6pt;
+          border: 1px solid #ccc; font-size: 9pt; }
+    </style></head><body><h1>كلمات المخطوط: المعجم الكامل، الكلمات العابرة للأقسام، وأقوى 300 مرشح</h1>
+<p>كل رقم في هذا الملف خرج من <code dir="ltr">python3 scripts/words_report.py</code> على <code dir="ltr">prepared/glyph_sequences.csv</code>، ومحفوظ في <code dir="ltr">results/words/numbers.json</code>. الكلمات مكتوبة بأسماء الأشكال نفسها (G001..G159) كما هي في ملف التسلسلات.</p>
+<h2>1. المادة</h2>
+<table class="keep"><thead><tr><th>البند</th><th>العدد</th></tr></thead><tbody>
+<tr><td>الصفحات</td><td>12</td></tr>
+<tr><td>الأسطر</td><td>373</td></tr>
+<tr><td>الكلمات (كل ظهور)</td><td>3,544</td></tr>
+<tr><td>الكلمات المختلفة</td><td>2,239</td></tr>
+<tr><td>كلمات ظهرت مرة واحدة</td><td>2,039 (91.1% من المختلف)</td></tr>
+<tr><td>كلمات تكررت</td><td>200</td></tr>
+<tr><td>نسبة المختلف إلى الكلي</td><td>0.632</td></tr>
+<tr><td>متوسط طول الكلمة (أشكال)</td><td>3.64</td></tr>
+<tr><td>وسيط طول الكلمة (أشكال)</td><td>2.0</td></tr>
+<tr><td>أشكال مستخدمة</td><td>159</td></tr>
+</tbody></table>
+<p>الكلمة هنا = أطول تسلسل أشكال بين فاصلين. الفاصل مسجّل في <code dir="ltr">component_annotations.csv</code> في عمود <code dir="ltr">space_before</code>، وهو فراغ أفقي بين مكوّنين على الصفحة. أسماء الأشكال محايدة (G001..G159) من تجميع المكوّنات، مش حروف، والـ159 اسمًا كلها مستخدمة في المادة.</p>
+<p>التحقق: أعيد بناء الـ373 سطرًا من <code dir="ltr">component_annotations.csv</code> (ترتيب المكوّنات ثم فاصل عند <code dir="ltr">space_before</code>) فطلع مطابقًا في <b>373</b> سطرًا، من 12,884 مكوّنًا و3,171 فاصلًا. يعني كل كلمة هنا تسلسل أشكال مرسوم على الصفحة، لا حرف مستعار.</p>
+<p>أكثر 10 أشكال في المادة (من إجمالي 12,884 شكل مرسوم):</p>
+<table class="keep"><thead><tr><th>#</th><th>الشكل</th><th>مرات</th><th>نسبته من كل الأشكال</th></tr></thead><tbody>
+<tr><td>1</td><td><code dir="ltr">G001</code></td><td>1,236</td><td>9.6%</td></tr>
+<tr><td>2</td><td><code dir="ltr">G002</code></td><td>1,230</td><td>9.5%</td></tr>
+<tr><td>3</td><td><code dir="ltr">G003</code></td><td>1,123</td><td>8.7%</td></tr>
+<tr><td>4</td><td><code dir="ltr">G004</code></td><td>944</td><td>7.3%</td></tr>
+<tr><td>5</td><td><code dir="ltr">G005</code></td><td>699</td><td>5.4%</td></tr>
+<tr><td>6</td><td><code dir="ltr">G006</code></td><td>418</td><td>3.2%</td></tr>
+<tr><td>7</td><td><code dir="ltr">G007</code></td><td>343</td><td>2.7%</td></tr>
+<tr><td>8</td><td><code dir="ltr">G008</code></td><td>335</td><td>2.6%</td></tr>
+<tr><td>9</td><td><code dir="ltr">G009</code></td><td>285</td><td>2.2%</td></tr>
+<tr><td>10</td><td><code dir="ltr">G010</code></td><td>262</td><td>2.0%</td></tr>
+</tbody></table>
+<p>توزيع طول الكلمة (عدد الأشكال فيها):</p>
+<table class="keep"><thead><tr><th>عدد الأشكال في الكلمة</th><th>كلمات مختلفة</th><th>ظهورات</th></tr></thead><tbody>
+<tr><td>1</td><td>111</td><td>1,193</td></tr>
+<tr><td>2</td><td>549</td><td>752</td></tr>
+<tr><td>3</td><td>427</td><td>447</td></tr>
+<tr><td>4</td><td>315</td><td>315</td></tr>
+<tr><td>5</td><td>196</td><td>196</td></tr>
+<tr><td>6</td><td>160</td><td>160</td></tr>
+<tr><td>7</td><td>113</td><td>113</td></tr>
+<tr><td>8</td><td>63</td><td>63</td></tr>
+<tr><td>9 وأكثر</td><td>305</td><td>305</td></tr>
+</tbody></table>
+<p>الكلمة اللي شكل واحد لوحده بتمثل 1,193 ظهور (33.7% من كل الكلمات)، وأكثر خمسة أشكال بتظهر كلمة لوحدها (G002, G004, G001, G003, G005) بتغطي 445 ظهور (12.6%).</p>
+<h2>2. تعريف العينة</h2>
+<p>العينة = 12 صفحة من النسخة المنسوخة، كل سطر فيها، وكل كلمة فيها:</p>
+<table class="keep"><thead><tr><th>الصفحة</th><th>القسم</th><th>الأسطر</th><th>الكلمات</th></tr></thead><tbody>
+<tr><td>f1v</td><td>النباتي</td><td>34</td><td>358</td></tr>
+<tr><td>f2r</td><td>النباتي</td><td>23</td><td>178</td></tr>
+<tr><td>f5v</td><td>النباتي</td><td>31</td><td>243</td></tr>
+<tr><td>f10r</td><td>النباتي</td><td>24</td><td>204</td></tr>
+<tr><td>f20v</td><td>النباتي</td><td>22</td><td>173</td></tr>
+<tr><td>f33r</td><td>النباتي</td><td>32</td><td>226</td></tr>
+<tr><td>f49v</td><td>النباتي</td><td>30</td><td>343</td></tr>
+<tr><td>f57r</td><td>النباتي</td><td>39</td><td>392</td></tr>
+<tr><td>f66v</td><td>النباتي</td><td>30</td><td>324</td></tr>
+<tr><td>f87r</td><td>الصيدلي</td><td>24</td><td>208</td></tr>
+<tr><td>f99v</td><td>الصيدلي</td><td>45</td><td>445</td></tr>
+<tr><td>f101v</td><td>الصيدلي</td><td>39</td><td>450</td></tr>
+</tbody></table>
+<p>الإجمالي: 12 صفحة، 373 سطر، 3,544 كلمة.</p>
+<p>اللي اتعدّ: كل مكوّن في <code dir="ltr">component_annotations.csv</code> (12,884)، وكل سطر (373)، وكل تسلسل أشكال بين فاصلين (3,544). مفيش استبعاد بحسب موضع الكلمة على الصفحة، ولا بحسب طول السطر، ولا بحسب شكل السطر: السطر القصير والتسمية والمكوّن الواحد اللي بيقف لوحده كلهم محسوبين كلمة زي أي كلمة تانية.</p>
+<p>اللي ما اتعدّش: أي صفحة مش موجودة في النسخة المنسوخة. المخطوط فيه خمسة أقسام (نباتي، فلكي، حمامات، صيدلي، نص سردي)، والنسخة فيها صفحات من قسمين بس، فالصفحات اللي برّاهم مالها أرقام هنا خالص.</p>
+<p>ليه f87r اتحسبت في الصيدلي: فهرس بيانيكي بيحط Part V = ff. 87r-102v صيدلي. فيه قراءة تانية في الأدبيات (Rugg &amp; Taylor 2013) بتحسب f87 وf90 وf93-96 مع النباتي. التقرير ماشي على فهرس بيانيكي، والأرقام بالقراءة التانية محسوبة كمان: عدد الكلمات العابرة للأقسام 116 في الأولى و105 في التانية.</p>
+<p>تعريف القسمين: النباتي = ff. 1r-66v (Part I)، الصيدلي = ff. 87r-102v (Part V). المصدر: فهرس بيانيكي MS 408، وبيقسم المخطوط لستة أجزاء: I نباتي 1r-66v، II فلكي 67r-73v، III حمامات 75r-84v، IV طية 85r-86v، V صيدلي 87r-102v، VI نص سردي 103r-117v.</p>
+<p><code dir="ltr">https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms408.htm</code></p>
+<p>الكلمات الطويلة: 132 كلمة أطول من 13 شكل، كلها ظهرت مرة واحدة. محسوبة في المعجم ومستبعدة من الترتيب بس.</p>
+<h2>3. الأقسام</h2>
+<table class="keep"><thead><tr><th>القسم</th><th>الصفحات</th><th>عدد الصفحات</th><th>كلمات</th><th>مختلف</th><th>مرة واحدة</th></tr></thead><tbody>
+<tr><td>النباتي</td><td>f1v, f2r, f5v, f10r, f20v, f33r, f49v, f57r, f66v</td><td>9</td><td>2441</td><td>1527</td><td>1337</td></tr>
+<tr><td>الصيدلي</td><td>f87r, f99v, f101v</td><td>3</td><td>1103</td><td>828</td><td>702</td></tr>
+</tbody></table>
+<p>المادة تغطي قسمين من الخمسة: النباتي والصيدلي. حدود الأقسام من فهرس بيانيكي للمخطوط (Part I: 1r–66v، Part II: 67r–73v، Part III: 75r–84v، Part V: 87r–102v، Part VI: 103r–116v).</p>
+<h2>4. الكلمات اللي بتظهر في أكثر من قسم</h2>
+<p>عددها <b>116</b> كلمة من 2,239 (5.2% من المختلف)، وبتغطي 1,276 ظهور (36.0% من كل الكلمات في المادة). لو حسبنا f87 مع النباتي بدل الصيدلي (قراءة تانية لحدود الأقسام) العدد يبقى <b>105</b>؛ الفرق كله كلمات ظهرت في f87 وفي الصيدلي بس، والكلمات الكبيرة اللي في القسمين موجودة في الحالتين.</p>
+<table><thead><tr><th>#</th><th>الكلمة</th><th>مرات</th><th>أقسام</th><th>أعلى تكرار في قسم</th><th>متوسط التباعد</th><th>معدل في النباتي (لكل 1000)</th><th>معدل في الصيدلي (لكل 1000)</th><th>صفحات</th></tr></thead><tbody>
+<tr><td>1</td><td><code dir="ltr">G002</code></td><td>150</td><td>2</td><td>105</td><td>23.7</td><td>43.0</td><td>40.8</td><td>12</td></tr>
+<tr><td>2</td><td><code dir="ltr">G004</code></td><td>104</td><td>2</td><td>68</td><td>34.3</td><td>27.9</td><td>32.6</td><td>12</td></tr>
+<tr><td>3</td><td><code dir="ltr">G001</code></td><td>91</td><td>2</td><td>79</td><td>39.3</td><td>32.4</td><td>10.9</td><td>12</td></tr>
+<tr><td>4</td><td><code dir="ltr">G003</code></td><td>56</td><td>2</td><td>43</td><td>64.0</td><td>17.6</td><td>11.8</td><td>12</td></tr>
+<tr><td>5</td><td><code dir="ltr">G005</code></td><td>44</td><td>2</td><td>30</td><td>78.3</td><td>12.3</td><td>12.7</td><td>12</td></tr>
+<tr><td>6</td><td><code dir="ltr">G006</code></td><td>42</td><td>2</td><td>29</td><td>83.0</td><td>11.9</td><td>11.8</td><td>10</td></tr>
+<tr><td>7</td><td><code dir="ltr">G013</code></td><td>41</td><td>2</td><td>35</td><td>82.9</td><td>14.3</td><td>5.4</td><td>12</td></tr>
+<tr><td>8</td><td><code dir="ltr">G015</code></td><td>30</td><td>2</td><td>22</td><td>117.4</td><td>9.0</td><td>7.3</td><td>11</td></tr>
+<tr><td>9</td><td><code dir="ltr">G028</code></td><td>20</td><td>2</td><td>18</td><td>157.8</td><td>7.4</td><td>1.8</td><td>9</td></tr>
+<tr><td>10</td><td><code dir="ltr">G008</code></td><td>19</td><td>2</td><td>17</td><td>147.5</td><td>7.0</td><td>1.8</td><td>9</td></tr>
+<tr><td>11</td><td><code dir="ltr">G002 G002</code></td><td>19</td><td>2</td><td>12</td><td>172.6</td><td>4.9</td><td>6.3</td><td>8</td></tr>
+<tr><td>12</td><td><code dir="ltr">G016</code></td><td>18</td><td>2</td><td>12</td><td>188.6</td><td>4.9</td><td>5.4</td><td>11</td></tr>
+<tr><td>13</td><td><code dir="ltr">G007</code></td><td>18</td><td>2</td><td>14</td><td>125.0</td><td>5.7</td><td>3.6</td><td>6</td></tr>
+<tr><td>14</td><td><code dir="ltr">G046</code></td><td>17</td><td>2</td><td>11</td><td>93.9</td><td>4.5</td><td>5.4</td><td>5</td></tr>
+<tr><td>15</td><td><code dir="ltr">G022</code></td><td>16</td><td>2</td><td>12</td><td>216.9</td><td>4.9</td><td>3.6</td><td>8</td></tr>
+<tr><td>16</td><td><code dir="ltr">G009</code></td><td>16</td><td>2</td><td>12</td><td>190.3</td><td>4.9</td><td>3.6</td><td>8</td></tr>
+<tr><td>17</td><td><code dir="ltr">G034</code></td><td>15</td><td>2</td><td>12</td><td>240.3</td><td>4.9</td><td>2.7</td><td>6</td></tr>
+<tr><td>18</td><td><code dir="ltr">G011</code></td><td>15</td><td>2</td><td>12</td><td>199.0</td><td>4.9</td><td>2.7</td><td>9</td></tr>
+<tr><td>19</td><td><code dir="ltr">G026</code></td><td>14</td><td>2</td><td>8</td><td>258.9</td><td>2.5</td><td>7.3</td><td>8</td></tr>
+<tr><td>20</td><td><code dir="ltr">G012</code></td><td>14</td><td>2</td><td>11</td><td>232.5</td><td>4.5</td><td>2.7</td><td>9</td></tr>
+<tr><td>21</td><td><code dir="ltr">G027</code></td><td>13</td><td>2</td><td>8</td><td>271.2</td><td>3.3</td><td>4.5</td><td>8</td></tr>
+<tr><td>22</td><td><code dir="ltr">G019</code></td><td>13</td><td>2</td><td>10</td><td>263.7</td><td>4.1</td><td>2.7</td><td>8</td></tr>
+<tr><td>23</td><td><code dir="ltr">G024</code></td><td>13</td><td>2</td><td>12</td><td>220.0</td><td>4.9</td><td>0.9</td><td>7</td></tr>
+<tr><td>24</td><td><code dir="ltr">G018</code></td><td>13</td><td>2</td><td>7</td><td>260.0</td><td>2.9</td><td>5.4</td><td>7</td></tr>
+<tr><td>25</td><td><code dir="ltr">G057</code></td><td>13</td><td>2</td><td>8</td><td>214.1</td><td>3.3</td><td>4.5</td><td>8</td></tr>
+<tr><td>26</td><td><code dir="ltr">G036</code></td><td>13</td><td>2</td><td>7</td><td>212.2</td><td>2.5</td><td>6.3</td><td>7</td></tr>
+<tr><td>27</td><td><code dir="ltr">G021</code></td><td>12</td><td>2</td><td>10</td><td>277.4</td><td>4.1</td><td>1.8</td><td>7</td></tr>
+<tr><td>28</td><td><code dir="ltr">G053</code></td><td>12</td><td>2</td><td>9</td><td>308.3</td><td>3.7</td><td>2.7</td><td>4</td></tr>
+<tr><td>29</td><td><code dir="ltr">G030</code></td><td>12</td><td>2</td><td>9</td><td>264.4</td><td>3.7</td><td>2.7</td><td>6</td></tr>
+<tr><td>30</td><td><code dir="ltr">G017</code></td><td>12</td><td>2</td><td>10</td><td>255.5</td><td>4.1</td><td>1.8</td><td>6</td></tr>
+<tr><td>31</td><td><code dir="ltr">G031</code></td><td>12</td><td>2</td><td>7</td><td>241.5</td><td>2.9</td><td>4.5</td><td>6</td></tr>
+<tr><td>32</td><td><code dir="ltr">G023</code></td><td>11</td><td>2</td><td>10</td><td>243.5</td><td>4.1</td><td>0.9</td><td>6</td></tr>
+<tr><td>33</td><td><code dir="ltr">G038</code></td><td>11</td><td>2</td><td>10</td><td>248.1</td><td>4.1</td><td>0.9</td><td>5</td></tr>
+<tr><td>34</td><td><code dir="ltr">G014</code></td><td>11</td><td>2</td><td>8</td><td>328.7</td><td>3.3</td><td>2.7</td><td>7</td></tr>
+<tr><td>35</td><td><code dir="ltr">G003 G002</code></td><td>11</td><td>2</td><td>9</td><td>338.2</td><td>3.7</td><td>1.8</td><td>7</td></tr>
+<tr><td>36</td><td><code dir="ltr">G020</code></td><td>11</td><td>2</td><td>8</td><td>310.3</td><td>3.3</td><td>2.7</td><td>8</td></tr>
+<tr><td>37</td><td><code dir="ltr">G029</code></td><td>11</td><td>2</td><td>10</td><td>235.0</td><td>4.1</td><td>0.9</td><td>9</td></tr>
+<tr><td>38</td><td><code dir="ltr">G033</code></td><td>11</td><td>2</td><td>6</td><td>256.4</td><td>2.0</td><td>5.4</td><td>6</td></tr>
+<tr><td>39</td><td><code dir="ltr">G043</code></td><td>10</td><td>2</td><td>8</td><td>371.7</td><td>3.3</td><td>1.8</td><td>7</td></tr>
+<tr><td>40</td><td><code dir="ltr">G040</code></td><td>9</td><td>2</td><td>7</td><td>346.6</td><td>2.9</td><td>1.8</td><td>4</td></tr>
+<tr><td>41</td><td><code dir="ltr">G039</code></td><td>9</td><td>2</td><td>7</td><td>385.5</td><td>2.9</td><td>1.8</td><td>6</td></tr>
+<tr><td>42</td><td><code dir="ltr">G025</code></td><td>8</td><td>2</td><td>4</td><td>363.1</td><td>1.6</td><td>3.6</td><td>6</td></tr>
+<tr><td>43</td><td><code dir="ltr">G035</code></td><td>8</td><td>2</td><td>7</td><td>223.4</td><td>2.9</td><td>0.9</td><td>3</td></tr>
+<tr><td>44</td><td><code dir="ltr">G048</code></td><td>7</td><td>2</td><td>5</td><td>489.5</td><td>2.0</td><td>1.8</td><td>6</td></tr>
+<tr><td>45</td><td><code dir="ltr">G004 G004</code></td><td>7</td><td>2</td><td>4</td><td>583.2</td><td>1.6</td><td>2.7</td><td>4</td></tr>
+<tr><td>46</td><td><code dir="ltr">G042</code></td><td>7</td><td>2</td><td>4</td><td>524.2</td><td>1.6</td><td>2.7</td><td>6</td></tr>
+<tr><td>47</td><td><code dir="ltr">G005 G002</code></td><td>7</td><td>2</td><td>5</td><td>462.3</td><td>2.0</td><td>1.8</td><td>4</td></tr>
+<tr><td>48</td><td><code dir="ltr">G056</code></td><td>6</td><td>2</td><td>5</td><td>557.0</td><td>2.0</td><td>0.9</td><td>5</td></tr>
+<tr><td>49</td><td><code dir="ltr">G002 G002 G002</code></td><td>6</td><td>2</td><td>4</td><td>639.2</td><td>0.8</td><td>3.6</td><td>3</td></tr>
+<tr><td>50</td><td><code dir="ltr">G002 G001</code></td><td>6</td><td>2</td><td>3</td><td>549.4</td><td>1.2</td><td>2.7</td><td>4</td></tr>
+<tr><td>51</td><td><code dir="ltr">G003 G008</code></td><td>6</td><td>2</td><td>4</td><td>623.6</td><td>0.8</td><td>3.6</td><td>4</td></tr>
+<tr><td>52</td><td><code dir="ltr">G041</code></td><td>6</td><td>2</td><td>3</td><td>399.2</td><td>1.2</td><td>2.7</td><td>3</td></tr>
+<tr><td>53</td><td><code dir="ltr">G002 G026</code></td><td>6</td><td>2</td><td>4</td><td>491.2</td><td>1.6</td><td>1.8</td><td>5</td></tr>
+<tr><td>54</td><td><code dir="ltr">G067</code></td><td>6</td><td>2</td><td>5</td><td>340.2</td><td>2.0</td><td>0.9</td><td>4</td></tr>
+<tr><td>55</td><td><code dir="ltr">G044</code></td><td>5</td><td>2</td><td>3</td><td>663.0</td><td>1.2</td><td>1.8</td><td>5</td></tr>
+<tr><td>56</td><td><code dir="ltr">G002 G006</code></td><td>5</td><td>2</td><td>3</td><td>749.8</td><td>0.8</td><td>2.7</td><td>3</td></tr>
+<tr><td>57</td><td><code dir="ltr">G032</code></td><td>5</td><td>2</td><td>4</td><td>585.5</td><td>1.6</td><td>0.9</td><td>5</td></tr>
+<tr><td>58</td><td><code dir="ltr">G061</code></td><td>5</td><td>2</td><td>3</td><td>641.2</td><td>1.2</td><td>1.8</td><td>4</td></tr>
+<tr><td>59</td><td><code dir="ltr">G013 G013</code></td><td>5</td><td>2</td><td>4</td><td>740.5</td><td>1.6</td><td>0.9</td><td>5</td></tr>
+<tr><td>60</td><td><code dir="ltr">G062</code></td><td>5</td><td>2</td><td>3</td><td>616.0</td><td>0.8</td><td>2.7</td><td>4</td></tr>
+<tr><td>61</td><td><code dir="ltr">G055</code></td><td>5</td><td>2</td><td>4</td><td>356.8</td><td>1.6</td><td>0.9</td><td>3</td></tr>
+<tr><td>62</td><td><code dir="ltr">G047</code></td><td>5</td><td>2</td><td>4</td><td>392.5</td><td>1.6</td><td>0.9</td><td>4</td></tr>
+<tr><td>63</td><td><code dir="ltr">G007 G003</code></td><td>5</td><td>2</td><td>4</td><td>309.0</td><td>1.6</td><td>0.9</td><td>3</td></tr>
+<tr><td>64</td><td><code dir="ltr">G045</code></td><td>5</td><td>2</td><td>4</td><td>176.2</td><td>0.4</td><td>3.6</td><td>3</td></tr>
+<tr><td>65</td><td><code dir="ltr">G004 G004 G004</code></td><td>4</td><td>2</td><td>3</td><td>998.3</td><td>1.2</td><td>0.9</td><td>3</td></tr>
+<tr><td>66</td><td><code dir="ltr">G001 G008</code></td><td>4</td><td>2</td><td>3</td><td>780.0</td><td>1.2</td><td>0.9</td><td>4</td></tr>
+<tr><td>67</td><td><code dir="ltr">G006 G004</code></td><td>4</td><td>2</td><td>3</td><td>816.0</td><td>1.2</td><td>0.9</td><td>4</td></tr>
+<tr><td>68</td><td><code dir="ltr">G002 G004</code></td><td>4</td><td>2</td><td>2</td><td>962.7</td><td>0.8</td><td>1.8</td><td>2</td></tr>
+<tr><td>69</td><td><code dir="ltr">G070</code></td><td>4</td><td>2</td><td>3</td><td>653.0</td><td>1.2</td><td>0.9</td><td>4</td></tr>
+<tr><td>70</td><td><code dir="ltr">G002 G003</code></td><td>4</td><td>2</td><td>3</td><td>687.3</td><td>0.4</td><td>2.7</td><td>2</td></tr>
+<tr><td>71</td><td><code dir="ltr">G015 G015</code></td><td>4</td><td>2</td><td>3</td><td>640.7</td><td>1.2</td><td>0.9</td><td>3</td></tr>
+<tr><td>72</td><td><code dir="ltr">G003 G003</code></td><td>4</td><td>2</td><td>3</td><td>479.0</td><td>1.2</td><td>0.9</td><td>3</td></tr>
+<tr><td>73</td><td><code dir="ltr">G004 G002</code></td><td>3</td><td>2</td><td>2</td><td>1620.5</td><td>0.4</td><td>1.8</td><td>2</td></tr>
+<tr><td>74</td><td><code dir="ltr">G002 G018</code></td><td>3</td><td>2</td><td>2</td><td>1511.0</td><td>0.4</td><td>1.8</td><td>3</td></tr>
+<tr><td>75</td><td><code dir="ltr">G071</code></td><td>3</td><td>2</td><td>2</td><td>1344.5</td><td>0.8</td><td>0.9</td><td>2</td></tr>
+<tr><td>76</td><td><code dir="ltr">G004 G013</code></td><td>3</td><td>2</td><td>2</td><td>1273.0</td><td>0.8</td><td>0.9</td><td>3</td></tr>
+<tr><td>77</td><td><code dir="ltr">G050</code></td><td>3</td><td>2</td><td>2</td><td>1348.0</td><td>0.4</td><td>1.8</td><td>3</td></tr>
+<tr><td>78</td><td><code dir="ltr">G103</code></td><td>3</td><td>2</td><td>2</td><td>1211.0</td><td>0.8</td><td>0.9</td><td>3</td></tr>
+<tr><td>79</td><td><code dir="ltr">G078</code></td><td>3</td><td>2</td><td>2</td><td>1348.0</td><td>0.8</td><td>0.9</td><td>2</td></tr>
+<tr><td>80</td><td><code dir="ltr">G026 G002</code></td><td>3</td><td>2</td><td>2</td><td>1049.0</td><td>0.8</td><td>0.9</td><td>3</td></tr>
+<tr><td>81</td><td><code dir="ltr">G004 G001</code></td><td>3</td><td>2</td><td>2</td><td>1160.0</td><td>0.8</td><td>0.9</td><td>3</td></tr>
+<tr><td>82</td><td><code dir="ltr">G006 G002</code></td><td>3</td><td>2</td><td>2</td><td>1269.5</td><td>0.4</td><td>1.8</td><td>2</td></tr>
+<tr><td>83</td><td><code dir="ltr">G059</code></td><td>3</td><td>2</td><td>2</td><td>1086.5</td><td>0.8</td><td>0.9</td><td>3</td></tr>
+<tr><td>84</td><td><code dir="ltr">G002 G004 G004</code></td><td>3</td><td>2</td><td>2</td><td>993.5</td><td>0.8</td><td>0.9</td><td>2</td></tr>
+<tr><td>85</td><td><code dir="ltr">G004 G011</code></td><td>3</td><td>2</td><td>2</td><td>795.0</td><td>0.8</td><td>0.9</td><td>3</td></tr>
+<tr><td>86</td><td><code dir="ltr">G083</code></td><td>3</td><td>2</td><td>2</td><td>612.0</td><td>0.8</td><td>0.9</td><td>2</td></tr>
+<tr><td>87</td><td><code dir="ltr">G037</code></td><td>3</td><td>2</td><td>2</td><td>993.0</td><td>0.8</td><td>0.9</td><td>3</td></tr>
+<tr><td>88</td><td><code dir="ltr">G076</code></td><td>3</td><td>2</td><td>2</td><td>339.5</td><td>0.4</td><td>1.8</td><td>3</td></tr>
+<tr><td>89</td><td><code dir="ltr">G008 G004</code></td><td>3</td><td>2</td><td>2</td><td>264.0</td><td>0.8</td><td>0.9</td><td>3</td></tr>
+<tr><td>90</td><td><code dir="ltr">G086</code></td><td>3</td><td>2</td><td>2</td><td>149.0</td><td>0.4</td><td>1.8</td><td>2</td></tr>
+<tr><td>91</td><td><code dir="ltr">G004 G020</code></td><td>2</td><td>2</td><td>1</td><td>2928.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>92</td><td><code dir="ltr">G040 G002</code></td><td>2</td><td>2</td><td>1</td><td>2749.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>93</td><td><code dir="ltr">G007 G001 G008</code></td><td>2</td><td>2</td><td>1</td><td>2713.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>94</td><td><code dir="ltr">G068 G004</code></td><td>2</td><td>2</td><td>1</td><td>3070.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>95</td><td><code dir="ltr">G002 G036</code></td><td>2</td><td>2</td><td>1</td><td>2233.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>96</td><td><code dir="ltr">G088</code></td><td>2</td><td>2</td><td>1</td><td>2324.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>97</td><td><code dir="ltr">G066 G005</code></td><td>2</td><td>2</td><td>1</td><td>2827.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>98</td><td><code dir="ltr">G004 G003</code></td><td>2</td><td>2</td><td>1</td><td>2061.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>99</td><td><code dir="ltr">G098</code></td><td>2</td><td>2</td><td>1</td><td>2967.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>100</td><td><code dir="ltr">G072</code></td><td>2</td><td>2</td><td>1</td><td>2384.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>101</td><td><code dir="ltr">G005 G005</code></td><td>2</td><td>2</td><td>1</td><td>2449.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>102</td><td><code dir="ltr">G004 G060</code></td><td>2</td><td>2</td><td>1</td><td>1280.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>103</td><td><code dir="ltr">G095</code></td><td>2</td><td>2</td><td>1</td><td>1358.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>104</td><td><code dir="ltr">G004 G099</code></td><td>2</td><td>2</td><td>1</td><td>2010.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>105</td><td><code dir="ltr">G004 G036</code></td><td>2</td><td>2</td><td>1</td><td>1281.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>106</td><td><code dir="ltr">G101</code></td><td>2</td><td>2</td><td>1</td><td>1297.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>107</td><td><code dir="ltr">G046 G046</code></td><td>2</td><td>2</td><td>1</td><td>1183.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>108</td><td><code dir="ltr">G009 G009</code></td><td>2</td><td>2</td><td>1</td><td>1024.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>109</td><td><code dir="ltr">G001 G038</code></td><td>2</td><td>2</td><td>1</td><td>1007.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>110</td><td><code dir="ltr">G003 G009</code></td><td>2</td><td>2</td><td>1</td><td>1641.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>111</td><td><code dir="ltr">G116</code></td><td>2</td><td>2</td><td>1</td><td>609.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>112</td><td><code dir="ltr">G016 G005 G005</code></td><td>2</td><td>2</td><td>1</td><td>1433.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>113</td><td><code dir="ltr">G056 G022</code></td><td>2</td><td>2</td><td>1</td><td>584.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>114</td><td><code dir="ltr">G004 G002 G002</code></td><td>2</td><td>2</td><td>1</td><td>1336.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>115</td><td><code dir="ltr">G005 G009</code></td><td>2</td><td>2</td><td>1</td><td>648.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+<tr><td>116</td><td><code dir="ltr">G002 G031</code></td><td>2</td><td>2</td><td>1</td><td>1019.0</td><td>0.4</td><td>0.9</td><td>2</td></tr>
+</tbody></table>
+<p>المعدل = عدد ظهور الكلمة في القسم لكل 1000 كلمة فيه. لو المعدلين قريبين، الكلمة مش مربوطة بموضوع القسم.</p>
+<p>وللمقارنة، أقوى 10 كلمات في كل قسم من اللي ما ظهرتش في التاني:</p>
+<table><thead><tr><th>#</th><th>الكلمة</th><th>القسم</th><th>مرات</th><th>معدل في القسم (لكل 1000)</th><th>متوسط التباعد</th><th>صفحات</th></tr></thead><tbody>
+<tr><td>1</td><td><code dir="ltr">G010</code></td><td>النباتي</td><td>13</td><td>5.3</td><td>171.0</td><td>5</td></tr>
+<tr><td>2</td><td><code dir="ltr">G001 G001</code></td><td>النباتي</td><td>10</td><td>4.1</td><td>132.7</td><td>4</td></tr>
+<tr><td>3</td><td><code dir="ltr">G060</code></td><td>النباتي</td><td>7</td><td>2.9</td><td>269.2</td><td>6</td></tr>
+<tr><td>4</td><td><code dir="ltr">G049</code></td><td>النباتي</td><td>6</td><td>2.5</td><td>223.8</td><td>5</td></tr>
+<tr><td>5</td><td><code dir="ltr">G069</code></td><td>النباتي</td><td>5</td><td>2.0</td><td>306.0</td><td>4</td></tr>
+<tr><td>6</td><td><code dir="ltr">G007 G001</code></td><td>النباتي</td><td>5</td><td>2.0</td><td>385.2</td><td>3</td></tr>
+<tr><td>7</td><td><code dir="ltr">G001 G002</code></td><td>النباتي</td><td>4</td><td>1.6</td><td>514.7</td><td>4</td></tr>
+<tr><td>8</td><td><code dir="ltr">G002 G013</code></td><td>النباتي</td><td>4</td><td>1.6</td><td>451.7</td><td>4</td></tr>
+<tr><td>9</td><td><code dir="ltr">G054</code></td><td>النباتي</td><td>4</td><td>1.6</td><td>432.7</td><td>3</td></tr>
+<tr><td>10</td><td><code dir="ltr">G003 G001</code></td><td>النباتي</td><td>4</td><td>1.6</td><td>363.3</td><td>3</td></tr>
+<tr><td>11</td><td><code dir="ltr">G075</code></td><td>الصيدلي</td><td>6</td><td>5.4</td><td>68.8</td><td>1</td></tr>
+<tr><td>12</td><td><code dir="ltr">G104</code></td><td>الصيدلي</td><td>2</td><td>1.8</td><td>296.0</td><td>2</td></tr>
+<tr><td>13</td><td><code dir="ltr">G038 G002</code></td><td>الصيدلي</td><td>2</td><td>1.8</td><td>859.0</td><td>2</td></tr>
+<tr><td>14</td><td><code dir="ltr">G016 G002</code></td><td>الصيدلي</td><td>2</td><td>1.8</td><td>571.0</td><td>2</td></tr>
+<tr><td>15</td><td><code dir="ltr">G049 G026</code></td><td>الصيدلي</td><td>2</td><td>1.8</td><td>51.0</td><td>1</td></tr>
+<tr><td>16</td><td><code dir="ltr">G019 G002</code></td><td>الصيدلي</td><td>2</td><td>1.8</td><td>291.0</td><td>1</td></tr>
+<tr><td>17</td><td><code dir="ltr">G002 G020</code></td><td>الصيدلي</td><td>2</td><td>1.8</td><td>139.0</td><td>1</td></tr>
+<tr><td>18</td><td><code dir="ltr">G006 G006</code></td><td>الصيدلي</td><td>2</td><td>1.8</td><td>96.0</td><td>1</td></tr>
+<tr><td>19</td><td><code dir="ltr">G020 G015</code></td><td>الصيدلي</td><td>2</td><td>1.8</td><td>9.0</td><td>1</td></tr>
+<tr><td>20</td><td><code dir="ltr">G084</code></td><td>الصيدلي</td><td>2</td><td>1.8</td><td>78.0</td><td>1</td></tr>
+</tbody></table>
+<h2>5. معيار الترتيب</h2>
+<p>الدرجة = 100 × قوة التكرار × معامل الجودة. قوة التكرار بتتحسب من عدد المرات، ومعامل الجودة بين 0.5 و1.0 بيتحسب من تلات حاجات:</p>
+<table class="keep"><thead><tr><th>المكوّن</th><th>الوزن</th><th>إيه اللي بيقيسه</th><th>الصيغة</th></tr></thead><tbody>
+<tr><td>قوة التكرار (F)</td><td>-</td><td>كم مرة ظهرت الكلمة (f)</td><td><code dir="ltr">ln(1+f) / ln(1+150)</code></td></tr>
+<tr><td>عبور الأقسام (B)</td><td>0.45</td><td>كام قسم ظهرت فيه (k)، من S أقسام في المادة</td><td><code dir="ltr">(k-1) / (S-1)</code></td></tr>
+<tr><td>انتظام التباعد (G)</td><td>0.30</td><td>ظهورها منتظم على طول النص، من 5 ظهورات فأكثر</td><td><code dir="ltr">1 - SD(gaps)/mean(gaps)</code> بحد أدنى صفر</td></tr>
+<tr><td>انتشار الصفحات (P)</td><td>0.25</td><td>كام صفحة ظهرت فيها</td><td><code dir="ltr">pages(word) / 12</code></td></tr>
+</tbody></table>
+<p><code dir="ltr">Q = 0.5 + 0.5 * (0.45*B + 0.30*G + 0.25*P)</code></p>
+<p><code dir="ltr">score = 100 * F * Q</code></p>
+<p>قوة التكرار بتضرب في معامل الجودة، مش بتتجمع معاه: يعني الكلمة اللي ظهرت مرتين ما تقدرش تسبق كلمة ظهرت عشرين مرة لمجرد إنها موزعة أحسن، وأسوأ حاجة ممكن تحصل لكلمة إنها تنزل بمعامل نص، وأحسن حاجة تطلع بمعامل واحد.</p>
+<p>مثال 1: <code dir="ltr">G002</code> ظهرت 150 مرة، في القسمين، وفي 12 صفحة. F = 1.000، Q = 0.850، الدرجة = 85.0.</p>
+<p>مثال 2: <code dir="ltr">G056</code> ظهرت 6 مرات، في القسمين، وفي 5 صفحات، بتباعد منتظم (G = 0.63). F = 0.388، Q = 0.872، الدرجة = 33.8. ظهورها أقل من مثال 1، فدرجتها أقل، بس تباعدها المنتظم رفع معامل جودتها فوقه.</p>
+<p>الترتيب: صف أ (الكلمات اللي تكررت) الأول، وبعده صف ب (اللي ظهرت مرة واحدة)، وداخل كل صف بالدرجة. الدرجة بتتحسب لكل الكلمات، بس الكلمة اللي ظهرت مرة واحدة بتاخد صفر في G وB، فبتنزل تحت. درجات صف ب كلها متساوية، فترتيبهم أبجدي بأسماء الأشكال: مفيش دليل يفرّق بين كلمة ظهرت مرة واحدة وأختها.</p>
+<p>النتيجة: <b>200</b> كلمة تكررت، و<b>100</b> ظهرت مرة واحدة. القائمة بتغطي 45.3% من كل كلمات المادة، وأول 100 كلمة لوحدها بتغطي 36.3%.</p>
+<p>كلمات أطول من 13 شكل (132 كلمة، 132 ظهور) بتتحسب في المعجم وبتتستبعد من الترتيب، لأنها اندماج أسطر مش كلمة.</p>
+<h2>6. أقوى 300 كلمة مرشحة</h2>
+<p>الصف أ: 200 كلمة تكررت.</p>
+<table><thead><tr><th>#</th><th>الكلمة</th><th>مرات</th><th>أقسام</th><th>صفحات</th><th>أعلى تكرار في قسم</th><th>متوسط التباعد</th><th>G</th><th>P</th><th>الدرجة</th></tr></thead><tbody>
+<tr><td>1</td><td><code dir="ltr">G002</code></td><td>150</td><td>2</td><td>12</td><td>105</td><td>23.7</td><td>0.00</td><td>1.00</td><td>85.00</td></tr>
+<tr><td>2</td><td><code dir="ltr">G004</code></td><td>104</td><td>2</td><td>12</td><td>68</td><td>34.3</td><td>0.00</td><td>1.00</td><td>78.84</td></tr>
+<tr><td>3</td><td><code dir="ltr">G001</code></td><td>91</td><td>2</td><td>12</td><td>79</td><td>39.3</td><td>0.00</td><td>1.00</td><td>76.61</td></tr>
+<tr><td>4</td><td><code dir="ltr">G003</code></td><td>56</td><td>2</td><td>12</td><td>43</td><td>64.0</td><td>0.05</td><td>1.00</td><td>69.07</td></tr>
+<tr><td>5</td><td><code dir="ltr">G005</code></td><td>44</td><td>2</td><td>12</td><td>30</td><td>78.3</td><td>0.17</td><td>1.00</td><td>66.44</td></tr>
+<tr><td>6</td><td><code dir="ltr">G013</code></td><td>41</td><td>2</td><td>12</td><td>35</td><td>82.9</td><td>0.00</td><td>1.00</td><td>63.32</td></tr>
+<tr><td>7</td><td><code dir="ltr">G006</code></td><td>42</td><td>2</td><td>10</td><td>29</td><td>83.0</td><td>0.00</td><td>0.83</td><td>62.16</td></tr>
+<tr><td>8</td><td><code dir="ltr">G015</code></td><td>30</td><td>2</td><td>11</td><td>22</td><td>117.4</td><td>0.00</td><td>0.92</td><td>57.46</td></tr>
+<tr><td>9</td><td><code dir="ltr">G016</code></td><td>18</td><td>2</td><td>11</td><td>12</td><td>188.6</td><td>0.16</td><td>0.92</td><td>50.67</td></tr>
+<tr><td>10</td><td><code dir="ltr">G008</code></td><td>19</td><td>2</td><td>9</td><td>17</td><td>147.5</td><td>0.17</td><td>0.75</td><td>50.43</td></tr>
+<tr><td>11</td><td><code dir="ltr">G002 G002</code></td><td>19</td><td>2</td><td>8</td><td>12</td><td>172.6</td><td>0.16</td><td>0.67</td><td>49.70</td></tr>
+<tr><td>12</td><td><code dir="ltr">G028</code></td><td>20</td><td>2</td><td>9</td><td>18</td><td>157.8</td><td>0.00</td><td>0.75</td><td>49.68</td></tr>
+<tr><td>13</td><td><code dir="ltr">G007</code></td><td>18</td><td>2</td><td>6</td><td>14</td><td>125.0</td><td>0.17</td><td>0.50</td><td>47.70</td></tr>
+<tr><td>14</td><td><code dir="ltr">G009</code></td><td>16</td><td>2</td><td>8</td><td>12</td><td>190.3</td><td>0.18</td><td>0.67</td><td>47.15</td></tr>
+<tr><td>15</td><td><code dir="ltr">G022</code></td><td>16</td><td>2</td><td>8</td><td>12</td><td>216.9</td><td>0.07</td><td>0.67</td><td>46.27</td></tr>
+<tr><td>16</td><td><code dir="ltr">G011</code></td><td>15</td><td>2</td><td>9</td><td>12</td><td>199.0</td><td>0.12</td><td>0.75</td><td>46.21</td></tr>
+<tr><td>17</td><td><code dir="ltr">G027</code></td><td>13</td><td>2</td><td>8</td><td>8</td><td>271.2</td><td>0.37</td><td>0.67</td><td>45.43</td></tr>
+<tr><td>18</td><td><code dir="ltr">G012</code></td><td>14</td><td>2</td><td>9</td><td>11</td><td>232.5</td><td>0.09</td><td>0.75</td><td>44.92</td></tr>
+<tr><td>19</td><td><code dir="ltr">G046</code></td><td>17</td><td>2</td><td>5</td><td>11</td><td>93.9</td><td>0.01</td><td>0.42</td><td>44.86</td></tr>
+<tr><td>20</td><td><code dir="ltr">G026</code></td><td>14</td><td>2</td><td>8</td><td>8</td><td>258.9</td><td>0.08</td><td>0.67</td><td>44.24</td></tr>
+<tr><td>21</td><td><code dir="ltr">G019</code></td><td>13</td><td>2</td><td>8</td><td>10</td><td>263.7</td><td>0.13</td><td>0.67</td><td>43.53</td></tr>
+<tr><td>22</td><td><code dir="ltr">G034</code></td><td>15</td><td>2</td><td>6</td><td>12</td><td>240.3</td><td>0.00</td><td>0.50</td><td>43.52</td></tr>
+<tr><td>23</td><td><code dir="ltr">G057</code></td><td>13</td><td>2</td><td>8</td><td>8</td><td>214.1</td><td>0.12</td><td>0.67</td><td>43.47</td></tr>
+<tr><td>24</td><td><code dir="ltr">G029</code></td><td>11</td><td>2</td><td>9</td><td>10</td><td>235.0</td><td>0.37</td><td>0.75</td><td>43.32</td></tr>
+<tr><td>25</td><td><code dir="ltr">G024</code></td><td>13</td><td>2</td><td>7</td><td>12</td><td>220.0</td><td>0.16</td><td>0.58</td><td>43.22</td></tr>
+<tr><td>26</td><td><code dir="ltr">G020</code></td><td>11</td><td>2</td><td>8</td><td>8</td><td>310.3</td><td>0.30</td><td>0.67</td><td>42.26</td></tr>
+<tr><td>27</td><td><code dir="ltr">G018</code></td><td>13</td><td>2</td><td>7</td><td>7</td><td>260.0</td><td>0.00</td><td>0.58</td><td>41.97</td></tr>
+<tr><td>28</td><td><code dir="ltr">G036</code></td><td>13</td><td>2</td><td>7</td><td>7</td><td>212.2</td><td>0.00</td><td>0.58</td><td>41.97</td></tr>
+<tr><td>29</td><td><code dir="ltr">G003 G002</code></td><td>11</td><td>2</td><td>7</td><td>9</td><td>338.2</td><td>0.27</td><td>0.58</td><td>41.51</td></tr>
+<tr><td>30</td><td><code dir="ltr">G031</code></td><td>12</td><td>2</td><td>6</td><td>7</td><td>241.5</td><td>0.12</td><td>0.50</td><td>41.17</td></tr>
+<tr><td>31</td><td><code dir="ltr">G021</code></td><td>12</td><td>2</td><td>7</td><td>10</td><td>277.4</td><td>0.00</td><td>0.58</td><td>40.79</td></tr>
+<tr><td>32</td><td><code dir="ltr">G030</code></td><td>12</td><td>2</td><td>6</td><td>9</td><td>264.4</td><td>0.04</td><td>0.50</td><td>40.56</td></tr>
+<tr><td>33</td><td><code dir="ltr">G017</code></td><td>12</td><td>2</td><td>6</td><td>10</td><td>255.5</td><td>0.00</td><td>0.50</td><td>40.26</td></tr>
+<tr><td>34</td><td><code dir="ltr">G014</code></td><td>11</td><td>2</td><td>7</td><td>8</td><td>328.7</td><td>0.09</td><td>0.58</td><td>40.17</td></tr>
+<tr><td>35</td><td><code dir="ltr">G053</code></td><td>12</td><td>2</td><td>4</td><td>9</td><td>308.3</td><td>0.00</td><td>0.33</td><td>39.19</td></tr>
+<tr><td>36</td><td><code dir="ltr">G023</code></td><td>11</td><td>2</td><td>6</td><td>10</td><td>243.5</td><td>0.00</td><td>0.50</td><td>39.00</td></tr>
+<tr><td>37</td><td><code dir="ltr">G033</code></td><td>11</td><td>2</td><td>6</td><td>6</td><td>256.4</td><td>0.00</td><td>0.50</td><td>39.00</td></tr>
+<tr><td>38</td><td><code dir="ltr">G038</code></td><td>11</td><td>2</td><td>5</td><td>10</td><td>248.1</td><td>0.00</td><td>0.42</td><td>38.49</td></tr>
+<tr><td>39</td><td><code dir="ltr">G043</code></td><td>10</td><td>2</td><td>7</td><td>8</td><td>371.7</td><td>0.00</td><td>0.58</td><td>38.13</td></tr>
+<tr><td>40</td><td><code dir="ltr">G039</code></td><td>9</td><td>2</td><td>6</td><td>7</td><td>385.5</td><td>0.00</td><td>0.50</td><td>36.14</td></tr>
+<tr><td>41</td><td><code dir="ltr">G025</code></td><td>8</td><td>2</td><td>6</td><td>4</td><td>363.1</td><td>0.17</td><td>0.50</td><td>35.59</td></tr>
+<tr><td>42</td><td><code dir="ltr">G040</code></td><td>9</td><td>2</td><td>4</td><td>7</td><td>346.6</td><td>0.00</td><td>0.33</td><td>35.18</td></tr>
+<tr><td>43</td><td><code dir="ltr">G042</code></td><td>7</td><td>2</td><td>6</td><td>4</td><td>524.2</td><td>0.29</td><td>0.50</td><td>34.43</td></tr>
+<tr><td>44</td><td><code dir="ltr">G048</code></td><td>7</td><td>2</td><td>6</td><td>5</td><td>489.5</td><td>0.27</td><td>0.50</td><td>34.32</td></tr>
+<tr><td>45</td><td><code dir="ltr">G056</code></td><td>6</td><td>2</td><td>5</td><td>5</td><td>557.0</td><td>0.63</td><td>0.42</td><td>33.81</td></tr>
+<tr><td>46</td><td><code dir="ltr">G035</code></td><td>8</td><td>2</td><td>3</td><td>7</td><td>223.4</td><td>0.00</td><td>0.25</td><td>33.12</td></tr>
+<tr><td>47</td><td><code dir="ltr">G004 G004</code></td><td>7</td><td>2</td><td>4</td><td>4</td><td>583.2</td><td>0.00</td><td>0.33</td><td>31.77</td></tr>
+<tr><td>48</td><td><code dir="ltr">G005 G002</code></td><td>7</td><td>2</td><td>4</td><td>5</td><td>462.3</td><td>0.00</td><td>0.33</td><td>31.77</td></tr>
+<tr><td>49</td><td><code dir="ltr">G002 G026</code></td><td>6</td><td>2</td><td>5</td><td>4</td><td>491.2</td><td>0.20</td><td>0.42</td><td>31.28</td></tr>
+<tr><td>50</td><td><code dir="ltr">G002 G001</code></td><td>6</td><td>2</td><td>4</td><td>3</td><td>549.4</td><td>0.24</td><td>0.33</td><td>31.11</td></tr>
+<tr><td>51</td><td><code dir="ltr">G003 G008</code></td><td>6</td><td>2</td><td>4</td><td>4</td><td>623.6</td><td>0.20</td><td>0.33</td><td>30.91</td></tr>
+<tr><td>52</td><td><code dir="ltr">G032</code></td><td>5</td><td>2</td><td>5</td><td>4</td><td>585.5</td><td>0.46</td><td>0.42</td><td>30.20</td></tr>
+<tr><td>53</td><td><code dir="ltr">G010</code></td><td>13</td><td>1</td><td>5</td><td>13</td><td>171.0</td><td>0.11</td><td>0.42</td><td>29.93</td></tr>
+<tr><td>54</td><td><code dir="ltr">G067</code></td><td>6</td><td>2</td><td>4</td><td>5</td><td>340.2</td><td>0.00</td><td>0.33</td><td>29.73</td></tr>
+<tr><td>55</td><td><code dir="ltr">G062</code></td><td>5</td><td>2</td><td>4</td><td>3</td><td>616.0</td><td>0.41</td><td>0.33</td><td>29.58</td></tr>
+<tr><td>56</td><td><code dir="ltr">G013 G013</code></td><td>5</td><td>2</td><td>5</td><td>4</td><td>740.5</td><td>0.33</td><td>0.42</td><td>29.51</td></tr>
+<tr><td>57</td><td><code dir="ltr">G047</code></td><td>5</td><td>2</td><td>4</td><td>4</td><td>392.5</td><td>0.37</td><td>0.33</td><td>29.38</td></tr>
+<tr><td>58</td><td><code dir="ltr">G041</code></td><td>6</td><td>2</td><td>3</td><td>3</td><td>399.2</td><td>0.00</td><td>0.25</td><td>29.33</td></tr>
+<tr><td>59</td><td><code dir="ltr">G002 G002 G002</code></td><td>6</td><td>2</td><td>3</td><td>4</td><td>639.2</td><td>0.00</td><td>0.25</td><td>29.33</td></tr>
+<tr><td>60</td><td><code dir="ltr">G061</code></td><td>5</td><td>2</td><td>4</td><td>3</td><td>641.2</td><td>0.17</td><td>0.33</td><td>28.28</td></tr>
+<tr><td>61</td><td><code dir="ltr">G055</code></td><td>5</td><td>2</td><td>3</td><td>4</td><td>356.8</td><td>0.19</td><td>0.25</td><td>28.03</td></tr>
+<tr><td>62</td><td><code dir="ltr">G045</code></td><td>5</td><td>2</td><td>3</td><td>4</td><td>176.2</td><td>0.19</td><td>0.25</td><td>28.02</td></tr>
+<tr><td>63</td><td><code dir="ltr">G044</code></td><td>5</td><td>2</td><td>5</td><td>3</td><td>663.0</td><td>0.05</td><td>0.42</td><td>28.00</td></tr>
+<tr><td>64</td><td><code dir="ltr">G007 G003</code></td><td>5</td><td>2</td><td>3</td><td>4</td><td>309.0</td><td>0.03</td><td>0.25</td><td>27.17</td></tr>
+<tr><td>65</td><td><code dir="ltr">G002 G006</code></td><td>5</td><td>2</td><td>3</td><td>3</td><td>749.8</td><td>0.00</td><td>0.25</td><td>27.01</td></tr>
+<tr><td>66</td><td><code dir="ltr">G001 G001</code></td><td>10</td><td>1</td><td>4</td><td>10</td><td>132.7</td><td>0.02</td><td>0.33</td><td>26.05</td></tr>
+<tr><td>67</td><td><code dir="ltr">G060</code></td><td>7</td><td>1</td><td>6</td><td>7</td><td>269.2</td><td>0.29</td><td>0.50</td><td>25.11</td></tr>
+<tr><td>68</td><td><code dir="ltr">G070</code></td><td>4</td><td>2</td><td>4</td><td>3</td><td>653.0</td><td>0.00</td><td>0.33</td><td>24.59</td></tr>
+<tr><td>69</td><td><code dir="ltr">G001 G008</code></td><td>4</td><td>2</td><td>4</td><td>3</td><td>780.0</td><td>0.00</td><td>0.33</td><td>24.59</td></tr>
+<tr><td>70</td><td><code dir="ltr">G006 G004</code></td><td>4</td><td>2</td><td>4</td><td>3</td><td>816.0</td><td>0.00</td><td>0.33</td><td>24.59</td></tr>
+<tr><td>71</td><td><code dir="ltr">G003 G003</code></td><td>4</td><td>2</td><td>3</td><td>3</td><td>479.0</td><td>0.00</td><td>0.25</td><td>24.26</td></tr>
+<tr><td>72</td><td><code dir="ltr">G015 G015</code></td><td>4</td><td>2</td><td>3</td><td>3</td><td>640.7</td><td>0.00</td><td>0.25</td><td>24.26</td></tr>
+<tr><td>73</td><td><code dir="ltr">G004 G004 G004</code></td><td>4</td><td>2</td><td>3</td><td>3</td><td>998.3</td><td>0.00</td><td>0.25</td><td>24.26</td></tr>
+<tr><td>74</td><td><code dir="ltr">G049</code></td><td>6</td><td>1</td><td>5</td><td>6</td><td>223.8</td><td>0.47</td><td>0.42</td><td>24.14</td></tr>
+<tr><td>75</td><td><code dir="ltr">G002 G003</code></td><td>4</td><td>2</td><td>2</td><td>3</td><td>687.3</td><td>0.00</td><td>0.17</td><td>23.92</td></tr>
+<tr><td>76</td><td><code dir="ltr">G002 G004</code></td><td>4</td><td>2</td><td>2</td><td>2</td><td>962.7</td><td>0.00</td><td>0.17</td><td>23.92</td></tr>
+<tr><td>77</td><td><code dir="ltr">G037</code></td><td>3</td><td>2</td><td>3</td><td>2</td><td>993.0</td><td>0.00</td><td>0.25</td><td>20.90</td></tr>
+<tr><td>78</td><td><code dir="ltr">G050</code></td><td>3</td><td>2</td><td>3</td><td>2</td><td>1348.0</td><td>0.00</td><td>0.25</td><td>20.90</td></tr>
+<tr><td>79</td><td><code dir="ltr">G059</code></td><td>3</td><td>2</td><td>3</td><td>2</td><td>1086.5</td><td>0.00</td><td>0.25</td><td>20.90</td></tr>
+<tr><td>80</td><td><code dir="ltr">G076</code></td><td>3</td><td>2</td><td>3</td><td>2</td><td>339.5</td><td>0.00</td><td>0.25</td><td>20.90</td></tr>
+<tr><td>81</td><td><code dir="ltr">G103</code></td><td>3</td><td>2</td><td>3</td><td>2</td><td>1211.0</td><td>0.00</td><td>0.25</td><td>20.90</td></tr>
+<tr><td>82</td><td><code dir="ltr">G002 G018</code></td><td>3</td><td>2</td><td>3</td><td>2</td><td>1511.0</td><td>0.00</td><td>0.25</td><td>20.90</td></tr>
+<tr><td>83</td><td><code dir="ltr">G004 G001</code></td><td>3</td><td>2</td><td>3</td><td>2</td><td>1160.0</td><td>0.00</td><td>0.25</td><td>20.90</td></tr>
+<tr><td>84</td><td><code dir="ltr">G004 G011</code></td><td>3</td><td>2</td><td>3</td><td>2</td><td>795.0</td><td>0.00</td><td>0.25</td><td>20.90</td></tr>
+<tr><td>85</td><td><code dir="ltr">G004 G013</code></td><td>3</td><td>2</td><td>3</td><td>2</td><td>1273.0</td><td>0.00</td><td>0.25</td><td>20.90</td></tr>
+<tr><td>86</td><td><code dir="ltr">G008 G004</code></td><td>3</td><td>2</td><td>3</td><td>2</td><td>264.0</td><td>0.00</td><td>0.25</td><td>20.90</td></tr>
+<tr><td>87</td><td><code dir="ltr">G026 G002</code></td><td>3</td><td>2</td><td>3</td><td>2</td><td>1049.0</td><td>0.00</td><td>0.25</td><td>20.90</td></tr>
+<tr><td>88</td><td><code dir="ltr">G069</code></td><td>5</td><td>1</td><td>4</td><td>5</td><td>306.0</td><td>0.27</td><td>0.33</td><td>20.80</td></tr>
+<tr><td>89</td><td><code dir="ltr">G075</code></td><td>6</td><td>1</td><td>1</td><td>6</td><td>68.8</td><td>0.17</td><td>0.08</td><td>20.80</td></tr>
+<tr><td>90</td><td><code dir="ltr">G071</code></td><td>3</td><td>2</td><td>2</td><td>2</td><td>1344.5</td><td>0.00</td><td>0.17</td><td>20.61</td></tr>
+<tr><td>91</td><td><code dir="ltr">G078</code></td><td>3</td><td>2</td><td>2</td><td>2</td><td>1348.0</td><td>0.00</td><td>0.17</td><td>20.61</td></tr>
+<tr><td>92</td><td><code dir="ltr">G083</code></td><td>3</td><td>2</td><td>2</td><td>2</td><td>612.0</td><td>0.00</td><td>0.17</td><td>20.61</td></tr>
+<tr><td>93</td><td><code dir="ltr">G086</code></td><td>3</td><td>2</td><td>2</td><td>2</td><td>149.0</td><td>0.00</td><td>0.17</td><td>20.61</td></tr>
+<tr><td>94</td><td><code dir="ltr">G004 G002</code></td><td>3</td><td>2</td><td>2</td><td>2</td><td>1620.5</td><td>0.00</td><td>0.17</td><td>20.61</td></tr>
+<tr><td>95</td><td><code dir="ltr">G006 G002</code></td><td>3</td><td>2</td><td>2</td><td>2</td><td>1269.5</td><td>0.00</td><td>0.17</td><td>20.61</td></tr>
+<tr><td>96</td><td><code dir="ltr">G002 G004 G004</code></td><td>3</td><td>2</td><td>2</td><td>2</td><td>993.5</td><td>0.00</td><td>0.17</td><td>20.61</td></tr>
+<tr><td>97</td><td><code dir="ltr">G007 G001</code></td><td>5</td><td>1</td><td>3</td><td>5</td><td>385.2</td><td>0.00</td><td>0.25</td><td>18.97</td></tr>
+<tr><td>98</td><td><code dir="ltr">G001 G002</code></td><td>4</td><td>1</td><td>4</td><td>4</td><td>514.7</td><td>0.00</td><td>0.33</td><td>17.38</td></tr>
+<tr><td>99</td><td><code dir="ltr">G002 G013</code></td><td>4</td><td>1</td><td>4</td><td>4</td><td>451.7</td><td>0.00</td><td>0.33</td><td>17.38</td></tr>
+<tr><td>100</td><td><code dir="ltr">G054</code></td><td>4</td><td>1</td><td>3</td><td>4</td><td>432.7</td><td>0.00</td><td>0.25</td><td>17.04</td></tr>
+<tr><td>101</td><td><code dir="ltr">G003 G001</code></td><td>4</td><td>1</td><td>3</td><td>4</td><td>363.3</td><td>0.00</td><td>0.25</td><td>17.04</td></tr>
+<tr><td>102</td><td><code dir="ltr">G001 G005</code></td><td>4</td><td>1</td><td>2</td><td>4</td><td>171.7</td><td>0.00</td><td>0.17</td><td>16.71</td></tr>
+<tr><td>103</td><td><code dir="ltr">G072</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>2384.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>104</td><td><code dir="ltr">G088</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>2324.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>105</td><td><code dir="ltr">G095</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>1358.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>106</td><td><code dir="ltr">G098</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>2967.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>107</td><td><code dir="ltr">G101</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>1297.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>108</td><td><code dir="ltr">G116</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>609.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>109</td><td><code dir="ltr">G001 G038</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>1007.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>110</td><td><code dir="ltr">G002 G031</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>1019.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>111</td><td><code dir="ltr">G002 G036</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>2233.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>112</td><td><code dir="ltr">G003 G009</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>1641.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>113</td><td><code dir="ltr">G004 G003</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>2061.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>114</td><td><code dir="ltr">G004 G020</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>2928.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>115</td><td><code dir="ltr">G004 G036</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>1281.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>116</td><td><code dir="ltr">G004 G060</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>1280.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>117</td><td><code dir="ltr">G004 G099</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>2010.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>118</td><td><code dir="ltr">G005 G005</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>2449.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>119</td><td><code dir="ltr">G005 G009</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>648.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>120</td><td><code dir="ltr">G009 G009</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>1024.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>121</td><td><code dir="ltr">G040 G002</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>2749.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>122</td><td><code dir="ltr">G046 G046</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>1183.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>123</td><td><code dir="ltr">G056 G022</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>584.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>124</td><td><code dir="ltr">G066 G005</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>2827.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>125</td><td><code dir="ltr">G068 G004</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>3070.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>126</td><td><code dir="ltr">G004 G002 G002</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>1336.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>127</td><td><code dir="ltr">G007 G001 G008</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>2713.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>128</td><td><code dir="ltr">G016 G005 G005</code></td><td>2</td><td>2</td><td>2</td><td>1</td><td>1433.0</td><td>0.00</td><td>0.17</td><td>16.33</td></tr>
+<tr><td>129</td><td><code dir="ltr">G063</code></td><td>3</td><td>1</td><td>3</td><td>3</td><td>563.0</td><td>0.00</td><td>0.25</td><td>14.68</td></tr>
+<tr><td>130</td><td><code dir="ltr">G068</code></td><td>3</td><td>1</td><td>3</td><td>3</td><td>484.5</td><td>0.00</td><td>0.25</td><td>14.68</td></tr>
+<tr><td>131</td><td><code dir="ltr">G119</code></td><td>3</td><td>1</td><td>3</td><td>3</td><td>519.0</td><td>0.00</td><td>0.25</td><td>14.68</td></tr>
+<tr><td>132</td><td><code dir="ltr">G001 G004</code></td><td>3</td><td>1</td><td>3</td><td>3</td><td>998.5</td><td>0.00</td><td>0.25</td><td>14.68</td></tr>
+<tr><td>133</td><td><code dir="ltr">G002 G015</code></td><td>3</td><td>1</td><td>3</td><td>3</td><td>568.0</td><td>0.00</td><td>0.25</td><td>14.68</td></tr>
+<tr><td>134</td><td><code dir="ltr">G002 G017</code></td><td>3</td><td>1</td><td>3</td><td>3</td><td>862.0</td><td>0.00</td><td>0.25</td><td>14.68</td></tr>
+<tr><td>135</td><td><code dir="ltr">G002 G028</code></td><td>3</td><td>1</td><td>3</td><td>3</td><td>704.0</td><td>0.00</td><td>0.25</td><td>14.68</td></tr>
+<tr><td>136</td><td><code dir="ltr">G002 G049</code></td><td>3</td><td>1</td><td>3</td><td>3</td><td>540.0</td><td>0.00</td><td>0.25</td><td>14.68</td></tr>
+<tr><td>137</td><td><code dir="ltr">G003 G004</code></td><td>3</td><td>1</td><td>3</td><td>3</td><td>692.5</td><td>0.00</td><td>0.25</td><td>14.68</td></tr>
+<tr><td>138</td><td><code dir="ltr">G006 G001</code></td><td>3</td><td>1</td><td>3</td><td>3</td><td>793.0</td><td>0.00</td><td>0.25</td><td>14.68</td></tr>
+<tr><td>139</td><td><code dir="ltr">G019 G004</code></td><td>3</td><td>1</td><td>3</td><td>3</td><td>855.0</td><td>0.00</td><td>0.25</td><td>14.68</td></tr>
+<tr><td>140</td><td><code dir="ltr">G106</code></td><td>3</td><td>1</td><td>2</td><td>3</td><td>687.5</td><td>0.00</td><td>0.17</td><td>14.39</td></tr>
+<tr><td>141</td><td><code dir="ltr">G003 G021</code></td><td>3</td><td>1</td><td>2</td><td>3</td><td>113.0</td><td>0.00</td><td>0.17</td><td>14.39</td></tr>
+<tr><td>142</td><td><code dir="ltr">G051</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>1577.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>143</td><td><code dir="ltr">G066</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>947.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>144</td><td><code dir="ltr">G074</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>855.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>145</td><td><code dir="ltr">G085</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>803.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>146</td><td><code dir="ltr">G090</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>984.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>147</td><td><code dir="ltr">G104</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>296.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>148</td><td><code dir="ltr">G109</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>653.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>149</td><td><code dir="ltr">G111</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>286.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>150</td><td><code dir="ltr">G001 G003</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>1320.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>151</td><td><code dir="ltr">G001 G013</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>739.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>152</td><td><code dir="ltr">G002 G005</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>352.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>153</td><td><code dir="ltr">G002 G007</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>1487.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>154</td><td><code dir="ltr">G002 G027</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>301.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>155</td><td><code dir="ltr">G003 G005</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>393.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>156</td><td><code dir="ltr">G003 G014</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>2003.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>157</td><td><code dir="ltr">G003 G029</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>551.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>158</td><td><code dir="ltr">G003 G030</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>235.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>159</td><td><code dir="ltr">G004 G007</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>346.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>160</td><td><code dir="ltr">G004 G031</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>1599.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>161</td><td><code dir="ltr">G005 G001</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>494.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>162</td><td><code dir="ltr">G005 G003</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>278.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>163</td><td><code dir="ltr">G005 G018</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>456.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>164</td><td><code dir="ltr">G005 G076</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>565.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>165</td><td><code dir="ltr">G006 G003</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>1004.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>166</td><td><code dir="ltr">G010 G001</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>487.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>167</td><td><code dir="ltr">G010 G004</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>518.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>168</td><td><code dir="ltr">G015 G004</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>296.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>169</td><td><code dir="ltr">G016 G002</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>571.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>170</td><td><code dir="ltr">G017 G001</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>1126.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>171</td><td><code dir="ltr">G017 G003</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>284.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>172</td><td><code dir="ltr">G026 G019</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>736.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>173</td><td><code dir="ltr">G027 G028</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>456.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>174</td><td><code dir="ltr">G033 G033</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>947.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>175</td><td><code dir="ltr">G035 G006</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>746.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>176</td><td><code dir="ltr">G038 G002</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>859.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>177</td><td><code dir="ltr">G046 G036</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>618.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>178</td><td><code dir="ltr">G048 G003</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>300.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>179</td><td><code dir="ltr">G085 G002</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>683.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>180</td><td><code dir="ltr">G089 G002</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>963.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>181</td><td><code dir="ltr">G001 G003 G001</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>423.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>182</td><td><code dir="ltr">G002 G002 G015</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>352.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>183</td><td><code dir="ltr">G004 G003 G004</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>792.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>184</td><td><code dir="ltr">G004 G005 G002</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>1238.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>185</td><td><code dir="ltr">G005 G004 G003</code></td><td>2</td><td>1</td><td>2</td><td>2</td><td>795.0</td><td>0.00</td><td>0.17</td><td>11.40</td></tr>
+<tr><td>186</td><td><code dir="ltr">G065</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>37.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+<tr><td>187</td><td><code dir="ltr">G084</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>78.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+<tr><td>188</td><td><code dir="ltr">G002 G020</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>139.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+<tr><td>189</td><td><code dir="ltr">G002 G057</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>39.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+<tr><td>190</td><td><code dir="ltr">G003 G007</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>99.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+<tr><td>191</td><td><code dir="ltr">G003 G025</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>24.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+<tr><td>192</td><td><code dir="ltr">G003 G051</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>2.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+<tr><td>193</td><td><code dir="ltr">G006 G006</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>96.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+<tr><td>194</td><td><code dir="ltr">G013 G001</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>76.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+<tr><td>195</td><td><code dir="ltr">G019 G002</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>291.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+<tr><td>196</td><td><code dir="ltr">G020 G015</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>9.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+<tr><td>197</td><td><code dir="ltr">G030 G001</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>115.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+<tr><td>198</td><td><code dir="ltr">G049 G026</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>51.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+<tr><td>199</td><td><code dir="ltr">G001 G001 G005</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>113.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+<tr><td>200</td><td><code dir="ltr">G001 G001 G008</code></td><td>2</td><td>1</td><td>1</td><td>2</td><td>59.0</td><td>0.00</td><td>0.08</td><td>11.18</td></tr>
+</tbody></table>
+<p>الصف ب: 100 كلمة ظهرت مرة واحدة، درجتهم كلهم 7.05 زي بعض، مرتبة أبجدية بأسماء الأشكال (من 201 إلى 300):</p>
+<pre dir="ltr">201. G058   202. G077   203. G081   204. G082
+205. G087   206. G089   207. G092   208. G093
+209. G096   210. G097   211. G099   212. G100
+213. G102   214. G105   215. G118   216. G122
+217. G125   218. G130   219. G134   220. G136
+221. G137   222. G142   223. G001 G006   224. G001 G007
+225. G001 G009   226. G001 G014   227. G001 G015   228. G001 G016
+229. G001 G018   230. G001 G022   231. G001 G024   232. G001 G034
+233. G001 G039   234. G001 G040   235. G001 G049   236. G001 G052
+237. G001 G055   238. G001 G060   239. G001 G061   240. G001 G067
+241. G001 G074   242. G001 G079   243. G001 G100   244. G001 G111
+245. G002 G011   246. G002 G012   247. G002 G021   248. G002 G022
+249. G002 G025   250. G002 G032   251. G002 G034   252. G002 G037
+253. G002 G042   254. G002 G046   255. G002 G053   256. G002 G062
+257. G002 G071   258. G002 G073   259. G002 G074   260. G002 G076
+261. G002 G090   262. G002 G120   263. G002 G122   264. G002 G129
+265. G003 G006   266. G003 G015   267. G003 G018   268. G003 G023
+269. G003 G028   270. G003 G031   271. G003 G036   272. G003 G037
+273. G003 G039   274. G003 G040   275. G003 G044   276. G003 G083
+277. G003 G094   278. G003 G096   279. G003 G111   280. G004 G012
+281. G004 G015   282. G004 G016   283. G004 G021   284. G004 G028
+285. G004 G030   286. G004 G032   287. G004 G034   288. G004 G038
+289. G004 G044   290. G004 G055   291. G005 G004   292. G005 G007
+293. G005 G008   294. G005 G014   295. G005 G015   296. G005 G016
+297. G005 G019   298. G005 G022   299. G005 G029   300. G005 G033</pre>
+<h2>7. اختبار الطريقة على نص معروف</h2>
+<p>نفس الكود بالحرف اتشغّل على نصين معروفين من مجلد اللغات في المستودع، بنفس الهيكل: 12 مقطع بنفس أطوال الصفحات الاثنتي عشرة، و9 مقاطع في القسم الأول و3 في الثاني. الغرض: نشوف هل الترتيب ده بيطلّع الكلمات الحقيقية في القمة.</p>
+<table class="keep"><thead><tr><th>النص</th><th>كلمات</th><th>مختلف</th><th>مرة واحدة</th><th>تغطية الـ300</th><th>تغطية 300 عشوائي</th><th>استرجاع أعلى 100</th><th>دقة الـ300</th><th>سبيرمان مع التكرار الحقيقي</th></tr></thead><tbody>
+<tr><td>إسبرانتو، نص سليم</td><td>3520</td><td>1596</td><td>75.9%</td><td>60.8%</td><td>18.6%</td><td>100%</td><td>83.7%</td><td>0.749</td></tr>
+<tr><td>نفس النص بعد استبدال أحادي</td><td>3520</td><td>1596</td><td>75.9%</td><td>60.8%</td><td>18.6%</td><td>100%</td><td>83.0%</td><td>0.749</td></tr>
+<tr><td>نفس الكلمات بترتيب عشوائي</td><td>3520</td><td>1596</td><td>75.9%</td><td>60.8%</td><td>18.8%</td><td>100%</td><td>83.3%</td><td>0.749</td></tr>
+<tr><td>يونانية، نص سليم</td><td>2623</td><td>1229</td><td>75.0%</td><td>64.3%</td><td>24.1%</td><td>100%</td><td>98.0%</td><td>0.758</td></tr>
+</tbody></table>
+<p>تغطية الـ300 = نسبة كل الكلمات اللي بتغطيها القائمة. استرجاع أعلى 100 = نسبة أعلى 100 كلمة حقيقية اللي موجودة في القائمة. دقة الـ300 = نسبة اللي في القائمة اللي فعلًا من أعلى 300 كلمة حقيقية.</p>
+<p>على نص سليم: القائمة بتغطي 60.8% من النص، و83.7% منها من أعلى 300 كلمة حقيقية، و100% من أعلى 100 كلمة حقيقية موجودين فيها. اختيار 300 كلمة عشوائي بيغطي 18.6% بس. يعني الطريقة بتطلّع الكلمات الأساسية في القمة فعلًا.</p>
+<p>بعد استبدال أحادي لكل حرف: أقصى فرق في درجة أي كلمة صفر، و97.3% من القائمة هي نفسها بعد الاستبدال؛ الفرق البسيط كله في التعادل عند حد القائمة. يعني الترتيب ما بيعتمدش على معرفة الحروف: اللي بيتقاس هو التكرار والتوزيع، والحروف تقدر تكون مجهولة بالكامل.</p>
+<p>لما نلخبط ترتيب الكلمات نفسها: التغطية تفضل 60.8%، و85% من القائمة بتفضل هي هي. يعني التغطية لوحدها مش دليل على بنية، الدليل هو إن القائمة بتطابق أعلى الكلمات الحقيقية بنسبة 83.7% في نص سليم.</p>
+<p>اختبار تاني لنفس المعيار: هل الكلمات اللي بتظهر في القسمين هي فعلًا كلمات أساسية؟</p>
+<table class="keep"><thead><tr><th>النص</th><th>كلمات ظهرت في القسمين</th><th>منها في أعلى 300 حقيقي</th><th>وسيط رتبتها الحقيقية</th><th>كلمات في قسم واحد</th><th>منها في أعلى 300 حقيقي</th></tr></thead><tbody>
+<tr><td>إسبرانتو</td><td>140</td><td>76%</td><td>126</td><td>1456</td><td>13%</td></tr>
+<tr><td>يونانية</td><td>114</td><td>100%</td><td>65</td><td>1115</td><td>17%</td></tr>
+</tbody></table>
+<h2>8. حساسية فجوة الفاصل</h2>
+<p>الكلمة بتتحدد بفجوة أفقية: الفاصل بيتحط لما تكون الفجوة بين آخر مكوّن وأول المكوّن اللي بعده في نفس السطر أكبر من عتبة. العتبة في النسخة المنسوخة 20px، وأعدت بناء الملف بنفس القاعدة عند 20 فطلع مطابق للسطور الـ373 كلهم (373 مطابق). فالجدول ده بيقيس نفس الأرقام عند عتبات تانية.</p>
+<table class="keep"><thead><tr><th>العتبة (px)</th><th>فواصل</th><th>كلمات</th><th>مختلفة</th><th>مرة واحدة</th><th>تكررت</th><th>عابرة للأقسام</th><th>من الـ116 فضلت عابرة</th><th>تغطية 300</th><th>تغطية 100</th><th>منها في قائمة 20px</th></tr></thead><tbody>
+<tr><td>15</td><td>3,678</td><td>4,051</td><td>2,367</td><td>2,127</td><td>240</td><td>138</td><td>112 (97%)</td><td>49.0%</td><td>39.5%</td><td>84%</td></tr>
+<tr><td>20</td><td>3,171</td><td>3,544</td><td>2,239</td><td>2,039</td><td>200</td><td>116</td><td>116 (100%)</td><td>45.3%</td><td>36.3%</td><td>100%</td></tr>
+<tr><td>25</td><td>2,709</td><td>3,082</td><td>2,040</td><td>1,867</td><td>173</td><td>101</td><td>99 (85%)</td><td>43.5%</td><td>34.3%</td><td>86%</td></tr>
+<tr><td>30</td><td>2,304</td><td>2,677</td><td>1,844</td><td>1,697</td><td>147</td><td>81</td><td>80 (69%)</td><td>42.3%</td><td>33.0%</td><td>77%</td></tr>
+<tr><td>40</td><td>1,784</td><td>2,157</td><td>1,575</td><td>1,461</td><td>114</td><td>63</td><td>60 (52%)</td><td>40.9%</td><td>31.0%</td><td>67%</td></tr>
+</tbody></table>
+<p>من 15px لـ40px: عدد الكلمات بيتحرك من 4,051 لـ2,157، والمختلفة من 2,367 لـ1,575، والعابرة للأقسام من 138 لـ63، وتغطية 300 من 49.0% لـ40.9%. نسبة الكلمات العابرة للأقسام من كل النص بتفضل بين 25.7% و40.5%، فالخلاصة الأساسية (إن كلمات قليلة بتغطي جزء كبير من النص في القسمين) مش حساسة للعتبة، لكن الأعداد المطلقة بتتغير.</p>
+<p>من الـ116 كلمة اللي كانت عابرة للأقسام عند 20px، 60 كلمة (52%) فضلت عابرة عند 40px، مع إن إجمالي العابرين عند 40px بقى 63.</p>
+<p>أقل تطابق بين قائمة الـ300 عند عتبة معينة وقائمتها عند 20px هو 67% عند 40px. يعني عضوية القائمة نفسها هي الأكتر حساسية للعتبة، أما الحكم العام (ترتيب الكلمات المتكررة وتوزيعها على القسمين) فبيفضل زي ما هو.</p>
+<h2>9. مقارنة المخطوط بلغة معروفة</h2>
+<table class="keep"><thead><tr><th>النص</th><th>كلمات</th><th>مختلف</th><th>مختلف÷كلي</th><th>مرة واحدة</th><th>تغطية الـ300</th></tr></thead><tbody>
+<tr><td>المخطوط (12 صفحة)</td><td>3544</td><td>2239</td><td>0.632</td><td>91.1%</td><td>45.3%</td></tr>
+<tr><td>إسبرانتو، نفس الحجم</td><td>3520</td><td>1596</td><td>0.453</td><td>75.9%</td><td>60.8%</td></tr>
+<tr><td>يونانية، نفس الحجم</td><td>2623</td><td>1229</td><td>0.469</td><td>75.0%</td><td>64.3%</td></tr>
+</tbody></table>
+<p>المخطوط أغنى في المختلف: 0.632 مقابل 0.453 لنفس عدد الكلمات، ونسبة الكلمات اللي ظهرت مرة واحدة 91.1% مقابل 75.9%. الـ300 كلمة بتغطي في المخطوط 45.3% من النص، وفي إسبرانتو 60.8%.</p>
+<h2>10. الملفات</h2>
+<table class="keep"><thead><tr><th>الملف</th><th>فيه إيه</th></tr></thead><tbody>
+<tr><td><code dir="ltr">results/words/lexicon.csv</code></td><td>المعجم الكامل: 2239 كلمة، عددها، أقسامها، متوسط تباعدها، وكل مواضع ظهورها (صفحة:سطر:موضع)</td></tr>
+<tr><td><code dir="ltr">results/words/cross_section.csv</code></td><td>الـ116 كلمة اللي ظهرت في أكثر من قسم</td></tr>
+<tr><td><code dir="ltr">results/words/top300.csv</code></td><td>أقوى 300 كلمة مرشحة بدرجاتها ومكوّناتها</td></tr>
+<tr><td><code dir="ltr">results/words/numbers.json</code></td><td>كل أرقام التقرير</td></tr>
+<tr><td><code dir="ltr">results/words/control.json</code></td><td>نتائج الاختبار على النص المعروف</td></tr>
+</tbody></table>
+<p>أمر واحد يعيد كل ده:</p>
+<pre dir="ltr">python3 scripts/words_report.py</pre></body></html>
