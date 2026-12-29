@@ -3,7 +3,7 @@ import csv, json, sys
 from collections import Counter, defaultdict
 from pathlib import Path
 import numpy as np
-sys.path.insert(0, "/workspace/voynich/scripts")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import units_pages as U, units_learned as L, units_shapes as S
 
 def gap_widths(mask, y0, y1, x0, x1):

@@ -5,7 +5,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 from scipy import ndimage
-sys.path.insert(0, "/workspace/voynich/scripts")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import units_pages as U
 import units_learned as L
 import units_shapes as S

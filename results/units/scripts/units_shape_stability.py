@@ -2,7 +2,7 @@ import csv, json, sys
 from collections import defaultdict
 from pathlib import Path
 import numpy as np
-sys.path.insert(0, "/workspace/voynich/scripts")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import units_shapes as S
 import units_pages as U
 import units_learned as L
@@ -37,4 +37,4 @@ for held in S.PAGES:
                  "novel_share": (len(H)-known)/len(H) if len(H) else 0,
                  "train_shapes": len(reps)}
     print(held, "units", len(H), "novel", len(H)-known, f'{(len(H)-known)/len(H)*100:.1f}%', "train shapes", len(reps))
-json.dump(res, open("results/units/shape_stability.json","w"), ensure_ascii=False, indent=1)
+json.dump(res, open(U.ROOT/"results"/"units"/"numbers"/"shape_stability.json","w"), ensure_ascii=False, indent=1)

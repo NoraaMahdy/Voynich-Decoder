@@ -2,7 +2,7 @@ import csv, json, sys
 from collections import defaultdict, Counter
 from pathlib import Path
 import numpy as np
-sys.path.insert(0, "/workspace/voynich/scripts")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent))
 import units_pages as U, units_learned as L, units_shapes as S
 scales = json.loads((U.IMGDIR/"scales.json").read_text())
 bands_all, manual_all = defaultdict(list), defaultdict(list)
