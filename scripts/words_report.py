@@ -186,9 +186,10 @@ def lines_at_gap(components, threshold):
     return lines
 
 
-def sensitivity(components, base_top, thresholds=(15, 20, 25, 30, 40)):
+def sensitivity(components, base_top, base_multi, thresholds=(15, 20, 25, 30, 40)):
     """يعيد كل الأرقام الأساسية عند كل عتبة فجوة."""
     base_set = {s["word"] for s in base_top}
+    base_multi_words = {s["word"] for s in base_multi}
     out = []
     for t in thresholds:
         lines = lines_at_gap(components, t)
@@ -214,6 +215,8 @@ def sensitivity(components, base_top, thresholds=(15, 20, 25, 30, 40)):
             "coverage_top300": sum(s["f"] for s in top) / len(toks),
             "coverage_top100": sum(s["f"] for s in order[:100]) / len(toks),
             "top300_overlap": len(base_set & {s["word"] for s in top}) / TOP_N,
+            "cross_kept": len(base_multi_words & {s["word"] for s in multi}),
+            "cross_kept_share": len(base_multi_words & {s["word"] for s in multi}) / len(base_multi_words),
         })
     return out
 
@@ -622,7 +625,7 @@ def main():
     base_lines = lines_at_gap(components, 20)
     base_ok = all(a["words"] == b["words"] for a, b in zip(base_lines, lines)) and \
         len(base_lines) == len(lines)
-    sens = sensitivity(components, top)
+    sens = sensitivity(components, top, multi)
     for row in sens:
         if row["threshold"] == 20:
             row["matches_repo"] = base_ok
@@ -651,6 +654,9 @@ def main():
             "long_run_tokens": long_tokens,
             "long_run_threshold": LONG_RUN_GLYPHS,
             "top_glyphs": glyph_counter.most_common(15),
+            "top_glyphs_10": [[g, c, c / sum(glyph_counter.values())]
+                              for g, c in glyph_counter.most_common(10)],
+            "glyph_tokens_total": sum(glyph_counter.values()),
             "length_distribution": [
                 [k, sum(1 for s2 in stats.values() if s2["glyph_count"] == k),
                  sum(s2["f"] for s2 in stats.values() if s2["glyph_count"] == k)]
@@ -819,8 +825,11 @@ def write_report(numbers, top, multi, sec_stats, stats, stream):
       f'{S["verify"]["components"]:,} مكوّنًا و{S["verify"]["boundaries"]:,} فاصلًا. '
       f'يعني كل كلمة هنا تسلسل أشكال مرسوم على الصفحة، لا حرف مستعار.')
     A("")
-    A("أكثر الأشكال تكرارًا في المادة: " +
-      "، ".join(f"{g} ({n(c)})" for g, c in S["top_glyphs"][:10]) + ".")
+    A(f'أكثر 10 أشكال في المادة (من إجمالي {n(S["glyph_tokens_total"])} شكل مرسوم):')
+    A("")
+    A(md_table(["#", "الشكل", "مرات", "نسبته من كل الأشكال"],
+               [[i, f"`{g}`", n(c), f"{sh*100:.1f}%"]
+                for i, (g, c, sh) in enumerate(S["top_glyphs_10"], 1)]))
     A("")
     A("توزيع طول الكلمة (عدد الأشكال فيها):")
     A("")
@@ -1082,11 +1091,12 @@ def write_report(numbers, top, multi, sec_stats, stats, stream):
     for r in numbers["sensitivity"]:
         rows.append([f'{r["threshold"]}', n(r["boundaries"]), n(r["tokens"]), n(r["types"]),
                      n(r["hapax"]), n(r["repeat_types"]), r["cross_section"],
+                     f'{r["cross_kept"]} ({r["cross_kept_share"]*100:.0f}%)',
                      f'{r["coverage_top300"]*100:.1f}%', f'{r["coverage_top100"]*100:.1f}%',
                      f'{r["top300_overlap"]*100:.0f}%'])
     A(md_table(["العتبة (px)", "فواصل", "كلمات", "مختلفة", "مرة واحدة", "تكررت",
-                "عابرة للأقسام", "تغطية 300", "تغطية 100",
-                "منها في قائمة 20px"], rows))
+                "عابرة للأقسام", f'من الـ{C["count"]} فضلت عابرة',
+                "تغطية 300", "تغطية 100", "منها في قائمة 20px"], rows))
     A("")
     lo = numbers["sensitivity"][0]
     hi = numbers["sensitivity"][-1]
@@ -1100,6 +1110,12 @@ def write_report(numbers, top, multi, sec_stats, stats, stream):
       f'فالخلاصة الأساسية (إن كلمات قليلة بتغطي جزء كبير من النص في القسمين) '
       f'مش حساسة للعتبة، لكن الأعداد المطلقة بتتغير.')
     A("")
+    at40 = next((r for r in numbers["sensitivity"] if r["threshold"] == 40), None)
+    if at40:
+        A(f'من الـ{C["count"]} كلمة اللي كانت عابرة للأقسام عند 20px، '
+          f'{at40["cross_kept"]} كلمة ({at40["cross_kept_share"]*100:.0f}%) فضلت عابرة عند '
+          f'40px، مع إن إجمالي العابرين عند 40px بقى {at40["cross_section"]}.')
+        A("")
     worst = min(numbers["sensitivity"], key=lambda r: r["top300_overlap"])
     A(f'أقل تطابق بين قائمة الـ300 عند عتبة معينة وقائمتها عند 20px هو '
       f'{worst["top300_overlap"]*100:.0f}% عند {worst["threshold"]}px. '
