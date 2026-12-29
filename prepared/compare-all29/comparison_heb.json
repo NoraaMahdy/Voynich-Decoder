@@ -2,7 +2,7 @@
   "language_id": "heb",
   "model": "grapheme_to_glyph_many_to_one",
   "source_files": [
-    "/home/hatch/workspace/research_notes/code-check-20261226/prepare-missing/corpora/heb/heb.txt"
+    "prepared/corpora/heb/heb.txt"
   ],
   "source_grapheme_types_total": 96,
   "source_grapheme_types_mapped": 96,
@@ -27,8 +27,8 @@
   ],
   "training_js_divergence": 0.7672772873352973,
   "held_out_js_divergence": 0.7763384626929478,
-  "random_untrained_mapping_baseline_mean": 0.8975791221333708,
+  "random_untrained_mapping_baseline_mean": 0.897579122133371,
   "random_baseline_note": "Diagnostic only; not a p-value and not a matched optimized null model.",
-  "mapping_csv": "/home/hatch/workspace/research_notes/code-check-20261226/prepare-missing/compare-all29/mapping_heb.csv",
-  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ لا تثبت اللغة ولا الترجمة ولا صحة فرضية الإحلال."
+  "mapping_csv": "prepared/compare-all29/mapping_heb.csv",
+  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ الرقم مقياس تباعد توزيعات بيترتب بيه اللغات المرشحة، مش فك للكتاب ولا ترجمة."
 }

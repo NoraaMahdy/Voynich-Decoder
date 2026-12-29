@@ -2,11 +2,11 @@
   "language_id": "brb",
   "model": "grapheme_to_glyph_many_to_one",
   "source_files": [
-    "/home/hatch/workspace/research_notes/code-check-20261226/prepare-missing/corpora/brb/brb.txt"
+    "prepared/corpora/brb/brb.txt"
   ],
   "source_grapheme_types_total": 467,
   "source_grapheme_types_mapped": 128,
-  "source_token_coverage": 0.8710931425905769,
+  "source_token_coverage": 0.871342313051556,
   "target_glyph_inventory": 159,
   "target_pages_total": 12,
   "training_pages": [
@@ -25,10 +25,10 @@
     "f33r",
     "f87r"
   ],
-  "training_js_divergence": 0.7169659104303332,
-  "held_out_js_divergence": 0.7476332429345073,
-  "random_untrained_mapping_baseline_mean": 0.8546670470730984,
+  "training_js_divergence": 0.7147762014143342,
+  "held_out_js_divergence": 0.741863625570305,
+  "random_untrained_mapping_baseline_mean": 0.8551599303338122,
   "random_baseline_note": "Diagnostic only; not a p-value and not a matched optimized null model.",
-  "mapping_csv": "/home/hatch/workspace/research_notes/code-check-20261226/prepare-missing/compare-all29/mapping_brb.csv",
-  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ لا تثبت اللغة ولا الترجمة ولا صحة فرضية الإحلال."
+  "mapping_csv": "prepared/compare-all29/mapping_brb.csv",
+  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ الرقم مقياس تباعد توزيعات بيترتب بيه اللغات المرشحة، مش فك للكتاب ولا ترجمة."
 }

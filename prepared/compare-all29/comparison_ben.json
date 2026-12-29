@@ -2,11 +2,11 @@
   "language_id": "ben",
   "model": "grapheme_to_glyph_many_to_one",
   "source_files": [
-    "/home/hatch/workspace/research_notes/code-check-20261226/prepare-missing/corpora/ben/ben.txt"
+    "prepared/corpora/ben/ben.txt"
   ],
   "source_grapheme_types_total": 544,
   "source_grapheme_types_mapped": 128,
-  "source_token_coverage": 0.8361649172167515,
+  "source_token_coverage": 0.8362358031368308,
   "target_glyph_inventory": 159,
   "target_pages_total": 12,
   "training_pages": [
@@ -25,10 +25,10 @@
     "f33r",
     "f87r"
   ],
-  "training_js_divergence": 0.7100566370119699,
-  "held_out_js_divergence": 0.735781103715381,
-  "random_untrained_mapping_baseline_mean": 0.8610503623495651,
+  "training_js_divergence": 0.7030724990949093,
+  "held_out_js_divergence": 0.7274198097466548,
+  "random_untrained_mapping_baseline_mean": 0.8610337976262408,
   "random_baseline_note": "Diagnostic only; not a p-value and not a matched optimized null model.",
-  "mapping_csv": "/home/hatch/workspace/research_notes/code-check-20261226/prepare-missing/compare-all29/mapping_ben.csv",
-  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ لا تثبت اللغة ولا الترجمة ولا صحة فرضية الإحلال."
+  "mapping_csv": "prepared/compare-all29/mapping_ben.csv",
+  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ الرقم مقياس تباعد توزيعات بيترتب بيه اللغات المرشحة، مش فك للكتاب ولا ترجمة."
 }

@@ -2,7 +2,7 @@
   "language_id": "aii",
   "model": "grapheme_to_glyph_many_to_one",
   "source_files": [
-    "/home/hatch/workspace/research_notes/code-check-20261226/prepare-missing/corpora/aii/aii.txt"
+    "prepared/corpora/aii/aii.txt"
   ],
   "source_grapheme_types_total": 311,
   "source_grapheme_types_mapped": 128,
@@ -29,6 +29,6 @@
   "held_out_js_divergence": 0.7360338753890375,
   "random_untrained_mapping_baseline_mean": 0.8806765026493227,
   "random_baseline_note": "Diagnostic only; not a p-value and not a matched optimized null model.",
-  "mapping_csv": "/home/hatch/workspace/research_notes/code-check-20261226/prepare-missing/compare-all29/mapping_aii.csv",
-  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ لا تثبت اللغة ولا الترجمة ولا صحة فرضية الإحلال."
+  "mapping_csv": "prepared/compare-all29/mapping_aii.csv",
+  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ الرقم مقياس تباعد توزيعات بيترتب بيه اللغات المرشحة، مش فك للكتاب ولا ترجمة."
 }

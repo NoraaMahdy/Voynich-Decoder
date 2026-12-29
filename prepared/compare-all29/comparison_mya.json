@@ -2,11 +2,11 @@
   "language_id": "mya",
   "model": "grapheme_to_glyph_many_to_one",
   "source_files": [
-    "/home/hatch/workspace/research_notes/code-check-20261226/prepare-missing/corpora/mya/mya.txt"
+    "prepared/corpora/mya/mya.txt"
   ],
-  "source_grapheme_types_total": 1161,
+  "source_grapheme_types_total": 1132,
   "source_grapheme_types_mapped": 128,
-  "source_token_coverage": 0.7856126572192818,
+  "source_token_coverage": 0.7882433045846573,
   "target_glyph_inventory": 159,
   "target_pages_total": 12,
   "training_pages": [
@@ -25,10 +25,10 @@
     "f33r",
     "f87r"
   ],
-  "training_js_divergence": 0.7670180173278067,
-  "held_out_js_divergence": 0.7826747514002266,
-  "random_untrained_mapping_baseline_mean": 0.8745495025047172,
+  "training_js_divergence": 0.7236883951509094,
+  "held_out_js_divergence": 0.7448470843980746,
+  "random_untrained_mapping_baseline_mean": 0.8746523734054694,
   "random_baseline_note": "Diagnostic only; not a p-value and not a matched optimized null model.",
-  "mapping_csv": "/home/hatch/workspace/research_notes/code-check-20261226/prepare-missing/compare-all29/mapping_mya.csv",
-  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ لا تثبت اللغة ولا الترجمة ولا صحة فرضية الإحلال."
+  "mapping_csv": "prepared/compare-all29/mapping_mya.csv",
+  "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ الرقم مقياس تباعد توزيعات بيترتب بيه اللغات المرشحة، مش فك للكتاب ولا ترجمة."
 }
