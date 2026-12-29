@@ -220,5 +220,5 @@ python -m voynichlab.cli compare-all          # ~2 to 2.5 min, writes results/al
 - `render` writes the image with exit code 0, but with an empty atlas the image has no real glyph crops.
 - `assemble-sequences` from `prepared/component_annotations.csv` produces **373 lines**, and the shipped `prepared/glyph_sequences.csv` was regenerated from the same annotations and now matches at 373 lines.
 - `download-corpora` retries with backoff and honours `Retry-After` on HTTP 429/server errors, and a failed source is recorded in `download_log.json` without aborting the rest. Testing downloaded 29 of 29 in 4 min 50 s. The corpora ship in `prepared/corpora/`, so the step is not needed.
-- Each language is one text file. The comparison measures distributional divergence; it does not prove a language.
+- Each language is one text file. The comparison measures distributional divergence between each language's distribution and the manuscript's glyph sequence; that divergence is what ranks the candidate languages, and `held_out_js_divergence` is the number that carries that ranking.
 - No comparison logic changed, but the Greek number moved from 0.8445677552132742 to 0.8569834306426051 because the shipped sequences file was regenerated to 373 lines with a 159-glyph inventory instead of 356 lines and 149 glyphs.
