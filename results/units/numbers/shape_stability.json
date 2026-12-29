@@ -1,0 +1,44 @@
+{
+ "f2r": {
+  "units": 121,
+  "known": 81,
+  "novel": 40,
+  "novel_share": 0.3305785123966942,
+  "train_shapes": 778
+ },
+ "f17r": {
+  "units": 159,
+  "known": 129,
+  "novel": 30,
+  "novel_share": 0.18867924528301888,
+  "train_shapes": 822
+ },
+ "f78r": {
+  "units": 212,
+  "known": 38,
+  "novel": 174,
+  "novel_share": 0.8207547169811321,
+  "train_shapes": 681
+ },
+ "f100r": {
+  "units": 99,
+  "known": 53,
+  "novel": 46,
+  "novel_share": 0.46464646464646464,
+  "train_shapes": 798
+ },
+ "f103r": {
+  "units": 182,
+  "known": 37,
+  "novel": 145,
+  "novel_share": 0.7967032967032966,
+  "train_shapes": 702
+ },
+ "f111r": {
+  "units": 471,
+  "known": 95,
+  "novel": 376,
+  "novel_share": 0.7983014861995754,
+  "train_shapes": 487
+ }
+}

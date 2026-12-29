@@ -1,0 +1,286 @@
+{
+ "split_ratio": [
+  1.6,
+  1.4,
+  1.2,
+  1.0
+ ],
+ "pages": {
+  "f2r": {
+   "1.6": {
+    "units_page": 3024,
+    "units_per_glyph": 5.4822695035460995,
+    "one": 50,
+    "extras": 701,
+    "miss": 78,
+    "split": 13
+   },
+   "1.4": {
+    "units_page": 3084,
+    "units_per_glyph": 5.581560283687943,
+    "one": 50,
+    "extras": 715,
+    "miss": 78,
+    "split": 13
+   },
+   "1.2": {
+    "units_page": 3084,
+    "units_per_glyph": 5.581560283687943,
+    "one": 50,
+    "extras": 715,
+    "miss": 78,
+    "split": 13
+   },
+   "1.0": {
+    "units_page": 3084,
+    "units_per_glyph": 5.581560283687943,
+    "one": 50,
+    "extras": 715,
+    "miss": 78,
+    "split": 13
+   }
+  },
+  "f17r": {
+   "1.6": {
+    "units_page": 3233,
+    "units_per_glyph": 4.440217391304348,
+    "one": 40,
+    "extras": 773,
+    "miss": 142,
+    "split": 2
+   },
+   "1.4": {
+    "units_page": 3277,
+    "units_per_glyph": 4.532608695652174,
+    "one": 41,
+    "extras": 789,
+    "miss": 141,
+    "split": 2
+   },
+   "1.2": {
+    "units_page": 3277,
+    "units_per_glyph": 4.532608695652174,
+    "one": 41,
+    "extras": 789,
+    "miss": 141,
+    "split": 2
+   },
+   "1.0": {
+    "units_page": 3277,
+    "units_per_glyph": 4.532608695652174,
+    "one": 41,
+    "extras": 789,
+    "miss": 141,
+    "split": 2
+   }
+  },
+  "f68v1": {
+   "1.6": {
+    "units_page": 1120,
+    "units_per_glyph": 0,
+    "one": 0,
+    "extras": 0,
+    "miss": 0,
+    "split": 0
+   },
+   "1.4": {
+    "units_page": 1152,
+    "units_per_glyph": 0,
+    "one": 0,
+    "extras": 0,
+    "miss": 0,
+    "split": 0
+   },
+   "1.2": {
+    "units_page": 1152,
+    "units_per_glyph": 0,
+    "one": 0,
+    "extras": 0,
+    "miss": 0,
+    "split": 0
+   },
+   "1.0": {
+    "units_page": 1152,
+    "units_per_glyph": 0,
+    "one": 0,
+    "extras": 0,
+    "miss": 0,
+    "split": 0
+   }
+  },
+  "f78r": {
+   "1.6": {
+    "units_page": 2518,
+    "units_per_glyph": 2.7833827893175074,
+    "one": 234,
+    "extras": 682,
+    "miss": 71,
+    "split": 32
+   },
+   "1.4": {
+    "units_page": 2554,
+    "units_per_glyph": 2.7952522255192878,
+    "one": 236,
+    "extras": 683,
+    "miss": 69,
+    "split": 32
+   },
+   "1.2": {
+    "units_page": 2554,
+    "units_per_glyph": 2.7952522255192878,
+    "one": 236,
+    "extras": 683,
+    "miss": 69,
+    "split": 32
+   },
+   "1.0": {
+    "units_page": 2554,
+    "units_per_glyph": 2.7952522255192878,
+    "one": 236,
+    "extras": 683,
+    "miss": 69,
+    "split": 32
+   }
+  },
+  "f100r": {
+   "1.6": {
+    "units_page": 2699,
+    "units_per_glyph": 2.976470588235294,
+    "one": 81,
+    "extras": 407,
+    "miss": 78,
+    "split": 11
+   },
+   "1.4": {
+    "units_page": 2733,
+    "units_per_glyph": 3.0294117647058822,
+    "one": 82,
+    "extras": 414,
+    "miss": 77,
+    "split": 11
+   },
+   "1.2": {
+    "units_page": 2733,
+    "units_per_glyph": 3.0294117647058822,
+    "one": 82,
+    "extras": 414,
+    "miss": 77,
+    "split": 11
+   },
+   "1.0": {
+    "units_page": 2733,
+    "units_per_glyph": 3.0294117647058822,
+    "one": 82,
+    "extras": 414,
+    "miss": 77,
+    "split": 11
+   }
+  },
+  "f103r": {
+   "1.6": {
+    "units_page": 3501,
+    "units_per_glyph": 2.824626865671642,
+    "one": 152,
+    "extras": 586,
+    "miss": 102,
+    "split": 14
+   },
+   "1.4": {
+    "units_page": 3616,
+    "units_per_glyph": 2.8992537313432836,
+    "one": 155,
+    "extras": 600,
+    "miss": 98,
+    "split": 15
+   },
+   "1.2": {
+    "units_page": 3616,
+    "units_per_glyph": 2.8992537313432836,
+    "one": 155,
+    "extras": 600,
+    "miss": 98,
+    "split": 15
+   },
+   "1.0": {
+    "units_page": 3616,
+    "units_per_glyph": 2.8992537313432836,
+    "one": 155,
+    "extras": 600,
+    "miss": 98,
+    "split": 15
+   }
+  },
+  "f111r": {
+   "1.6": {
+    "units_page": 3329,
+    "units_per_glyph": 2.6670870113493064,
+    "one": 431,
+    "extras": 1632,
+    "miss": 309,
+    "split": 53
+   },
+   "1.4": {
+    "units_page": 3427,
+    "units_per_glyph": 2.7313997477931906,
+    "one": 436,
+    "extras": 1669,
+    "miss": 302,
+    "split": 55
+   },
+   "1.2": {
+    "units_page": 3427,
+    "units_per_glyph": 2.7313997477931906,
+    "one": 436,
+    "extras": 1669,
+    "miss": 302,
+    "split": 55
+   },
+   "1.0": {
+    "units_page": 3427,
+    "units_per_glyph": 2.7313997477931906,
+    "one": 436,
+    "extras": 1669,
+    "miss": 302,
+    "split": 55
+   }
+  }
+ },
+ "totals": {
+  "1.6": {
+   "manual": 1893,
+   "units": 5906,
+   "one": 988,
+   "split": 125,
+   "miss": 780,
+   "extra": 4781,
+   "rate": 0.5219228737453777
+  },
+  "1.4": {
+   "manual": 1893,
+   "units": 6021,
+   "one": 1000,
+   "split": 128,
+   "miss": 765,
+   "extra": 4870,
+   "rate": 0.5282620179609087
+  },
+  "1.2": {
+   "manual": 1893,
+   "units": 6021,
+   "one": 1000,
+   "split": 128,
+   "miss": 765,
+   "extra": 4870,
+   "rate": 0.5282620179609087
+  },
+  "1.0": {
+   "manual": 1893,
+   "units": 6021,
+   "one": 1000,
+   "split": 128,
+   "miss": 765,
+   "extra": 4870,
+   "rate": 0.5282620179609087
+  }
+ }
+}

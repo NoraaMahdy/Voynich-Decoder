@@ -1,0 +1,127 @@
+{
+ "model": "logistic regression on column ink features",
+ "features": [
+  "col_norm",
+  "smooth3",
+  "minratio",
+  "gap_run",
+  "dist_ink",
+  "height_norm",
+  "pos"
+ ],
+ "validation": "leave-one-page-out",
+ "pages": {
+  "f2r": {
+   "score": {
+    "miss": 76,
+    "one": 63,
+    "extra": 192,
+    "manual": 141,
+    "units": 244,
+    "split": 2
+   },
+   "units_page": 111,
+   "rate": 0.44680851063829785,
+   "units_per_glyph": 1.7304964539007093,
+   "train_lines": 37,
+   "train_pos_share": 0.2884023348028471,
+   "threshold": 0.2917083333554016
+  },
+  "f17r": {
+   "score": {
+    "miss": 117,
+    "one": 64,
+    "split": 3,
+    "extra": 170,
+    "manual": 184,
+    "units": 229
+   },
+   "units_page": 137,
+   "rate": 0.34782608695652173,
+   "units_per_glyph": 1.2445652173913044,
+   "train_lines": 38,
+   "train_pos_share": 0.2909229984701683,
+   "threshold": 0.3224495941638928
+  },
+  "f78r": {
+   "score": {
+    "one": 193,
+    "miss": 140,
+    "extra": 400,
+    "manual": 337,
+    "units": 543,
+    "split": 4
+   },
+   "units_page": 264,
+   "rate": 0.5727002967359051,
+   "units_per_glyph": 1.6112759643916914,
+   "train_lines": 30,
+   "train_pos_share": 0.2945975443383356,
+   "threshold": 0.3094459834766772
+  },
+  "f100r": {
+   "score": {
+    "miss": 84,
+    "one": 85,
+    "extra": 160,
+    "manual": 170,
+    "units": 224,
+    "split": 1
+   },
+   "units_page": 112,
+   "rate": 0.5,
+   "units_per_glyph": 1.3176470588235294,
+   "train_lines": 39,
+   "train_pos_share": 0.29005401655186086,
+   "threshold": 0.30324599026331905
+  },
+  "f103r": {
+   "score": {
+    "miss": 134,
+    "one": 132,
+    "split": 2,
+    "extra": 50,
+    "manual": 268,
+    "units": 145
+   },
+   "units_page": 145,
+   "rate": 0.4925373134328358,
+   "units_per_glyph": 0.5410447761194029,
+   "train_lines": 37,
+   "train_pos_share": 0.2786262583335547,
+   "threshold": 0.2985305781704334
+  },
+  "f111r": {
+   "score": {
+    "one": 435,
+    "miss": 342,
+    "split": 16,
+    "extra": 217,
+    "manual": 793,
+    "units": 589
+   },
+   "units_page": 589,
+   "rate": 0.5485498108448928,
+   "units_per_glyph": 0.742749054224464,
+   "train_lines": 29,
+   "train_pos_share": 0.3122722201561919,
+   "threshold": 0.30492825164403264
+  }
+ },
+ "total": {
+  "manual": 1893,
+  "units": 1974,
+  "one": 972,
+  "split": 28,
+  "miss": 893,
+  "extra": 1189
+ },
+ "rate": 0.5134706814580031,
+ "units_per_glyph": 1.0427892234548335,
+ "baseline": {
+  "one": 988,
+  "manual": 1893,
+  "rate": 0.5219228737453777,
+  "units_per_glyph": 3.119915478077126
+ }
+}

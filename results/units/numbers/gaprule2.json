@@ -1,0 +1,56 @@
+{
+ "rule": "merge fragments (gap<=2px, vertical overlap>=30%), then page gap-width histogram, threshold = midpoint of first two peaks",
+ "pages": {
+  "f2r": {
+   "calibratable": false,
+   "note": "one_peak(1)",
+   "gaps": 5,
+   "merged_units": 2344
+  },
+  "f17r": {
+   "calibratable": false,
+   "note": "one_peak(1)",
+   "gaps": 25,
+   "merged_units": 2620
+  },
+  "f78r": {
+   "calibratable": true,
+   "threshold_px": 3.0,
+   "note": "peaks 2,4",
+   "merged_units": 1773,
+   "units": 12,
+   "manual": 337,
+   "one": 0,
+   "units_per_glyph": 0.42729970326409494,
+   "extra": 144
+  },
+  "f100r": {
+   "calibratable": false,
+   "note": "one_peak(1)",
+   "gaps": 6,
+   "merged_units": 1837
+  },
+  "f103r": {
+   "calibratable": false,
+   "note": "one_peak(1)",
+   "gaps": 14,
+   "merged_units": 2624
+  },
+  "f111r": {
+   "calibratable": false,
+   "note": "one_peak(1)",
+   "gaps": 24,
+   "merged_units": 2582
+  }
+ },
+ "total": {
+  "manual": 337,
+  "units": 144,
+  "one": 0,
+  "split": 0,
+  "miss": 337,
+  "extra": 144
+ },
+ "rate": 0.0,
+ "units_per_glyph": 0.42729970326409494
+}

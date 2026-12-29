@@ -1,0 +1,50 @@
+{
+ "rule": "page-level gap-width histogram; threshold = midpoint of first two peaks; <2 peaks => not calibratable",
+ "pages": {
+  "f2r": {
+   "calibratable": false,
+   "note": "single_dominant_peak",
+   "gaps": 109
+  },
+  "f17r": {
+   "calibratable": false,
+   "note": "one_peak(1)",
+   "gaps": 199
+  },
+  "f78r": {
+   "calibratable": true,
+   "threshold_px": 6.5,
+   "note": "peaks 2,11",
+   "units": 55,
+   "manual": 337,
+   "one": 38,
+   "units_per_glyph": 0.42433234421364985,
+   "extra": 122
+  },
+  "f100r": {
+   "calibratable": false,
+   "note": "one_peak(1)",
+   "gaps": 260
+  },
+  "f103r": {
+   "calibratable": false,
+   "note": "one_peak(1)",
+   "gaps": 295
+  },
+  "f111r": {
+   "calibratable": false,
+   "note": "single_dominant_peak",
+   "gaps": 339
+  }
+ },
+ "total": {
+  "manual": 337,
+  "units": 143,
+  "one": 38,
+  "split": 0,
+  "miss": 299,
+  "extra": 122
+ },
+ "rate": 0.11275964391691394,
+ "units_per_glyph": 0.42433234421364985
+}

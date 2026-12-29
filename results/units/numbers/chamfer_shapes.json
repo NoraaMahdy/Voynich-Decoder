@@ -1,0 +1,68 @@
+{
+ "metric": "64x64 crop -> 32x32, symmetric chamfer /32, leader clustering, threshold 0.04",
+ "threshold": 0.04,
+ "units_total": 1244,
+ "shapes_all": 286,
+ "shapes_old": 159,
+ "old_units": 12884,
+ "pages": [
+  "f2r",
+  "f17r",
+  "f78r",
+  "f100r",
+  "f103r",
+  "f111r"
+ ],
+ "units_per_page": {
+  "f2r": 121,
+  "f17r": 159,
+  "f78r": 212,
+  "f100r": 99,
+  "f103r": 182,
+  "f111r": 471
+ },
+ "stability": {
+  "f2r": {
+   "units": 121,
+   "train_shapes": 236,
+   "known": 78,
+   "novel": 43,
+   "novel_share": 0.35537190082644626
+  },
+  "f17r": {
+   "units": 159,
+   "train_shapes": 198,
+   "known": 71,
+   "novel": 88,
+   "novel_share": 0.5534591194968553
+  },
+  "f78r": {
+   "units": 212,
+   "train_shapes": 274,
+   "known": 202,
+   "novel": 10,
+   "novel_share": 0.04716981132075472
+  },
+  "f100r": {
+   "units": 99,
+   "train_shapes": 252,
+   "known": 66,
+   "novel": 33,
+   "novel_share": 0.3333333333333333
+  },
+  "f103r": {
+   "units": 182,
+   "train_shapes": 271,
+   "known": 166,
+   "novel": 16,
+   "novel_share": 0.08791208791208792
+  },
+  "f111r": {
+   "units": 471,
+   "train_shapes": 229,
+   "known": 404,
+   "novel": 67,
+   "novel_share": 0.14225053078556263
+  }
+ }
+}

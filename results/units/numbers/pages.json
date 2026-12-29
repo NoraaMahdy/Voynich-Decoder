@@ -1,0 +1,257 @@
+{
+ "definition": {
+  "k": 0.15,
+  "close": 1,
+  "iou_min": 0.2,
+  "pad": 3,
+  "min_area": 20,
+  "min_h": 8,
+  "split_ratio": 1.6,
+  "separator": "ink disconnection"
+ },
+ "alignment": "y_image = y_band * (image_width / full_width); no per-page tuning",
+ "text_filter": {
+  "height_ratio": [
+   0.6,
+   2.0
+  ],
+  "width_max_ratio": 1.6
+ },
+ "pages": [
+  {
+   "page": "f2r",
+   "image": "f2r.jpg",
+   "size": [
+    2000,
+    2802
+   ],
+   "full_size": [
+    2658,
+    3758
+   ],
+   "scale": 0.7524454477050414,
+   "bands": 5,
+   "manual": 141,
+   "raw": {
+    "one": 50,
+    "miss": 78,
+    "split": 13,
+    "extra": 701,
+    "manual": 141,
+    "units": 773
+   },
+   "filtered": {
+    "miss": 120,
+    "one": 18,
+    "split": 3,
+    "extra": 88,
+    "manual": 141,
+    "units": 111
+   }
+  },
+  {
+   "page": "f17r",
+   "image": "17r.jpg",
+   "size": [
+    2000,
+    2826
+   ],
+   "full_size": [
+    2649,
+    3743
+   ],
+   "scale": 0.7550018875047187,
+   "bands": 4,
+   "manual": 184,
+   "raw": {
+    "one": 40,
+    "miss": 142,
+    "extra": 773,
+    "manual": 184,
+    "units": 817,
+    "split": 2
+   },
+   "filtered": {
+    "miss": 173,
+    "extra": 181,
+    "manual": 184,
+    "units": 193,
+    "one": 10,
+    "split": 1
+   }
+  },
+  {
+   "page": "f68v1",
+   "image": "68v.jpg",
+   "size": [
+    2000,
+    944
+   ],
+   "full_size": [
+    8135,
+    3843
+   ],
+   "scale": 0.24585125998770743,
+   "bands": 0,
+   "manual": 0,
+   "raw": {
+    "manual": 0,
+    "units": 0,
+    "one": 0,
+    "split": 0,
+    "miss": 0,
+    "extra": 0
+   },
+   "filtered": {
+    "manual": 0,
+    "units": 0,
+    "one": 0,
+    "split": 0,
+    "miss": 0,
+    "extra": 0
+   }
+  },
+  {
+   "page": "f78r",
+   "image": "78r.jpg",
+   "size": [
+    2000,
+    2693
+   ],
+   "full_size": [
+    2793,
+    3761
+   ],
+   "scale": 0.7160759040458289,
+   "bands": 12,
+   "manual": 337,
+   "raw": {
+    "miss": 71,
+    "one": 234,
+    "split": 32,
+    "extra": 682,
+    "manual": 337,
+    "units": 938
+   },
+   "filtered": {
+    "miss": 139,
+    "one": 181,
+    "split": 17,
+    "extra": 197,
+    "manual": 337,
+    "units": 383
+   }
+  },
+  {
+   "page": "f100r",
+   "image": "100r.jpg",
+   "size": [
+    2000,
+    2807
+   ],
+   "full_size": [
+    2676,
+    3756
+   ],
+   "scale": 0.7473841554559043,
+   "bands": 3,
+   "manual": 170,
+   "raw": {
+    "miss": 78,
+    "split": 11,
+    "one": 81,
+    "extra": 407,
+    "manual": 170,
+    "units": 506
+   },
+   "filtered": {
+    "miss": 130,
+    "one": 38,
+    "split": 2,
+    "extra": 69,
+    "manual": 170,
+    "units": 111
+   }
+  },
+  {
+   "page": "f103r",
+   "image": "103r.jpg",
+   "size": [
+    2000,
+    2831
+   ],
+   "full_size": [
+    2688,
+    3805
+   ],
+   "scale": 0.7440476190476191,
+   "bands": 5,
+   "manual": 268,
+   "raw": {
+    "miss": 102,
+    "one": 152,
+    "split": 14,
+    "extra": 586,
+    "manual": 268,
+    "units": 757
+   },
+   "filtered": {
+    "miss": 163,
+    "one": 101,
+    "split": 4,
+    "extra": 131,
+    "manual": 268,
+    "units": 235
+   }
+  },
+  {
+   "page": "f111r",
+   "image": "111r.jpg",
+   "size": [
+    2000,
+    2886
+   ],
+   "full_size": [
+    2622,
+    3783
+   ],
+   "scale": 0.7627765064836003,
+   "bands": 13,
+   "manual": 793,
+   "raw": {
+    "miss": 309,
+    "one": 431,
+    "split": 53,
+    "extra": 1632,
+    "manual": 793,
+    "units": 2115
+   },
+   "filtered": {
+    "miss": 484,
+    "one": 297,
+    "split": 12,
+    "extra": 499,
+    "manual": 793,
+    "units": 802
+   }
+  }
+ ],
+ "total_raw": {
+  "manual": 1893,
+  "units": 5906,
+  "one": 988,
+  "split": 125,
+  "miss": 780,
+  "extra": 4781
+ },
+ "total_filtered": {
+  "manual": 1893,
+  "units": 1835,
+  "one": 645,
+  "split": 39,
+  "miss": 1209,
+  "extra": 1165
+ },
+ "total_match_rate_raw": 0.5219228737453777,
+ "total_match_rate_filtered": 0.34072900158478603
+}

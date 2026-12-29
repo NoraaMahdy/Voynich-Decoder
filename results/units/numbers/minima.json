@@ -1,0 +1,148 @@
+{
+ "rule": "split every component at all deep ink minima (col <= 25% of mean)",
+ "pages": {
+  "f2r": {
+   "base": {
+    "one": 50,
+    "miss": 78,
+    "split": 13,
+    "extra": 701,
+    "manual": 141,
+    "units": 773
+   },
+   "minima": {
+    "one": 45,
+    "miss": 86,
+    "split": 10,
+    "extra": 204,
+    "manual": 141,
+    "units": 255
+   },
+   "units_page": 1921
+  },
+  "f17r": {
+   "base": {
+    "one": 40,
+    "miss": 142,
+    "extra": 773,
+    "manual": 184,
+    "units": 817,
+    "split": 2
+   },
+   "minima": {
+    "one": 47,
+    "miss": 137,
+    "extra": 317,
+    "manual": 184,
+    "units": 364,
+    "split": 0
+   },
+   "units_page": 1942
+  },
+  "f68v1": {
+   "base": {
+    "manual": 0,
+    "units": 0,
+    "one": 0,
+    "split": 0,
+    "miss": 0,
+    "extra": 0
+   },
+   "minima": {
+    "manual": 0,
+    "units": 0,
+    "one": 0,
+    "split": 0,
+    "miss": 0,
+    "extra": 0
+   },
+   "units_page": 893
+  },
+  "f78r": {
+   "base": {
+    "miss": 71,
+    "one": 234,
+    "split": 32,
+    "extra": 682,
+    "manual": 337,
+    "units": 938
+   },
+   "minima": {
+    "miss": 114,
+    "one": 203,
+    "split": 20,
+    "extra": 301,
+    "manual": 337,
+    "units": 495
+   },
+   "units_page": 2025
+  },
+  "f100r": {
+   "base": {
+    "miss": 78,
+    "split": 11,
+    "one": 81,
+    "extra": 407,
+    "manual": 170,
+    "units": 506
+   },
+   "minima": {
+    "miss": 99,
+    "one": 66,
+    "split": 5,
+    "extra": 127,
+    "manual": 170,
+    "units": 194
+   },
+   "units_page": 1715
+  },
+  "f103r": {
+   "base": {
+    "miss": 102,
+    "one": 152,
+    "split": 14,
+    "extra": 586,
+    "manual": 268,
+    "units": 757
+   },
+   "minima": {
+    "miss": 134,
+    "one": 129,
+    "split": 5,
+    "extra": 280,
+    "manual": 268,
+    "units": 406
+   },
+   "units_page": 3007
+  },
+  "f111r": {
+   "base": {
+    "miss": 309,
+    "one": 431,
+    "split": 53,
+    "extra": 1632,
+    "manual": 793,
+    "units": 2115
+   },
+   "minima": {
+    "miss": 370,
+    "one": 387,
+    "split": 36,
+    "extra": 1026,
+    "manual": 793,
+    "units": 1425
+   },
+   "units_page": 3161
+  }
+ },
+ "total": {
+  "manual": 1893,
+  "units": 3139,
+  "one": 877,
+  "split": 76,
+  "miss": 940,
+  "extra": 2255
+ },
+ "rate": 0.46328578975171686,
+ "units_per_glyph": 1.6582144743792921
+}
