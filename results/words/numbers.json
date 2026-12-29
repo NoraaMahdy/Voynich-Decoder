@@ -298,5 +298,157 @@
    "single_section_share_in_true_top300": 0.16681614349775784,
    "multi_section_median_true_rank": 65.0
   }
+ },
+ "sensitivity": [
+  {
+   "threshold": 15,
+   "boundaries": 3678,
+   "tokens": 4051,
+   "types": 2367,
+   "hapax": 2127,
+   "repeat_types": 240,
+   "cross_section": 138,
+   "cross_tokens": 1642,
+   "cross_share_tokens": 0.40533201678597874,
+   "coverage_top300": 0.4897556158973093,
+   "coverage_top100": 0.3947173537398173,
+   "top300_overlap": 0.8366666666666667
+  },
+  {
+   "threshold": 20,
+   "boundaries": 3171,
+   "tokens": 3544,
+   "types": 2239,
+   "hapax": 2039,
+   "repeat_types": 200,
+   "cross_section": 116,
+   "cross_tokens": 1276,
+   "cross_share_tokens": 0.3600451467268623,
+   "coverage_top300": 0.4528781038374718,
+   "coverage_top100": 0.36343115124153497,
+   "top300_overlap": 1.0,
+   "matches_repo": true
+  },
+  {
+   "threshold": 25,
+   "boundaries": 2709,
+   "tokens": 3082,
+   "types": 2040,
+   "hapax": 1867,
+   "repeat_types": 173,
+   "cross_section": 101,
+   "cross_tokens": 1016,
+   "cross_share_tokens": 0.32965606748864373,
+   "coverage_top300": 0.4354315379623621,
+   "coverage_top100": 0.34328358208955223,
+   "top300_overlap": 0.86
+  },
+  {
+   "threshold": 30,
+   "boundaries": 2304,
+   "tokens": 2677,
+   "types": 1844,
+   "hapax": 1697,
+   "repeat_types": 147,
+   "cross_section": 81,
+   "cross_tokens": 795,
+   "cross_share_tokens": 0.2969742248785954,
+   "coverage_top300": 0.423234964512514,
+   "coverage_top100": 0.32984684348150917,
+   "top300_overlap": 0.7666666666666667
+  },
+  {
+   "threshold": 40,
+   "boundaries": 1784,
+   "tokens": 2157,
+   "types": 1575,
+   "hapax": 1461,
+   "repeat_types": 114,
+   "cross_section": 63,
+   "cross_tokens": 555,
+   "cross_share_tokens": 0.2573018080667594,
+   "coverage_top300": 0.4089012517385257,
+   "coverage_top100": 0.3096893834028744,
+   "top300_overlap": 0.6666666666666666
+  }
+ ],
+ "sample": {
+  "gap_rule": "فاصل عندما تكون فجوة x بين مكوّنين في نفس السطر أكبر من 20px",
+  "base_reproduces_repo": true,
+  "pages": [
+   {
+    "page": "f1v",
+    "section": "botanical",
+    "lines": 34,
+    "words": 358
+   },
+   {
+    "page": "f2r",
+    "section": "botanical",
+    "lines": 23,
+    "words": 178
+   },
+   {
+    "page": "f5v",
+    "section": "botanical",
+    "lines": 31,
+    "words": 243
+   },
+   {
+    "page": "f10r",
+    "section": "botanical",
+    "lines": 24,
+    "words": 204
+   },
+   {
+    "page": "f20v",
+    "section": "botanical",
+    "lines": 22,
+    "words": 173
+   },
+   {
+    "page": "f33r",
+    "section": "botanical",
+    "lines": 32,
+    "words": 226
+   },
+   {
+    "page": "f49v",
+    "section": "botanical",
+    "lines": 30,
+    "words": 343
+   },
+   {
+    "page": "f57r",
+    "section": "botanical",
+    "lines": 39,
+    "words": 392
+   },
+   {
+    "page": "f66v",
+    "section": "botanical",
+    "lines": 30,
+    "words": 324
+   },
+   {
+    "page": "f87r",
+    "section": "pharmaceutical",
+    "lines": 24,
+    "words": 208
+   },
+   {
+    "page": "f99v",
+    "section": "pharmaceutical",
+    "lines": 45,
+    "words": 445
+   },
+   {
+    "page": "f101v",
+    "section": "pharmaceutical",
+    "lines": 39,
+    "words": 450
+   }
+  ],
+  "source": "Beinecke MS 408 catalogue: ff. 1r-66v botanical (Part I), ff. 67r-73v astronomical (II), ff. 75r-84v biological (III), ff. 85r-86v foldout (IV), ff. 87r-102v pharmaceutical (V), ff. 103r-117v recipes (VI)."
  }
 }
