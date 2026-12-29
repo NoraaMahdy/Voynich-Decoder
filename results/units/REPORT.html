@@ -13,6 +13,7 @@
     table.keep { page-break-inside: avoid; }
     code { font-family: 'DejaVu Sans Mono', monospace; font-size: 8.8pt; direction: ltr; unicode-bidi: embed; }
     hr { border: 0; border-top: 1px solid #bbb; margin: 12pt 0; }
+    p.en { text-align: left; }
 </style></head><body><h1>تثبيت وحدة الرمز في مخطوط فوينيتش: كل الطرق، أرقامها، وسبب النتيجة</h1>
 <p>المقياس في كل الجداول: مطابقة تامة بين الوحدة ومستطيل الإيد في <code dir="ltr">prepared/manual.csv</code> عند IoU ≥ الحد، على ١٬٨٩٣ مستطيلاً في ٥٠ سطراً على ٦ صفحات (f2r, f17r, f78r, f100r, f103r, f111r). خط الأساس القديم (تقطيع <code dir="ltr">prepared/component_annotations.csv</code>) هو ٧٤/١٨٩٣ = ٣٫٩٪.</p>
 <h2>الجدول الكبير</h2>
@@ -25,9 +26,9 @@
 <h2>إعادة التوليد</h2>
 <p><code dir="ltr">bash run_all.sh</code> يعيد كل الأرقام في <code dir="ltr">numbers/</code> من الصور في <code dir="ltr">data/units/</code> ومن <code dir="ltr">prepared/</code>. ما لا يُعاد: تقرير PDF (يُبنى من HTML عبر WeasyPrint)، وقرارات التصنيف اليدوية.</p>
 <hr>
-<h1>English summary</h1>
-<p>Every table above measures exact-box agreement between a segmented unit and a hand-drawn glyph box (IoU threshold) over 1,893 boxes in 50 lines on six pages. The old component pipeline scores 74 of 1,893 (3.9%).</p>
-<p>A fixed definition (Sauvola ink, 8-connected component, 1px closing, split wide blobs at the ink minimum) reaches 52.2% (55.2% with a 2px closing radius) but produces 3.12 units per hand-drawn box: it verifies ink *location*, not the box boundaries.</p>
-<p>A learned column-profile boundary model (leave-one-page-out) reaches 51.3% with 1.04 units per hand-drawn box and 4x fewer spurious units, but its own per-page range (0.54-1.73 units per box) is too wide to support a lexicon. Threshold calibration is a separate experiment: at threshold 1.0 it gives 1,897 units for 1,893 boxes (1.00 on average) with a per-page range of 0.59-1.93.</p>
-<p>Gap-width distributions, ink-thickness/darkness separation, merge rules, and minimum-based splitting all fail, with numbers in the table. The shape inventory under the old chamfer 0.04 metric gives 286 shapes (vs 159) with 4.7-55.3% novel shapes on a held-out page.</p>
-<p><b>Conclusion:</b> the glyph boundary is not recoverable from ink geometry by these methods on this material. The published lexicon (3,544 / 2,239 / 116) remains the reference; no new lexicon was produced.</p></body></html>
+<h1 dir="ltr" style="text-align:left">English summary</h1>
+<p class="en" dir="ltr">Every table above measures exact-box agreement between a segmented unit and a hand-drawn glyph box (IoU threshold) over 1,893 boxes in 50 lines on six pages. The old component pipeline scores 74 of 1,893 (3.9%).</p>
+<p class="en" dir="ltr">A fixed definition (Sauvola ink, 8-connected component, 1px closing, split wide blobs at the ink minimum) reaches 52.2% (55.2% with a 2px closing radius) but produces 3.12 units per hand-drawn box: it verifies ink *location*, not the box boundaries.</p>
+<p class="en" dir="ltr">A learned column-profile boundary model (leave-one-page-out) reaches 51.3% with 1.04 units per hand-drawn box and 4x fewer spurious units, but its own per-page range (0.54-1.73 units per box) is too wide to support a lexicon. Threshold calibration is a separate experiment: at threshold 1.0 it gives 1,897 units for 1,893 boxes (1.00 on average) with a per-page range of 0.59-1.93.</p>
+<p class="en" dir="ltr">Gap-width distributions, ink-thickness/darkness separation, merge rules, and minimum-based splitting all fail, with numbers in the table. The shape inventory under the old chamfer 0.04 metric gives 286 shapes (vs 159) with 4.7-55.3% novel shapes on a held-out page.</p>
+<p class="en" dir="ltr"><b>Conclusion:</b> the glyph boundary is not recoverable from ink geometry by these methods on this material. The published lexicon (3,544 / 2,239 / 116) remains the reference; no new lexicon was produced.</p></body></html>
