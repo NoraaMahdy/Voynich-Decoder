@@ -8,7 +8,7 @@
 
 ## حالة التحقق من هذا الملف
 
-كل أمر في هذا الملف اتشغّل من كلون نضيف للفرع `run-package-2026-12-28`، والخرج بالحرف وكود الخروج في `RUN-LOG.txt` وفي الملف المرفق مع التسليم. الجدول ده ملخص:
+كل أمر في هذا الملف اتشغّل من كلون نضيف من `main`، والخرج بالحرف وكود الخروج في `RUN-LOG.txt` وفي الملف المرفق مع التسليم. الجدول ده ملخص:
 
 | الأمر | النتيجة | كود الخروج |
 |---|---|---|
@@ -19,13 +19,13 @@
 | `propose --image data/pages/002_1r.jpg` | 44 سطر، 1296 مكوّن في 16 ثانية | 0 |
 | `propose-folder --images data/pages` | 5 صور، 141 سطر، 4577 مكوّن، 28 مستبعد في 53 ثانية | 0 |
 | `assemble-sequences --components prepared/component_annotations.csv` | 373 سطر | 0 |
-| `build-atlas --components prepared/component_annotations.csv` | **0 رمز**، لأن صور القصاصات مش موجودة في المستودع (تفصيل تحت) | 0 |
+| `build-atlas` بعد تنزيل صفحات التعليقات | **159 رمز** و12884 نموذج (تفصيل تحت) | 0 |
 | `build-registry --output /tmp/reg-test` | بنى السجل من Glottolog + ISO في 3.6 ثانية | 0 |
-| `download-corpora --sources prepared/data/corpus_sources.csv` | **فشل**: HTTP 429 من ويكيبيديا بعد 12 مصدر من 29 | 1 |
+| `download-corpora --sources prepared/data/corpus_sources.csv` | 29 مصدر من 29 في 4 دقائق و50 ثانية بعد إعادة محاولة عند HTTP 429 | 0 |
 | `index-corpora` | 29 ملف، 29 لغة، 27761 سجل | 0 |
-| `compare --language-id ell` | `held_out_js_divergence` = 0.8445677552132742 | 0 |
-| `compare-all` | 29 مقارنة، 22461 مش مستورد، 5271 سجل غير لغوي، 131 ثانية | 0 |
-| `render --text prepared/corpora/ell/ell.txt ...` | كتب الصورة، بس الأطلس فاضي (تفصيل تحت) | 0 |
+| `compare --language-id ell` | `held_out_js_divergence` = 0.8569834306426051 | 0 |
+| `compare-all` | أمر واحد من غير تقسيم: 29 مقارنة، 22461 `corpus_not_imported_yet`، 5271 سجل مصنف، من 27761، في 4 دقائق و21 ثانية | 0 |
+| `render --text prepared/corpora/ell/ell.txt ...` | كتب الصورة بعد بناء الأطلس (تفصيل تحت) | 0 |
 
 ## ما الذي ينفذه الإصدار؟
 
@@ -75,7 +75,7 @@ scripts\run_windows.bat             # ويندوز
 bash scripts/run_linux.sh --steps 50
 ```
 
-خد بالك: `--steps` بيقلل خطوات تحسين الخريطة، فالأرقام بتختلف. التجربة السريعة طلعت `held_out_js_divergence` = 0.8780810161420782 لليوناني، والتشغيل الافتراضي بيدّي 0.8445677552132742. الأرقام اللي في الجدول فوق كلها من التشغيل الافتراضي إلا لو مكتوب غير كده.
+خد بالك: `--steps` بيقلل خطوات تحسين الخريطة، فالأرقام بتختلف. التجربة السريعة طلعت `held_out_js_divergence` = 0.8788677720387588 لليوناني، والتشغيل الافتراضي بيدّي 0.8569834306426051. الأرقام اللي في الجدول فوق كلها من التشغيل الافتراضي إلا لو مكتوب غير كده.
 
 ولو التنصيب اتقطع في النص، هتلاقي خطأ `ImportError` عن `cv2` أو `libavcodec`. ساعتها أعد تنصيب OpenCV:
 
@@ -137,15 +137,17 @@ python -m voynichlab.cli propose --image data/pages/002_1r.jpg --page-id 1r --ou
 الملف اللي فيه مراجعة بشرية كاملة واللي بيشحنه المستودع هو `prepared/component_annotations.csv` (12884 سطر، كلهم `reviewed`). عشان تبني منه:
 
 ```bash
-python -m voynichlab.cli assemble-sequences --components prepared/component_annotations.csv --output data/glyph_sequences.csv
-python -m voynichlab.cli build-atlas --components prepared/component_annotations.csv --output data/glyph_atlas
+python -m voynichlab.cli assemble-sequences --output data/glyph_sequences.csv
+python -m voynichlab.cli fetch-manifest
+python -m voynichlab.cli download-pages --labels "101v (part),10r,1v,20v,2r,33r,49v,57r,5v,66v,87r,99v" --max-dimension 2000
+python -m voynichlab.cli build-atlas --output data/glyph_atlas
 ```
 
-المتوقع من `assemble-sequences`: 373 سطر. لاحظ إن الملف المشحون `prepared/glyph_sequences.csv` فيه 356 سطر، يعني مش نفس الملف الناتج من إعادة التجميع، فخد بالك من أي مقارنة بتستخدم أنهي واحد فيهم.
+المتوقع من `assemble-sequences`: 373 سطر، والملف المشحون `prepared/glyph_sequences.csv` اتعاد توليده من نفس التعليقات وبقى 373 سطر زيه.
 
-`build-atlas` بيطلع **0 رمز** على كلون نضيف، وكوده سليم: هو بينسخ صورة القصاصة اللي في عمود `crop_path`، والعمود ده بيشير لـ `../prepare-missing/proposals/glyph_crops/...` وده مش موجود في المستودع. عشان الأطلس يشتغل لازم تكون القصاصات موجودة على نفس المسارات (يعني من جلسة `propose` اتعملت على نفس الجهاز). الأمر بيكمل بكود خروج 0 حتى لو الأطلس فاضي، فالرقم اللي بيتطبع `glyph_types` هو اللي يقولك إنه فاضي.
+`build-atlas` بيقص كل رمز من صورة صفحته المنزلة لو ملف القصاصة في عمود `crop_path` مش موجود، وده طلع **159 رمز** و12884 نموذج في الاختبار. على كلون نضيف من غير صور صفحات بيفشل صراحة بكود خروج غير صفري وبيقول السبب، مش بيطلع صفر في صمت.
 
-ولو انت عايز تبني من مراجعتك انت، سيبه على الافتراضي `data/annotations/component_annotations.csv` بعد ما تحوّل حالات `review_status` لـ `reviewed`.
+ولو عايز تبني من مراجعتك انت، مرّر `--components` بملفك بعد ما تحوّل حالات `review_status` لـ `reviewed`.
 
 الناتجان المتوقعان لما القصاصات تكون موجودة:
 - `data/glyph_sequences.csv`: تسلسلات الرموز المحايدة حسب الصفحة والسطر.
@@ -193,14 +195,13 @@ python -m voynichlab.cli index-corpora
 
 المتوقع: 29 ملف مفهرس، 29 لغة عندها نص، 27761 سجل في السجل، وملفات `data/language_registry/corpus_index.csv` و`data/language_registry/language_corpus_coverage.csv`.
 
-أمر التنزيل من قائمة المصادر **مش شغال** حاليًا ومش محتاجه، لأن النصوص مشحونة أصلًا:
+أمر التنزيل من قائمة المصادر شغال ومش محتاجه، لأن النصوص مشحونة أصلًا:
 
 ```bash
-# فشل في الاختبار: HTTP 429 Too Many Requests من bn.wikipedia.org بعد 12 مصدر من 29.
-# python -m voynichlab.cli download-corpora --sources prepared/data/corpus_sources.csv
+python -m voynichlab.cli download-corpora --sources prepared/data/corpus_sources.csv --output data/corpora
 ```
 
-لو حبيت تجربه، شغّله على دفعات صغيرة بينها وقت، أو نزّل النصوص بإيدك في `prepared/corpora/<code>/`. كل مصدر محتاج URL مباشر وترخيص مسجل، والبرنامج مش بيتجاوز تراخيص النصوص.
+بيعِيد المحاولة بمهلة متزايدة وبيحترم `Retry-After` عند HTTP 429، وفشل أي مصدر بيتسجل في `download_log.json` من غير ما يوقع الباقي. في الاختبار اتنزل 29 مصدر من 29 في 4 دقائق و50 ثانية. كل مصدر محتاج URL مباشر وترخيص مسجل، والبرنامج مش بيتجاوز تراخيص النصوص.
 
 ### 6) المقارنة الاستكشافية
 
@@ -210,7 +211,7 @@ python -m voynichlab.cli index-corpora
 python -m voynichlab.cli compare --language-id ell
 ```
 
-المتوقع في حوالي 9 ثواني: 119 نوع حرف مغطى بالكامل، مخزون 149 رمز، 12 صفحة (9 تدريب و3 محجوزة)، `training_js_divergence` = 0.8216265750548368، `held_out_js_divergence` = 0.8445677552132742، خط الأساس العشوائي 0.890170640420382، وملف `results/mapping_ell.csv`.
+المتوقع في حوالي 9 ثواني: 119 نوع حرف مغطى بالكامل، مخزون 159 رمز، 12 صفحة (9 تدريب و3 محجوزة)، `training_js_divergence` = 0.8437013566733871، `held_out_js_divergence` = 0.8569834306426051، خط الأساس العشوائي 0.895577496482114، وملف `results/mapping_ell.csv`.
 
 مش شرط تكون `ara` موجودة. الموجود حاليًا: `aii ben brb bzi chr cmn cop crk div dzo ell epo guj heb hye juy kan kat kjg kor mvf mya nqo rus san tam tel tir uig`. أي كود تاني هيطلع "لا توجد ملفات نصية" لحد ما تضيف نصه.
 
@@ -220,7 +221,7 @@ python -m voynichlab.cli compare --language-id ell
 python -m voynichlab.cli compare-all
 ```
 
-بيعدّي على 27761 سجل وياخد حوالي دقيقتين ودقيقتين ونص. النتيجة الفعلية: 29 لغة اتقارنت، 22461 `corpus_not_imported_yet`، 5271 `catalogued_non_language_record`، والمجموع 27761. المخرجات في `results/all_languages/`، وأهمها `all_language_comparison_status.csv`. عدم استيراد corpus مش بيحذف اللغة من السجل.
+بيعدّي على 27761 سجل كأمر واحد من غير تقسيم وخد 4 دقائق و21 ثانية في بيئة الاختبار. النتيجة الفعلية: 29 لغة بس اتقارنت وهي اللي نصها مشحون، و22461 `corpus_not_imported_yet`، و5271 `catalogued_non_language_record`، والمجموع 27761. المخرجات في `results/all_languages/`، وأهمها `all_language_comparison_status.csv`. عدم استيراد corpus مش بيحذف اللغة من السجل.
 
 ### 7) إخراج نص بصري
 
@@ -228,7 +229,7 @@ python -m voynichlab.cli compare-all
 python -m voynichlab.cli render --text prepared/corpora/ell/ell.txt --mapping results/mapping_ell.csv --atlas data/glyph_atlas --output results/ell_as_voynich.png
 ```
 
-الأمر بيكتب الصورة بكود خروج 0. بس خد بالك: لو الأطلس فاضي (زي كلون نضيف، لأن صور القصاصات مش في المستودع) الصورة مش هتكون فيها رموز حقيقية. لازم تشغّل `propose` على نفس الجهاز وتعمل الأطلس الأول.
+الأمر بيكتب الصورة بكود خروج 0. ابنِ الأطلس الأول بتسلسل تنزيل الصفحات اللي فوق، لأن الأطلس الفاضي بيطلع صورة من غير رموز حقيقية.
 
 الرموز غير الموجودة في الخريطة تظهر كفراغ قصير بدل اختلاق شكل غير موجود.
 

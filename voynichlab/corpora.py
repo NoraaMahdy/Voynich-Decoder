@@ -4,6 +4,7 @@ import csv
 import hashlib
 import json
 import re
+import time
 import zipfile
 from pathlib import Path
 from typing import Any
@@ -33,36 +34,62 @@ def download_configured_sources(source_csv: str | Path, corpus_root: str | Path)
             results.append({"language_id": language_id, "corpus_name": corpus_name,
                             "status": "skipped_missing_license", "url": url})
             continue
-        response = requests.get(url, timeout=180, headers={"User-Agent": UA})
-        response.raise_for_status()
-        target_dir = corpus_root / re.sub(r"[^A-Za-z0-9._:-]", "_", language_id)
-        target_dir.mkdir(parents=True, exist_ok=True)
-        content = response.content
-        if url.lower().split("?")[0].endswith(".zip") or content[:4] == b"PK\x03\x04":
-            archive_path = target_dir / f"{corpus_name}.zip"
-            archive_path.write_bytes(content)
-            extract_dir = target_dir / corpus_name
-            extract_dir.mkdir(exist_ok=True)
-            with zipfile.ZipFile(archive_path) as archive:
-                for member in archive.infolist():
-                    safe_name = Path(member.filename)
-                    if safe_name.is_absolute() or ".." in safe_name.parts:
-                        continue
-                    if safe_name.suffix.lower() not in TEXT_SUFFIXES:
-                        continue
-                    dest = extract_dir / safe_name
-                    dest.parent.mkdir(parents=True, exist_ok=True)
-                    dest.write_bytes(archive.read(member))
-            saved = str(extract_dir)
-        else:
-            suffix = Path(url.split("?")[0]).suffix.lower()
-            if suffix not in TEXT_SUFFIXES:
-                suffix = ".txt"
-            dest = target_dir / f"{re.sub(r'[^A-Za-z0-9._-]', '_', corpus_name)}{suffix}"
-            dest.write_bytes(content)
-            saved = str(dest)
-        results.append({"language_id": language_id, "corpus_name": corpus_name,
-                        "status": "downloaded", "url": url, "license": license_name, "saved_to": saved})
+        response = None
+        last_error = None
+        for attempt in range(5):
+            try:
+                response = requests.get(url, timeout=180, headers={"User-Agent": UA})
+            except requests.RequestException as exc:
+                last_error = str(exc)
+                response = None
+            if response is not None and response.status_code not in {429, 500, 502, 503, 504}:
+                break
+            if attempt == 4:
+                break
+            retry_after = response.headers.get("Retry-After") if response is not None else None
+            try:
+                delay = min(120.0, float(retry_after)) if retry_after else 2.0 ** attempt * 5
+            except ValueError:
+                delay = 2.0 ** attempt * 5
+            time.sleep(delay)
+        if response is None or response.status_code >= 400:
+            status = response.status_code if response is not None else None
+            results.append({"language_id": language_id, "corpus_name": corpus_name,
+                            "status": f"failed_http_{status}" if status else "failed_network",
+                            "url": url, "error": last_error or (response.text[:200] if response is not None else "")})
+            continue
+        try:
+            target_dir = corpus_root / re.sub(r"[^A-Za-z0-9._:-]", "_", language_id)
+            target_dir.mkdir(parents=True, exist_ok=True)
+            content = response.content
+            if url.lower().split("?")[0].endswith(".zip") or content[:4] == b"PK\x03\x04":
+                archive_path = target_dir / f"{corpus_name}.zip"
+                archive_path.write_bytes(content)
+                extract_dir = target_dir / corpus_name
+                extract_dir.mkdir(exist_ok=True)
+                with zipfile.ZipFile(archive_path) as archive:
+                    for member in archive.infolist():
+                        safe_name = Path(member.filename)
+                        if safe_name.is_absolute() or ".." in safe_name.parts:
+                            continue
+                        if safe_name.suffix.lower() not in TEXT_SUFFIXES:
+                            continue
+                        dest = extract_dir / safe_name
+                        dest.parent.mkdir(parents=True, exist_ok=True)
+                        dest.write_bytes(archive.read(member))
+                saved = str(extract_dir)
+            else:
+                suffix = Path(url.split("?")[0]).suffix.lower()
+                if suffix not in TEXT_SUFFIXES:
+                    suffix = ".txt"
+                dest = target_dir / f"{re.sub(r'[^A-Za-z0-9._-]', '_', corpus_name)}{suffix}"
+                dest.write_bytes(content)
+                saved = str(dest)
+            results.append({"language_id": language_id, "corpus_name": corpus_name,
+                            "status": "downloaded", "url": url, "license": license_name, "saved_to": saved})
+        except (OSError, zipfile.BadZipFile) as exc:
+            results.append({"language_id": language_id, "corpus_name": corpus_name,
+                            "status": "failed_write", "url": url, "error": str(exc)})
     return results
 
 

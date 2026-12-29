@@ -8,27 +8,67 @@ from pathlib import Path
 from PIL import Image, ImageDraw
 
 
-def build_atlas(components_csv: str | Path, atlas_dir: str | Path) -> dict[str, int]:
-    """Copy one real, reviewed crop per neutral glyph ID into the visual glyph atlas."""
-    candidates: dict[str, list[tuple[int, Path]]] = defaultdict(list)
+def build_atlas(components_csv: str | Path, atlas_dir: str | Path,
+                pages_dir: str | Path | None = None) -> dict[str, int]:
+    """Copy one real, reviewed crop per neutral glyph ID into the visual glyph atlas.
+
+    If the recorded crop file is absent (the shipped annotations point at a
+    proposals folder that is not in the repo), crop the specimen directly
+    from the downloaded page image in ``pages_dir`` instead. Coordinates in
+    the shipped annotations were measured on 2000px-wide page images, so
+    they are scaled by the actual page-image width. Raises RuntimeError
+    when no specimen can be produced at all, instead of silently writing
+    an empty atlas.
+    """
+    candidates: dict[str, list[tuple[int, dict]]] = defaultdict(list)
     with Path(components_csv).open(encoding="utf-8-sig", newline="") as handle:
         for row in csv.DictReader(handle):
             glyph_id = (row.get("glyph_id") or "").strip()
             status = (row.get("review_status") or "").strip().lower()
-            crop = Path((row.get("crop_path") or "").strip())
-            if glyph_id and status in {"reviewed", "verified", "checked"} and crop.exists():
+            if glyph_id and status in {"reviewed", "verified", "checked"}:
                 area = int(row.get("width", 1)) * int(row.get("height", 1))
-                candidates[glyph_id].append((area, crop))
+                candidates[glyph_id].append((area, row))
+    page_images: dict[str, Path] = {}
+    if pages_dir is not None and Path(pages_dir).is_dir():
+        for path in Path(pages_dir).rglob("*"):
+            if path.suffix.lower() in {".jpg", ".jpeg", ".png", ".tif", ".tiff"}:
+                page_images.setdefault(path.stem, path)
+                # downloaded pages are named like 002_1r.jpg; annotations use f1r
+                if "_" in path.stem:
+                    alias = "f" + path.stem.split("_", 1)[1]
+                page_images.setdefault(alias, path)
+                page_images.setdefault(alias.removesuffix("_part"), path)
     out = Path(atlas_dir)
     out.mkdir(parents=True, exist_ok=True)
     counts = {}
+    opened: dict[Path, Image.Image] = {}
     for glyph_id, items in candidates.items():
         # Choose a median-area specimen to avoid choosing the largest incidental crop.
         items.sort(key=lambda x: x[0])
-        source = items[len(items) // 2][1]
-        destination = out / f"{glyph_id}.png"
-        shutil.copyfile(source, destination)
-        counts[glyph_id] = len(items)
+        for _, row in [items[len(items) // 2]] + items:
+            crop = Path((row.get("crop_path") or "").strip())
+            destination = out / f"{glyph_id}.png"
+            if crop.exists():
+                shutil.copyfile(crop, destination)
+                counts[glyph_id] = len(items)
+                break
+            page = page_images.get((row.get("page_id") or "").strip())
+            if page is None:
+                continue
+            if page not in opened:
+                opened[page] = Image.open(page).convert("RGB")
+            image = opened[page]
+            scale = image.width / 2000.0
+            x = max(0, round(int(row["x"]) * scale)); y = max(0, round(int(row["y"]) * scale))
+            w = max(1, round(int(row["width"]) * scale)); h = max(1, round(int(row["height"]) * scale))
+            image.crop((x, y, min(image.width, x + w), min(image.height, y + h))).save(destination)
+            counts[glyph_id] = len(items)
+            break
+    if candidates and not counts:
+        raise RuntimeError(
+            "build-atlas produced 0 glyph types: no crop files exist and no page "
+            f"images were found in {pages_dir!r}. Run fetch-manifest and "
+            "download-pages first, or pass --pages with the downloaded pages.")
     return counts
 
 

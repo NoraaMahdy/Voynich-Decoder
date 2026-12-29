@@ -1,7 +1,7 @@
 # RUN.md — حزمة تشغيل حقيقية / Real run package
 
-الفرع: `run-package-2026-12-28` (مبني على `wire-corpora-20261228`, كوميت `c31da0e`)
-تاريخ التشغيل: 2026-12-28
+الفرع: `main` (دمج `run-package-2026-12-28` وإصلاحات 2026-12-29)
+تاريخ آخر اختبار خارجي: 2026-12-29
 كل الأرقام تحت خرج فعلية من كلون نضيف، والخرج بالحرف في `RUN-LOG.txt`.
 
 ---
@@ -60,7 +60,7 @@ scripts\run_windows.bat             # ويندوز
 
 اتجرب من كلون نضيف وخلص الخمس خطوات بكود خروج **0** في **58 ثانية** مع `--steps 50`. في التشغيل الافتراضي بياخد حوالي 3 دقايق، أغلبها `compare-all`.
 
-`--steps 50` بيقلل خطوات تحسين الخريطة فالأرقام بتختلف: اليوناني طلع `held_out_js_divergence` = **0.8780810161420782**، والتشغيل الافتراضي بيدّي **0.8445677552132742**. كل الأرقام في الجداول تحت من التشغيل الافتراضي إلا لو مكتوب غير كده.
+`--steps 50` بيقلل خطوات تحسين الخريطة فالأرقام بتختلف: اليوناني طلع `held_out_js_divergence` = **0.8788677720387588**، والتشغيل الافتراضي بيدّي **0.8569834306426051**. كل الأرقام في الجداول تحت من التشغيل الافتراضي إلا لو مكتوب غير كده.
 
 **`run_windows.bat` مكتوب كنسخة من الـ`.sh` بس مشغّلتهوش، مفيش ويندوز في البيئة اللي اختبرت فيها.** محتاج تجربة من حد على ويندوز قبل ما يتقال إنه متأكد.
 
@@ -93,7 +93,7 @@ python -m voynichlab.cli index-corpora
 ```bash
 python -m voynichlab.cli compare --language-id ell
 ```
-المتوقع: 119 نوع حرف مغطى بالكامل، مخزون 149 رمز، 12 صفحة (9 تدريب و3 محجوزة)، `training_js_divergence` = 0.8216265750548368، `held_out_js_divergence` = 0.8445677552132742، خط الأساس العشوائي 0.890170640420382. حوالي 9 ثواني، وبيعمل `results/mapping_ell.csv`.
+المتوقع: 119 نوع حرف مغطى بالكامل، مخزون 159 رمز، 12 صفحة (9 تدريب و3 محجوزة)، `training_js_divergence` = 0.8437013566733871، `held_out_js_divergence` = 0.8569834306426051، خط الأساس العشوائي 0.895577496482114. حوالي 9 ثواني، وبيعمل `results/mapping_ell.csv`.
 
 ```bash
 python -m voynichlab.cli compare-all
@@ -118,7 +118,7 @@ python -m voynichlab.cli compare-all
 | `download-pages --limit 5` | أيوه: 5 صور في `data/pages/` في 65 ثانية، حوالي 2 ميجا للصورة |
 | `download-pages --all` | أيوه، **مشغّلتهوش**: 213 صورة |
 | `build-registry` | أيوه (Glottolog من Zenodo + ISO 639-3): اتجرب في 3.6 ثانية |
-| `download-corpora` | أيوه، **بيفشل**: HTTP 429 من ويكيبيديا بعد 12 مصدر من 29 |
+| `download-corpora` | أيوه: 29 مصدر من 29 اتنزلوا في 4 دقائق و50 ثانية بعد إعادة محاولة مهذبة عند HTTP 429 |
 | `propose`, `propose-folder`, `assemble-sequences`, `build-atlas`, `index-corpora`, `compare`, `compare-all`, `render`, الاختبارات | لأ، كلها من ملفات المستودع |
 
 ## ٦. اللي كان مكسور واتصلح
@@ -127,23 +127,23 @@ python -m voynichlab.cli compare-all
 2. `README_AR.md` كان بيقول النصوص في `data/corpora/` والتسلسلات في `data/glyph_sequences.csv`. اتصلح لـ `prepared/corpora/` و`prepared/glyph_sequences.csv`، و`--sources` بقى `prepared/data/corpus_sources.csv`. كل أمر فيه اتجرب من كلون نضيف، وفيه جدول في أول الملف بالنتايج وأكواد الخروج.
 3. `README_AR.md` كان بيستخدم `compare --language-id ara` و`data/pages/000_1r.jpg`. `ara` مش من اللغات المشحونة، والملف الحقيقي اسمه `002_1r.jpg`. اتصلحوا الاتنين للي موجود فعلًا.
 4. `scripts/run_linux.sh` و`run_windows.bat` كانوا بينزّلوا الصور بس ومش بيوصلوا لأي مقارنة. بقوا الخمس خطوات كاملة، والـ`.sh` اتجرب من كلون نضيف.
-5. على `main` (مش على الفرع): `--registry` الافتراضي `data/language_registry/language_registry.csv` مش موجود في `main` خالص، و`--corpora` الافتراضي `data/corpora` مش موجود. على الفرع الاتنين موجودين والـdefaults متصححة.
+5. القيم الافتراضية للمسارات بقت تشير للملفات المشحونة فعلًا في `prepared/` و`data/language_registry/`، واتجربت من كلون نضيف من `main`.
 
 ## ٧. حدود معروفة
 
-- `compare-all` بياخد من دقيقتين لدقيقتين ونص. بيخلص من غير أي خطأ، بس أطول من سقف 120 ثانية للأمر الواحد في الجلسة اللي اختبرت فيها، فالأرقام فوق من تشغيل كامل للسجل مقسوم على تلت ملفات بنفس الترتيب (التفاصيل في الجزء التالت من RUN-LOG.txt).
-- `build-atlas` بيكمل بكود خروج 0 بس بيطلع **0 رمز** على كلون نضيف: عمود `crop_path` في `prepared/component_annotations.csv` بيشير لـ `../prepare-missing/proposals/glyph_crops/...`، والصور دي مش في المستودع. الأمر بيطبع `glyph_types` وده اللي بيقولك إن الأطلس فاضي.
-- `render` بيكتب الصورة بكود خروج 0، بس لو الأطلس فاضي الصورة مش فيها رموز حقيقية.
-- `assemble-sequences` من `prepared/component_annotations.csv` بيطلع **373 سطر**، والملف المشحون `prepared/glyph_sequences.csv` فيه **356 سطر**. يعني الملف المشحون مش ناتج من إعادة تجميع نفس ملفات المراجعة.
-- `download-corpora` مش شغال حاليًا بسبب rate limit من ويكيبيديا. النصوص مشحونة في `prepared/corpora/` فالخطوة مش محتاجة أصلًا.
+- `compare-all` اتشغل كأمر واحد على السجل الكامل من غير تقسيم وخلص بكود خروج 0 في 4 دقائق و21 ثانية في بيئة الاختبار دي: 29 مقارنة و22461 `corpus_not_imported_yet` و5271 `catalogued_non_language_record` من 27761. يعني اللي اتقارن فعليًا 29 لغة مشحون نصها بس، مش 27761 لغة.
+- `build-atlas` على كلون نضيف من غير صور صفحات بيفشل صراحة بكود خروج غير صفري وبيقول السبب، مش بيطلع صفر في صمت. التسلسل الصح: `fetch-manifest` وبعدين `download-pages --labels 101v\ (part\),10r,1v,20v,2r,33r,49v,57r,5v,66v,87r,99v --max-dimension 2000` وبعدين `build-atlas`، وده طلع **159 رمز** و12884 نموذج في الاختبار.
+- `render` بيكتب الصورة بكود خروج 0، ولو الأطلس فاضي الصورة مش فيها رموز حقيقية، فابنِ الأطلس بالتسلسل اللي فوق الأول.
+- `assemble-sequences` من `prepared/component_annotations.csv` بيطلع **373 سطر**، والملف المشحون `prepared/glyph_sequences.csv` اتعاد توليده من نفس الملف وبقى 373 سطر زيه بالضبط.
+- `download-corpora` بيعيد المحاولة بمهلة متزايدة وبيحترم `Retry-After` عند HTTP 429 أو أخطاء الخادم، وفشل أي مصدر بيتسجل في `download_log.json` من غير ما يوقع باقي المصادر. في الاختبار اتنزل 29 من 29 في 4 دقائق و50 ثانية. النصوص مشحونة في `prepared/corpora/` فالخطوة مش محتاجة أصلًا.
 - كل نص لغة هو ملف واحد، والمقارنة استكشافية: بتقيس تباعد توزيعات مش بتثبت لغة.
-- مفيش أي تغيير في منطق الحساب في الفرع ده. رقم اليوناني المحجوز طلع نفسه بالحرف على `main` لما ادّيت المسارات صريحة (`0.8445677552132742`).
+- مفيش أي تغيير في منطق حساب المقارنة، بس رقم اليوناني اتغير من 0.8445677552132742 إلى 0.8569834306426051 لأن ملف التسلسلات المشحون اتعاد توليده وبقى 373 سطر بمخزون 159 رمز بدل 356 سطر و149 رمز.
 
 ---
 
 # English
 
-Branch `run-package-2026-12-28`, based on `wire-corpora-20261228` (`c31da0e`). Tested 2026-12-28 from clean clones. Every number is real output; the verbatim transcript is `RUN-LOG.txt`.
+Branch: `main` (merged `run-package-2026-12-28` plus the 2026-12-29 fixes). Last tested 2026-12-29 from a clean clone. Every number is real output; the verbatim transcript is `RUN-LOG.txt`.
 
 ## Requirements
 
@@ -176,7 +176,7 @@ Five steps: virtualenv, install, tests, `index-corpora`, then `compare --languag
 
 Tested from a clean clone: all five steps, exit code **0**, **58 seconds** with `--steps 50`. The default run takes about 3 minutes, mostly `compare-all`.
 
-`--steps 50` lowers the number of fitting steps, so numbers differ: Greek gives `held_out_js_divergence` = **0.8780810161420782** instead of **0.8445677552132742**. All numbers below are from the default run unless stated.
+`--steps 50` lowers the number of fitting steps, so numbers differ: Greek gives `held_out_js_divergence` = **0.8788677720387588** instead of **0.8569834306426051**. All numbers below are from the default run unless stated.
 
 **`run_windows.bat` is a mirror of the `.sh` and was not executed: there is no Windows machine in my test environment.** It needs a Windows run before anyone calls it verified.
 
@@ -197,13 +197,13 @@ python -m voynichlab.cli compare-all          # ~2 to 2.5 min, writes results/al
  "coverage_file": "data/language_registry/language_corpus_coverage.csv"}
 ```
 
-`compare --language-id ell`: 119 source grapheme types, coverage 1.0, glyph inventory 149, 12 pages (9 training, 3 held out), `training_js_divergence` 0.8216265750548368, `held_out_js_divergence` 0.8445677552132742, random baseline mean 0.890170640420382.
+`compare --language-id ell`: 119 source grapheme types, coverage 1.0, glyph inventory 159, 12 pages (9 training, 3 held out), `training_js_divergence` 0.8437013566733871, `held_out_js_divergence` 0.8569834306426051, random baseline mean 0.895577496482114.
 
 `compare-all` actual counts from a complete pass: **29** compared, **22461** `corpus_not_imported_yet`, **5271** `catalogued_non_language_record`, total 27761. Timing: 131 s of compute, so about two to two and a half minutes per run.
 
 ## Steps that need internet
 
-`pip install`, `fetch-manifest` (213 canvases, under a second), `download-pages --limit 5` (5 images, 65 s, about 2 MB each), `download-pages --all` (not run, 213 images), `build-registry` (tested, 3.6 s), `download-corpora` (fails: HTTP 429 from Wikipedia after 12 of 29 sources). Everything else runs offline.
+`pip install`, `fetch-manifest` (213 canvases, under a second), `download-pages --limit 5` (5 images, 65 s, about 2 MB each), `download-pages --all` (not run, 213 images), `build-registry` (tested, 3.6 s), `download-corpora` (29 of 29 sources in 4 min 50 s with polite 429 retry). Everything else runs offline.
 
 ## What was broken and is fixed
 
@@ -211,14 +211,14 @@ python -m voynichlab.cli compare-all          # ~2 to 2.5 min, writes results/al
 2. `README_AR.md` documented `data/corpora/` and `data/glyph_sequences.csv`; corrected to `prepared/corpora/` and `prepared/glyph_sequences.csv`, with `--sources prepared/data/corpus_sources.csv`. Every command in it was run from a clean clone, and its first table lists results and exit codes.
 3. `README_AR.md` used `compare --language-id ara` and `data/pages/000_1r.jpg`. `ara` is not among the shipped languages and the real file is `002_1r.jpg`. Both corrected.
 4. `scripts/run_linux.sh` and `run_windows.bat` only fetched images and never reached a comparison. They now run the five steps, and the `.sh` was tested from a clean clone.
-5. On `main` only: the default registry path does not exist in that branch and neither does `data/corpora`. On this branch both exist and the defaults are corrected.
+5. Default paths now point at the files actually shipped under `prepared/` and `data/language_registry/`, verified from a clean clone of `main`.
 
 ## Known limits
 
-- `compare-all` needs two to two and a half minutes. It completes with no error, but it runs longer than the 120 s per-command cap in my session, so the counts above come from a complete pass over the registry split into three files in the same order (PART 3 of `RUN-LOG.txt`).
-- `build-atlas` exits 0 but produces **0 glyph types** on a clean clone: `crop_path` in `prepared/component_annotations.csv` points at `../prepare-missing/proposals/glyph_crops/...`, and those images are not in the repo. The printed `glyph_types` tells you the atlas is empty.
+- `compare-all` was run as one command over the full registry, unsplit, exit code 0 in 4 min 21 s in this test environment: 29 compared, 22461 `corpus_not_imported_yet`, 5271 `catalogued_non_language_record`, of 27761. Only the 29 shipped-text languages are actually compared, not 27761 languages.
+- `build-atlas` on a clean clone without page images fails explicitly with a non-zero exit code and the reason, instead of silently producing zero. Correct sequence: `fetch-manifest`, then `download-pages --labels "101v (part),10r,1v,20v,2r,33r,49v,57r,5v,66v,87r,99v" --max-dimension 2000`, then `build-atlas`; that produced **159 glyph types**, 12884 specimens, in testing.
 - `render` writes the image with exit code 0, but with an empty atlas the image has no real glyph crops.
-- `assemble-sequences` from `prepared/component_annotations.csv` produces **373 lines**; the shipped `prepared/glyph_sequences.csv` has **356 lines**. The shipped file was not rebuilt from those annotations.
-- `download-corpora` is currently blocked by Wikipedia rate limiting. The corpora ship in `prepared/corpora/`, so the step is not needed.
+- `assemble-sequences` from `prepared/component_annotations.csv` produces **373 lines**, and the shipped `prepared/glyph_sequences.csv` was regenerated from the same annotations and now matches at 373 lines.
+- `download-corpora` retries with backoff and honours `Retry-After` on HTTP 429/server errors, and a failed source is recorded in `download_log.json` without aborting the rest. Testing downloaded 29 of 29 in 4 min 50 s. The corpora ship in `prepared/corpora/`, so the step is not needed.
 - Each language is one text file. The comparison measures distributional divergence; it does not prove a language.
-- No computational logic changed on this branch. The Greek held-out number is identical on `main` when the paths are passed explicitly (`0.8445677552132742`).
+- No comparison logic changed, but the Greek number moved from 0.8445677552132742 to 0.8569834306426051 because the shipped sequences file was regenerated to 373 lines with a 159-glyph inventory instead of 356 lines and 149 glyphs.

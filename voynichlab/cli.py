@@ -41,7 +41,8 @@ def cmd_fetch_manifest(args):
 def cmd_download_pages(args):
     manifest = iiif.load_manifest(args.manifest)
     limit = None if args.all else args.limit
-    pages = iiif.download_pages(manifest, args.output, limit=limit, max_dimension=args.max_dimension)
+    labels = [x.strip() for x in args.labels.split(",") if x.strip()] or None
+    pages = iiif.download_pages(manifest, args.output, limit=None if labels else limit, max_dimension=args.max_dimension, labels=labels)
     index_path = Path(args.output) / "downloaded_pages.csv"
     index_path.parent.mkdir(parents=True, exist_ok=True)
     with index_path.open("w", encoding="utf-8-sig", newline="") as handle:
@@ -105,7 +106,7 @@ def cmd_assemble(args):
 
 
 def cmd_atlas(args):
-    counts = render.build_atlas(args.components, args.output)
+    counts = render.build_atlas(args.components, args.output, pages_dir=args.pages)
     print(json.dumps({"glyph_types": len(counts), "specimens": sum(counts.values()), "output": args.output}, ensure_ascii=False, indent=2))
 
 
@@ -202,6 +203,7 @@ def build_parser():
     p.add_argument("--limit", type=int, default=5)
     p.add_argument("--all", action="store_true", help="تنزيل كل اللوحات بدل الحد الافتراضي")
     p.add_argument("--max-dimension", type=int, default=0, help="0 = native/full resolution")
+    p.add_argument("--labels", default="", help="قائمة صفحات مفصولة بفواصل مثل 1v,2r,5v؛ لو اتحددت يتلغي --limit")
     p.set_defaults(func=cmd_download_pages)
 
     p = sub.add_parser("propose", help="اقتراح أسطر ومكونات مرئية من صورة واحدة")
@@ -228,12 +230,13 @@ def build_parser():
     p.set_defaults(func=cmd_propose_folder)
 
     p = sub.add_parser("assemble-sequences", help="بناء تسلسل الرموز المحايدة بعد المراجعة اليدوية")
-    p.add_argument("--components", default="data/annotations/component_annotations.csv")
+    p.add_argument("--components", default="prepared/component_annotations.csv")
     p.add_argument("--output", default="data/glyph_sequences.csv")
     p.set_defaults(func=cmd_assemble)
 
     p = sub.add_parser("build-atlas", help="إنشاء أطلس قصاصات من الرموز المراجعة")
-    p.add_argument("--components", default="data/annotations/component_annotations.csv")
+    p.add_argument("--components", default="prepared/component_annotations.csv")
+    p.add_argument("--pages", default="data/pages", help="مجلد صور الصفحات المنزلة؛ يستخدم لقص الرموز لو صور القصاصات مش موجودة")
     p.add_argument("--output", default="data/glyph_atlas")
     p.set_defaults(func=cmd_atlas)
 
