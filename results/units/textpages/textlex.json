@@ -1,0 +1,89 @@
+{
+ "pages": {
+  "f99v": {
+   "stats": {
+    "components": 3703,
+    "aspect": 903,
+    "solid_or_black": 532,
+    "height": 1082,
+    "accepted": 1073,
+    "touches_line": 109,
+    "image_border": 4
+   },
+   "lines": 24,
+   "accepted": 1073,
+   "words": 270
+  },
+  "f100r": {
+   "stats": {
+    "components": 2436,
+    "height": 787,
+    "aspect": 549,
+    "solid_or_black": 304,
+    "accepted": 736,
+    "touches_line": 56,
+    "image_border": 4
+   },
+   "lines": 14,
+   "accepted": 736,
+   "words": 184
+  },
+  "f103r": {
+   "stats": {
+    "components": 3551,
+    "height": 1242,
+    "solid_or_black": 406,
+    "aspect": 744,
+    "accepted": 1068,
+    "touches_line": 85,
+    "image_border": 6
+   },
+   "lines": 24,
+   "accepted": 1068,
+   "words": 304
+  },
+  "f111r": {
+   "stats": {
+    "components": 4107,
+    "aspect": 972,
+    "height": 1303,
+    "solid_or_black": 445,
+    "accepted": 1242,
+    "image_border": 19,
+    "touches_line": 126
+   },
+   "lines": 25,
+   "accepted": 1242,
+   "words": 256
+  }
+ },
+ "glyphs": 4119,
+ "shapes": 42,
+ "threshold": 0.04,
+ "stability": {
+  "f99v": {
+   "units": 1073,
+   "train_shapes": 29,
+   "novel": 10,
+   "novel_share": 0.009319664492078284
+  },
+  "f100r": {
+   "units": 736,
+   "train_shapes": 23,
+   "novel": 19,
+   "novel_share": 0.025815217391304348
+  },
+  "f103r": {
+   "units": 1068,
+   "train_shapes": 34,
+   "novel": 9,
+   "novel_share": 0.008426966292134831
+  },
+  "f111r": {
+   "units": 1242,
+   "train_shapes": 40,
+   "novel": 2,
+   "novel_share": 0.001610305958132045
+  }
+ }
+}

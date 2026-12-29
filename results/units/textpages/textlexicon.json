@@ -1,0 +1,22 @@
+{
+ "glyphs": 4119,
+ "shapes": 42,
+ "words": 1014,
+ "types": 55,
+ "hapax": 32,
+ "cross_section": 18,
+ "cross_share_tokens": 0.9536489151873767,
+ "old": {
+  "words": 3544,
+  "types": 2239,
+  "cross": 116
+ },
+ "per_page": {
+  "f99v": 270,
+  "f100r": 184,
+  "f103r": 304,
+  "f111r": 256
+ },
+ "threshold": 0.04,
+ "word_gap_2000": 20.0
+}
