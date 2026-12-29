@@ -18,7 +18,7 @@ The glyph boundary is not recoverable from ink geometry by these methods. No new
 ```
 bash run_all.sh          # يعيد numbers/ من الصور و prepared/
 ```
-**مش بيتعاد / Not reproducible:** REPORT.pdf (يُبنى من HTML عبر كروم)، وقرارات تصنيف الـ٧٨٠ (تعتمد على حدود IoU المذكورة في الكود).
+**مش بيتعاد / Not reproducible:** REPORT.pdf (يُبنى من HTML عبر WeasyPrint)، وقرارات تصنيف الـ٧٨٠ (تعتمد على حدود IoU المذكورة في الكود).
 
 ## المحتويات / Contents
 - `STATE.md` — حالة العمل والمفتوح.
