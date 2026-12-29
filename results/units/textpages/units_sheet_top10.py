@@ -1,8 +1,10 @@
+from pathlib import Path
 import sys, json
 from collections import Counter, defaultdict
 import numpy as np
 from PIL import Image, ImageDraw
-sys.path.insert(0,"/workspace/voynich/results/units/textpages")
+HERE = str(Path(__file__).resolve().parent)
+sys.path.insert(0, HERE)
 import units_lexicon_v3 as V, units_descriptors as D
 ROOT=V.ROOT; OUT=ROOT/"results"/"units"/"textpages"
 V.HLO,V.HHI=0.25,2.5

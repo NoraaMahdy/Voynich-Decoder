@@ -1,6 +1,8 @@
+from pathlib import Path
 import sys, json, pickle
 import numpy as np
-sys.path.insert(0,"/workspace/voynich/results/units/textpages")
+HERE = str(Path(__file__).resolve().parent)
+sys.path.insert(0, HERE)
 import units_descriptors as D
 glyphs=D.build()
 pages=np.array([g["page"] for g in glyphs])
@@ -22,4 +24,4 @@ for thr in (0.12,0.15,0.18):
         res[held]=round(float((dmin>thr).mean())*100,1)
     out.append({"thr":thr,"novel_by_page":res,"max":max(res.values())})
     print(json.dumps(out[-1],ensure_ascii=False),flush=True)
-json.dump(out,open("/workspace/voynich/results/units/textpages/descriptor_novelty.json","w"),ensure_ascii=False,indent=1)
+json.dump(out, open(Path(HERE)/"descriptor_novelty.json","w"), ensure_ascii=False, indent=1)

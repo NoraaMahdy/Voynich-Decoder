@@ -3,7 +3,8 @@ from collections import Counter, defaultdict
 from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw
-sys.path.insert(0,"/workspace/voynich/results/units/textpages")
+HERE = str(Path(__file__).resolve().parent)
+sys.path.insert(0, HERE)
 import units_lexicon_v3 as V, units_descriptors as D
 ROOT=V.ROOT; OUT=ROOT/"results"/"units"/"textpages"
 def d1(X,v): return 0.5*np.abs(X-v).sum(axis=1)
