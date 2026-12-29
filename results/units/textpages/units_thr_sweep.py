@@ -37,7 +37,7 @@ def sig(a, box):
     if crop.size == 0:
         return None
     g = Image.fromarray(crop.astype(np.uint8)).resize((SZ, SZ), Image.BILINEAR)
-    return np.array(g) > 110
+    return np.array(g) <= 110
 
 
 def main():

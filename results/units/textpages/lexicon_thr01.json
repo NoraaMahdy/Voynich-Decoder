@@ -1,0 +1,1825 @@
+{
+ "version": "v2",
+ "threshold": 0.1,
+ "size": 32,
+ "word_gap_2000": 20.0,
+ "pages": {
+  "f99v": {
+   "section": "pharmaceutical",
+   "components": 3703,
+   "accepted": 1073,
+   "lines": 24,
+   "share": 0.2897650553605185
+  },
+  "f100r": {
+   "section": "pharmaceutical",
+   "components": 2436,
+   "accepted": 736,
+   "lines": 14,
+   "share": 0.3021346469622332
+  },
+  "f103r": {
+   "section": "recipes",
+   "components": 3551,
+   "accepted": 1068,
+   "lines": 24,
+   "share": 0.3007603491974092
+  },
+  "f104r": {
+   "section": "recipes",
+   "components": 3037,
+   "accepted": 742,
+   "lines": 24,
+   "share": 0.24432005268356932
+  },
+  "f105r": {
+   "section": "recipes",
+   "components": 2697,
+   "accepted": 633,
+   "lines": 17,
+   "share": 0.2347052280311457
+  },
+  "f107v": {
+   "section": "recipes",
+   "components": 3343,
+   "accepted": 804,
+   "lines": 25,
+   "share": 0.2405025426263835
+  },
+  "f111r": {
+   "section": "recipes",
+   "components": 4107,
+   "accepted": 1242,
+   "lines": 25,
+   "share": 0.30241051862673485
+  },
+  "f114v": {
+   "section": "recipes",
+   "components": 3277,
+   "accepted": 759,
+   "lines": 23,
+   "share": 0.23161428135489778
+  },
+  "f116r": {
+   "section": "recipes",
+   "components": 3492,
+   "accepted": 951,
+   "lines": 23,
+   "share": 0.27233676975945015
+  }
+ },
+ "glyphs": 8008,
+ "shapes": 181,
+ "words": 2347,
+ "types": 1063,
+ "hapax": 932,
+ "cross_section": 51,
+ "cross_tokens": 1080,
+ "cross_share": 0.4601619088197699,
+ "stability": {
+  "f99v": {
+   "glyphs": 1073,
+   "novel": 27,
+   "novel_share": 0.02516309412861137
+  },
+  "f100r": {
+   "glyphs": 736,
+   "novel": 21,
+   "novel_share": 0.028532608695652172
+  },
+  "f103r": {
+   "glyphs": 1068,
+   "novel": 19,
+   "novel_share": 0.017790262172284643
+  },
+  "f104r": {
+   "glyphs": 742,
+   "novel": 0,
+   "novel_share": 0.0
+  },
+  "f105r": {
+   "glyphs": 633,
+   "novel": 0,
+   "novel_share": 0.0
+  },
+  "f107v": {
+   "glyphs": 804,
+   "novel": 5,
+   "novel_share": 0.006218905472636816
+  },
+  "f111r": {
+   "glyphs": 1242,
+   "novel": 26,
+   "novel_share": 0.020933977455716585
+  },
+  "f114v": {
+   "glyphs": 759,
+   "novel": 5,
+   "novel_share": 0.006587615283267457
+  },
+  "f116r": {
+   "glyphs": 951,
+   "novel": 6,
+   "novel_share": 0.006309148264984227
+  }
+ },
+ "single_shape_words": 1241,
+ "single_shape_share": 0.5287601193012356,
+ "len_dist": {
+  "1": 957,
+  "2": 482,
+  "3": 255,
+  "4": 156,
+  "5": 115,
+  "6": 91,
+  "7": 54,
+  "8": 52,
+  "9": 39,
+  "10": 28,
+  "11": 13,
+  "12": 16,
+  "13": 12,
+  "14": 8,
+  "15": 13,
+  "16": 8,
+  "17": 8,
+  "18": 7,
+  "19": 4,
+  "20": 3,
+  "21": 2,
+  "22": 1,
+  "23": 4,
+  "26": 4,
+  "28": 2,
+  "29": 2,
+  "30": 2,
+  "33": 1,
+  "35": 1,
+  "37": 1,
+  "41": 1,
+  "42": 2,
+  "46": 1,
+  "55": 1,
+  "63": 1
+ },
+ "top": [
+  {
+   "word": "S001",
+   "glyphs": 1,
+   "count": 527,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S001",
+   "glyphs": 2,
+   "count": 157,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S001 S001",
+   "glyphs": 3,
+   "count": 52,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S003",
+   "glyphs": 1,
+   "count": 46,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S127",
+   "glyphs": 1,
+   "count": 43,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S041",
+   "glyphs": 1,
+   "count": 40,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S022",
+   "glyphs": 1,
+   "count": 36,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S001 S001 S001",
+   "glyphs": 4,
+   "count": 25,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S127",
+   "glyphs": 2,
+   "count": 16,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S124",
+   "glyphs": 1,
+   "count": 14,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S096",
+   "glyphs": 1,
+   "count": 13,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S127 S001",
+   "glyphs": 3,
+   "count": 13,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S127 S001",
+   "glyphs": 2,
+   "count": 12,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S010",
+   "glyphs": 1,
+   "count": 10,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S001 S001 S001 S001",
+   "glyphs": 5,
+   "count": 10,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S041 S001",
+   "glyphs": 2,
+   "count": 10,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S001 S001 S001 S001 S001",
+   "glyphs": 6,
+   "count": 9,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S022",
+   "glyphs": 2,
+   "count": 9,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S007",
+   "glyphs": 1,
+   "count": 8,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S006",
+   "glyphs": 1,
+   "count": 8,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S022 S001",
+   "glyphs": 2,
+   "count": 7,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S045",
+   "glyphs": 1,
+   "count": 7,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S106",
+   "glyphs": 1,
+   "count": 7,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S129",
+   "glyphs": 1,
+   "count": 7,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S033",
+   "glyphs": 1,
+   "count": 7,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S039",
+   "glyphs": 1,
+   "count": 6,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S127 S127",
+   "glyphs": 2,
+   "count": 6,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S122",
+   "glyphs": 1,
+   "count": 6,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S127 S022",
+   "glyphs": 2,
+   "count": 6,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S110",
+   "glyphs": 1,
+   "count": 6,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S116",
+   "glyphs": 1,
+   "count": 6,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S001 S127",
+   "glyphs": 3,
+   "count": 6,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S001 S127 S001",
+   "glyphs": 4,
+   "count": 6,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S003",
+   "glyphs": 2,
+   "count": 5,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S033",
+   "glyphs": 2,
+   "count": 5,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S041 S041",
+   "glyphs": 2,
+   "count": 5,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S041",
+   "glyphs": 2,
+   "count": 5,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S010 S001",
+   "glyphs": 2,
+   "count": 5,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S096 S001",
+   "glyphs": 2,
+   "count": 5,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S124 S001",
+   "glyphs": 2,
+   "count": 5,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S027",
+   "glyphs": 1,
+   "count": 4,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S056",
+   "glyphs": 1,
+   "count": 4,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S002",
+   "glyphs": 1,
+   "count": 4,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S022 S022",
+   "glyphs": 2,
+   "count": 4,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S070",
+   "glyphs": 1,
+   "count": 4,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S075",
+   "glyphs": 1,
+   "count": 4,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S104",
+   "glyphs": 1,
+   "count": 4,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S095",
+   "glyphs": 1,
+   "count": 4,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S069",
+   "glyphs": 1,
+   "count": 4,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S041 S001",
+   "glyphs": 3,
+   "count": 4,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S009",
+   "glyphs": 1,
+   "count": 4,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S059",
+   "glyphs": 1,
+   "count": 4,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S081",
+   "glyphs": 1,
+   "count": 4,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S003 S022",
+   "glyphs": 2,
+   "count": 3,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S041 S001 S001",
+   "glyphs": 3,
+   "count": 3,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S001 S001 S001 S001 S001 S001 S001",
+   "glyphs": 8,
+   "count": 3,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S068",
+   "glyphs": 1,
+   "count": 3,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S006",
+   "glyphs": 2,
+   "count": 3,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S076",
+   "glyphs": 1,
+   "count": 3,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S079",
+   "glyphs": 2,
+   "count": 3,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S079",
+   "glyphs": 1,
+   "count": 3,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S060",
+   "glyphs": 1,
+   "count": 3,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S001 S001 S001 S001 S001 S001",
+   "glyphs": 7,
+   "count": 3,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S074",
+   "glyphs": 1,
+   "count": 3,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S007",
+   "glyphs": 2,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S082",
+   "glyphs": 1,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S014",
+   "glyphs": 2,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S122 S127",
+   "glyphs": 2,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S040",
+   "glyphs": 1,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S003 S003",
+   "glyphs": 2,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S133",
+   "glyphs": 1,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S041 S001 S001 S001",
+   "glyphs": 4,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S122 S001",
+   "glyphs": 2,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S127 S127 S127",
+   "glyphs": 4,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S127 S022",
+   "glyphs": 3,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S127 S001 S001 S001 S001",
+   "glyphs": 5,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S116",
+   "glyphs": 2,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S127 S127",
+   "glyphs": 3,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S118",
+   "glyphs": 1,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S014",
+   "glyphs": 1,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S126",
+   "glyphs": 1,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S001 S096",
+   "glyphs": 3,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S152",
+   "glyphs": 1,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S006 S001",
+   "glyphs": 2,
+   "count": 3,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S002 S001",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S009 S001 S001",
+   "glyphs": 4,
+   "count": 2,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S036",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S005",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S003 S001 S001 S001",
+   "glyphs": 4,
+   "count": 2,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S028",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S003 S003 S001",
+   "glyphs": 3,
+   "count": 2,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S022 S001 S001",
+   "glyphs": 3,
+   "count": 2,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S048",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S061",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S026",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S029",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S093",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S010 S001",
+   "glyphs": 3,
+   "count": 2,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S007 S001 S001 S001",
+   "glyphs": 4,
+   "count": 2,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S011",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S042",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "pharmaceutical",
+    "recipes"
+   ]
+  },
+  {
+   "word": "S116 S124",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S015",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S033 S001 S001",
+   "glyphs": 3,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S127 S127 S001 S001",
+   "glyphs": 4,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S096",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S127 S001 S127",
+   "glyphs": 3,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S116 S001",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S071 S127",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S022 S127",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S127 S001 S001",
+   "glyphs": 3,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S033 S001 S001 S001",
+   "glyphs": 4,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S007 S001 S001",
+   "glyphs": 3,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S033 S001",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S142",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S001 S127 S001 S001",
+   "glyphs": 5,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S054",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S107",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S001 S127 S127",
+   "glyphs": 4,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S107",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S127 S096",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S142",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S096 S022",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S123 S001",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S053 S001",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S154",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S151 S001",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S018 S001 S001",
+   "glyphs": 3,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S071",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S001 S124",
+   "glyphs": 2,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S150",
+   "glyphs": 1,
+   "count": 2,
+   "sections": [
+    "recipes"
+   ]
+  },
+  {
+   "word": "S003 S009 S007 S003 S011 S015 S001",
+   "glyphs": 7,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S001 S001 S001 S014 S001 S016 S001 S001 S001 S001 S005 S001 S001",
+   "glyphs": 14,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S008",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S002 S004",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S001 S006 S001 S006 S013",
+   "glyphs": 6,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S012 S001 S001 S001 S001 S001 S001 S006 S001",
+   "glyphs": 9,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S001 S007",
+   "glyphs": 3,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S001 S012",
+   "glyphs": 3,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S017 S001",
+   "glyphs": 3,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S003 S001 S011",
+   "glyphs": 4,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S003 S003 S007 S001 S009 S005 S001 S008 S001",
+   "glyphs": 9,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S022 S001 S021 S029 S001 S002 S001 S022 S001 S001 S001 S001 S001 S001 S022 S001 S007",
+   "glyphs": 17,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S001 S026",
+   "glyphs": 3,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S016 S001 S011 S001 S001",
+   "glyphs": 6,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S031 S006",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S023 S003",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S003 S025 S021 S006 S019 S024",
+   "glyphs": 7,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S006 S008",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S005 S022 S009 S018 S020 S003 S028 S014 S030 S022",
+   "glyphs": 10,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S027 S006",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S001 S001 S001 S001 S001 S001 S001 S017 S001 S014 S001 S001 S001 S001 S034 S033",
+   "glyphs": 17,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S029 S001 S001 S039 S035",
+   "glyphs": 6,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S003 S022 S001 S001 S001",
+   "glyphs": 5,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S003 S001 S001 S022 S001",
+   "glyphs": 5,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S001 S038 S010 S001 S037 S009 S001 S032 S001",
+   "glyphs": 10,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S001 S001 S001 S001 S001 S001 S001 S022 S007 S018 S006 S022 S003",
+   "glyphs": 14,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S010 S001 S001 S022 S001 S001 S001",
+   "glyphs": 7,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S001 S039 S001 S041 S001 S001 S001 S001 S001 S001 S001 S040",
+   "glyphs": 13,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S042",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S014 S001 S001",
+   "glyphs": 4,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S017 S003 S028 S001 S001 S001 S001",
+   "glyphs": 8,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S041 S001 S028 S022 S001",
+   "glyphs": 5,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S043 S005",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S039 S041",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S001 S001 S001 S003 S044",
+   "glyphs": 6,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S045 S007",
+   "glyphs": 3,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S003 S003 S039",
+   "glyphs": 3,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S051 S022 S050 S048 S003 S003 S053 S029 S057",
+   "glyphs": 9,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S055 S046 S018 S011 S052",
+   "glyphs": 5,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S049 S054",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S047 S001 S001 S015 S056",
+   "glyphs": 6,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S046",
+   "glyphs": 1,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S001 S001 S001 S022",
+   "glyphs": 5,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S003 S037 S060 S022 S003 S009",
+   "glyphs": 6,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S027 S001 S001 S001 S001 S020 S001 S001",
+   "glyphs": 8,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S036 S015 S061",
+   "glyphs": 3,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S059 S030 S062",
+   "glyphs": 3,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S033 S007 S001 S058 S003 S003 S027",
+   "glyphs": 7,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S030",
+   "glyphs": 1,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S063",
+   "glyphs": 1,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S044 S059",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S016 S045 S015 S001 S039 S001 S001 S001 S001",
+   "glyphs": 10,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S001 S001 S028 S001 S001",
+   "glyphs": 6,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S001 S001 S066 S040 S001 S001 S001 S001 S001 S001",
+   "glyphs": 11,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S005 S001 S001 S001 S039 S001 S001 S001 S001 S001 S001 S001 S001 S001 S001 S001 S064 S001 S028 S020 S022 S059 S001 S001 S001 S041 S001 S001 S001 S065 S001 S022 S039 S001 S001 S001 S001 S001 S054 S001 S001 S001 S003 S041 S001 S001 S045 S001 S047 S001 S018 S001 S001 S041 S001 S001 S001 S041 S001 S001 S001 S001 S007",
+   "glyphs": 63,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S028 S001 S005 S001 S065 S001 S044 S053 S001 S001 S001",
+   "glyphs": 12,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S020 S014 S001 S001 S001 S001",
+   "glyphs": 6,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S022 S067",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S029 S041",
+   "glyphs": 3,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S054 S007",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S040 S053 S001 S039 S003",
+   "glyphs": 5,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S064",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S062 S056 S053 S069 S055 S022",
+   "glyphs": 6,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S056 S068",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S012 S001",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S003 S006",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S068 S060",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S001 S067",
+   "glyphs": 2,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  },
+  {
+   "word": "S062 S001 S001",
+   "glyphs": 3,
+   "count": 1,
+   "sections": [
+    "pharmaceutical"
+   ]
+  }
+ ],
+ "old": {
+  "words": 3544,
+  "types": 2239,
+  "cross": 116,
+  "shapes": 159,
+  "pages": 12
+ }
+}

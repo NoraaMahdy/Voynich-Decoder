@@ -1,11 +1,11 @@
 {
  "glyphs": 4119,
- "shapes": 42,
+ "shapes": 1767,
  "words": 1014,
- "types": 55,
- "hapax": 32,
+ "types": 853,
+ "hapax": 817,
  "cross_section": 18,
- "cross_share_tokens": 0.9536489151873767,
+ "cross_share_tokens": 0.14990138067061143,
  "old": {
   "words": 3544,
   "types": 2239,

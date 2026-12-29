@@ -1,0 +1,17 @@
+{
+ "descriptor": "orientation8",
+ "threshold": 0.15,
+ "pages": 9,
+ "glyphs": 8008,
+ "shapes": 115,
+ "max_shape_share": 0.19,
+ "criteria": "single-shape words under 20% AND mean word length between 3 and 8 glyphs",
+ "rows": [
+  {"gap_2000": 20, "words": 1307, "types": 887, "hapax": 804, "mean_len": 6.13, "single_share": 0.347, "cross": 42, "passes": false},
+  {"gap_2000": 25, "words": 1092, "types": 789, "hapax": 729, "mean_len": 7.33, "single_share": 0.325, "cross": 36, "passes": false},
+  {"gap_2000": 30, "words": 934, "types": 710, "hapax": 659, "mean_len": 8.57, "single_share": 0.299, "cross": 28, "passes": false},
+  {"gap_2000": 35, "words": 818, "types": 639, "hapax": 593, "mean_len": 9.79, "single_share": 0.292, "cross": 25, "passes": false},
+  {"gap_2000": 40, "words": 724, "types": 586, "hapax": 543, "mean_len": 11.06, "single_share": 0.276, "cross": 24, "passes": false}
+ ],
+ "conclusion": "no gap meets both conditions: single-shape share never drops below 20% while mean length already exceeds 8 glyphs from gap 30 up"
+}

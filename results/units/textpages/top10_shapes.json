@@ -1,0 +1,61 @@
+{
+ "range": [
+  0.25,
+  2.5
+ ],
+ "glyphs": 11696,
+ "shapes": 120,
+ "max_share": 0.223,
+ "top10": [
+  {
+   "shape": "S001",
+   "count": 2610,
+   "share": 0.223
+  },
+  {
+   "shape": "S006",
+   "count": 1682,
+   "share": 0.144
+  },
+  {
+   "shape": "S009",
+   "count": 668,
+   "share": 0.057
+  },
+  {
+   "shape": "S021",
+   "count": 439,
+   "share": 0.038
+  },
+  {
+   "shape": "S020",
+   "count": 354,
+   "share": 0.03
+  },
+  {
+   "shape": "S008",
+   "count": 349,
+   "share": 0.03
+  },
+  {
+   "shape": "S027",
+   "count": 283,
+   "share": 0.024
+  },
+  {
+   "shape": "S016",
+   "count": 271,
+   "share": 0.023
+  },
+  {
+   "shape": "S036",
+   "count": 268,
+   "share": 0.023
+  },
+  {
+   "shape": "S078",
+   "count": 261,
+   "share": 0.022
+  }
+ ]
+}
