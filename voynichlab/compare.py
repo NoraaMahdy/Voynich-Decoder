@@ -177,12 +177,13 @@ def _fit_one(source_ng: dict[int, Counter], target_ng: dict[int, Counter], sourc
 def fit_language_mapping(language_id: str, corpus_paths: list[str | Path], glyph_sequences_csv: str | Path,
                          output_dir: str | Path, steps: int = 600, max_source_symbols: int = 128,
                          seed: int = 20261226) -> dict:
-    """Fit an exploratory grapheme-to-glyph many-to-one mapping, with page-level holdout.
+    """Fit a grapheme-to-glyph many-to-one mapping, with page-level holdout.
 
-    This tests one explicit model class only. It is not a general solution for logographic,
-    abugida, syllabic, mixed, or multi-symbol encodings. What it produces is a distributional
-    divergence score, and that score is what ranks the candidate languages; it is not a reading
-    of the manuscript and not a translation.
+    This is one step in a tool whose goal is solving the manuscript and its language.
+    It tests one explicit model class (logographic, abugida, syllabic, mixed, and
+    multi-symbol encodings need their own model classes). What it produces is a
+    distributional divergence score, and that score is what ranks the candidate
+    languages on the way to a reading; zero words are read so far.
     """
     source_sequences = read_text_files(corpus_paths)
     source_frequency = Counter(token for seq in source_sequences for token in seq if token != SPACE)
@@ -240,7 +241,7 @@ def fit_language_mapping(language_id: str, corpus_paths: list[str | Path], glyph
         "random_untrained_mapping_baseline_mean": baseline,
         "random_baseline_note": "Diagnostic only; not a p-value and not a matched optimized null model.",
         "mapping_csv": str(map_path),
-        "interpretation_warning": "نتيجة استكشافية لنموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط؛ الرقم مقياس تباعد توزيعات بيترتب بيه اللغات المرشحة، مش فك للكتاب ولا ترجمة.",
+        "interpretation_warning": "خطوة قياس في أداة هدفها حل المخطوطة واللغة: نموذج إحلال حرف/عنقود كتابي إلى رمز مخطوط، والرقم مقياس تباعد توزيعات بيترتب بيه اللغات المرشحة في طريق القراءة؛ صفر كلمات مقروءة لحد دلوقتي.",
     }
     report_path = output / f"comparison_{language_id.replace(':', '_')}.json"
     report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
