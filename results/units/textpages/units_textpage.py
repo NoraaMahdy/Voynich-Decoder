@@ -1,12 +1,26 @@
 import csv, json, sys
+from pathlib import Path
 from collections import defaultdict
 import numpy as np
 from PIL import Image, ImageDraw
 from scipy import ndimage
-sys.path.insert(0, "/workspace/voynich/scripts")
-import units_pages as U
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-OUT = U.OUT
+ROOT = Path(__file__).resolve().parent
+while not (ROOT / "prepared").exists() and ROOT != ROOT.parent:
+    ROOT = ROOT.parent
+OUT = ROOT / "results" / "units" / "textpages"
+
+# --- داخلية: تحويل الصورة لحبر (Sauvola) وحدود الأشرطة، بدل أي ملف مساعد ---
+K = 0.15
+BANDS = ROOT / "prepared" / "bands.csv"
+
+
+def binarise(a, win=25, k=K):
+    m = ndimage.uniform_filter(a, win)
+    s = np.sqrt(np.maximum(ndimage.uniform_filter(a * a, win) - m * m, 0))
+    return a < m * (1 + k * (s / 128.0 - 1))
+
 MIN_AREA = 40
 MIN_PITCH_FRAC = 0.020
 PEAK_FRAC = 0.18
@@ -35,9 +49,9 @@ def lines_from_image(mask, x0, x1):
 def run(page, img_path, scale):
     a = np.array(Image.open(img_path).convert("L")).astype(np.float32)
     h, w = a.shape
-    mask = U.binarise(a)
+    mask = binarise(a)
     xs0, xs1 = [], []
-    for b in csv.DictReader(open(U.BANDS, encoding="utf-8-sig")):
+    for b in csv.DictReader(open(BANDS, encoding="utf-8-sig")):
         if b["page"] == page and str(b.get("x0", "")).strip():
             xs0.append(int(float(b["x0"]) * scale)); xs1.append(int(float(b["x1"]) * scale))
     x0, x1 = (min(xs0), max(xs1)) if xs0 else (int(0.1 * w), int(0.9 * w))
@@ -129,8 +143,8 @@ def sheet(accepted, img_path, out_path, n=100):
 
 
 def main():
-    for page, path, sc in [("f103r", "data/full/f103r_full.jpg", 2688 / 2000.0),
-                           ("f111r", "data/full/f111r_full.jpg", 2622 / 2000.0)]:
+    for page, path, sc in [("f103r", str(ROOT / "data" / "full" / "f103r_full.jpg"), 2688 / 2000.0),
+                           ("f111r", str(ROOT / "data" / "full" / "f111r_full.jpg"), 2622 / 2000.0)]:
         acc, stats, lines = run(page, path, sc)
         json.dump({"page": page, "stats": dict(stats), "lines": len(lines), "accepted": acc[:300]},
                   open(f"{OUT}/textpage_{page}.json", "w"), ensure_ascii=False, indent=1)

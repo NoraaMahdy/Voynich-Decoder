@@ -4,15 +4,28 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 from scipy import ndimage
-sys.path.insert(0, "/workspace/voynich/scripts")
-import units_pages as U
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import units_textpage as T
 
-OUT = U.OUT
-PAGES = {"f99v": (2802 / 2000.0, "data/full/f99v_full.jpg", "pharmaceutical"),
-         "f100r": (2676 / 2000.0, "data/full/100r_full.jpg", "pharmaceutical"),
-         "f103r": (2688 / 2000.0, "data/full/f103r_full.jpg", "recipes"),
-         "f111r": (2622 / 2000.0, "data/full/f111r_full.jpg", "recipes")}
+ROOT = Path(__file__).resolve().parent
+while not (ROOT / "prepared").exists() and ROOT != ROOT.parent:
+    ROOT = ROOT.parent
+OUT = ROOT / "results" / "units" / "textpages"
+
+# --- داخلية: تحويل الصورة لحبر (Sauvola) وحدود الأشرطة، بدل أي ملف مساعد ---
+K = 0.15
+BANDS = ROOT / "prepared" / "bands.csv"
+
+
+def binarise(a, win=25, k=K):
+    m = ndimage.uniform_filter(a, win)
+    s = np.sqrt(np.maximum(ndimage.uniform_filter(a * a, win) - m * m, 0))
+    return a < m * (1 + k * (s / 128.0 - 1))
+
+PAGES = {"f99v": (2802 / 2000.0, str(ROOT / "data" / "full" / "f99v_full.jpg"), "pharmaceutical"),
+         "f100r": (2676 / 2000.0, str(ROOT / "data" / "full" / "100r_full.jpg"), "pharmaceutical"),
+         "f103r": (2688 / 2000.0, str(ROOT / "data" / "full" / "f103r_full.jpg"), "recipes"),
+         "f111r": (2622 / 2000.0, str(ROOT / "data" / "full" / "f111r_full.jpg"), "recipes")}
 THR = 0.04
 SZ = 32
 WORD_GAP_2000 = 20.0
