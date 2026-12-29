@@ -4,3 +4,4 @@ numpy>=1.26
 opencv-python-headless>=4.8
 regex==2026.9.29
 weasyprint==70.0
+scipy==1.15.3
