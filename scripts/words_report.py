@@ -17,7 +17,8 @@ words_report.py — معجم كلمات المخطوط من النسخة الم�
     top300.csv          أقوى 300 كلمة مرشحة بالمعيار المكتوب
     control.json        نتائج اختبار الطريقة على نص معروف
     report.md           التقرير (أرقامه من numbers.json نفسه)
-    report.html         نفس التقرير للطباعة PDF
+    report.html         نفس التقرير للطباعة
+    report.pdf          نفس التقرير PDF، بيتولد من الـHTML في نفس الأمر
 
 كل الأرقام اللي في التقرير بتتحسب هنا من الملفات، مفيش رقم مكتوب بالإيد.
 """
@@ -1162,7 +1163,20 @@ def write_report(numbers, top, multi, sec_stats, stats, stream):
     md = "\n".join(L)
     md = md.translate(str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789"))
     (OUT / "report.md").write_text(md, encoding="utf-8")
-    (OUT / "report.html").write_text(md_to_html(md), encoding="utf-8")
+    html = md_to_html(md)
+    (OUT / "report.html").write_text(html, encoding="utf-8")
+    write_pdf(html, OUT / "report.pdf")
+
+
+def write_pdf(html, out_path):
+    """يرسم نفس التقرير إلى PDF من الـHTML اللي فوق، بنفس الخط والتنسيق."""
+    try:
+        from weasyprint import HTML
+    except ImportError:
+        raise SystemExit(
+            "توليد report.pdf محتاج weasyprint. نصّبه أول: python -m pip install -r requirements.txt"
+        )
+    HTML(string=html, base_url=str(ROOT)).write_pdf(str(out_path))
 
 
 def md_to_html(md):
