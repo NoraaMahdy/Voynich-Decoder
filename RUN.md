@@ -98,6 +98,8 @@ python -m voynichlab.cli compare --language-id ell
 ```bash
 python -m voynichlab.cli compare-all
 ```
+
+والملفات المنشورة في `prepared/compare-all29` ليها أمرها هي كمان: `python3 scripts/compare29.py` (29 لغة، steps=2000، max-source-symbols=128، seed=20261226، بيكتب `comparison_<lang>.json` و`log_<lang>.txt` و`mapping_<lang>.csv` جوه `prepared/compare-all29/` بمسارات نسبية). ده الأمر اللي ولّد الملفات المنشورة، ومن كلون نضيف بيرجّعها مطابقة بالبايت.
 بيعدّي على 27761 سجل. النتيجة الفعلية من تشغيل كامل:
 
 | الحالة | العدد |
@@ -188,6 +190,7 @@ python -m voynichlab.cli --version            # expect: 0.3.0
 python -m voynichlab.cli index-corpora        # expect: 29 files, 29 languages, 27761 registry records
 python -m voynichlab.cli compare --language-id ell   # ~9 s, writes results/mapping_ell.csv
 python -m voynichlab.cli compare-all          # ~2 to 2.5 min, writes results/all_languages/
+python3 scripts/compare29.py                  # regenerates prepared/compare-all29 (29 languages, steps=2000, seed=20261226)
 ```
 
 `index-corpora` output:
