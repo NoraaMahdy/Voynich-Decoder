@@ -258,7 +258,7 @@ def build_parser():
     p.add_argument("--output", default="data/language_registry/corpus_index.csv")
     p.set_defaults(func=cmd_index_corpora)
 
-    p = sub.add_parser("compare", help="تجربة نموذج إحلال استكشافي للغة واحدة")
+    p = sub.add_parser("compare", help="تجربة نموذج إحلال للغة واحدة ضمن أداة حل المخطوطة واللغة")
     p.add_argument("--language-id", required=True)
     p.add_argument("--corpora", default="prepared/corpora")
     p.add_argument("--glyph-sequences", default="prepared/glyph_sequences.csv")
