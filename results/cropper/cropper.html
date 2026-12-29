@@ -40,6 +40,22 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--
 #prev{background:#000;border:1px solid #39404b;border-radius:4px;image-rendering:pixelated;max-width:120px;max-height:96px;width:auto;height:auto}
 #prevInfo{font-size:11px;color:var(--muted);line-height:1.6}
 #prevInfo b{color:var(--fg);font-weight:600}
+.ltr{direction:ltr;unicode-bidi:isolate}
+.overlay{position:fixed;inset:0;background:#000c;display:flex;align-items:center;justify-content:center;z-index:40;padding:16px}
+.overlay.hidden{display:none}
+.sheet{background:var(--panel);border:1px solid #39404b;border-radius:12px;max-width:520px;width:100%;max-height:82vh;display:flex;flex-direction:column;overflow:hidden}
+.sheetHead{padding:10px 12px;font-weight:600;border-bottom:1px solid #000;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.sheetHead .x{cursor:pointer;padding:2px 10px;color:var(--muted);font-size:18px;line-height:1}
+.pages{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px;overflow:auto}
+.pages button{min-height:54px;font-size:16px;font-weight:600;border-radius:10px;background:#2a2f38;border:1px solid #39404b;color:var(--fg);font-family:inherit;cursor:pointer}
+.pages button:active{background:#39404b}
+.sheetFoot{padding:10px 12px;border-top:1px solid #000;font-size:12px;color:var(--muted);display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.loadBox{background:var(--panel);border:1px solid #39404b;border-radius:12px;padding:18px 22px;text-align:center;min-width:230px}
+.spinner{width:28px;height:28px;margin:0 auto 10px;border:3px solid #39404b;border-top-color:var(--accent);border-radius:50%;animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+#loadBar{height:5px;background:#11141a;border-radius:3px;overflow:hidden;margin-top:10px;display:none}
+#loadBar.on{display:block}
+#loadBar i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
 #toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:#000e;color:#fff;padding:9px 14px;
   border-radius:8px;font-size:13px;opacity:0;transition:opacity .25s;pointer-events:none;z-index:50;max-width:90vw;text-align:center}
 #toast.show{opacity:1}
@@ -54,18 +70,19 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--
 <body>
 <div id="app">
   <header id="bar">
-    <label class="btn" id="openLbl" for="file">فتح صورة</label>
+    <button class="btn" id="pagesBtn" type="button">الصفحات</button>
+    <label class="btn" id="openLbl" for="file">صورة من جهازي</label>
     <input type="file" id="file" accept="image/*" hidden>
     <button class="btn" id="modeBtn" type="button">وضع: رسم</button>
     <button class="btn" id="fitBtn" type="button">ملاءمة</button>
     <button class="btn" id="exportBtn" type="button">تصدير ZIP</button>
     <button class="btn warn" id="clearBtn" type="button">مسح الكل</button>
-    <span id="info">لا صورة</span>
+    <span id="info" dir="ltr">لا صورة</span>
   </header>
   <main id="stage">
     <canvas id="cv"></canvas>
     <div id="hint">اختر صورة صفحة من جهازك للبدء<br>Pick a page image from your device</div>
-    <div id="zoomBadge">—</div>
+    <div id="zoomBadge" class="ltr">—</div>
   </main>
   <aside id="panel">
     <div id="panelHead"><span>المستطيلات (<span id="count">0</span>)</span><span id="sessTag" style="color:#98a0ab;font-size:11px"></span></div>
@@ -82,6 +99,20 @@ html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--
     </div>
   </aside>
 </div>
+<div id="picker" class="overlay hidden">
+  <div class="sheet">
+    <div class="sheetHead"><span>اختار صفحة من المخطوط</span><span class="x" id="pickerClose">✕</span></div>
+    <div class="pages" id="pageGrid"></div>
+    <div class="sheetFoot"><span>الصور من مستودع Voynich-Decoder على GitHub.</span><label class="btn" for="file">أو افتح صورة من جهازك</label></div>
+  </div>
+</div>
+<div id="loading" class="overlay hidden">
+  <div class="loadBox">
+    <div class="spinner"></div>
+    <div id="loadTxt">بتحميل…</div>
+    <div id="loadBar"><i></i></div>
+  </div>
+</div>
 <div id="toast"></div>
 <script>
 'use strict';
@@ -94,6 +125,10 @@ var $ = function (id) { return document.getElementById(id); };
 var cv = $('cv'), ctx = cv.getContext('2d'), stage = $('stage');
 var prevCv = $('prev'), prevCtx = prevCv.getContext('2d');
 
+var PAGES = ['100r', 'f99v', 'f103r', 'f104r', 'f105r', 'f107v', 'f111r', 'f114v', 'f116r'];
+var RAW_BASE = 'https://raw.githubusercontent.com/NoraaMahdy/Voynich-Decoder/main/data/full/';
+function pageUrl(p) { return RAW_BASE + p + '_full.jpg'; }
+
 var LS_KEY = 'voynich-cropper-v1';
 var DB_NAME = 'voynich-cropper', DB_STORE = 'images', DB_KEY = 'last';
 
@@ -101,7 +136,8 @@ var S = {
   img: null, imgName: '', imgW: 0, imgH: 0, imgSize: 0, fileKey: '',
   scale: 1, ox: 0, oy: 0, fitScale: 1, vw: 1, vh: 1,
   rects: [], selId: null, nextId: 1,
-  mode: 'draw', dirty: false, rafId: 0, drag: null, restored: false
+  mode: 'draw', dirty: false, rafId: 0, drag: null, restored: false,
+  pageId: '', loading: false
 };
 
 function toast(msg, ms) {
@@ -133,7 +169,7 @@ function saveLS() {
   if (!S.fileKey) return;
   try {
     localStorage.setItem(LS_KEY, JSON.stringify({
-      fileKey: S.fileKey, imgName: S.imgName, imgW: S.imgW, imgH: S.imgH,
+      fileKey: S.fileKey, imgName: S.imgName, imgW: S.imgW, imgH: S.imgH, pageId: S.pageId,
       rects: S.rects, nextId: S.nextId, savedAt: Date.now()
     }));
     $('sessTag').textContent = 'محفوظ ' + new Date().toLocaleTimeString('ar-EG', { hour: '2-digit', minute: '2-digit' });
@@ -343,7 +379,7 @@ function byId(id) {
 function selected() { return byId(S.selId); }
 
 function defaultMeta() {
-  var page = pageNameFromFile(S.imgName);
+  var page = S.pageId || pageNameFromFile(S.imgName);
   var line = 1, order = 1, last = null;
   for (var i = 0; i < S.rects.length; i++) {
     var r = S.rects[i];
@@ -409,7 +445,7 @@ function renderList() {
     t.className = 't';
     t.textContent = '#' + (i + 1) + ' ' + r.page + ' · سطر ' + r.line + ' · حرف ' + r.order;
     var d = document.createElement('span');
-    d.className = 'd';
+    d.className = 'd ltr';
     d.textContent = rectW(r) + '×' + rectH(r);
     row.appendChild(t); row.appendChild(d);
     row.addEventListener('click', function () { selectRect(r.id); });
@@ -645,8 +681,9 @@ function showPreview(r) {
   prevCtx.imageSmoothingEnabled = k < 1;
   prevCtx.clearRect(0, 0, dw, dh);
   try { prevCtx.drawImage(S.img, r.x0, r.y0, w, h, 0, 0, dw, dh); } catch (e) {}
-  $('prevInfo').innerHTML = '<b>' + w + '×' + h + '</b> بكسل أصلي<br>' +
-    'x ' + r.x0 + '→' + r.x1 + '<br>y ' + r.y0 + '→' + r.y1;
+  $('prevInfo').innerHTML = '<b class="ltr">' + w + '×' + h + '</b> بكسل أصلي<br>' +
+    '<span class="ltr">x ' + r.x0 + '→' + r.x1 + '</span><br>' +
+    '<span class="ltr">y ' + r.y0 + '→' + r.y1 + '</span>';
 }
 
 /* ---------- export: native-pixel PNG crops + CSV + ZIP (no server) ---------- */
@@ -785,7 +822,7 @@ function doExport() {
       return blob.arrayBuffer().then(function (ab) {
         files.push({ name: meta.names[i], data: new Uint8Array(ab) });
         i++;
-        btn.textContent = 'جاري التصدير… ' + i + '/' + S.rects.length;
+        btn.innerHTML = 'جاري التصدير… <span class="ltr">' + i + '/' + S.rects.length + '</span>';
         setTimeout(step, 0);
       });
     }).catch(function (err) { fail(err); });
@@ -826,6 +863,7 @@ function adoptImage(img, opt) {
   S.imgName = opt.name || 'image';
   S.imgSize = opt.size || 0;
   S.fileKey = opt.key || '';
+  S.pageId = opt.pageId || '';
   S.rects = (opt.rects || []).map(function (r) {
     return { id: r.id, x0: r.x0, y0: r.y0, x1: r.x1, y1: r.y1,
              page: r.page, line: r.line, order: r.order };
@@ -836,6 +874,7 @@ function adoptImage(img, opt) {
   S.selId = null;
   fitView();
   $('info').textContent = S.imgName + ' — ' + S.imgW + '×' + S.imgH;
+  hidePicker();
   afterChange();
   if (opt.restored) toast('استرجعت الجلسة: ' + S.rects.length + ' مستطيل', 2600);
 }
@@ -871,10 +910,105 @@ function restoreSession() {
       var keep = (saved && saved.fileKey === rec.fileKey) ? saved : null;
       adoptImage(img, {
         name: rec.name, size: rec.size, key: rec.fileKey,
-        rects: keep ? keep.rects : [], nextId: keep ? keep.nextId : 1, restored: !!keep
+        rects: keep ? keep.rects : [], nextId: keep ? keep.nextId : 1, restored: !!keep,
+        pageId: (keep && keep.pageId) || rec.pageId || ''
       });
     });
   }).catch(function (e) { console.warn('session restore failed', e); });
+}
+
+/* ---------- page picker + remote pages ---------- */
+function showPicker() { $('picker').classList.remove('hidden'); }
+function hidePicker() { $('picker').classList.add('hidden'); }
+
+function buildPageGrid() {
+  var g = $('pageGrid');
+  g.innerHTML = '';
+  PAGES.forEach(function (name) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = name;
+    b.addEventListener('click', function () { loadPage(name); });
+    g.appendChild(b);
+  });
+}
+
+function setLoading(on, txt, pct) {
+  $('loading').classList.toggle('hidden', !on);
+  if (txt) $('loadTxt').textContent = txt;
+  var bar = $('loadBar'), fill = bar.firstElementChild;
+  if (pct == null) { bar.classList.remove('on'); fill.style.width = '0%'; }
+  else { bar.classList.add('on'); fill.style.width = Math.round(clamp(pct, 0, 1) * 100) + '%'; }
+}
+
+/* fetch أول (بيدي البايتات الأصلية عشان تتحفظ في IndexedDB)، ولو اتوقف
+   بنرجع لـ <img crossOrigin="anonymous"> — الاتنين مش بيلوّثوا الكانفس. */
+function fetchPageBlob(url, onProgress) {
+  return fetch(url, { mode: 'cors', cache: 'no-store' }).then(function (res) {
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    var total = Number(res.headers.get('content-length') || 0);
+    if (!res.body || !res.body.getReader) return res.blob();
+    var reader = res.body.getReader(), chunks = [], got = 0;
+    function pump() {
+      return reader.read().then(function (r) {
+        if (r.done) return new Blob(chunks, { type: 'image/jpeg' });
+        chunks.push(r.value); got += r.value.length;
+        if (onProgress) onProgress(got, total);
+        return pump();
+      });
+    }
+    return pump();
+  }).catch(function (err) {
+    return new Promise(function (res, rej) {
+      var im = new Image();
+      im.crossOrigin = 'anonymous';
+      im.onload = function () { res({ img: im }); };
+      im.onerror = function () { rej(err); };
+      im.src = url;
+    });
+  });
+}
+
+function loadPage(name) {
+  if (S.loading) return;
+  S.loading = true;
+  hidePicker();
+  setLoading(true, 'بتحميل صفحة ' + name + ' …', null);
+  var t0 = Date.now();
+  fetchPageBlob(pageUrl(name), function (got, total) {
+    var kb = Math.round(got / 1024);
+    setLoading(true, total > 0
+      ? 'بتحميل صفحة ' + name + ' … ' + kb + ' من ' + Math.round(total / 1024) + ' ك.ب'
+      : 'بتحميل صفحة ' + name + ' … ' + kb + ' ك.ب', total > 0 ? got / total : null);
+  }).then(function (r) {
+    if (r && r.img) {
+      return { img: r.img, blob: null };
+    }
+    if (!r || r.size < 1000) throw new Error('الملف فاضي');
+    return loadImageFromBlob(r).then(function (img) { return { img: img, blob: r }; });
+  }).then(function (o) {
+    var key = 'remote|' + name + '|' + (o.blob ? o.blob.size : (o.img.naturalWidth + 'x' + o.img.naturalHeight));
+    var saved = readLS();
+    var keep = (saved && saved.fileKey === key) ? saved : null;
+    adoptImage(o.img, {
+      name: name + '_full.jpg', size: o.blob ? o.blob.size : 0, key: key,
+      rects: keep ? keep.rects : [], nextId: keep ? keep.nextId : 1,
+      restored: !!keep, pageId: name
+    });
+    if (o.blob) {
+      idbSet(DB_KEY, { fileKey: key, name: name + '_full.jpg', size: o.blob.size,
+                       type: 'image/jpeg', blob: o.blob, pageId: name, savedAt: Date.now() });
+    }
+    toast('صفحة ' + name + ' اتفتحت (' + Math.round((Date.now() - t0) / 100) / 10 + ' ثانية)', 2200);
+  }).catch(function (err) {
+    console.error('page load failed', err);
+    toast('مش قادر أحمّل صفحة ' + name + ': ' + (err && err.message ? err.message : err) +
+          ' — تقدر تفتح صورة من جهازك من زرار «صورة من جهازي»', 7000);
+    showPicker();
+  }).then(function () {
+    S.loading = false;
+    setLoading(false);
+  });
 }
 
 /* ---------- buttons ---------- */
@@ -890,6 +1024,9 @@ function bindButtons() {
     toast(S.mode === 'draw' ? 'وضع الرسم: إصبع واحد يرسم' : 'وضع التحريك: إصبع واحد يحرّك الصورة', 1800);
   });
   $('fitBtn').addEventListener('click', function () { fitView(); });
+  $('pagesBtn').addEventListener('click', showPicker);
+  $('pickerClose').addEventListener('click', hidePicker);
+  $('picker').addEventListener('click', function (e) { if (e.target === this) hidePicker(); });
   $('exportBtn').addEventListener('click', doExport);
   var armed = 0;
   $('clearBtn').addEventListener('click', function () {
@@ -923,7 +1060,7 @@ function bindButtons() {
 window.__cropper = {
   state: function () {
     return { imgName: S.imgName, imgW: S.imgW, imgH: S.imgH, count: S.rects.length,
-             scale: S.scale, mode: S.mode, fileKey: S.fileKey, selId: S.selId,
+             scale: S.scale, mode: S.mode, fileKey: S.fileKey, selId: S.selId, pageId: S.pageId,
              ox: S.ox, oy: S.oy, vw: S.vw, vh: S.vh };
   },
   view: function () { return { scale: S.scale, ox: S.ox, oy: S.oy }; },
@@ -949,10 +1086,12 @@ function init() {
   window.addEventListener('resize', resizeCanvas);
   window.addEventListener('orientationchange', function () { setTimeout(resizeCanvas, 150); });
   if (window.visualViewport) window.visualViewport.addEventListener('resize', resizeCanvas);
-  restoreSession().then(function () {
+  buildPageGrid();
+  restoreSession().then(function (r) {
     renderList();
     syncEditor();
     requestDraw();
+    if (!S.img) showPicker();
   });
 }
 init();
