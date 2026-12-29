@@ -1,0 +1,302 @@
+{
+ "source": {
+  "file": "prepared/glyph_sequences.csv",
+  "components_file": "prepared/component_annotations.csv",
+  "pages": 12,
+  "page_list": [
+   "f1v",
+   "f2r",
+   "f5v",
+   "f10r",
+   "f20v",
+   "f33r",
+   "f49v",
+   "f57r",
+   "f66v",
+   "f87r",
+   "f99v",
+   "f101v"
+  ],
+  "lines": 373,
+  "tokens": 3544,
+  "types": 2239,
+  "hapax": 2039,
+  "hapax_share": 0.9106744082179544,
+  "repeat_types": 200,
+  "ttr": 0.6317720090293454,
+  "mean_glyphs_per_word": 3.6354401805869077,
+  "median_glyphs_per_word": 2.0,
+  "glyph_inventory_used": 159,
+  "long_run_types": 132,
+  "long_run_tokens": 132,
+  "long_run_threshold": 13,
+  "top_glyphs": [
+   [
+    "G001",
+    1236
+   ],
+   [
+    "G002",
+    1230
+   ],
+   [
+    "G003",
+    1123
+   ],
+   [
+    "G004",
+    944
+   ],
+   [
+    "G005",
+    699
+   ],
+   [
+    "G006",
+    418
+   ],
+   [
+    "G007",
+    343
+   ],
+   [
+    "G008",
+    335
+   ],
+   [
+    "G009",
+    285
+   ],
+   [
+    "G010",
+    262
+   ],
+   [
+    "G011",
+    222
+   ],
+   [
+    "G012",
+    221
+   ],
+   [
+    "G013",
+    217
+   ],
+   [
+    "G014",
+    207
+   ],
+   [
+    "G015",
+    188
+   ]
+  ],
+  "length_distribution": [
+   [
+    1,
+    111,
+    1193
+   ],
+   [
+    2,
+    549,
+    752
+   ],
+   [
+    3,
+    427,
+    447
+   ],
+   [
+    4,
+    315,
+    315
+   ],
+   [
+    5,
+    196,
+    196
+   ],
+   [
+    6,
+    160,
+    160
+   ],
+   [
+    7,
+    113,
+    113
+   ],
+   [
+    8,
+    63,
+    63
+   ]
+  ],
+  "length_distribution_tail": [
+   305,
+   305
+  ],
+  "verify": {
+   "lines_compared": 373,
+   "lines_identical": 373,
+   "components": 12884,
+   "distinct_glyphs": 159,
+   "boundaries": 3171
+  }
+ },
+ "sections": {
+  "botanical": {
+   "pages": [
+    "f1v",
+    "f2r",
+    "f5v",
+    "f10r",
+    "f20v",
+    "f33r",
+    "f49v",
+    "f57r",
+    "f66v"
+   ],
+   "pages_count": 9,
+   "tokens": 2441,
+   "types": 1527,
+   "hapax": 1337
+  },
+  "pharmaceutical": {
+   "pages": [
+    "f87r",
+    "f99v",
+    "f101v"
+   ],
+   "pages_count": 3,
+   "tokens": 1103,
+   "types": 828,
+   "hapax": 702
+  }
+ },
+ "sections_present": [
+  "botanical",
+  "pharmaceutical"
+ ],
+ "cross_section": {
+  "count": 116,
+  "share_of_types": 0.05180884323358642,
+  "tokens": 1276,
+  "share_of_tokens": 0.3600451467268623,
+  "count_alt_convention": 105,
+  "alt_pages_that_moved": [
+   "f87r"
+  ]
+ },
+ "ranking": {
+  "weights": {
+   "B": 0.45,
+   "G": 0.3,
+   "P": 0.25
+  },
+  "floor": 0.5,
+  "g_min_f": 5,
+  "fmax": 150,
+  "top_n": 300,
+  "tierA": 200,
+  "tierB": 100,
+  "coverage_top300": 0.4528781038374718,
+  "coverage_top100": 0.36343115124153497
+ },
+ "gaps": {
+  "mean_gap_median": 553.2,
+  "mean_gap_min": 23.677852348993287,
+  "mean_gap_max": 3070.0
+ },
+ "controls": {
+  "epo_plain": {
+   "name": "epo_plain",
+   "label": "إسبرانتو، نص سليم",
+   "tokens": 3520,
+   "types": 1596,
+   "hapax": 1212,
+   "repeat_types": 384,
+   "ttr": 0.45340909090909093,
+   "hapax_share": 0.7593984962406015,
+   "coverage_top300": 0.6079545454545454,
+   "coverage_top300_naive_freq": 0.6079545454545454,
+   "coverage_top300_random_mean": 0.1860653409090909,
+   "recall_true_top100": 1.0,
+   "precision_at_300": 0.8366666666666667,
+   "spearman_score_vs_true_freq": 0.7485948305451794,
+   "multi_section_types": 140,
+   "multi_section_share_in_true_top300": 0.7571428571428571,
+   "single_section_types": 1456,
+   "single_section_share_in_true_top300": 0.13324175824175824,
+   "multi_section_median_true_rank": 125.5
+  },
+  "epo_substitution": {
+   "name": "epo_substitution",
+   "label": "نفس النص بعد استبدال أحادي لكل حرف",
+   "tokens": 3520,
+   "types": 1596,
+   "hapax": 1212,
+   "repeat_types": 384,
+   "ttr": 0.45340909090909093,
+   "hapax_share": 0.7593984962406015,
+   "coverage_top300": 0.6079545454545454,
+   "coverage_top300_naive_freq": 0.6079545454545454,
+   "coverage_top300_random_mean": 0.1860653409090909,
+   "recall_true_top100": 1.0,
+   "precision_at_300": 0.83,
+   "spearman_score_vs_true_freq": 0.7485948305451794,
+   "multi_section_types": 140,
+   "multi_section_share_in_true_top300": 0.7571428571428571,
+   "single_section_types": 1456,
+   "single_section_share_in_true_top300": 0.13324175824175824,
+   "multi_section_median_true_rank": 125.5,
+   "max_score_difference": 0.0,
+   "top300_overlap_after_substitution": 0.9733333333333334
+  },
+  "epo_shuffled": {
+   "name": "epo_shuffled",
+   "label": "نفس الكلمات بترتيب عشوائي (ضبط سالب)",
+   "tokens": 3520,
+   "types": 1596,
+   "hapax": 1212,
+   "repeat_types": 384,
+   "ttr": 0.45340909090909093,
+   "hapax_share": 0.7593984962406015,
+   "coverage_top300": 0.6079545454545454,
+   "coverage_top300_naive_freq": 0.6079545454545454,
+   "coverage_top300_random_mean": 0.18778835227272725,
+   "recall_true_top100": 1.0,
+   "precision_at_300": 0.8333333333333334,
+   "spearman_score_vs_true_freq": 0.7485948305451794,
+   "multi_section_types": 250,
+   "multi_section_share_in_true_top300": 0.816,
+   "single_section_types": 1346,
+   "single_section_share_in_true_top300": 0.0713224368499257,
+   "multi_section_median_true_rank": 148.5,
+   "overlap_top300_with_plain": 0.8466666666666667
+  },
+  "ell_plain": {
+   "name": "ell_plain",
+   "label": "يونانية، نص سليم",
+   "tokens": 2623,
+   "types": 1229,
+   "hapax": 922,
+   "repeat_types": 307,
+   "ttr": 0.4685474647350362,
+   "hapax_share": 0.7502034174125305,
+   "coverage_top300": 0.6431566908120473,
+   "coverage_top300_naive_freq": 0.6431566908120473,
+   "coverage_top300_random_mean": 0.2408787647731605,
+   "recall_true_top100": 1.0,
+   "precision_at_300": 0.98,
+   "spearman_score_vs_true_freq": 0.7580910347740377,
+   "multi_section_types": 114,
+   "multi_section_share_in_true_top300": 1.0,
+   "single_section_types": 1115,
+   "single_section_share_in_true_top300": 0.16681614349775784,
+   "multi_section_median_true_rank": 65.0
+  }
+ }
+}
