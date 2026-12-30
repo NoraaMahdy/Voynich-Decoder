@@ -1,0 +1,145 @@
+{
+  "task": "add 1087 in_registry=no unified-list entries to coverage registry (local only, no Pachat, no GitHub)",
+  "inputs": {
+    "unified": {
+      "path": "/home/hatch/workspace/research_notes/muse-takeover-20261228/langlist-1632/all-languages-unified.csv",
+      "bytes": 2537525,
+      "sha256": "9e36d973073bda103fb496840dc619846d4b541a6c43f59b139d1f0941756fd7",
+      "utf8_bom": false,
+      "crlf_count": 23636,
+      "lf_count": 23636,
+      "ends_with_crlf": true
+    },
+    "coverage_before": {
+      "path": "/home/hatch/workspace/research_notes/muse-takeover-20261228/langfeed-1606/upload/data/language_registry/language_corpus_coverage.csv",
+      "bytes": 1355970,
+      "sha256": "b0b588d0d885bf9c6b5b8f418a743c5364eec17b499d9a50d9d262df8c50dd21",
+      "utf8_bom": true,
+      "crlf_count": 27762,
+      "lf_count": 27762,
+      "ends_with_crlf": true
+    },
+    "corpus_index": {
+      "path": "/home/hatch/workspace/research_notes/muse-takeover-20261228/langfeed-1606/upload/data/language_registry/corpus_index.csv",
+      "bytes": 328975,
+      "sha256": "5c01b4f1fecbb1d34a8a8b97263579523d589c933f44229026fd90503bdaf8c9",
+      "utf8_bom": true,
+      "crlf_count": 2107,
+      "lf_count": 2107,
+      "ends_with_crlf": true
+    }
+  },
+  "checks": {
+    "unified_rows": 23635,
+    "additions_extracted": 1087,
+    "coverage_rows_before": 27761,
+    "coverage_duplicate_record_ids_before": 0,
+    "additions_duplicate_names_internal": 0,
+    "additions_name_exact_overlap_with_coverage": 0,
+    "additions_name_casefold_overlap_with_coverage": 0,
+    "corpus_index_rows": 2106,
+    "corpus_index_indexed": 2106
+  },
+  "record_id_rule": "langlist:<slug>; slug=NFKD ascii-fold, lower, non-[a-z0-9]->'-', trimmed; collision suffix -2,-3,...",
+  "slug_collisions_numbered": 0,
+  "counts": {
+    "coverage_rows_before": 27761,
+    "additions": 1087,
+    "coverage_rows_after": 28848,
+    "coverage_corpus_status_before": {
+      "indexed": 2089,
+      "not_yet_indexed": 25672
+    },
+    "coverage_corpus_status_after": {
+      "indexed": 2089,
+      "not_yet_indexed": 26759
+    },
+    "corpus_index_rows": 2106,
+    "corpus_index_indexed_unchanged": 2106
+  },
+  "additions_distribution": {
+    "status": {
+      "extinct": 1087
+    },
+    "level": {
+      "language/dialect": 1087
+    },
+    "source": {
+      "Wikipedia extinct list (secondary)": 1087
+    },
+    "macroarea": {
+      "Africa": 99,
+      "Asia": 406,
+      "North_America": 148,
+      "wiki-List_of_extinct_languages_and_dialects_of_Europe": 434
+    },
+    "corpus_status_in_unified": {
+      "not_in_registry": 1087
+    },
+    "assigned_corpus_status": "not_yet_indexed"
+  },
+  "encoding_and_line_endings": {
+    "coverage_input": "UTF-8 with BOM, CRLF, final CRLF",
+    "coverage_output": "original bytes verbatim as prefix (BOM kept) + appended UTF-8 CRLF rows, final CRLF",
+    "unified_input": "UTF-8 without BOM, CRLF",
+    "additions_output": "UTF-8 without BOM, CRLF, final CRLF",
+    "csv_quoting": "minimal"
+  },
+  "outputs": {
+    "language_corpus_coverage.csv": {
+      "path": "/home/hatch/workspace/research_notes/muse-takeover-20261228/langfeed2-1640/registry/language_corpus_coverage.csv",
+      "bytes": 1413999,
+      "sha256": "b65055d757da890946f88979405c4bfd156df8ebabfefb3ad46b81e3e3e59517",
+      "utf8_bom": true,
+      "crlf_count": 28849,
+      "lf_count": 28849,
+      "ends_with_crlf": true,
+      "rows": 28848,
+      "original_prefix_byte_identical": true
+    },
+    "registry-additions-1087.csv": {
+      "path": "/home/hatch/workspace/research_notes/muse-takeover-20261228/langfeed2-1640/registry/registry-additions-1087.csv",
+      "bytes": 162485,
+      "sha256": "13ca6f606cba85e0b2f6c86d340c7b25e13b31098eff0ec109585ff211e9622e",
+      "utf8_bom": false,
+      "crlf_count": 1088,
+      "lf_count": 1088,
+      "ends_with_crlf": true,
+      "rows": 1087,
+      "columns": [
+        "record_id",
+        "name",
+        "glottocode",
+        "iso639_3",
+        "level",
+        "status",
+        "iso_type",
+        "aes",
+        "elcat",
+        "period",
+        "script",
+        "macroarea",
+        "countries",
+        "source",
+        "in_registry",
+        "corpus_status"
+      ]
+    },
+    "build_registry.py": {
+      "path": "/home/hatch/workspace/research_notes/muse-takeover-20261228/langfeed2-1640/registry/build_registry.py",
+      "bytes": 12351,
+      "sha256": "91c872d7333948a9d72b531ece660857365a01bd6ea5f2580481c3227b475acb",
+      "utf8_bom": false,
+      "crlf_count": 0,
+      "lf_count": 293,
+      "ends_with_crlf": false
+    }
+  },
+  "verification": {
+    "outputs_reread_and_asserted": true,
+    "existing_coverage_rows_unchanged": true,
+    "additions_fields_verbatim_vs_unified": true,
+    "new_record_ids_unique_and_not_in_existing": true,
+    "published_or_uploaded": false
+  }
+}

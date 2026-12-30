@@ -1,0 +1,17 @@
+{
+ "before": {
+  "coverage": 28848,
+  "indexed_cov": 2089,
+  "index_rows": 2106
+ },
+ "after": {
+  "coverage": 28849,
+  "indexed_cov": 2129,
+  "index_rows": 2153,
+  "new_languages_indexed": 40,
+  "ancient_files": 47,
+  "ancient_words": 258810
+ },
+ "registry_additions": 1087,
+ "unavailable_documented": 10
+}
