@@ -1,0 +1,98 @@
+key,name,iso,source,reason
+glottolog:akhm1237,Akhmimic,,Coptic Scriptorium,not present in Coptic Scriptorium corpora directory listing
+glottolog:akka1240,Akkadian,akk,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:ammo1234,Ammonite,qgg,inscriptions,attestation is a handful of short inscriptions/ostraca; no open pooled corpus >=100 words obtained
+glottolog:amor1239,Amorite,,names/glosses,known only from personal names in Akkadian texts; no continuous text
+glottolog:anci1244,Ancient Hebrew,hbo,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:anci1248,Ancient Ligurian,xlg,LexLep / names,known mainly from names; LexLep Ligurian material too small/mixed to pool >=100 words
+iso639-3:xaq,Aquitanian,xaq,names/glosses,known only from personal/divine names in Latin inscriptions; no continuous text
+glottolog:arca1234,Arcado-Cypriot Greek,,inscriptions,inscription-only dialect; no open pooled corpus obtained in this batch
+glottolog:arch1247,Archaic Irish (7th century),,CELT / ISOS,no CELT text identified for Archaic Irish stage; Irish Script on Screen is manuscript images with few transcriptions
+glottolog:aves1237,Avestan,ave,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:bact1239,Bactrian,xbc,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:bibl1238,Biblical Hebrew,,he.wikisource,not completed in this batch before stop order; Hebrew Wikisource chapter pages are template transclusions
+glottolog:camu1235,Camunic,xcc,LexLep,Camunic inscriptions in Lexicon Leponticum area are very short; no separable >=100-word pool obtained
+glottolog:cari1274,Carian,xcr,TITUS,TITUS Carian corpus is members-only; no other open pooled transliteration corpus obtained
+glottolog:chur1257,Church Slavic,chu,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:cisa1237,Cisalpine Gaulish,xcg,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:clas1252,Classical Syriac,syc,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:copt1239,Coptic,cop,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:crim1255,Crimean Gothic,,"TITUS: Busbecq's account of Crimean Gothic, wordlist forms only (Latin glosses removed)",only 78 words obtained from source; below 100-word minimum
+iso639-3:xcb,Cumbric,xcb,names/glosses,known only from names/place-names and a few legal terms; no continuous text
+glottolog:cune1239,Cuneiform Luwian,xlu,TITUS / Luwian Corpus,TITUS Luwian corpus members-only; web-corpora.net Luwian Corpus is a frameset search UI with no bulk text obtained
+glottolog:daci1234,Dacian,xdc,names/glosses,known only from names and plant-name glosses; no continuous text
+glottolog:oldi1245,Early Irish,sga,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:east2681,Eastern Syriac,,Syriaca / CAL,Syriaca is bibliography/gazetteer not a text corpus; Eastern/Western attribution by author region not separable from indexed Classical Syriac
+glottolog:edom1234,Edomite,xdm,inscriptions,attestation is a handful of short inscriptions; below 100 words of continuous text
+glottolog:egyp1246,Egyptian (Ancient),egy,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:elam1244,Elamite,elx,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:etru1241,Etruscan,ett,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:fayy1237,Fayyumic,,Coptic Scriptorium,not present in Coptic Scriptorium corpora directory listing
+glottolog:goth1244,Gothic,got,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:guti1235,Gutian,,names/glosses,known only from a king list and names; no continuous text
+glottolog:hadr1235,Hadrami,xhd,DASI,"DASI behind Anubis bot proof-of-work, not bypassed; no bulk download endpoint found"
+glottolog:hatt1246,Hattic,xht,Hittite texts,"attested in passages embedded in Hittite ritual texts; TITUS corpora members-only, no separable open corpus obtained"
+,Hieratic,,UD Egyptian / ORAEC,"Hieratic is a script, not a separate registry language; hieratic texts are transliterated under Old/Middle/Late Egyptian in this batch"
+glottolog:hier1240,Hieroglyphic Luwian,hlu,TITUS,TITUS Luwian corpus members-only; no open pooled corpus obtained
+langlist:himyaritic,Himyaritic,,DASI,"DASI behind Anubis bot proof-of-work, not bypassed; Himyaritic attestation largely Sabaic-script inscriptions in DASI"
+glottolog:hitt1242,Hittite,hit,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:hurr1240,Hurrian,xhu,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:iber1250,Iberian,xib,Hesperia / Wikipedia,"no open pooled transliteration corpus obtained: Hesperia language search timed out (30s) and Wikipedia gives only isolated forms; Iberian inscriptions are mostly short name stamps on coins/ceramics, long lead tablets not available as open plain text"
+glottolog:illy1234,Illyrian,xil,names/glosses,known only from names/glosses; no continuous text
+glottolog:impe1235,Imperial Aramaic (700-300 BCE),arc,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:anci1242,Ionic-Attic Ancient Greek,grc,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:iris1253,Irish,gle,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:jurc1239,Jurchen,juc,inscriptions,attestation is inscriptions/glossaries in Jurchen script; no open transliterated corpus obtained
+glottolog:kass1244,Kassite,,names/glosses,known only from names and a small vocabulary list; no continuous text
+glottolog:late1257,Late Babylonian,,CDLI catalogue,no Akkadian catalogue records with period starting 'Late Babylonian' in CDLI bulk dump (353395 catalogue rows streamed); Late Babylonian material is filed under Neo-Babylonian/Hellenistic periods
+glottolog:lati1261,Latin,lat,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:lusi1235,Lusitanian,xls,"All six sizeable Lusitanian inscriptions (Cabeço das Fráguas, Lamas de Moledo, Arroyo de la Luz, Ribeira da Venda etc.) pooled via English Wikipedia; Hesperia search timed out",only 94 words obtained from source; below 100-word minimum
+glottolog:lyci1241,Lycian A,xlc,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:lyco1237,Lycopolitan,,Coptic Scriptorium,not present in Coptic Scriptorium corpora directory listing
+glottolog:midd1344,Middle Chinese,ltc,ctext / Wikisource,reconstructed pronunciation stage; no distinct written corpus separable from Classical Chinese texts; ctext API requires authentication
+glottolog:midd1317,Middle English,enm,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+iso639-3:htx,Middle Hittite,htx,TITUS,"TITUS Hittite corpus members-only; stage attribution of open Hittite texts not separable, generic Hittite already indexed"
+glottolog:midd1363,Middle Welsh,wlm,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:myce1242,Mycenaean Greek,,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+iso639-3:nei,Neo-Hittite,nei,TITUS,"TITUS Hittite corpus members-only; stage attribution not separable, generic Hittite already indexed"
+glottolog:nort1401,North Picene,nrp,CEIPoM,not present in CEIPoM; attestation is one long unread inscription plus short texts
+glottolog:numi1241,Numidian,nxm,inscriptions,Libyco-Berber inscriptions mostly short funerary name formulae; no open pooled transliteration obtained
+glottolog:oldc1247,Old Coptic,,Coptic Scriptorium,not present in Coptic Scriptorium corpora directory listing; attestation is glosses/short magical texts
+glottolog:oldc1254,Old Cornish,,Vocabularium Cornicum,"surviving text is a Latin-Old Cornish glossary (wordlist), not continuous text; no open plain-text glossary obtained"
+glottolog:olde1238,Old English (ca. 450-1100),ang,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:fran1264,Old Frankish,frk,Oaths of Strasbourg,surviving continuous text (Strasbourg Oaths) is under 100 words; rest is names/glosses in Latin texts
+glottolog:oldf1239,Old French (842-ca. 1400),fro,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:oldh1241,Old High German (ca. 750-1050),goh,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+iso639-3:oht,Old Hittite,oht,TITUS,TITUS Old Hittite corpus members-only; generic Hittite already indexed
+glottolog:oldn1244,Old Norse,non,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:oldp1255,Old Persian,ope,registry check,duplicate registry record (ope) of already-indexed Old Persian (ca. 600-400 B.C.) peo; not redone
+glottolog:oldp1254,Old Persian (ca. 600-400 B.C.),peo,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:osca1245,Oscan,osc,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:pahl1241,Pahlavi,pal,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:pala1331,Palaic,plq,TITUS,TITUS Palaic corpus members-only; attestation is a few ritual passages in Hittite texts
+glottolog:pali1273,Pali,pli,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:part1239,Parthian,xpr,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:phoe1239,Phoenician,phn,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:pict1238,Pictish,xpi,names/glosses,known only from names and a few ogam inscriptions; no continuous text >=100 words
+glottolog:pisi1234,Pisidian,xps,TITUS: Corpus of Pisidian Inscriptions (Brixhe conspectus),only 48 words obtained from source; below 100-word minimum
+glottolog:puni1241,Punic,xpu,inscriptions,no open pooled Punic inscription corpus obtained; Phoenician generic already indexed
+glottolog:qata1238,Qatabanian,xqt,DASI,"DASI (dasi.cnr.it) behind Anubis bot proof-of-work, not bypassed; no bulk download endpoint found"
+glottolog:saba1279,Sabaic,xsa,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:sabi1245,Sabine,sbv,CEIPoM,not present in CEIPoM language varieties; attestation is glosses/names
+glottolog:sans1269,Sanskrit,san,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:saur1252,Sauraseni Prakrit,psu,GRETIL,"Sauraseni occurs mixed in drama Prakrit passages; no separable open text obtained (GRETIL Prakrit texts are Ardhamagadhi, already indexed as Prakrit)"
+iso639-3:xsc,Scythian,xsc,names/glosses,known only from names/glosses in Greek sources; no continuous text
+glottolog:side1240,Sidetic,xsd,inscriptions,a few short inscriptions only; below 100 words
+glottolog:sogd1245,Sogdian,sog,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:sume1241,Sumerian,sux,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:tart1237,Tartessian,txr,Hesperia,"Hesperia language search timed out (30s); Southwestern inscriptions mostly short funerary formulae, no open pooled text obtained"
+glottolog:taym1240,Taymanitic,,"OCIANA (Online Corpus of the Inscriptions of Ancient North Arabia): Taymanitic inscription transliterations pooled (0 inscriptions, direct records; search requires verification)",only 0 words obtained from source; below 100-word minimum
+langlist:thamudic,Thamudic,,"OCIANA (Online Corpus of the Inscriptions of Ancient North Arabia): Thamudic inscription transliterations pooled (0 inscriptions, direct records; search requires verification)",only 0 words obtained from source; below 100-word minimum
+glottolog:thra1250,Thracian,txh,inscriptions,a few short inscriptions only; below 100 words of readable continuous text
+langlist:tocharian-a,Tocharian A,,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:ugar1238,Ugaritic,uga,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:umbr1253,Umbrian,xum,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:vest1239,Vestinian,xvs,CEIPoM,not present in CEIPoM language varieties; attestation is a few short inscriptions
+glottolog:vols1237,Volscian,xvo,CEIPoM (Corpus of the Epigraphy of the Italian Peninsula): Volscian inscription tokens pooled by text,only 64 words obtained from source; below 100-word minimum
+glottolog:wels1247,Welsh,cym,registry check,already indexed in registry (3655/28849); not redone per task (only non-indexed)
+glottolog:west2764,Western Syriac,,Syriaca / CAL,Syriaca is bibliography/gazetteer not a text corpus; Eastern/Western attribution not separable from indexed Classical Syriac

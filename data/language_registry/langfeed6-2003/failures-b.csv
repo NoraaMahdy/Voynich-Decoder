@@ -1,0 +1,864 @@
+key,name,reason,detail
+glottolog:abai1241,Abai Tubu-Abai Sembuak,below_100_strict,distinct_forms=50; sentence_words=0; total_words=51; sources=1
+glottolog:abam1239,Abam,below_100_strict,distinct_forms=94; sentence_words=0; total_words=94; sources=1
+glottolog:abar1239,Abar,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:adan1252,West Alor,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:admi1239,Admiralty Islands,below_100_strict,distinct_forms=6; sentence_words=0; total_words=6; sources=1
+glottolog:aghe1241,Aghem-Weh,below_100_strict,distinct_forms=32; sentence_words=0; total_words=32; sources=1
+glottolog:aitu1237,Aitutaki,below_100_strict,distinct_forms=28; sentence_words=0; total_words=30; sources=1
+glottolog:akoo1247,Ako,below_100_strict,distinct_forms=73; sentence_words=0; total_words=92; sources=1
+glottolog:akpa1243,Akpafu,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:akun1239,Akunnu,below_100_strict,distinct_forms=36; sentence_words=0; total_words=36; sources=1
+glottolog:alab1255,Alabat-Manide Agta,below_100_strict,distinct_forms=42; sentence_words=0; total_words=42; sources=1
+glottolog:alas1254,Alas,below_100_strict,distinct_forms=22; sentence_words=0; total_words=22; sources=1
+glottolog:alba1268,Albanian-Tosk,below_100_strict,distinct_forms=43; sentence_words=0; total_words=43; sources=2
+glottolog:alii1241,Ali (Papua New Guinea),below_100_strict,distinct_forms=35; sentence_words=0; total_words=35; sources=1
+glottolog:amam1246,Amam,below_100_strict,distinct_forms=65; sentence_words=0; total_words=66; sources=1
+glottolog:ambe1246,Ambermo,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:ambr1240,Ambrym,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:ampa1240,Ampana-Togian,below_100_strict,distinct_forms=98; sentence_words=0; total_words=99; sources=2
+glottolog:anam1251,Anambe of Ehrenreich,below_100_strict,distinct_forms=85; sentence_words=0; total_words=91; sources=2
+glottolog:anau1243,Anauyá,below_100_strict,distinct_forms=49; sentence_words=0; total_words=49; sources=1
+glottolog:andr1246,Andro,below_100_strict,distinct_forms=33; sentence_words=0; total_words=38; sources=1
+glottolog:andr1247,Andri,below_100_strict,distinct_forms=34; sentence_words=0; total_words=34; sources=1
+glottolog:anga1314,Angal Mendi,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:apoi1238,Apoi,below_100_strict,distinct_forms=37; sentence_words=0; total_words=39; sources=1
+glottolog:apso1237,Apsokok,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:arai1239,Araicu,below_100_strict,distinct_forms=68; sentence_words=0; total_words=68; sources=1
+glottolog:aral1244,Aralle,below_100_strict,distinct_forms=32; sentence_words=0; total_words=33; sources=1
+glottolog:aran1263,Upper Arrernte,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:arap1279,Arapesh,below_100_strict,distinct_forms=83; sentence_words=0; total_words=83; sources=1
+glottolog:arar1265,Arara-Shawanawa,below_100_strict,distinct_forms=46; sentence_words=0; total_words=46; sources=1
+glottolog:araw1283,Arawe,below_100_strict,distinct_forms=42; sentence_words=0; total_words=42; sources=2
+glottolog:arif1240,Arifama,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:arig1247,Arigidí,below_100_strict,distinct_forms=36; sentence_words=0; total_words=36; sources=1
+glottolog:arog1238,Arogbo,below_100_strict,distinct_forms=43; sentence_words=0; total_words=49; sources=1
+glottolog:arom1238,Aroma,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:arop1244,Arop (Poonoo),below_100_strict,distinct_forms=61; sentence_words=0; total_words=61; sources=1
+glottolog:arua1262,Aruáshi,below_100_strict,distinct_forms=10; sentence_words=0; total_words=10; sources=1
+glottolog:arua1264,Aruan,below_100_strict,distinct_forms=55; sentence_words=0; total_words=55; sources=1
+glottolog:aruu1241,Aru,below_100_strict,distinct_forms=6; sentence_words=0; total_words=6; sources=1
+glottolog:ashe1274,Asheninka,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:ashi1243,Ashing,below_100_strict,distinct_forms=45; sentence_words=0; total_words=46; sources=1
+glottolog:asma1256,Asmat-Kamrau Bay,below_100_strict,distinct_forms=32; sentence_words=0; total_words=32; sources=1
+glottolog:asma1257,Asmat,below_100_strict,distinct_forms=0; sentence_words=27; total_words=27; sources=1
+glottolog:atan1241,West Sogeram,below_100_strict,distinct_forms=61; sentence_words=0; total_words=61; sources=1
+glottolog:auch1238,Auchi,below_100_strict,distinct_forms=25; sentence_words=0; total_words=25; sources=1
+glottolog:auni1244,Auni,below_100_strict,distinct_forms=32; sentence_words=0; total_words=34; sources=2
+glottolog:auya1234,Auyana,below_100_strict,distinct_forms=97; sentence_words=0; total_words=97; sources=1
+glottolog:awak1251,Awake,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:awyu1264,Awyu,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:ayom1234,Ayomán,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:baal1234,Baale-Olam,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:baam1237,Ba'amang,below_100_strict,distinct_forms=15; sentence_words=0; total_words=15; sources=1
+glottolog:babo1241,Babong,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:bada1262,Bada,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:bafa1248,Bafaw,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:bahu1238,Bahuanaic,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:baic1239,Baic,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:bala1300,Balanta,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:bale1253,Balep,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:balo1262,Balondo,below_100_strict,distinct_forms=40; sentence_words=0; total_words=42; sources=1
+glottolog:bamb1267,Bambili,below_100_strict,distinct_forms=33; sentence_words=0; total_words=33; sources=1
+glottolog:bami1239,Bamileke,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:bamm1240,Bam,below_100_strict,distinct_forms=44; sentence_words=0; total_words=44; sources=1
+glottolog:bana1307,Banawa,below_100_strict,distinct_forms=43; sentence_words=0; total_words=43; sources=2
+glottolog:band1339,Bandjalangic,below_100_strict,distinct_forms=2; sentence_words=3; total_words=5; sources=2
+glottolog:bane1245,Baneka,below_100_strict,distinct_forms=43; sentence_words=0; total_words=45; sources=1
+glottolog:bang1338,Bangni,below_100_strict,distinct_forms=91; sentence_words=0; total_words=91; sources=1
+glottolog:bang1369,Bangru,below_100_strict,distinct_forms=42; sentence_words=0; total_words=42; sources=1
+glottolog:bani1262,Baniwa do Alto Icana,below_100_strict,distinct_forms=84; sentence_words=0; total_words=84; sources=2
+glottolog:bara1347,Barau,below_100_strict,distinct_forms=43; sentence_words=0; total_words=43; sources=1
+glottolog:bara1376,Baraic,below_100_strict,distinct_forms=96; sentence_words=0; total_words=96; sources=1
+glottolog:bare1275,Bareji (Gaina),below_100_strict,distinct_forms=23; sentence_words=0; total_words=23; sources=1
+glottolog:bart1238,Bartangi,below_100_strict,distinct_forms=1; sentence_words=0; total_words=2; sources=1
+glottolog:baru1268,Baruga-Doghoro,below_100_strict,distinct_forms=1; sentence_words=0; total_words=2; sources=1
+glottolog:basa1277,Basan,below_100_strict,distinct_forms=39; sentence_words=0; total_words=41; sources=1
+glottolog:basu1243,Basum,below_100_strict,distinct_forms=20; sentence_words=0; total_words=20; sources=1
+glottolog:bate1263,Batek Nong,below_100_strict,distinct_forms=34; sentence_words=0; total_words=34; sources=1
+glottolog:batu1259,Batu Merah,below_100_strict,distinct_forms=43; sentence_words=0; total_words=46; sources=1
+glottolog:bayo1262,Bayot,below_100_strict,distinct_forms=27; sentence_words=0; total_words=30; sources=1
+glottolog:bell1263,Bella Bella,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:beto1237,Betoi,below_100_strict,distinct_forms=21; sentence_words=0; total_words=21; sources=1
+glottolog:bibl1238,Biblical Hebrew,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=1
+glottolog:bijo1239,Bijogo,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:bina1273,Binaharic,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:bina1274,Binahari-Ma,below_100_strict,distinct_forms=42; sentence_words=0; total_words=42; sources=1
+glottolog:bisa1270,Bisaya-Lotud,below_100_strict,distinct_forms=48; sentence_words=0; total_words=50; sources=1
+glottolog:blaa1241,Blaan,below_100_strict,distinct_forms=55; sentence_words=0; total_words=56; sources=2
+glottolog:boaz1244,Boazi,below_100_strict,distinct_forms=21; sentence_words=0; total_words=21; sources=1
+glottolog:bobo1253,Bobo,below_100_strict,distinct_forms=3; sentence_words=0; total_words=5; sources=1
+glottolog:bodo1270,Bodoe,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:bogo1240,Bogongo,below_100_strict,distinct_forms=33; sentence_words=0; total_words=33; sources=1
+glottolog:boho1237,Boholano,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:boht1239,Bohtan,below_100_strict,distinct_forms=44; sentence_words=0; total_words=45; sources=1
+glottolog:bohu1238,Bohuai,below_100_strict,distinct_forms=4; sentence_words=0; total_words=4; sources=1
+glottolog:boki1239,Boki,below_100_strict,distinct_forms=32; sentence_words=0; total_words=33; sources=1
+glottolog:boma1251,Boma Nord,below_100_strict,distinct_forms=88; sentence_words=0; total_words=88; sources=2
+glottolog:bona1252,Bonarua,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:born1254,Borneo Coast Bajaw,below_100_strict,distinct_forms=6; sentence_words=0; total_words=7; sources=1
+glottolog:boro1278,Boro (Papua New Guinea),below_100_strict,distinct_forms=97; sentence_words=0; total_words=97; sources=1
+glottolog:bosa1245,Bosavi,below_100_strict,distinct_forms=48; sentence_words=0; total_words=48; sources=1
+glottolog:bott1237,Botteng,below_100_strict,distinct_forms=33; sentence_words=0; total_words=34; sources=1
+glottolog:boun1247,Bouni,below_100_strict,distinct_forms=67; sentence_words=0; total_words=67; sources=1
+glottolog:braj1243,Braj Bhasha,below_100_strict,distinct_forms=93; sentence_words=0; total_words=94; sources=1
+glottolog:brou1236,Brou-So,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:buin1248,Buin,below_100_strict,distinct_forms=72; sentence_words=0; total_words=72; sources=1
+glottolog:bulu1255,Bulu,below_100_strict,distinct_forms=99; sentence_words=0; total_words=101; sources=1
+glottolog:bumo1235,Bumo,below_100_strict,distinct_forms=41; sentence_words=0; total_words=43; sources=1
+glottolog:buru1328,Burun,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=1
+glottolog:bush1249,Bush Mengen,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:buta1242,Butam,below_100_strict,distinct_forms=46; sentence_words=0; total_words=46; sources=1
+glottolog:bwam1247,Bwamu,below_100_strict,distinct_forms=27; sentence_words=0; total_words=27; sources=1
+glottolog:cair1238,Cairene Arabic,below_100_strict,distinct_forms=98; sentence_words=0; total_words=98; sources=1
+glottolog:cari1280,Cariay,below_100_strict,distinct_forms=67; sentence_words=0; total_words=67; sources=2
+glottolog:cent2073,Central Manggarai,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:cent2080,Central Luzon,below_100_strict,distinct_forms=49; sentence_words=0; total_words=49; sources=1
+glottolog:cent2110,Central Tariku,below_100_strict,distinct_forms=43; sentence_words=0; total_words=43; sources=1
+glottolog:cent2120,Chimbu-Wahgi,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:cent2247,Central-Yaosakor Asmat,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:cent2300,Central Ju,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:cent2314,Central Chong,below_100_strict,distinct_forms=97; sentence_words=0; total_words=109; sources=2
+glottolog:cent2352,Central Northern Dutch,below_100_strict,distinct_forms=0; sentence_words=0; total_words=0; sources=1
+glottolog:cent2353,Central Southern Dutch,below_100_strict,distinct_forms=0; sentence_words=0; total_words=0; sources=1
+glottolog:chai1252,Chai,below_100_strict,distinct_forms=0; sentence_words=2; total_words=2; sources=1
+glottolog:chai1254,Chairel,below_100_strict,distinct_forms=85; sentence_words=0; total_words=104; sources=1
+glottolog:chal1270,Chalon,below_100_strict,distinct_forms=22; sentence_words=0; total_words=25; sources=1
+glottolog:chan1296,Chaná,below_100_strict,distinct_forms=35; sentence_words=0; total_words=40; sources=1
+glottolog:chan1324,Changuena,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:chap1269,Chapakura,below_100_strict,distinct_forms=83; sentence_words=0; total_words=86; sources=2
+glottolog:chia1261,Chiapas-Jitotolteco Zoque,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:chil1278,Chil,below_100_strict,distinct_forms=25; sentence_words=0; total_words=25; sources=1
+glottolog:chil1279,Chil (Koho),below_100_strict,distinct_forms=94; sentence_words=0; total_words=102; sources=1
+glottolog:chin1488,Chinantec Group V,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:chiq1253,Chiquitano,below_100_strict,distinct_forms=67; sentence_words=0; total_words=67; sources=1
+glottolog:chir1295,Chiriguanic,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:chol1286,Cholan-Tzeltalan,below_100_strict,distinct_forms=57; sentence_words=0; total_words=71; sources=1
+glottolog:chon1248,Chono,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:chuj1249,Chujean,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:chwa1242,Chwaka,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:clas1256,Classical Armenian,below_100_strict,distinct_forms=64; sentence_words=0; total_words=127; sources=2
+glottolog:coas1297,Coastal Binanderean,below_100_strict,distinct_forms=47; sentence_words=0; total_words=47; sources=1
+glottolog:coas1300,Coast Tsimshian,below_100_strict,distinct_forms=59; sentence_words=0; total_words=59; sources=2
+glottolog:coat1239,Coatlín Mixe,below_100_strict,distinct_forms=7; sentence_words=0; total_words=7; sources=1
+glottolog:coat1242,Coatlan-Loxicha Zapotec,below_100_strict,distinct_forms=39; sentence_words=0; total_words=43; sources=1
+glottolog:coco1262,Coconucan,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:cola1238,Colán,below_100_strict,distinct_forms=6; sentence_words=0; total_words=6; sources=1
+glottolog:colo1257,Colombia-Ecuador Quechua,below_100_strict,distinct_forms=9; sentence_words=0; total_words=10; sources=1
+glottolog:como1260,Comorian Bantu,below_100_strict,distinct_forms=3; sentence_words=0; total_words=4; sources=1
+glottolog:cora1261,Corachol-Aztecan,below_100_strict,distinct_forms=48; sentence_words=0; total_words=48; sources=1
+glottolog:csan1238,Csángó,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:cuda1238,Cudaxar,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:cuic1234,Cuicatec,below_100_strict,distinct_forms=48; sentence_words=0; total_words=48; sources=2
+glottolog:cuic1235,Cuica,below_100_strict,distinct_forms=32; sentence_words=0; total_words=32; sources=1
+glottolog:daaa1238,Da'a,below_100_strict,distinct_forms=39; sentence_words=0; total_words=40; sources=1
+glottolog:dako1259,Santee-Sisseton,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:dakp1243,Dakpa,below_100_strict,distinct_forms=61; sentence_words=0; total_words=71; sources=1
+glottolog:dang1261,Dang,below_100_strict,distinct_forms=36; sentence_words=0; total_words=36; sources=1
+glottolog:dang1263,Dangal,below_100_strict,distinct_forms=47; sentence_words=0; total_words=47; sources=2
+glottolog:daya1246,Dayang Pumi,below_100_strict,distinct_forms=54; sentence_words=0; total_words=54; sources=1
+glottolog:deba1238,Debao-Jingxi-Nung,below_100_strict,distinct_forms=7; sentence_words=0; total_words=7; sources=1
+glottolog:dela1250,Delang,below_100_strict,distinct_forms=53; sentence_words=0; total_words=53; sources=2
+glottolog:dezf1239,Dezfuli,below_100_strict,distinct_forms=27; sentence_words=0; total_words=27; sources=1
+glottolog:diso1238,Disoha,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:dogo1299,Dogon,below_100_strict,distinct_forms=33; sentence_words=0; total_words=35; sources=2
+glottolog:doho1239,Dohoi,below_100_strict,distinct_forms=17; sentence_words=0; total_words=17; sources=1
+glottolog:dong1296,Dongo Kresh,below_100_strict,distinct_forms=88; sentence_words=0; total_words=89; sources=1
+glottolog:dong1302,Donggo,below_100_strict,distinct_forms=15; sentence_words=0; total_words=15; sources=1
+glottolog:doro1265,Dorogori,below_100_strict,distinct_forms=93; sentence_words=0; total_words=93; sources=1
+glottolog:drag1234,Drag-yab,below_100_strict,distinct_forms=37; sentence_words=0; total_words=37; sources=1
+glottolog:dusu1279,Dusur,below_100_strict,distinct_forms=29; sentence_words=0; total_words=29; sources=1
+glottolog:east2384,East Olodiama,below_100_strict,distinct_forms=43; sentence_words=0; total_words=45; sources=1
+glottolog:east2385,East Tarakiri,below_100_strict,distinct_forms=37; sentence_words=0; total_words=38; sources=1
+glottolog:east2446,Eastern Fijian,below_100_strict,distinct_forms=30; sentence_words=0; total_words=30; sources=1
+glottolog:east2478,East Manobo,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:east2493,East Formosan,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:east2494,Eastern Eleman,below_100_strict,distinct_forms=14; sentence_words=0; total_words=14; sources=1
+glottolog:east2502,East Tariku,below_100_strict,distinct_forms=60; sentence_words=0; total_words=60; sources=1
+glottolog:east2541,Eastern Swampy Cree,below_100_strict,distinct_forms=22; sentence_words=0; total_words=22; sources=1
+glottolog:east2716,Eastern Maric,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:east2733,Lakalei-Idate,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:east2767,East Sogeram,below_100_strict,distinct_forms=74; sentence_words=0; total_words=74; sources=1
+glottolog:east2773,Eastern Newari,below_100_strict,distinct_forms=0; sentence_words=9; total_words=9; sources=1
+glottolog:east2898,East Viti Levu,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:east2902,East Tusom,below_100_strict,distinct_forms=85; sentence_words=0; total_words=86; sources=1
+glottolog:efat1236,Efate,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:efut1241,Efutu,below_100_strict,distinct_forms=33; sentence_words=0; total_words=34; sources=1
+glottolog:ekpa1238,Ekparabong,below_100_strict,distinct_forms=35; sentence_words=0; total_words=35; sources=1
+glottolog:ekpe1250,Ekpetiama,below_100_strict,distinct_forms=38; sentence_words=0; total_words=41; sources=1
+glottolog:elat1240,Elat,below_100_strict,distinct_forms=16; sentence_words=0; total_words=16; sources=1
+glottolog:elun1242,Elung,below_100_strict,distinct_forms=43; sentence_words=0; total_words=43; sources=1
+glottolog:emir1237,Emira,below_100_strict,distinct_forms=6; sentence_words=0; total_words=6; sources=2
+glottolog:endo1242,Endo,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=2
+glottolog:enen1239,Enenga,below_100_strict,distinct_forms=81; sentence_words=0; total_words=82; sources=1
+glottolog:enet1250,Enets,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:enga1251,Engan,below_100_strict,distinct_forms=23; sentence_words=0; total_words=23; sources=1
+glottolog:ennn1242,En (China),below_100_strict,distinct_forms=76; sentence_words=0; total_words=76; sources=1
+glottolog:esca1235,Escarpment Dogon,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:farw1236,Far West Lakes Plain,below_100_strict,distinct_forms=57; sentence_words=0; total_words=57; sources=1
+glottolog:fini1244,Finisterre-Huon,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:foii1242,Foi (Iau),below_100_strict,distinct_forms=37; sentence_words=0; total_words=37; sources=1
+glottolog:fore1266,Pur Nenets,below_100_strict,distinct_forms=4; sentence_words=0; total_words=4; sources=1
+glottolog:fore1274,Forest Nenets,below_100_strict,distinct_forms=4; sentence_words=0; total_words=4; sources=1
+glottolog:foxx1245,Fox,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=1
+glottolog:fraf1238,Frafra,below_100_strict,distinct_forms=29; sentence_words=0; total_words=29; sources=1
+glottolog:fran1271,Frans Vlaams,below_100_strict,distinct_forms=42; sentence_words=0; total_words=43; sources=1
+glottolog:furu1238,Furupagha,below_100_strict,distinct_forms=40; sentence_words=0; total_words=44; sources=1
+glottolog:gabi1241,Gabiano,below_100_strict,distinct_forms=37; sentence_words=0; total_words=43; sources=1
+glottolog:gads1260,Gadsup-Agarabi,below_100_strict,distinct_forms=43; sentence_words=0; total_words=43; sources=1
+glottolog:gahu1246,Gahuku,below_100_strict,distinct_forms=68; sentence_words=0; total_words=72; sources=1
+glottolog:galw1238,Galwa,below_100_strict,distinct_forms=59; sentence_words=0; total_words=61; sources=1
+glottolog:gama1253,Gamaewe,below_100_strict,distinct_forms=94; sentence_words=0; total_words=94; sources=1
+glottolog:garm1243,Garmsiri,below_100_strict,distinct_forms=2; sentence_words=0; total_words=3; sources=1
+glottolog:gasc1240,Gascon,below_100_strict,distinct_forms=45; sentence_words=0; total_words=45; sources=1
+glottolog:gawi1240,Gawir,below_100_strict,distinct_forms=51; sentence_words=0; total_words=51; sources=1
+glottolog:gazi1245,Gazi,below_100_strict,distinct_forms=27; sentence_words=0; total_words=27; sources=1
+glottolog:gbam1238,Gbambiya,below_100_strict,distinct_forms=87; sentence_words=0; total_words=91; sources=1
+glottolog:gbar1235,Gbarain,below_100_strict,distinct_forms=36; sentence_words=0; total_words=39; sources=1
+glottolog:gbay1279,Gbaya-Manza-Ngbaka,below_100_strict,distinct_forms=5; sentence_words=0; total_words=8; sources=1
+glottolog:gbey1243,Gbeya,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:gbii1241,Gbi,below_100_strict,distinct_forms=32; sentence_words=0; total_words=32; sources=1
+glottolog:gbug1239,Gbugyar,below_100_strict,distinct_forms=32; sentence_words=0; total_words=33; sources=1
+glottolog:gela1265,Gelaoic,below_100_strict,distinct_forms=2; sentence_words=0; total_words=4; sources=1
+glottolog:geli1237,Gelimi,below_100_strict,distinct_forms=21; sentence_words=0; total_words=21; sources=1
+glottolog:geng1244,Gengele,below_100_strict,distinct_forms=37; sentence_words=0; total_words=41; sources=1
+glottolog:ghaa1238,Hangala,below_100_strict,distinct_forms=38; sentence_words=0; total_words=39; sources=1
+glottolog:gida1240,Gidabal,below_100_strict,distinct_forms=43; sentence_words=0; total_words=43; sources=1
+glottolog:gobe1239,Gobeze,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=1
+glottolog:goro1272,Goroka,below_100_strict,distinct_forms=62; sentence_words=0; total_words=62; sources=1
+glottolog:goro1273,Gorontalic,below_100_strict,distinct_forms=17; sentence_words=0; total_words=17; sources=1
+glottolog:goul1242,Goulfey,below_100_strict,distinct_forms=12; sentence_words=0; total_words=12; sources=1
+glottolog:grea1284,Greater Central Philippine,below_100_strict,distinct_forms=23; sentence_words=0; total_words=23; sources=1
+glottolog:greb1257,Grebo,below_100_strict,distinct_forms=33; sentence_words=35; total_words=68; sources=2
+glottolog:gree1280,Greenlandic Inuit,below_100_strict,distinct_forms=9; sentence_words=0; total_words=10; sources=1
+glottolog:guac1239,Guachi,below_100_strict,distinct_forms=29; sentence_words=0; total_words=29; sources=1
+glottolog:guah1254,Guahibo-Playero,below_100_strict,distinct_forms=5; sentence_words=0; total_words=6; sources=1
+glottolog:guam1236,Guamo,below_100_strict,distinct_forms=51; sentence_words=0; total_words=52; sources=1
+glottolog:guia1241,Guiam,below_100_strict,distinct_forms=85; sentence_words=0; total_words=85; sources=1
+glottolog:guma1252,Kunwinjku,below_100_strict,distinct_forms=4; sentence_words=0; total_words=4; sources=1
+glottolog:guya1250,Guyambal,below_100_strict,distinct_forms=25; sentence_words=0; total_words=25; sources=1
+glottolog:gwar1240,Gwara,below_100_strict,distinct_forms=30; sentence_words=0; total_words=30; sources=1
+glottolog:haii1241,Hai,below_100_strict,distinct_forms=94; sentence_words=0; total_words=97; sources=1
+glottolog:hare1244,Hare,below_100_strict,distinct_forms=35; sentence_words=0; total_words=35; sources=1
+glottolog:haru1243,Harua,below_100_strict,distinct_forms=22; sentence_words=0; total_words=22; sources=1
+glottolog:hava1249,Havasupai,below_100_strict,distinct_forms=28; sentence_words=0; total_words=28; sources=1
+glottolog:head1238,Nungon,below_100_strict,distinct_forms=32; sentence_words=0; total_words=34; sources=1
+glottolog:heil1247,Heiltsuk,below_100_strict,distinct_forms=44; sentence_words=0; total_words=44; sources=2
+glottolog:hibi1242,Hibito-Cholon,below_100_strict,distinct_forms=20; sentence_words=0; total_words=20; sources=1
+glottolog:high1274,Highland Bali,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:hima1250,Himachali,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:hini1234,Hinihon,below_100_strict,distinct_forms=37; sentence_words=0; total_words=38; sources=1
+glottolog:hkon1236,Hkongso,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:hmon1337,Hmongic,below_100_strict,distinct_forms=74; sentence_words=0; total_words=147; sources=1
+glottolog:hoan1238,Hoanya,below_100_strict,distinct_forms=40; sentence_words=0; total_words=46; sources=1
+glottolog:hong1242,Hongfeng Gelao,below_100_strict,distinct_forms=37; sentence_words=0; total_words=37; sources=1
+glottolog:huaa1250,Hua (Yagaria),below_100_strict,distinct_forms=88; sentence_words=0; total_words=88; sources=1
+glottolog:hual1240,Central Lisu,below_100_strict,distinct_forms=58; sentence_words=0; total_words=58; sources=1
+glottolog:huas1241,Huastecan Mayan,below_100_strict,distinct_forms=4; sentence_words=0; total_words=6; sources=1
+glottolog:huas1257,Huasteca Nahuatl,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:huav1256,Huavean,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:huhe1234,Huhehaote,below_100_strict,distinct_forms=11; sentence_words=0; total_words=11; sources=1
+glottolog:hupa1240,Hupa,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=2
+glottolog:iaib1239,Iaibu,below_100_strict,distinct_forms=79; sentence_words=0; total_words=80; sources=1
+glottolog:iame1239,Iamega,below_100_strict,distinct_forms=95; sentence_words=0; total_words=95; sources=1
+glottolog:iduw1238,Iduwini,below_100_strict,distinct_forms=44; sentence_words=0; total_words=49; sources=1
+glottolog:ihan1234,Ihanja,below_100_strict,distinct_forms=90; sentence_words=0; total_words=99; sources=1
+glottolog:ikib1238,Ikibiri,below_100_strict,distinct_forms=37; sentence_words=0; total_words=37; sources=1
+glottolog:ikom1246,Ikoma,below_100_strict,distinct_forms=76; sentence_words=0; total_words=78; sources=1
+glottolog:ilit1242,Ilit,below_100_strict,distinct_forms=36; sentence_words=0; total_words=37; sources=1
+glottolog:inap1243,Modern Iñapari,below_100_strict,distinct_forms=97; sentence_words=0; total_words=97; sources=2
+glottolog:inxo1238,Inxokvari,below_100_strict,distinct_forms=6; sentence_words=0; total_words=6; sources=1
+glottolog:iooo1234,Io,below_100_strict,distinct_forms=84; sentence_words=0; total_words=84; sources=1
+glottolog:isuk1238,Isukha,below_100_strict,distinct_forms=35; sentence_words=0; total_words=35; sources=1
+glottolog:itam1234,Itambo,below_100_strict,distinct_forms=92; sentence_words=0; total_words=107; sources=2
+glottolog:ixil1250,Ixilan,below_100_strict,distinct_forms=11; sentence_words=0; total_words=13; sources=1
+glottolog:izer1242,Izeric,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:izoc1240,Izoceño,below_100_strict,distinct_forms=19; sentence_words=0; total_words=23; sources=1
+glottolog:jabu1249,Jabuti,below_100_strict,distinct_forms=43; sentence_words=0; total_words=43; sources=1
+glottolog:jami1236,Jaminjung,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:japo1237,Japonic,below_100_strict,distinct_forms=98; sentence_words=0; total_words=98; sources=1
+glottolog:jeee1236,Je,below_100_strict,distinct_forms=92; sentence_words=0; total_words=104; sources=1
+glottolog:jian1240,Jian'ou,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:jilu1238,Jilu,below_100_strict,distinct_forms=34; sentence_words=0; total_words=34; sources=1
+glottolog:jola1264,Jola,below_100_strict,distinct_forms=50; sentence_words=0; total_words=51; sources=1
+glottolog:juan1250,Yuanga,below_100_strict,distinct_forms=4; sentence_words=0; total_words=5; sources=1
+glottolog:juan1251,Juaneño,below_100_strict,distinct_forms=78; sentence_words=0; total_words=78; sources=1
+glottolog:judu1234,Judu Gelao,below_100_strict,distinct_forms=34; sentence_words=0; total_words=34; sources=1
+glottolog:kach1285,Kachama,below_100_strict,distinct_forms=36; sentence_words=0; total_words=36; sources=1
+glottolog:kada1289,Kadatua,below_100_strict,distinct_forms=42; sentence_words=0; total_words=42; sources=1
+glottolog:kain1271,Kaingangic,below_100_strict,distinct_forms=20; sentence_words=0; total_words=21; sources=1
+glottolog:kain1273,Kainantu-Goroka,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:kain1274,Kainantu,below_100_strict,distinct_forms=47; sentence_words=0; total_words=47; sources=1
+glottolog:kaip1241,Kaipi,below_100_strict,distinct_forms=41; sentence_words=0; total_words=45; sources=1
+glottolog:kaku1242,Kakua-Nukak,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:kala1387,Kalauna,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:kala1389,Kalamian,below_100_strict,distinct_forms=16; sentence_words=0; total_words=16; sources=2
+glottolog:kali1309,Kalispel,below_100_strict,distinct_forms=0; sentence_words=3; total_words=3; sources=1
+glottolog:kali1311,Kalinga,below_100_strict,distinct_forms=36; sentence_words=0; total_words=39; sources=1
+glottolog:kamb1306,Kambaramba,below_100_strict,distinct_forms=98; sentence_words=0; total_words=98; sources=1
+glottolog:kamb1324,Kamberau,below_100_strict,distinct_forms=50; sentence_words=0; total_words=50; sources=2
+glottolog:kami1255,Kamic,below_100_strict,distinct_forms=2; sentence_words=0; total_words=3; sources=1
+glottolog:kami1257,Kamino,below_100_strict,distinct_forms=37; sentence_words=0; total_words=37; sources=1
+glottolog:kand1291,Kandahar Pashto,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:kank1244,Kankuamo,below_100_strict,distinct_forms=99; sentence_words=0; total_words=99; sources=2
+glottolog:kank1245,Kankanay,below_100_strict,distinct_forms=7; sentence_words=0; total_words=9; sources=2
+glottolog:kano1249,Kano,below_100_strict,distinct_forms=41; sentence_words=0; total_words=41; sources=1
+glottolog:kanu1279,Kanuri-Kanembu,below_100_strict,distinct_forms=12; sentence_words=0; total_words=12; sources=1
+glottolog:kanu1280,Kanum,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:kapa1255,Kapal,below_100_strict,distinct_forms=99; sentence_words=0; total_words=99; sources=1
+glottolog:kapo1248,Kapontori,below_100_strict,distinct_forms=42; sentence_words=0; total_words=42; sources=1
+glottolog:karo1306,Karo Arara,below_100_strict,distinct_forms=1; sentence_words=5; total_words=6; sources=2
+glottolog:kauk1240,Kaukombaran,below_100_strict,distinct_forms=16; sentence_words=0; total_words=16; sources=1
+glottolog:kawa1278,Kawa,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:kawa1296,Kawahiva,below_100_strict,distinct_forms=15; sentence_words=0; total_words=15; sources=1
+glottolog:keak1238,Keaka,below_100_strict,distinct_forms=30; sentence_words=0; total_words=30; sources=1
+glottolog:keny1280,Kenyahic,below_100_strict,distinct_forms=56; sentence_words=0; total_words=56; sources=1
+glottolog:kewi1240,Kewieng,below_100_strict,distinct_forms=57; sentence_words=0; total_words=57; sources=1
+glottolog:kham1286,Kham,below_100_strict,distinct_forms=37; sentence_words=0; total_words=39; sources=1
+glottolog:kham1299,Kham-Hor,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:khan1277,Southern Tangkhul Naga,below_100_strict,distinct_forms=78; sentence_words=0; total_words=83; sources=1
+glottolog:khon1246,Xonj,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:khor1272,Khorat Thai,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:khuf1238,Khufi,below_100_strict,distinct_forms=1; sentence_words=0; total_words=2; sources=1
+glottolog:kilb1234,Kilba-South Margi,below_100_strict,distinct_forms=19; sentence_words=0; total_words=19; sources=1
+glottolog:kile1242,Kilenge,below_100_strict,distinct_forms=54; sentence_words=0; total_words=55; sources=2
+glottolog:kipe1235,Kipea,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:kiss1245,Kissi,below_100_strict,distinct_forms=29; sentence_words=11; total_words=40; sources=2
+glottolog:kite1237,Kitemoka,below_100_strict,distinct_forms=80; sentence_words=0; total_words=81; sources=2
+glottolog:koia1261,Koiaric,below_100_strict,distinct_forms=84; sentence_words=0; total_words=84; sources=1
+glottolog:kojo1234,Kojo Rojo,below_100_strict,distinct_forms=99; sentence_words=0; total_words=100; sources=1
+glottolog:kola1242,Kolami-Naiki,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:komm1247,Kom,below_100_strict,distinct_forms=36; sentence_words=0; total_words=36; sources=1
+glottolog:konj1250,Konjo,below_100_strict,distinct_forms=41; sentence_words=5; total_words=47; sources=3
+glottolog:kope1239,Kope,below_100_strict,distinct_forms=99; sentence_words=0; total_words=99; sources=1
+glottolog:kora1295,Korafe,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:kore1281,Korekore,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:koro1318,Koro (Vanuatu),below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:kott1240,Kott,below_100_strict,distinct_forms=75; sentence_words=0; total_words=75; sources=2
+glottolog:kowa1247,Kowan,below_100_strict,distinct_forms=11; sentence_words=0; total_words=11; sources=1
+glottolog:koyr1241,Koyra Chiini,below_100_strict,distinct_forms=52; sentence_words=44; total_words=96; sources=2
+glottolog:kpel1252,Kpelle,below_100_strict,distinct_forms=38; sentence_words=6; total_words=45; sources=2
+glottolog:kryz1238,Kryts,below_100_strict,distinct_forms=6; sentence_words=0; total_words=6; sources=1
+glottolog:kuaa1239,Kua,below_100_strict,distinct_forms=7; sentence_words=0; total_words=7; sources=1
+glottolog:kual1255,Kualan,below_100_strict,distinct_forms=44; sentence_words=0; total_words=47; sources=1
+glottolog:kukw1246,Kukwo,below_100_strict,distinct_forms=37; sentence_words=0; total_words=40; sources=1
+glottolog:kula1284,Kulawi,below_100_strict,distinct_forms=6; sentence_words=0; total_words=6; sources=1
+glottolog:kumi1249,Kumil,below_100_strict,distinct_forms=23; sentence_words=0; total_words=23; sources=1
+glottolog:kund1254,Kunda,below_100_strict,distinct_forms=37; sentence_words=0; total_words=37; sources=1
+glottolog:kwan1271,Kwange,below_100_strict,distinct_forms=39; sentence_words=0; total_words=42; sources=1
+glottolog:kwan1274,Kwandi,below_100_strict,distinct_forms=32; sentence_words=0; total_words=32; sources=1
+glottolog:kwat1246,Kwatl,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:kwen1247,Kwenyii,below_100_strict,distinct_forms=6; sentence_words=0; total_words=6; sources=1
+glottolog:kwus1239,Kwusaun,below_100_strict,distinct_forms=89; sentence_words=0; total_words=91; sources=1
+glottolog:laad1236,Laadi,below_100_strict,distinct_forms=43; sentence_words=0; total_words=43; sources=1
+glottolog:labu1252,Labuan,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:lahn1241,Greater Panjabic,below_100_strict,distinct_forms=1; sentence_words=0; total_words=2; sources=2
+glottolog:lair1234,Lairamlo,below_100_strict,distinct_forms=85; sentence_words=0; total_words=85; sources=1
+glottolog:laka1253,Lakama'di,below_100_strict,distinct_forms=37; sentence_words=0; total_words=37; sources=1
+glottolog:lake1255,Lakes Plain,below_100_strict,distinct_forms=60; sentence_words=0; total_words=60; sources=1
+glottolog:lala1262,Lala (Nigeria),below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:lama1299,Lamalera,below_100_strict,distinct_forms=34; sentence_words=0; total_words=34; sources=1
+glottolog:lame1270,Lamei,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=1
+glottolog:lamo1243,Lamotrek,below_100_strict,distinct_forms=18; sentence_words=0; total_words=18; sources=1
+glottolog:lang1317,Langba,below_100_strict,distinct_forms=70; sentence_words=0; total_words=77; sources=1
+glottolog:lanz1234,Lanzhou Mandarin,below_100_strict,distinct_forms=8; sentence_words=0; total_words=8; sources=1
+glottolog:lari1256,Larike,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=2
+glottolog:late1249,Latep,below_100_strict,distinct_forms=38; sentence_words=0; total_words=39; sources=1
+glottolog:late1252,Late Latin,below_100_strict,distinct_forms=8; sentence_words=0; total_words=11; sources=1
+glottolog:late1256,Late Egyptian,below_100_strict,distinct_forms=44; sentence_words=0; total_words=44; sources=1
+glottolog:lauu1248,Lau Island,below_100_strict,distinct_forms=69; sentence_words=0; total_words=69; sources=1
+glottolog:laze1238,Laze,below_100_strict,distinct_forms=36; sentence_words=0; total_words=36; sources=1
+glottolog:lega1253,Lega,below_100_strict,distinct_forms=41; sentence_words=8; total_words=49; sources=3
+glottolog:leit1234,Leitre,below_100_strict,distinct_forms=30; sentence_words=0; total_words=30; sources=1
+glottolog:leon1250,Leonese,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:less1242,Lesser Antillean French Creole,below_100_strict,distinct_forms=0; sentence_words=2; total_words=2; sources=1
+glottolog:leva1239,Levantine-Cypriot Arabic,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:lian1256,Lianmin Yao,below_100_strict,distinct_forms=69; sentence_words=0; total_words=80; sources=1
+glottolog:lili1250,Lilikó,below_100_strict,distinct_forms=41; sentence_words=0; total_words=41; sources=1
+glottolog:lind1246,Linda,below_100_strict,distinct_forms=32; sentence_words=0; total_words=32; sources=1
+glottolog:lizu1234,Lizu,below_100_strict,distinct_forms=33; sentence_words=0; total_words=33; sources=1
+glottolog:loge1237,Logeya,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:logo1274,Logone-Birni,below_100_strict,distinct_forms=11; sentence_words=0; total_words=11; sources=1
+glottolog:loka1255,Lokai,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:loke1237,Lokep,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:lolo1262,Lolokaro,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:loma1259,Loma,below_100_strict,distinct_forms=60; sentence_words=3; total_words=69; sources=2
+glottolog:lomo1242,Lomongo,below_100_strict,distinct_forms=50; sentence_words=0; total_words=50; sources=1
+glottolog:long1396,Longana,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:long1400,Long Ekang,below_100_strict,distinct_forms=25; sentence_words=0; total_words=25; sources=1
+glottolog:loug1237,Lougaw,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:lowl1258,Lowland Bali,below_100_strict,distinct_forms=4; sentence_words=0; total_words=4; sources=1
+glottolog:luob1236,Luobenzhuo Bai,below_100_strict,distinct_forms=35; sentence_words=0; total_words=44; sources=2
+glottolog:luri1252,Luric,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:luvi1235,Luvian,below_100_strict,distinct_forms=78; sentence_words=0; total_words=94; sources=1
+glottolog:luxe1243,Luxemburgish,below_100_strict,distinct_forms=0; sentence_words=0; total_words=0; sources=1
+glottolog:lwan1234,Lwanzali,below_100_strict,distinct_forms=89; sentence_words=0; total_words=95; sources=2
+glottolog:maba1272,Southern Burun,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:mada1283,Madaka,below_100_strict,distinct_forms=30; sentence_words=0; total_words=30; sources=1
+glottolog:madu1247,Maduresic,below_100_strict,distinct_forms=4; sentence_words=0; total_words=5; sources=1
+glottolog:mago1249,Magobineng,below_100_strict,distinct_forms=53; sentence_words=0; total_words=53; sources=1
+glottolog:maip1246,Maipure,below_100_strict,distinct_forms=95; sentence_words=0; total_words=95; sources=1
+glottolog:maka1322,Makari,below_100_strict,distinct_forms=12; sentence_words=0; total_words=12; sources=1
+glottolog:maka1325,Makanjaula,below_100_strict,distinct_forms=37; sentence_words=0; total_words=37; sources=1
+glottolog:mako1253,Makoma,below_100_strict,distinct_forms=37; sentence_words=0; total_words=37; sources=1
+glottolog:mala1488,Malai,below_100_strict,distinct_forms=46; sentence_words=0; total_words=46; sources=1
+glottolog:mamb1308,Mambi,below_100_strict,distinct_forms=33; sentence_words=0; total_words=34; sources=1
+glottolog:mamb1312,Mambila,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:mame1240,Mamean,below_100_strict,distinct_forms=90; sentence_words=0; total_words=119; sources=1
+glottolog:mana1290,Manang,below_100_strict,distinct_forms=2; sentence_words=0; total_words=3; sources=1
+glottolog:mana1299,Manao,below_100_strict,distinct_forms=76; sentence_words=0; total_words=76; sources=1
+glottolog:mand1473,Mandobo,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:mane1239,Mane,below_100_strict,distinct_forms=97; sentence_words=0; total_words=106; sources=1
+glottolog:mane1262,Manehas,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:mang1385,Manggalili,below_100_strict,distinct_forms=34; sentence_words=0; total_words=34; sources=1
+glottolog:mani1303,Maninka-Mori,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:mank1253,Mankon,below_100_strict,distinct_forms=36; sentence_words=0; total_words=38; sources=1
+glottolog:mans1260,Mansim,below_100_strict,distinct_forms=88; sentence_words=0; total_words=88; sources=2
+glottolog:mans1269,Mansic,below_100_strict,distinct_forms=20; sentence_words=0; total_words=23; sources=1
+glottolog:mant1266,Mantharta,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:maop1237,Maopa,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:mapi1254,Mapidian,below_100_strict,distinct_forms=20; sentence_words=0; total_words=20; sources=1
+glottolog:mapo1243,Mapos,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=2
+glottolog:mapo1247,Mapos-Mangga-Wagau,below_100_strict,distinct_forms=17; sentence_words=0; total_words=22; sources=1
+glottolog:mapr1240,Maprik,below_100_strict,distinct_forms=38; sentence_words=0; total_words=41; sources=1
+glottolog:mara1266,Maratino,below_100_strict,distinct_forms=13; sentence_words=0; total_words=13; sources=1
+glottolog:mara1402,Maralango,below_100_strict,distinct_forms=38; sentence_words=0; total_words=39; sources=1
+glottolog:mara1408,Marawan,below_100_strict,distinct_forms=45; sentence_words=0; total_words=45; sources=1
+glottolog:mari1451,Mariaté,below_100_strict,distinct_forms=65; sentence_words=0; total_words=65; sources=1
+glottolog:masi1269,Masiri,below_100_strict,distinct_forms=45; sentence_words=0; total_words=45; sources=1
+glottolog:matt1239,Mattole,below_100_strict,distinct_forms=35; sentence_words=0; total_words=35; sources=1
+glottolog:matu1260,Matupit,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=2
+glottolog:matu1264,Matu,below_100_strict,distinct_forms=85; sentence_words=0; total_words=86; sources=1
+glottolog:matu1265,Matu'aw,below_100_strict,distinct_forms=93; sentence_words=0; total_words=97; sources=1
+glottolog:mauk1238,Mauke,below_100_strict,distinct_forms=12; sentence_words=0; total_words=12; sources=1
+glottolog:maza1293,Mazahua,below_100_strict,distinct_forms=75; sentence_words=0; total_words=75; sources=1
+glottolog:mbal1262,Mbalanhu,below_100_strict,distinct_forms=34; sentence_words=0; total_words=34; sources=1
+glottolog:mban1269,Mbanyö,below_100_strict,distinct_forms=85; sentence_words=0; total_words=85; sources=1
+glottolog:mban1270,Mbanua,below_100_strict,distinct_forms=85; sentence_words=0; total_words=85; sources=1
+glottolog:mbum1255,Mbumi,below_100_strict,distinct_forms=33; sentence_words=0; total_words=33; sources=1
+glottolog:medi1250,Medieval Latin,below_100_strict,distinct_forms=21; sentence_words=0; total_words=21; sources=1
+glottolog:medi1251,Medieval Greek,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:meha1242,Mehalaan,below_100_strict,distinct_forms=33; sentence_words=0; total_words=34; sources=1
+glottolog:mein1238,Mein,below_100_strict,distinct_forms=41; sentence_words=0; total_words=41; sources=1
+glottolog:meit1246,Meitei,below_100_strict,distinct_forms=39; sentence_words=0; total_words=42; sources=1
+glottolog:melo1244,Melokwo,below_100_strict,distinct_forms=24; sentence_words=0; total_words=24; sources=1
+glottolog:ment1252,Mentasta,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:mian1255,Mianic,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:midd1352,Middle-Modern Persian,below_100_strict,distinct_forms=6; sentence_words=0; total_words=10; sources=1
+glottolog:midd1369,Middle Egyptian,below_100_strict,distinct_forms=65; sentence_words=0; total_words=65; sources=1
+glottolog:mien1242,Mienic,below_100_strict,distinct_forms=53; sentence_words=0; total_words=105; sources=1
+glottolog:mien1244,Mienge,below_100_strict,distinct_forms=39; sentence_words=0; total_words=40; sources=1
+glottolog:mill1237,Millcayac,below_100_strict,distinct_forms=43; sentence_words=0; total_words=43; sources=1
+glottolog:mini1252,Miniafia,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:miny1240,Mising,below_100_strict,distinct_forms=37; sentence_words=2; total_words=39; sources=2
+glottolog:miri1269,Miri (Malaysia),below_100_strict,distinct_forms=83; sentence_words=0; total_words=88; sources=1
+glottolog:misi1244,Misim,below_100_strict,distinct_forms=9; sentence_words=0; total_words=9; sources=1
+glottolog:miss1255,Missong,below_100_strict,distinct_forms=30; sentence_words=0; total_words=30; sources=1
+glottolog:mixe1286,Mixe,below_100_strict,distinct_forms=52; sentence_words=0; total_words=54; sources=1
+glottolog:miza1238,Miza,below_100_strict,distinct_forms=37; sentence_words=0; total_words=37; sources=1
+glottolog:mman1238,Mmani,below_100_strict,distinct_forms=33; sentence_words=0; total_words=33; sources=1
+glottolog:mnon1259,Mnong,below_100_strict,distinct_forms=1; sentence_words=0; total_words=2; sources=1
+glottolog:moaa1237,Moa,below_100_strict,distinct_forms=26; sentence_words=0; total_words=32; sources=1
+glottolog:mode1249,Modele,below_100_strict,distinct_forms=32; sentence_words=0; total_words=32; sources=1
+glottolog:modo1248,Modo,below_100_strict,distinct_forms=45; sentence_words=0; total_words=47; sources=1
+glottolog:moki1243,Mokilko,below_100_strict,distinct_forms=50; sentence_words=0; total_words=50; sources=1
+glottolog:mole1239,Molet,below_100_strict,distinct_forms=96; sentence_words=0; total_words=108; sources=1
+glottolog:momi1241,Momi Yadim,below_100_strict,distinct_forms=43; sentence_words=0; total_words=44; sources=1
+glottolog:more1257,Morela,below_100_strict,distinct_forms=25; sentence_words=0; total_words=25; sources=1
+glottolog:mori1273,Morike,below_100_strict,distinct_forms=16; sentence_words=0; total_words=16; sources=1
+glottolog:moru1251,Moruba,below_100_strict,distinct_forms=58; sentence_words=0; total_words=59; sources=1
+glottolog:motl1238,Motlav,below_100_strict,distinct_forms=61; sentence_words=0; total_words=63; sources=2
+glottolog:moxo1234,Mojeño,below_100_strict,distinct_forms=7; sentence_words=0; total_words=7; sources=1
+glottolog:mpam1239,Mpama,below_100_strict,distinct_forms=69; sentence_words=0; total_words=69; sources=1
+glottolog:mpon1251,Mpondomise,below_100_strict,distinct_forms=41; sentence_words=0; total_words=41; sources=1
+glottolog:mpon1252,Mpondo,below_100_strict,distinct_forms=42; sentence_words=0; total_words=42; sources=1
+glottolog:mpon1255,Mpongwe,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:muka1237,Mukah-Oya,below_100_strict,distinct_forms=2; sentence_words=0; total_words=3; sources=1
+glottolog:mukw1234,Mukweym,below_100_strict,distinct_forms=53; sentence_words=0; total_words=53; sources=1
+glottolog:mume1239,Mumeng,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:mund1340,Mundabli,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:mung1267,Mungong,below_100_strict,distinct_forms=28; sentence_words=0; total_words=28; sources=1
+glottolog:mupu1234,Mupun,below_100_strict,distinct_forms=51; sentence_words=40; total_words=91; sources=2
+glottolog:mush1239,Mushere,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:musq1240,Musqueam,below_100_strict,distinct_forms=93; sentence_words=0; total_words=93; sources=1
+glottolog:mwen1238,Mwenyi,below_100_strict,distinct_forms=34; sentence_words=0; total_words=34; sources=1
+glottolog:mwes1234,Mwesa,below_100_strict,distinct_forms=74; sentence_words=0; total_words=74; sources=1
+glottolog:mwes1235,Mwesen,below_100_strict,distinct_forms=12; sentence_words=0; total_words=12; sources=1
+glottolog:mwin1241,Mwini,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=1
+glottolog:nabi1240,Nabit,below_100_strict,distinct_forms=40; sentence_words=0; total_words=41; sources=1
+glottolog:nadr1234,Nadrau,below_100_strict,distinct_forms=68; sentence_words=0; total_words=68; sources=2
+glottolog:naga1397,Naga Maoic,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:naka1266,Nakanai-Meramera,below_100_strict,distinct_forms=22; sentence_words=0; total_words=25; sources=1
+glottolog:nako1239,Yankton-Yanktonai,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:nama1269,Namatota,below_100_strict,distinct_forms=28; sentence_words=0; total_words=28; sources=1
+glottolog:namn1239,Namna,below_100_strict,distinct_forms=27; sentence_words=0; total_words=29; sources=1
+glottolog:namo1250,Namosi,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:naog1238,Baonao,below_100_strict,distinct_forms=84; sentence_words=0; total_words=84; sources=1
+glottolog:nasi1248,Nasioi,below_100_strict,distinct_forms=97; sentence_words=0; total_words=101; sources=1
+glottolog:nata1257,Natanzi,below_100_strict,distinct_forms=34; sentence_words=0; total_words=34; sources=1
+glottolog:nawa1239,Nawa,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=2
+glottolog:ndei1235,Ndeiram,below_100_strict,distinct_forms=0; sentence_words=11; total_words=11; sources=1
+glottolog:ndui1237,Nduindui,below_100_strict,distinct_forms=18; sentence_words=0; total_words=18; sources=1
+glottolog:nduu1242,Ndu,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=1
+glottolog:neaa1234,Nea,below_100_strict,distinct_forms=86; sentence_words=0; total_words=86; sources=1
+glottolog:negr1235,Negri Besar,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:nemb1238,Nembe,below_100_strict,distinct_forms=46; sentence_words=0; total_words=51; sources=1
+glottolog:nemb1239,Nemba,below_100_strict,distinct_forms=84; sentence_words=0; total_words=84; sources=1
+glottolog:neoo1234,Neo,below_100_strict,distinct_forms=86; sentence_words=0; total_words=87; sources=1
+glottolog:nepa1255,Nepa,below_100_strict,distinct_forms=87; sentence_words=0; total_words=87; sources=1
+glottolog:ngao1244,Ngao,below_100_strict,distinct_forms=78; sentence_words=0; total_words=83; sources=1
+glottolog:ngar1293,Ngarluma-Kariyarra,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:ngbu1242,Ngbugu,below_100_strict,distinct_forms=38; sentence_words=0; total_words=41; sources=1
+glottolog:ngke1238,||Ng!ke,below_100_strict,distinct_forms=51; sentence_words=0; total_words=62; sources=2
+glottolog:ngom1264,Ngoumi,below_100_strict,distinct_forms=33; sentence_words=0; total_words=33; sources=1
+glottolog:ngor1244,Ngorek,below_100_strict,distinct_forms=54; sentence_words=0; total_words=54; sources=1
+glottolog:ngub1239,Ngubi,below_100_strict,distinct_forms=88; sentence_words=0; total_words=88; sources=2
+glottolog:nibo1237,Nibong,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:nico1262,Nicobaric,below_100_strict,distinct_forms=94; sentence_words=0; total_words=94; sources=1
+glottolog:niga1243,Nagac,below_100_strict,distinct_forms=52; sentence_words=0; total_words=52; sources=1
+glottolog:nimb1261,Nimbia,below_100_strict,distinct_forms=41; sentence_words=0; total_words=41; sources=1
+glottolog:nimo1248,Nimo-Nakwi,below_100_strict,distinct_forms=42; sentence_words=0; total_words=42; sources=1
+glottolog:nkor1241,Nkore-Kiga,below_100_strict,distinct_forms=43; sentence_words=21; total_words=64; sources=2
+glottolog:nkum1250,Nkum,below_100_strict,distinct_forms=59; sentence_words=0; total_words=59; sources=1
+glottolog:nodu1236,Nodup,below_100_strict,distinct_forms=6; sentence_words=0; total_words=6; sources=1
+glottolog:noka1234,Noka,below_100_strict,distinct_forms=86; sentence_words=0; total_words=87; sources=1
+glottolog:noko1240,Nokopo,below_100_strict,distinct_forms=54; sentence_words=0; total_words=54; sources=1
+glottolog:none1236,Nones,below_100_strict,distinct_forms=49; sentence_words=0; total_words=51; sources=1
+glottolog:nool1234,Nooli,below_100_strict,distinct_forms=89; sentence_words=0; total_words=89; sources=1
+glottolog:nool1235,Nööle,below_100_strict,distinct_forms=84; sentence_words=0; total_words=84; sources=1
+glottolog:nort2644,Northern Bashaka,below_100_strict,distinct_forms=2; sentence_words=0; total_words=3; sources=1
+glottolog:nort2706,Northern Baima,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:nort2833,Central-Northern Malaita,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:nort2838,North Paama,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:nort2850,North Mekeo,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:nort2871,Sangil-Sangir,below_100_strict,distinct_forms=10; sentence_words=0; total_words=11; sources=1
+glottolog:nort2902,North Bunun,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:nort2909,North Binanderean,below_100_strict,distinct_forms=12; sentence_words=0; total_words=12; sources=1
+glottolog:nort2963,Northern Yana,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:nort3153,Northern Nambiquaran,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:nort3171,North Sarawakan,below_100_strict,distinct_forms=53; sentence_words=0; total_words=53; sources=1
+glottolog:nort3217,Cape Cumberland,below_100_strict,distinct_forms=20; sentence_words=0; total_words=20; sources=1
+glottolog:nort3233,Northern Sotho,below_100_strict,distinct_forms=32; sentence_words=0; total_words=35; sources=2
+glottolog:nort3242,Northwestern Jewish Neo-Aramaic,below_100_strict,distinct_forms=19; sentence_words=0; total_words=21; sources=1
+glottolog:nort3244,Northern Hua Miao,below_100_strict,distinct_forms=89; sentence_words=0; total_words=89; sources=1
+glottolog:ntaa1242,Nta,below_100_strict,distinct_forms=30; sentence_words=0; total_words=31; sources=1
+glottolog:nucl1241,Nuclear Hlaic,below_100_strict,distinct_forms=5; sentence_words=0; total_words=6; sources=1
+glottolog:nucl1272,Nayini,below_100_strict,distinct_forms=22; sentence_words=0; total_words=22; sources=1
+glottolog:nucl1285,Grangali,below_100_strict,distinct_forms=9; sentence_words=0; total_words=9; sources=1
+glottolog:nucl1288,Nuclear Mator,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:nucl1307,Nuclear Dzongkhic,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:nucl1328,Wambaya,below_100_strict,distinct_forms=48; sentence_words=28; total_words=76; sources=2
+glottolog:nucl1415,Ncane,below_100_strict,distinct_forms=29; sentence_words=0; total_words=29; sources=1
+glottolog:nucl1427,Yulu,below_100_strict,distinct_forms=41; sentence_words=0; total_words=41; sources=1
+glottolog:nucl1483,Nixumwak,below_100_strict,distinct_forms=11; sentence_words=0; total_words=11; sources=1
+glottolog:nucl1580,Eleman,below_100_strict,distinct_forms=64; sentence_words=0; total_words=64; sources=1
+glottolog:nucl1648,Wyandot,below_100_strict,distinct_forms=50; sentence_words=0; total_words=50; sources=1
+glottolog:nucl1701,Oromoid,below_100_strict,distinct_forms=20; sentence_words=0; total_words=22; sources=1
+glottolog:nucl1825,Nuclear Vanua Levu,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:nunk1238,Nunku,below_100_strict,distinct_forms=30; sentence_words=0; total_words=30; sources=1
+glottolog:nupe1255,Nupe Tako,below_100_strict,distinct_forms=61; sentence_words=0; total_words=70; sources=1
+glottolog:nuuu1242,N|u,below_100_strict,distinct_forms=33; sentence_words=0; total_words=33; sources=1
+glottolog:nyal1256,Nyalayu,below_100_strict,distinct_forms=16; sentence_words=0; total_words=16; sources=1
+glottolog:nyam1284,Polci-Luri,below_100_strict,distinct_forms=4; sentence_words=0; total_words=5; sources=1
+glottolog:nyau1244,Nyaura,below_100_strict,distinct_forms=53; sentence_words=0; total_words=57; sources=1
+glottolog:nyik1249,Nyika,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=1
+glottolog:nyim1244,Nyimang,below_100_strict,distinct_forms=0; sentence_words=3; total_words=3; sources=1
+glottolog:nyin1247,Nyininy,below_100_strict,distinct_forms=79; sentence_words=0; total_words=81; sources=1
+glottolog:obaa1234,Obaa,below_100_strict,distinct_forms=36; sentence_words=0; total_words=36; sources=1
+glottolog:oban1246,Obang,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:ocot1241,Ocotepec Mixe,below_100_strict,distinct_forms=0; sentence_words=0; total_words=0; sources=1
+glottolog:ocot1242,Ocotepec-Tapalapa,below_100_strict,distinct_forms=0; sentence_words=0; total_words=0; sources=1
+glottolog:ogad1238,Ogaden,below_100_strict,distinct_forms=96; sentence_words=0; total_words=96; sources=1
+glottolog:ogbe1244,Ogbe Ijo,below_100_strict,distinct_forms=38; sentence_words=0; total_words=41; sources=1
+glottolog:ogbo1241,Ogboin,below_100_strict,distinct_forms=42; sentence_words=0; total_words=45; sources=1
+glottolog:ogul1238,Ogulagha,below_100_strict,distinct_forms=41; sentence_words=0; total_words=46; sources=1
+glottolog:ojib1241,Ojibwa,below_100_strict,distinct_forms=27; sentence_words=0; total_words=27; sources=1
+glottolog:ojil1238,Ojila,below_100_strict,distinct_forms=44; sentence_words=0; total_words=44; sources=1
+glottolog:oldr1239,Old Rapa,below_100_strict,distinct_forms=8; sentence_words=0; total_words=10; sources=1
+glottolog:oldw1240,Old West Norse,below_100_strict,distinct_forms=0; sentence_words=0; total_words=0; sources=1
+glottolog:oldw1241,Old Welsh,below_100_strict,distinct_forms=70; sentence_words=0; total_words=79; sources=2
+glottolog:ooku1235,Ooku,below_100_strict,distinct_forms=40; sentence_words=0; total_words=41; sources=1
+glottolog:oowe1239,Ooweekeeno,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:oper1238,Operemo,below_100_strict,distinct_forms=41; sentence_words=0; total_words=46; sources=1
+glottolog:opor1246,Oporomo,below_100_strict,distinct_forms=38; sentence_words=0; total_words=40; sources=1
+glottolog:orig1235,Orig,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=1
+glottolog:oros1238,Oroshor,below_100_strict,distinct_forms=1; sentence_words=0; total_words=2; sources=1
+glottolog:orur1238,Oruro,below_100_strict,distinct_forms=34; sentence_words=0; total_words=34; sources=1
+glottolog:otom1301,Otomaco,below_100_strict,distinct_forms=25; sentence_words=0; total_words=25; sources=1
+glottolog:pakk1241,Pak (Vatrata),below_100_strict,distinct_forms=19; sentence_words=0; total_words=19; sources=1
+glottolog:pala1340,Palanskij,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:pala1343,Pala,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:pana1300,Panatinani,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:pand1265,Pandikeri,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=1
+glottolog:pari1257,Paripao,below_100_strict,distinct_forms=96; sentence_words=0; total_words=98; sources=2
+glottolog:parj1243,Parji-Ollari-Gadaba,below_100_strict,distinct_forms=4; sentence_words=0; total_words=4; sources=1
+glottolog:pasi1254,Pasismanua,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:pauw1243,Pauwi,below_100_strict,distinct_forms=18; sentence_words=0; total_words=18; sources=1
+glottolog:paya1236,Payagua,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:peaw1239,Peawa,below_100_strict,distinct_forms=93; sentence_words=0; total_words=93; sources=1
+glottolog:peba1243,Peba,below_100_strict,distinct_forms=37; sentence_words=0; total_words=37; sources=1
+glottolog:pemb1239,Pemba,below_100_strict,distinct_forms=35; sentence_words=0; total_words=35; sources=1
+glottolog:pena1271,Penan,below_100_strict,distinct_forms=40; sentence_words=0; total_words=44; sources=1
+glottolog:phad1238,Phadang,below_100_strict,distinct_forms=77; sentence_words=0; total_words=84; sources=1
+glottolog:phon1243,Phong,below_100_strict,distinct_forms=86; sentence_words=0; total_words=86; sources=2
+glottolog:pime1237,Pimenteira,below_100_strict,distinct_forms=22; sentence_words=0; total_words=22; sources=1
+glottolog:pina1251,Pinan,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:ping1247,Pingyao,below_100_strict,distinct_forms=6; sentence_words=0; total_words=6; sources=1
+glottolog:piya1246,Piya,below_100_strict,distinct_forms=8; sentence_words=0; total_words=8; sources=1
+glottolog:poco1241,Poqom,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:poda1239,Podari,below_100_strict,distinct_forms=91; sentence_words=0; total_words=91; sources=1
+glottolog:podo1243,Podoko,below_100_strict,distinct_forms=48; sentence_words=0; total_words=50; sources=1
+glottolog:pona1248,Ponapeic,below_100_strict,distinct_forms=19; sentence_words=0; total_words=19; sources=1
+glottolog:port1293,West Ambrym,below_100_strict,distinct_forms=20; sentence_words=0; total_words=20; sources=1
+glottolog:preh1242,Préh,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=1
+glottolog:puli1237,Pulie-Rauto,below_100_strict,distinct_forms=9; sentence_words=0; total_words=9; sources=1
+glottolog:pung1239,Pungupungu,below_100_strict,distinct_forms=29; sentence_words=0; total_words=29; sources=2
+glottolog:puri1263,Purik,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:puro1234,Puroikic,below_100_strict,distinct_forms=97; sentence_words=0; total_words=97; sources=1
+glottolog:qing1240,Qingdao Mandarin,below_100_strict,distinct_forms=7; sentence_words=0; total_words=7; sources=1
+glottolog:quet1238,Quetta Pashto,below_100_strict,distinct_forms=42; sentence_words=0; total_words=42; sources=1
+glottolog:raba1248,Rabai,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:raja1256,Rajasthani,below_100_strict,distinct_forms=1; sentence_words=0; total_words=2; sources=1
+glottolog:ramk1239,Ramkokamekra,below_100_strict,distinct_forms=0; sentence_words=49; total_words=49; sources=1
+glottolog:rang1271,Ranglong,below_100_strict,distinct_forms=18; sentence_words=0; total_words=19; sources=1
+glottolog:raoj1238,Raojin,below_100_strict,distinct_forms=96; sentence_words=0; total_words=97; sources=2
+glottolog:rawa1269,Rawa (Puroik),below_100_strict,distinct_forms=96; sentence_words=0; total_words=97; sources=1
+glottolog:regi1238,Regi,below_100_strict,distinct_forms=34; sentence_words=0; total_words=34; sources=1
+glottolog:rekk1238,Rek,below_100_strict,distinct_forms=49; sentence_words=0; total_words=49; sources=2
+glottolog:reng1255,Rengmitca,below_100_strict,distinct_forms=94; sentence_words=0; total_words=94; sources=1
+glottolog:retu1239,Retuarã,below_100_strict,distinct_forms=0; sentence_words=1; total_words=1; sources=1
+glottolog:rgya1244,rGyalthang,below_100_strict,distinct_forms=33; sentence_words=0; total_words=33; sources=1
+glottolog:ribg1235,Rib-Gurdjar,below_100_strict,distinct_forms=3; sentence_words=0; total_words=4; sources=1
+glottolog:rija1234,Rija,below_100_strict,distinct_forms=34; sentence_words=0; total_words=35; sources=1
+glottolog:rogu1236,Rogue River,below_100_strict,distinct_forms=37; sentence_words=0; total_words=37; sources=1
+glottolog:rorr1238,Ror,below_100_strict,distinct_forms=41; sentence_words=0; total_words=41; sources=1
+glottolog:rote1234,Rote-Meto,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:ruku1239,Rukul,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=1
+glottolog:rums1243,Rumsen,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:rush1239,Rushani,below_100_strict,distinct_forms=1; sentence_words=0; total_words=2; sources=1
+glottolog:saba1261,Sabanga,below_100_strict,distinct_forms=72; sentence_words=0; total_words=73; sources=1
+glottolog:saba1264,Sabari,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:sama1302,Sama-Bajaw,below_100_strict,distinct_forms=86; sentence_words=0; total_words=86; sources=1
+glottolog:sami1248,Samihim,below_100_strict,distinct_forms=58; sentence_words=0; total_words=59; sources=2
+glottolog:sang1347,Sangke,below_100_strict,distinct_forms=86; sentence_words=0; total_words=87; sources=1
+glottolog:sant1425,Santo Domingo,below_100_strict,distinct_forms=87; sentence_words=0; total_words=87; sources=1
+glottolog:sant1426,Santa Ana,below_100_strict,distinct_forms=95; sentence_words=0; total_words=95; sources=1
+glottolog:sapw1237,Sapwuahfik,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:sara1348,Sara-Kaba,below_100_strict,distinct_forms=20; sentence_words=0; total_words=20; sources=1
+glottolog:sard1257,Southern Romance,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=2
+glottolog:sarr1247,Sar (Indonesia),below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:seit1240,Seit,below_100_strict,distinct_forms=14; sentence_words=0; total_words=14; sources=1
+glottolog:sela1258,Selau,below_100_strict,distinct_forms=65; sentence_words=0; total_words=70; sources=2
+glottolog:seng1275,Sengmai,below_100_strict,distinct_forms=32; sentence_words=0; total_words=32; sources=1
+glottolog:sesa1244,Sesayap,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:sese1245,Sese (Gumuz),below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:shal1238,Shall,below_100_strict,distinct_forms=30; sentence_words=0; total_words=31; sources=1
+glottolog:sham1243,Shama,below_100_strict,distinct_forms=33; sentence_words=0; total_words=33; sources=1
+glottolog:shan1244,Shantou,below_100_strict,distinct_forms=8; sentence_words=0; total_words=8; sources=1
+glottolog:shen1250,Sheni,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:ship1253,Shipibo-Konibo-Kapanawa,below_100_strict,distinct_forms=14; sentence_words=0; total_words=14; sources=1
+glottolog:ship1255,Shipibo,below_100_strict,distinct_forms=58; sentence_words=0; total_words=61; sources=1
+glottolog:shug1252,Shugule,below_100_strict,distinct_forms=59; sentence_words=0; total_words=59; sources=1
+glottolog:sino1245,Sino-Tibetan,below_100_strict,distinct_forms=62; sentence_words=0; total_words=62; sources=1
+glottolog:siri1279,Sirionoid,below_100_strict,distinct_forms=7; sentence_words=0; total_words=7; sources=1
+glottolog:siti1241,Siti,below_100_strict,distinct_forms=21; sentence_words=0; total_words=21; sources=1
+glottolog:skir1238,Skiri,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:sogo1244,Sogoo,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:solt1234,Soltec,below_100_strict,distinct_forms=12; sentence_words=0; total_words=12; sources=1
+glottolog:sonn1238,Son,below_100_strict,distinct_forms=80; sentence_words=0; total_words=82; sources=1
+glottolog:sono1245,Sonora Pima Bajo,below_100_strict,distinct_forms=47; sentence_words=0; total_words=47; sources=1
+glottolog:sons1245,Sonsorol-Tobi,below_100_strict,distinct_forms=19; sentence_words=0; total_words=19; sources=1
+glottolog:sope1239,Sopese,below_100_strict,distinct_forms=89; sentence_words=0; total_words=89; sources=1
+glottolog:sorb1250,Sorbung,below_100_strict,distinct_forms=79; sentence_words=0; total_words=79; sources=1
+glottolog:sork1240,Sorkhei,below_100_strict,distinct_forms=30; sentence_words=0; total_words=30; sources=1
+glottolog:sout1516,Nuclear South Bird's Head,below_100_strict,distinct_forms=54; sentence_words=0; total_words=54; sources=1
+glottolog:sout1554,Southern Karen,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:sout1743,Southeastern Finnish,below_100_strict,distinct_forms=10; sentence_words=0; total_words=12; sources=1
+glottolog:sout2644,Southern Bashaka,below_100_strict,distinct_forms=2; sentence_words=0; total_words=3; sources=1
+glottolog:sout2713,Southern Baima,below_100_strict,distinct_forms=47; sentence_words=0; total_words=47; sources=1
+glottolog:sout2868,Southern Vanuatu,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:sout2934,South Binanderean,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:sout3319,Southern Akhvakh,below_100_strict,distinct_forms=49; sentence_words=0; total_words=50; sources=1
+glottolog:sucr1238,Sucre,below_100_strict,distinct_forms=46; sentence_words=0; total_words=46; sources=1
+glottolog:suit1237,Suit,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:sukw1242,Sukwa,below_100_strict,distinct_forms=36; sentence_words=0; total_words=36; sources=1
+glottolog:suma1274,Sumararu,below_100_strict,distinct_forms=34; sentence_words=0; total_words=35; sources=1
+glottolog:suri1271,Suri (Papua New Guinea),below_100_strict,distinct_forms=96; sentence_words=0; total_words=96; sources=1
+glottolog:suri1272,Ndyuka,below_100_strict,distinct_forms=0; sentence_words=37; total_words=37; sources=1
+glottolog:tabo1240,Taboro,below_100_strict,distinct_forms=11; sentence_words=0; total_words=11; sources=1
+glottolog:tacu1234,Tacunyape,below_100_strict,distinct_forms=19; sentence_words=0; total_words=19; sources=1
+glottolog:tado1246,Tado,below_100_strict,distinct_forms=35; sentence_words=0; total_words=35; sources=1
+glottolog:taen1234,Taensa,below_100_strict,distinct_forms=41; sentence_words=0; total_words=41; sources=1
+glottolog:tago1247,Tagota,below_100_strict,distinct_forms=20; sentence_words=0; total_words=20; sources=1
+glottolog:taib1242,Taibei Hokkien,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:taid1253,Tai Daeng,below_100_strict,distinct_forms=43; sentence_words=0; total_words=43; sources=1
+glottolog:taig1245,Taigi,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:tala1287,Talantang,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:tama1367,Tamangic,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:tang1333,Tangbe,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:tang1341,Tangbago,below_100_strict,distinct_forms=74; sentence_words=0; total_words=76; sources=1
+glottolog:tang1379,Tangsa,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:taob1239,Táobā,below_100_strict,distinct_forms=99; sentence_words=0; total_words=99; sources=1
+glottolog:taok1237,Taokas,below_100_strict,distinct_forms=24; sentence_words=0; total_words=24; sources=1
+glottolog:taoy1234,Taoyuan-Miaoli,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:tapa1262,Taparita,below_100_strict,distinct_forms=32; sentence_words=0; total_words=32; sources=1
+glottolog:tara1317,Tarakan,below_100_strict,distinct_forms=11; sentence_words=0; total_words=11; sources=1
+glottolog:tara1318,Tara,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:tara1321,Tarahumaran,below_100_strict,distinct_forms=99; sentence_words=0; total_words=99; sources=1
+glottolog:tari1255,Tariku,below_100_strict,distinct_forms=65; sentence_words=0; total_words=65; sources=1
+glottolog:taro1259,Tarof,below_100_strict,distinct_forms=6; sentence_words=0; total_words=6; sources=1
+glottolog:taut1234,Taut Batu,below_100_strict,distinct_forms=32; sentence_words=0; total_words=32; sources=2
+glottolog:tebu1238,Tebu,below_100_strict,distinct_forms=0; sentence_words=14; total_words=14; sources=1
+glottolog:tege1244,Tegem,below_100_strict,distinct_forms=85; sentence_words=0; total_words=86; sources=1
+glottolog:teiw1236,Teiwa-Sar,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:teke1282,Tekedaya,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:tele1257,Teleut,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:teng1273,Tengsa,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:tequ1245,Tequistlateco Chontal,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:tesu1244,Tesu,below_100_strict,distinct_forms=38; sentence_words=0; total_words=39; sources=1
+glottolog:thaw1238,Thawa,below_100_strict,distinct_forms=22; sentence_words=0; total_words=22; sources=1
+glottolog:them1241,Thembu,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:thuk1239,Thukumi,below_100_strict,distinct_forms=86; sentence_words=0; total_words=97; sources=1
+glottolog:tial1241,Central Santo,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:tian1238,Tianjin Mandarin,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:tipa1241,Tipai,below_100_strict,distinct_forms=29; sentence_words=0; total_words=29; sources=1
+glottolog:tirm1240,Tirma,below_100_strict,distinct_forms=44; sentence_words=0; total_words=44; sources=1
+glottolog:toho1246,Tohono O'odam,below_100_strict,distinct_forms=51; sentence_words=0; total_words=51; sources=1
+glottolog:tokh1241,Tokharian,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:torr1263,Torres Strait Creole,below_100_strict,distinct_forms=32; sentence_words=0; total_words=32; sources=1
+glottolog:toum1239,Toum,below_100_strict,distinct_forms=93; sentence_words=0; total_words=93; sources=2
+glottolog:tour1244,Tourai,below_100_strict,distinct_forms=21; sentence_words=0; total_words=21; sources=1
+glottolog:trii1240,Tri,below_100_strict,distinct_forms=98; sentence_words=0; total_words=100; sources=1
+glottolog:trob1237,Trobiawan,below_100_strict,distinct_forms=22; sentence_words=0; total_words=22; sources=1
+glottolog:tsha1247,Tshanglic,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:tshw1238,Tshwa,below_100_strict,distinct_forms=36; sentence_words=0; total_words=36; sources=1
+glottolog:tsim1260,Ts'imu,below_100_strict,distinct_forms=94; sentence_words=0; total_words=96; sources=2
+glottolog:tuka1247,Tukang Besi,below_100_strict,distinct_forms=4; sentence_words=75; total_words=79; sources=4
+glottolog:tula1254,Tulamni,below_100_strict,distinct_forms=73; sentence_words=0; total_words=73; sources=1
+glottolog:tund1255,Eastern Tundra Nenets,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:tunx1234,Tunxi,below_100_strict,distinct_forms=8; sentence_words=0; total_words=8; sources=1
+glottolog:tver1240,Tver,below_100_strict,distinct_forms=23; sentence_words=0; total_words=26; sources=1
+glottolog:twum1238,Twumwu,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:tyan1236,Thanikwithi,below_100_strict,distinct_forms=3; sentence_words=0; total_words=4; sources=2
+glottolog:tzel1253,Tzeltalan,below_100_strict,distinct_forms=25; sentence_words=0; total_words=28; sources=1
+glottolog:uapo1237,Ua Pou,below_100_strict,distinct_forms=33; sentence_words=0; total_words=33; sources=1
+glottolog:ukpe1250,Ukpet,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:umed1239,Umeda,below_100_strict,distinct_forms=23; sentence_words=0; total_words=23; sources=1
+glottolog:umee1243,Ume (Papua New Guinea),below_100_strict,distinct_forms=94; sentence_words=0; total_words=94; sources=1
+glottolog:uppe1440,Upper San Juan,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:urad1238,Uradhic,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=2
+glottolog:urmi1250,Urmi,below_100_strict,distinct_forms=20; sentence_words=0; total_words=20; sources=1
+glottolog:urui1234,Uru-Iruito,below_100_strict,distinct_forms=85; sentence_words=0; total_words=86; sources=1
+glottolog:urup1245,Urupa,below_100_strict,distinct_forms=61; sentence_words=0; total_words=61; sources=1
+glottolog:usen1237,Usen,below_100_strict,distinct_forms=4; sentence_words=0; total_words=4; sources=1
+glottolog:utal1238,Utalingoro,below_100_strict,distinct_forms=36; sentence_words=0; total_words=36; sources=1
+glottolog:uten1234,Utengule,below_100_strict,distinct_forms=39; sentence_words=0; total_words=41; sources=1
+glottolog:utoa1244,Uto-Aztecan,below_100_strict,distinct_forms=90; sentence_words=0; total_words=90; sources=1
+glottolog:vanu1243,Vanua Balavu,below_100_strict,distinct_forms=64; sentence_words=0; total_words=64; sources=1
+glottolog:vara1239,Vara,below_100_strict,distinct_forms=74; sentence_words=0; total_words=75; sources=1
+glottolog:vata1239,Vata,below_100_strict,distinct_forms=0; sentence_words=5; total_words=5; sources=1
+glottolog:veng1239,Venga,below_100_strict,distinct_forms=83; sentence_words=0; total_words=83; sources=1
+glottolog:viet1250,Vietic,below_100_strict,distinct_forms=82; sentence_words=0; total_words=82; sources=1
+glottolog:vili1239,Vili of Ngounie,below_100_strict,distinct_forms=74; sentence_words=0; total_words=74; sources=1
+glottolog:vohk1234,Voh-Kone,below_100_strict,distinct_forms=4; sentence_words=0; total_words=4; sources=1
+glottolog:volo1238,Volow,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:vute1245,Vute Mbanjo,below_100_strict,distinct_forms=37; sentence_words=0; total_words=38; sources=1
+glottolog:waaa1245,Nuclear Waic,below_100_strict,distinct_forms=3; sentence_words=0; total_words=3; sources=1
+glottolog:waal1238,Waalubal,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=1
+glottolog:waga1263,Wagau,below_100_strict,distinct_forms=38; sentence_words=0; total_words=38; sources=1
+glottolog:wagg1235,Ottilien,below_100_strict,distinct_forms=44; sentence_words=0; total_words=44; sources=1
+glottolog:wagu1234,Wagu,below_100_strict,distinct_forms=2; sentence_words=0; total_words=2; sources=1
+glottolog:waid1239,Waidoro,below_100_strict,distinct_forms=90; sentence_words=0; total_words=90; sources=1
+glottolog:waid1240,Waidina,below_100_strict,distinct_forms=73; sentence_words=0; total_words=73; sources=1
+glottolog:wail1245,Wailaki,below_100_strict,distinct_forms=29; sentence_words=0; total_words=29; sources=1
+glottolog:waka1277,Wakasihu,below_100_strict,distinct_forms=22; sentence_words=0; total_words=22; sources=1
+glottolog:wala1270,Walapai,below_100_strict,distinct_forms=31; sentence_words=0; total_words=31; sources=1
+glottolog:wamo1241,Wamora,below_100_strict,distinct_forms=54; sentence_words=0; total_words=54; sources=1
+glottolog:wana1272,Kotiria-Piratapuyo,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:wang1288,Wangkajunga,below_100_strict,distinct_forms=6; sentence_words=0; total_words=6; sources=1
+glottolog:wang1302,Wangama,below_100_strict,distinct_forms=37; sentence_words=0; total_words=39; sources=1
+glottolog:wanz1234,Wanzi Gelao,below_100_strict,distinct_forms=27; sentence_words=0; total_words=27; sources=1
+glottolog:wapu1240,Wapu,below_100_strict,distinct_forms=36; sentence_words=0; total_words=36; sources=1
+glottolog:wara1247,Waray,below_100_strict,distinct_forms=30; sentence_words=0; total_words=31; sources=1
+glottolog:warj1256,Warji,below_100_strict,distinct_forms=42; sentence_words=0; total_words=42; sources=1
+glottolog:wati1241,Wati,below_100_strict,distinct_forms=6; sentence_words=0; total_words=8; sources=1
+glottolog:watu1246,Watut,below_100_strict,distinct_forms=27; sentence_words=0; total_words=27; sources=1
+glottolog:wayi1238,Wayilwan,below_100_strict,distinct_forms=4; sentence_words=0; total_words=4; sources=2
+glottolog:wemo1239,Wemo,below_100_strict,distinct_forms=53; sentence_words=0; total_words=53; sources=1
+glottolog:west2365,Westvlaams,below_100_strict,distinct_forms=55; sentence_words=0; total_words=55; sources=1
+glottolog:west2448,West Tarakiri,below_100_strict,distinct_forms=38; sentence_words=0; total_words=40; sources=1
+glottolog:west2514,West Vanua Levu,below_100_strict,distinct_forms=76; sentence_words=0; total_words=76; sources=1
+glottolog:west2518,Western Fijian,below_100_strict,distinct_forms=19; sentence_words=0; total_words=19; sources=1
+glottolog:west2526,Western Motu,below_100_strict,distinct_forms=8; sentence_words=0; total_words=8; sources=1
+glottolog:west2528,West Mekeo,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:west2573,Western Eleman,below_100_strict,distinct_forms=12; sentence_words=0; total_words=12; sources=1
+glottolog:west2582,West Tariku,below_100_strict,distinct_forms=61; sentence_words=0; total_words=61; sources=1
+glottolog:west2844,Western Micronesian,below_100_strict,distinct_forms=90; sentence_words=0; total_words=94; sources=2
+glottolog:weta1245,Wetar,below_100_strict,distinct_forms=7; sentence_words=0; total_words=9; sources=1
+glottolog:wikc1234,Wikchamni,below_100_strict,distinct_forms=62; sentence_words=6; total_words=68; sources=3
+glottolog:will1243,Willaumez linkage,below_100_strict,distinct_forms=6; sentence_words=0; total_words=6; sources=2
+glottolog:wind1244,Windesi,below_100_strict,distinct_forms=17; sentence_words=0; total_words=17; sources=1
+glottolog:wipi1243,Wipim,below_100_strict,distinct_forms=96; sentence_words=0; total_words=96; sources=1
+glottolog:wojo1239,Wojo,below_100_strict,distinct_forms=85; sentence_words=0; total_words=86; sources=1
+glottolog:womo1239,Womo,below_100_strict,distinct_forms=35; sentence_words=0; total_words=36; sources=1
+glottolog:woni1239,Wonie,below_100_strict,distinct_forms=86; sentence_words=0; total_words=86; sources=1
+glottolog:wulu1243,Wulumuqi Mandarin,below_100_strict,distinct_forms=14; sentence_words=0; total_words=14; sources=1
+glottolog:wuum1239,Wuumu-Mpuono,below_100_strict,distinct_forms=67; sentence_words=0; total_words=67; sources=1
+glottolog:xian1254,Xiangtan,below_100_strict,distinct_forms=8; sentence_words=0; total_words=8; sources=1
+glottolog:xini1234,Xining Mandarin,below_100_strict,distinct_forms=10; sentence_words=0; total_words=10; sources=1
+glottolog:yach1235,Yacham,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:yadh1237,Yadhaykenu,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:yaga1259,Yagawak,below_100_strict,distinct_forms=56; sentence_words=0; total_words=56; sources=1
+glottolog:yahi1243,Yahi,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:yait1239,Yaitepec Chatino,below_100_strict,distinct_forms=40; sentence_words=0; total_words=40; sources=1
+glottolog:yaka1270,Yaka,below_100_strict,distinct_forms=36; sentence_words=0; total_words=37; sources=1
+glottolog:yaka1276,Yakamul,below_100_strict,distinct_forms=35; sentence_words=0; total_words=37; sources=1
+glottolog:yakp1238,Yakpa,below_100_strict,distinct_forms=75; sentence_words=0; total_words=76; sources=1
+glottolog:yami1255,Yaminawa Complex,below_100_strict,distinct_forms=6; sentence_words=0; total_words=6; sources=1
+glottolog:yant1237,Yanta,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:yara1254,Yaraldi,below_100_strict,distinct_forms=36; sentence_words=0; total_words=36; sources=1
+glottolog:yaru1257,Yaru,below_100_strict,distinct_forms=81; sentence_words=0; total_words=83; sources=2
+glottolog:yawd1234,Yawdanchi,below_100_strict,distinct_forms=68; sentence_words=0; total_words=68; sources=1
+glottolog:yinc1239,Yinchuan Mandarin,below_100_strict,distinct_forms=15; sentence_words=0; total_words=15; sources=1
+glottolog:yulp1239,Yulparija,below_100_strict,distinct_forms=67; sentence_words=0; total_words=67; sources=2
+glottolog:yupi1267,Yupik,below_100_strict,distinct_forms=5; sentence_words=0; total_words=5; sources=1
+glottolog:yuru1243,Yurumanguí,below_100_strict,distinct_forms=19; sentence_words=0; total_words=19; sources=1
+glottolog:yuta1239,Yuta,below_100_strict,distinct_forms=71; sentence_words=0; total_words=71; sources=1
+glottolog:yuuu1238,Yu,below_100_strict,distinct_forms=47; sentence_words=0; total_words=50; sources=1
+glottolog:yuwa1243,Yuwaalayaay,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+glottolog:zamb1243,Zamboangueño,below_100_strict,distinct_forms=43; sentence_words=0; total_words=43; sources=1
+glottolog:zays1236,Zayse,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:zerg1235,Zergulla,below_100_strict,distinct_forms=39; sentence_words=0; total_words=39; sources=1
+glottolog:zhen1241,Zhengzhou Mandarin,below_100_strict,distinct_forms=13; sentence_words=0; total_words=13; sources=1
+glottolog:zilm1238,Zilmamu,below_100_strict,distinct_forms=34; sentence_words=0; total_words=34; sources=1
+glottolog:zulg1243,Zulgo,below_100_strict,distinct_forms=47; sentence_words=0; total_words=50; sources=1
+langlist:akkala-sami,Akkala Sámi,below_100_strict,distinct_forms=29; sentence_words=0; total_words=29; sources=1
+langlist:chemakum,Chemakum,below_100_strict,distinct_forms=42; sentence_words=0; total_words=42; sources=1
+langlist:chulym,Chulym,below_100_strict,distinct_forms=3; sentence_words=0; total_words=4; sources=1
+langlist:duli,Duli,below_100_strict,distinct_forms=23; sentence_words=0; total_words=23; sources=1
+langlist:gaulish,Gaulish,below_100_strict,distinct_forms=75; sentence_words=0; total_words=76; sources=1
+langlist:kamas,Kamas,below_100_strict,distinct_forms=47; sentence_words=0; total_words=47; sources=1
+langlist:lingua-franca,lingua franca,below_100_strict,distinct_forms=8; sentence_words=0; total_words=8; sources=1
+langlist:lipan,Lipan,below_100_strict,distinct_forms=35; sentence_words=0; total_words=35; sources=1
+langlist:lower-chinook,Lower Chinook,below_100_strict,distinct_forms=34; sentence_words=0; total_words=34; sources=1
+langlist:luilang,Luilang,below_100_strict,distinct_forms=4; sentence_words=0; total_words=4; sources=1
+langlist:mator,Mator,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+langlist:mobilian-jargon,Mobilian Jargon,below_100_strict,distinct_forms=65; sentence_words=0; total_words=68; sources=2
+langlist:molala,Molala,below_100_strict,distinct_forms=44; sentence_words=0; total_words=44; sources=2
+langlist:nahuatl,Nahuatl,below_100_strict,distinct_forms=28; sentence_words=0; total_words=35; sources=1
+langlist:samal,Samʾal,below_100_strict,distinct_forms=85; sentence_words=0; total_words=85; sources=2
+langlist:slavey,Slavey,below_100_strict,distinct_forms=32; sentence_words=0; total_words=32; sources=2
+langlist:tequistlatec,Tequistlatec,below_100_strict,distinct_forms=1; sentence_words=0; total_words=1; sources=1
+source:elar,ELAR Endangered Languages Archive,not_used_terms,ELAR Conditions of Access (elararchive.org/about-us) state materials may not be included in datasets / used to train AI without prior explicit documented consent of speaker community; site also returned Cloudflare 403 to scripted fetch. No ELAR material included.
+source:glottolog-doculect-examples,Glottolog doculect examples,no_example_corpus,"Glottolog 5.4 languoid pages and glottolog-cldf contain classification, alternative names (names.csv) and bibliography, no example sentences/forms per doculect. Glottolog classification was used to verify name matches (ancestor/descendant), not as corpus text."
+source:dictionaria-iso,Dictionaria (18 CC-BY-4.0 dictionaries),mostly_iso_or_indexed,"All 18 dictionaries map to ISO-coded glottocodes: 10 already indexed, 7 not-yet-indexed with ISO (daakaka bpa, nen nqn, wersing kvw, medialengua mue, kalamang kgv, iquito iqu, teanu tkw - candidates for ISO batch, not filed here because iso must be empty), sanzhi filed under dialect node sanz1248, medialengua Imbabura variety filed under imba1242, tseltal Cancuc subset filed under chan1320."
+source:clics4-exact,CLICS4 exact glottocode,zero_no_iso_exact,"CLICS4 3447 doculects, 0 with exact no-ISO registry glottocode; 101 doculects name-matched to dialect/family nodes with ancestor/coordinate verification, forms pooled."
+source:northeuralex,NorthEuraLex,one_name_match,"107 doculects, 0 exact no-ISO, 1 name match: Northern Khanty -> nort3264, forms pooled."
+source:wals-values,WALS/CLLD feature datasets,no_lexical_forms,"WALS values.csv are typological feature codes, not words; only WALS IGT examples.csv (3907 examples, 526 languages) used. Grambank, PHOIBLE, SAILS, AFBO have no examples.csv/forms.csv in CLDF repos checked - feature/phoneme inventories only, not filed. APiCS and eWAVE examples used."
+source:kaikki-english,Kaikki English Wiktionary dialects,exact_no_iso_exhausted,"473 Kaikki languages checked against registry: 0 exact-name no-ISO not-yet-indexed remain (langfeed5 fed 44); remaining dialect names (Bavarian, Sicilian, Venetan, Scots, Silesian, Walloon etc.) map to ISO-coded indexed nodes. 4 exact not-yet-indexed carry ISO (Aghwan xag, Khiamniungan Naga nky, Old Persian ope, Senhaja de Srair sjs) - ISO batch candidates. French Wiktionary dialect entries used instead (11 dialects)."
+source:lexibank-nd-unstated,Lexibank datasets not used (license),license_nd_or_unstated,"luangthongkumkaren CC-BY-NC-ND-4.0 excluded (ND; would have given kare1337, kaya1317, nort2705, sout2712 >=100). wustphylogenies license null in metadata.json excluded (bang1369, bulu1255, dira1243, tang1377 >=100 in that dataset alone; bulu1255 also below strict threshold in pooled material). williamsonbenuecongo no license stated excluded (vagh1247). huismanjaponic no LICENSE/metadata excluded (Japanese dialect locations, mostly already indexed via leejaponic; Sado/Kagoshima fed from other sources). powerma GPL-3.0 Norwegian Sign Language gloss forms excluded as sign glosses, not written words (norw1261, 55 distinct). ala MIT is code, not data. chechurodaghestan raw TSV glottocodes are language-level ISO, no no-ISO match."
+source:asjp-name-rejected,ASJP name matches rejected,ambiguous_name,"581 ASJP doculect name matches to no-ISO registry names: 474 accepted (319 doculect glottocode is ancestor of registry dialect, 65 registry node is ancestor, 57 no glottocode in ASJP, 17 coordinates within 1 degree + same family, 16 langlist exact), 107 rejected (74 different family, 33 same family but coordinates/ancestry do not support, e.g. Fang Cameroon vs Fang dialect, Bena Tanzania vs Bena Nigeria)."
+source:ia-wikisource-dialect-books,Internet Archive / Wikisource dialect books,mostly_about_not_in_dialect_or_no_node,"IA searches: dialetto bolognese (7, incl. 1858 Veglie piacevoli PD Mark but Italian free translation, dictionaries with Italian glosses, 1913 monologhi no licenseurl), dialetto tarantino vocabulary 1872 PD Mark but no Tarantino registry node, dialetto salentino no Salentino node, Die Mundart von Pernegg in Kärnten 1903 PD Mark but German description with embedded examples (per-word attribution unreliable), Berndeutsch 1984 play in copyright. Wikisource: Rime di Argia Sbolenfi is Italian, not Bolognese dialect corpus - rejected. Accepted: Matinata Griko poem (it.wikisource) as supplement to apul1237."
+source:uralex,Lexibank uralex,no_forms_for_matched_doculects,"Matched doculects 801 Obdorsk Khanty (obdo1234), 908 Kamas, 909 Mator have no rows in cldf/forms.csv."
+source:abvd-direct,ABVD direct site,same_as_lexibank,abvd.clld.org download points to lexibank/abvd releases; direct ABVD = Lexibank abvd dataset used for name-matched doculects (28) + exact below-100 supplement. No separate direct dump with additional doculects found.
+source:ids-direct,IDS direct site,same_as_idssegmented,"ids.clld.org underlying datasets: Key & Comrie IDS (= idssegmented in lexibank-analysed, used), Võro, Ende, Maltese, Kalamang, Mandarin IDS wordlists (ISO/indexed). IDSsegmented name matches: 9 doculects pooled via analysed aggregate."
