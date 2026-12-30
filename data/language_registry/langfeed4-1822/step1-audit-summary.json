@@ -1,0 +1,52 @@
+{
+  "coverage_total": 28849,
+  "coverage_indexed": 2159,
+  "coverage_not_yet": 26690,
+  "corpus_index_rows": 2229,
+  "corpus_index_unique_iso": 2152,
+  "unified_rows": 23635,
+  "unavailable_documented": 10,
+  "notyet_joined_unified": 20297,
+  "notyet_no_unified_match": 6393,
+  "notyet_with_iso": 6535,
+  "notyet_without_iso": 20155,
+  "breakdown_status_has_iso": {
+    "NO_UNIFIED_MATCH|iso=False": 5921,
+    "NO_UNIFIED_MATCH|iso=True": 472,
+    "ancient/historical|iso=False": 72,
+    "ancient/historical|iso=True": 106,
+    "constructed|iso=True": 9,
+    "extinct|iso=False": 277,
+    "extinct|iso=True": 633,
+    "living|iso=False": 13385,
+    "living|iso=True": 5079,
+    "unknown|iso=False": 500,
+    "unknown|iso=True": 236
+  },
+  "breakdown_status_level_has_iso": {
+    "living|dialect|iso=False": 12778,
+    "NO_UNIFIED_MATCH||iso=False": 5921,
+    "living|language|iso=True": 4941,
+    "living|language|iso=False": 607,
+    "extinct|language|iso=True": 561,
+    "NO_UNIFIED_MATCH||iso=True": 472,
+    "unknown|dialect|iso=False": 362,
+    "extinct|dialect|iso=False": 260,
+    "unknown|language|iso=True": 211,
+    "living|dialect|iso=True": 138,
+    "unknown|language|iso=False": 138,
+    "ancient/historical|language|iso=True": 79,
+    "ancient/historical|dialect|iso=False": 72,
+    "extinct|dialect|iso=True": 72,
+    "ancient/historical|dialect|iso=True": 27,
+    "unknown|dialect|iso=True": 25,
+    "extinct|language|iso=False": 17,
+    "constructed|language|iso=True": 9
+  },
+  "locked_criterion": {
+    "coverage": 28849,
+    "indexed": 2159,
+    "diff_coverage": 0,
+    "diff_indexed": 0
+  }
+}
