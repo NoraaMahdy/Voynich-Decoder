@@ -1,0 +1,56 @@
+{
+ "before": {
+  "coverage": 28849,
+  "indexed_cov": 2159,
+  "index_rows": 2229
+ },
+ "after": {
+  "coverage": 28849,
+  "indexed_cov": 2472,
+  "index_rows": 2540,
+  "new_iso_fetched": 311,
+  "coverage_records_flipped": 313,
+  "new_words": 2376844,
+  "new_bytes": 20555192
+ },
+ "classification_before_batch": {
+  "remaining_before_batch": 26690,
+  "a_bulk_source_available_records": 338,
+  "a_distinct_iso": 335,
+  "b_documented_unavailable_records": 15,
+  "b_iso": [
+   "aht",
+   "haa",
+   "hur",
+   "juc",
+   "ncz",
+   "onw",
+   "sam",
+   "tun",
+   "tus",
+   "xag",
+   "xdk",
+   "xlu",
+   "xmr",
+   "xng",
+   "xsc"
+  ],
+  "c_no_iso_records": 20155,
+  "c_breakdown": {
+   "glottolog_dialect_no_iso": 13472,
+   "glottolog_family_or_other_not_in_unified_no_iso": 4834,
+   "glottolog_language_no_iso": 762,
+   "langlist_secondary_no_iso": 1087
+  },
+  "d_unclassified_with_iso_records": 6182,
+  "d_distinct_iso": 5826,
+  "sum_check": 26690
+ },
+ "unavailable_new_documented": 24,
+ "batches_merged": {
+  "parallel_kaikki_ebibleorg": 199,
+  "ebible_tatoeba_fineweb2": 164,
+  "overlap_iso": 52
+ },
+ "hash_mismatches": []
+}

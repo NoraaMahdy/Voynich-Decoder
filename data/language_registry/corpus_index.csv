@@ -2228,202 +2228,314 @@ glottolog:udii1243,Udi,udi,,prepared/corpora/udi/udi-ancient.txt,185,1088,db9b6e
 glottolog:udmu1245,Udmurt,udm,,prepared/corpora/udm/udm-ancient.txt,10000,64810,1616d9bcf376c04a34844e649cb047abd25d37e3475b9113797463d25b49cd1f,indexed
 glottolog:ming1252,Mingrelian,xmf,,prepared/corpora/xmf/xmf-ancient.txt,10000,73616,f16a84977029e25615d86fabf9b6d45b6cf8db96449edfe6c5b73db9b1515197,indexed
 glottolog:nene1249,Nenets,yrk,,prepared/corpora/yrk/yrk-ancient.txt,10000,75872,d77687cda3aba73c5a34a75c3dd9f5796abfab53a8847f9d7a2b4418493d4d29,indexed
-glottolog:hija1235,Hijazi Arabic,acw,hija1235,prepared/corpora/acw/acw.txt,10000,62093,30e03c4684133ae497adfaad61d066f8d86f31b99ed8e4e961380ca7b5829852,indexed
-glottolog:cypr1248,Cypriot Arabic,acy,cypr1248,prepared/corpora/acy/acy.txt,1088,6795,3889e6e6ba372f7c47cf9ebbf358f353f5b5988c5a9ee44a9fbfad6adf238d0a,indexed
-glottolog:anti1245,Antigua and Barbuda Creole English,aig,anti1245,prepared/corpora/aig/aig.txt,1705,8923,ad77887089365434dfb0da7a47b579dcd0db8a6386ebb81787c7776d724880de,indexed
-glottolog:nort2686,Northern Altai,atv,nort2686,prepared/corpora/atv/atv.txt,2761,18223,deb9d75f478df5102042bd6c331fd36897f8e09d42e1f6fd25aea3301e37b8be,indexed
-glottolog:angu1242,Anguthimri,awg,angu1242,prepared/corpora/awg/awg.txt,486,3118,3cbb88728922483b045453b458eef2e21b5f7ac4129e235403ea6525af0aa785,indexed
-glottolog:midd1364,Middle Armenian,axm,midd1364,prepared/corpora/axm/axm.txt,10000,60475,cc00dd9ae069dede382bb199e9ccec16eac87b8c4fbd1d39b103b798c62cdd8b,indexed
-glottolog:bats1242,Bats,bbl,bats1242,prepared/corpora/bbl/bbl.txt,2680,14067,2cca9f226cd2c82a6bbbd355740cbaf4af2bbdd68a04dd8bdcc7187dbf20a88b,indexed
-glottolog:bell1243,Nuxalk,blc,bell1243,prepared/corpora/blc/blc.txt,901,6818,e37f1311cc4ba0af2ac9b9ae2fefae3914151ed382f66d5e5929ec93f1025b05,indexed
-glottolog:chag1247,Chagatai,chg,chag1247,prepared/corpora/chg/chg.txt,10000,104470,d5df9f18e5439180233693c44c0e78512ea362c642c9034ff993f171964de484,indexed
-glottolog:cahu1264,Cahuilla,chl,cahu1264,prepared/corpora/chl/chl.txt,2123,20553,eb9fa0035e6b1421b58534d5ce5c787abbb49fc15ccbf31dbc2a06f967d9d8b2,indexed
-glottolog:kava1241,Kavalan,ckv,kava1241,prepared/corpora/ckv/ckv.txt,937,6087,b6a5b3913e430070521e39be33252857df4063ba7379b497cce9057521f1382f,indexed
-glottolog:fala1241,Fala,fax,fala1241,prepared/corpora/fax/fax.txt,6600,58870,7e3e30845d417e1749dc9716213caccc6a19554ce4122af740257dd71fc94c7c,indexed
-glottolog:ghom1257,Ghomara,gho,ghom1257,prepared/corpora/gho/gho.txt,10000,75591,0a7065b0e395edf85d18f84ea696b54878865e4ea2891cec48a244fb14d56568,indexed
-glottolog:myce1241,Mycenaean Greek,gmy,myce1241,prepared/corpora/gmy/gmy.txt,3304,17543,a504efef28853a0c8d5233bb4317553ce1cd294d4c3c625945516bef436d1fb3,indexed
-glottolog:gawa1247,Gawar-Bati,gwt,gawa1247,prepared/corpora/gwt/gwt.txt,2272,14445,440283fb65cc6da5a319ec76f11cc1b2a64faaf16e422a9f2f88c48c39373c00,indexed
-glottolog:istr1244,Istriot,ist,istr1244,prepared/corpora/ist/ist.txt,1511,9979,abdf74176603680f1301b2fcb7a7b655658ea726c8773f452fb88836aef9c2a4,indexed
-glottolog:ingr1248,Ingrian,izh,ingr1248,prepared/corpora/izh/izh.txt,10000,72261,f726f2825352c88529f231fa38fd2c8f88b34d4b7930136e796d1006d24da1d6,indexed
-glottolog:khal1270,Khalaj,kjf,khal1270,prepared/corpora/kjf/kjf.txt,10000,93754,b75722ea1ddbea427f0b94e0e7536ed7f3b77a8daac5ffc88495c605cddc668d,indexed
-glottolog:brun1242,Brunei Malay,kxd,brun1242,prepared/corpora/kxd/kxd.txt,558,3628,f3bb4e65637958beb4282d09729fc6c0cd8935d087ad9eea2690c7f79da3185d,indexed
-glottolog:kara1487,Karao,kyj,kara1487,prepared/corpora/kyj/kyj.txt,928,6447,31c67416f15993bb60001cc0b66cf004afc5fbf341dd699f489d746eeb63e632,indexed
-glottolog:lako1247,Lakota,lkt,lako1247,prepared/corpora/lkt/lkt.txt,1372,9780,eb7adf63734f4f0e4ad37ce45148635c0db29cb1d6d3013ca79e47abcbfd6495,indexed
-glottolog:maqu1238,Ye'kwana,mch,maqu1238,prepared/corpora/mch/mch.txt,2348,16840,2468685271fb0ea6ad91d02e728c99a8b71b712f9b26bc973c7167f1da80a824,indexed
-glottolog:moki1238,Mokilese,mkj,moki1238,prepared/corpora/mkj/mkj.txt,2845,21502,8eee458dec0c31d60ed5f7332cd20a4ef6b735d05ec8fa3048ce82deb6ba2646,indexed
-glottolog:manc1252,Manchu,mnc,manc1252,prepared/corpora/mnc/mnc.txt,10000,70143,4f74673db2f3072c08e5606fcc3992bebdaa613fc682fe49ac9da49910822e95,indexed
-glottolog:west2600,West Makian,mqs,west2600,prepared/corpora/mqs/mqs.txt,4234,28885,3e6f433f348ba43ab027a4b52611f8c0a589e0f7e069b3351791282f41916b1f,indexed
-glottolog:maca1262,Macanese,mzs,maca1262,prepared/corpora/mzs/mzs.txt,4816,28295,5897b59f1a97845dfbc15596dfd12cedb03882ccad8cf809ece5c60fe8c507ae,indexed
-glottolog:clas1250,Classical Nahuatl,nci,clas1250,prepared/corpora/nci/nci.txt,10000,78859,121d639774cf1ac7f604ea6ae0660ecab8977ba4bf22e48ab5af640b08725c37,indexed
-glottolog:loth1237,Lotha Naga,njh,loth1237,prepared/corpora/njh/njh.txt,2269,20759,6da20f735a2d66edeb43f629921a0a9e3436d3a783858db5c20c4447bdac2677,indexed
-glottolog:oldg1234,Old Georgian,oge,oldg1234,prepared/corpora/oge/oge.txt,2808,19435,0c981e70632cdcdb9b67f0ff9028a44ddf963153ec53af3ecbb188d6f76df884,indexed
-glottolog:oldk1249,Old Khmer,okz,oldk1249,prepared/corpora/okz/okz.txt,563,3476,d07abd6f748b6dc885bf014e0da7eca00f279d68de4dc90af374a4d0a08ca750,indexed
-glottolog:elfd1234,Elfdalian,ovd,elfd1234,prepared/corpora/ovd/ovd.txt,1707,10889,59d51fd40fbb5a4e138cb3940c16959dd78b7708bf9c9f827b672c6c573d63e5,indexed
-glottolog:phal1254,Palula,phl,phal1254,prepared/corpora/phl/phl.txt,10000,76452,9a855c98f62a19296474d723a2476281c9ab74493a5d2a52ee65ff8218cdd77b,indexed
-glottolog:pola1255,Polabian,pox,pola1255,prepared/corpora/pox/pox.txt,1253,8060,a58fc6c08b044c32f698a69f94edbde71202f6c45478913ddd7fd9c782439609,indexed
-glottolog:sikk1242,Sikkimese,sip,sikk1242,prepared/corpora/sip/sip.txt,2518,13903,db52ea26f8592557db9ddc6e75a59177b1a688e7d45ca3489bd95dabb4bb266b,indexed
-glottolog:stra1244,Saanich,str,stra1244,prepared/corpora/str/str.txt,1650,10911,685b1596be9c2b3e2609d348ff52e2d16077673e0603c4788129faf189369ce5,indexed
-glottolog:svan1243,Svan,sva,svan1243,prepared/corpora/sva/sva.txt,1293,8576,a85077467115a6309deaaaaa6323f28c736701004582932a3fbeaaef71ee77c7,indexed
-glottolog:lowe1425,Lower Tanana,taa,lowe1425,prepared/corpora/taa/taa.txt,4752,37252,5e4e2a63f1382d33c5c7c2b6cd8236807097762e9c328046481a5ed8e2dae513,indexed
-glottolog:tana1289,Dena'ina,tfn,tana1289,prepared/corpora/tfn/tfn.txt,1555,11511,27fcee1c064dddb6cfb3111f61457b027d89a0dfc4164d680fb211f6db369c49,indexed
-glottolog:tern1247,Ternate,tft,tern1247,prepared/corpora/tft/tft.txt,6947,48128,c14eecc2b79329548ea22b2c67a4a0e3460df958017876357914c7ff4c6c8bda,indexed
-glottolog:nort1550,Taos,twf,nort1550,prepared/corpora/twf/twf.txt,887,7390,3d7d09f2aea997193f23d3f89c332edd56a334d08947b3e1e8b1ff3e827ac139,indexed
-glottolog:ubyk1235,Ubykh,uby,ubyk1235,prepared/corpora/uby/uby.txt,3643,28308,ca56b0def6673ea5dcd4fab0b52fdf6dcd2dc55648bd47b9b26e72b40d522c7f,indexed
-glottolog:unam1242,Unami,unm,unam1242,prepared/corpora/unm/unm.txt,6799,66432,73ebcbc93d341cef42eeb6e88f5bea78aa5a8d0465c6ceb455236dc1a2634b99,indexed
-glottolog:usho1238,Ushojo,ush,usho1238,prepared/corpora/ush/ush.txt,6720,38891,6ef520e21594748b250e6359bd77eedaed4bd614a4ac24e72e6f7070674bddc4,indexed
-glottolog:woiw1237,Woiwurrung,wyi,woiw1237,prepared/corpora/wyi/wyi.txt,3599,29673,4deb02aef105f05f0c821e94565acd65fdbdc9f45c64986b777a0c3ceddd317e,indexed
-glottolog:yoga1237,Yogad,yog,yoga1237,prepared/corpora/yog/yog.txt,1026,6997,6bff11df997519c7367b7b0e2adab3a177e944cdf9c83df9214ae2ba740876f5,indexed
-glottolog:east2834,Yola,yol,east2834,prepared/corpora/yol/yol.txt,7662,46936,effa8c876288102c15b2d0d89bbceb10e87987f62f557d13c8fb9524db19c71f,indexed
-glottolog:yuro1248,Yurok,yur,yuro1248,prepared/corpora/yur/yur.txt,770,6648,84a97c89a7b7b7c2de7dbcc40f0cc0ce8d6fcb5ece474ef4f75f7cb63c8ab58b,indexed
-glottolog:alum1246,Alumu-Tesu,aab,alum1246,prepared/corpora/aab/aab.txt,10000,45993,1a9828c12e43bfff27bd53af9310cd1995225752423ca3ac547582437ad2b960,indexed
-glottolog:eloy1241,Eloyi,afo,eloy1241,prepared/corpora/afo/afo.txt,10000,46069,51b9b0ef1ec7390b0138f1f84b529f3d94e91385d7f9ca84b96a0ccf90b5acb6,indexed
-glottolog:ahir1243,Ahirani,ahr,ahir1243,prepared/corpora/ahr/ahr.txt,10000,59937,93f36965adcd8227e8df2c48bb2fc8c21dae49d8a546cfba04844ac195042457,indexed
-glottolog:alag1242,Alago,ala,alag1242,prepared/corpora/ala/ala.txt,10000,51482,78a24443cf272b75f42c3a4152d9b6bbfc67e7c91edda42cd9df9b75c5a910c2,indexed
-glottolog:alab1254,Alaba-K'abeena,alw,alab1254,prepared/corpora/alw/alw.txt,10000,46376,f7012c6c2eeda8e3f5d3af113ca86b7fc936fcb36f573c15f01f8d4ecd37fa03,indexed
-glottolog:amoo1242,Amo,amo,amoo1242,prepared/corpora/amo/amo.txt,10000,54857,4516af7b8af5d2cf6599edbb86bedb2555b4d5bf039cfafe11d5b6f90c40948b,indexed
-glottolog:ansu1237,Ansus,and,ansu1237,prepared/corpora/and/and.txt,10000,58058,abb5cdfa8fa1d88bb6f78e168d83cdc86bfd67f2740a1043d4d9959390713f8f,indexed
-glottolog:nend1239,Nend,anh,nend1239,prepared/corpora/anh/anh.txt,10000,65491,5db96955a2cdc128940de5d165c4d92483cdc1398b90a0d32611a9407c84487b,indexed
-glottolog:anuu1241,"Chin, Anu-Hkongso",anl,anuu1241,prepared/corpora/anl/anl.txt,10000,47155,6c5b8baa237ee294260aa4c1e13f5305d9d07b38d0a9b21c3824235f81386ce8,indexed
-glottolog:suda1236,سوداني,apd,suda1236,prepared/corpora/apd/apd.txt,10000,50430,13121b4530b2366159028931b58d1fdbc47aa99fa7e90d4b5d9b1eb467fc2605,indexed
-glottolog:anin1242,Aninka,aqk,anin1242,prepared/corpora/aqk/aqk.txt,10000,47795,6ca503560cdfa6690739b3d03cfefbbbb8c6ea418f7dd8775fb3d6c57095ad29,indexed
-glottolog:nsar1238,Sari,asj,nsar1238,prepared/corpora/asj/asj.txt,10000,44975,4162f79814db46d25a16581132c4729546561a39c65a57160e2b81ef76871f94,indexed
-glottolog:bodo1266,Bodo Parja,bdv,bodo1266,prepared/corpora/bdv/bdv.txt,10000,68941,201662f37dc2286a4870f8ac54c88112c3a40aca7bda12b7627ca52daf36d506,indexed
-glottolog:beam1240,Beami,beo,beam1240,prepared/corpora/beo/beo.txt,10000,59147,a1b7d9b7a7f35e16a14f09ba59b1ae1bea59913cb84c7a25d7472d425ee0cb78,indexed
-glottolog:maha1287,"Pahari, Mahasu",bfz,maha1287,prepared/corpora/bfz/bfz.txt,10000,48223,4651f38a99bca2a2db4227985280c283e195eda37a65a4e502169652d54b30d7,indexed
-glottolog:hary1238,Haryanvi,bgc,hary1238,prepared/corpora/bgc/bgc.txt,10000,48910,12956f4c89cfcce6c98c49e4f9a9b902b67d45f1dd75d7930882dac42c5f52e8,indexed
-glottolog:bugu1246,Bugun,bgg,bugu1246,prepared/corpora/bgg/bgg.txt,10000,51659,ee4b4d94abe545264b8045ff0a34d5d91ee232636fd61086c2c4edaaa743a561,indexed
-glottolog:bhad1241,Bhadrawahi,bhd,bhad1241,prepared/corpora/bhd/bhd.txt,10000,53981,7ea30acc391249c1afb76ca4ab4cd1fd7959af5058fd1ad25423ce7763daab4e,indexed
-glottolog:bhil1253,Bhilali,bhi,bhil1253,prepared/corpora/bhi/bhi.txt,10000,52968,e89150d893345189a3c2a766bddff704391480458e710c14c2be8eb3b54e6ba8,indexed
-glottolog:bhat1263,Bhattiyali,bht,bhat1263,prepared/corpora/bht/bht.txt,10000,48573,d2ad056441adf93ab04038e96f5a454af7f677ecf6d0b73fcfd1e112f9a9785d,indexed
-glottolog:bhun1242,Bhunjia,bhu,bhun1242,prepared/corpora/bhu/bhu.txt,10000,45904,c523b953b369d30528e8bcec91f2951d8e43cb957ba90321b617458cada4e598,indexed
-glottolog:bekw1242,Bekwel,bkw,bekw1242,prepared/corpora/bkw/bkw.txt,10000,48677,c24add6bebb6fbfb9ec406979d807ff4b05867a65b36e122fda4df6a8135e097,indexed
-glottolog:bond1247,Bondei,bou,bond1247,prepared/corpora/bou/bou.txt,10000,65539,118dbf983b24accb8d0fc55ac3aa33e11d99553b98da15d9ea352ad333cb7b8d,indexed
-glottolog:paly1238,"Bareli, Palya",bpx,paly1238,prepared/corpora/bpx/bpx.txt,10000,50307,78908de03f2da69f2e9efc41b41fc7504748723b08d856b869f7e1a2737135db,indexed
-glottolog:bang1348,Bangwinji,bsj,bang1348,prepared/corpora/bsj/bsj.txt,10000,51680,c0c6742864eb2ddc6b660463283c7b7219c6f741cc8e6625789405cf58e9214b,indexed
-glottolog:bais1246,Baiso,bsw,bais1246,prepared/corpora/bsw/bsw.txt,10000,46973,339334fe765ab71e8a0d740ae186dece82ab40170183479d5877779d97a01621,indexed
-glottolog:basa1281,Basa-Gurmana,buj,basa1281,prepared/corpora/buj/buj.txt,10000,51381,2df6a926f7a68735098a265ee11900d074442153937809cd6ee36f9e2e9d7069,indexed
-glottolog:boga1251,Boga,bvw,boga1251,prepared/corpora/bvw/bvw.txt,10000,68139,f45bd6d9fa158d406473988740099bfedd581f09e08dfc17794f00c2e70ad895,indexed
-glottolog:bwil1245,Bwile,bwc,bwil1245,prepared/corpora/bwc/bwc.txt,10000,77931,97a52d6308441ab539b1a1529a4f26091908002530b40859b4367694dd48acd8,indexed
-glottolog:boro1277,Borna,bwo,boro1277,prepared/corpora/bwo/bwo.txt,10000,74894,dd5c19e083fa3849706bc14f201fa05e751adfd0af8c88ff0749b9645edbeaca,indexed
-glottolog:koda1236,Koda,cdz,koda1236,prepared/corpora/cdz/cdz.txt,10000,56646,7333aa31c6073d50b5d4fda3c6b0a8d3a804ec640c5cf60f221e1c5ed0f76da5,indexed
-glottolog:thai1262,"Chin, Thaiphum",cth,thai1262,prepared/corpora/cth/cth.txt,10000,51636,e3a602e842097959633fec86edf3ac30fc72002f41f11e31e25270809871f823,indexed
-iso639-3-retired:cug,Cung,cug,,prepared/corpora/cug/cug.txt,10000,44866,60fb830988ad877281801d3c5ab97b58334238d1f0c1cb4e5978bc8d20bd9766,indexed
-glottolog:daai1236,"Chin, Daai",dao,daai1236,prepared/corpora/dao/dao.txt,10000,51634,96433cc7da0d96e0e5a44edbc797f7e012b35ff9eeeee451bad60c28b6d78a51,indexed
-glottolog:dhan1264,Dhanki,dhn,dhan1264,prepared/corpora/dhn/dhn.txt,10000,49651,3405a88924d86eacadb0b273c608cc0d16c15d89ef116f0cccd3836bdf701f0d,indexed
-glottolog:dier1241,Dieri,dif,dier1241,prepared/corpora/dif/dif.txt,10000,76267,30c7971449f066d251a54c1ea7c90e819860d10081ad6df90291dae0cbe0cee3,indexed
-glottolog:djin1253,Djinang,dji,djin1253,prepared/corpora/dji/dji.txt,10000,81774,c7908455df63ad7089404f2067b72f0642b7c895a56408be8b2f48ca1f63776b,indexed
-glottolog:nden1249,Ndendeule,dne,nden1249,prepared/corpora/dne/dne.txt,10000,77334,0f7ef6b4b9f281c529c23b0606800eaa9173745802e431a8ceaa1a73a2586266,indexed
-glottolog:danu1251,Danu,dnv,danu1251,prepared/corpora/dnv/dnv.txt,10000,117558,7178b117e49bf2aad978ffc73f7bd01678eb502829ca2b07c7227527c8541b9b,indexed
-glottolog:desi1235,Desiya,dso,desi1235,prepared/corpora/dso/dso.txt,10000,61905,52b2f71868f56578bdab079ab125059f1f4f21ed4f5185ed4a0e064236300ede,indexed
-glottolog:apal1256,Apal,ena,apal1256,prepared/corpora/ena/ena.txt,10000,64244,87071a626661c49ce3baac08d610676383557e7d3e03222dae7d31c5f34e7ba8,indexed
-glottolog:gata1239,Gata',gaq,gata1239,prepared/corpora/gaq/gaq.txt,10000,68670,4cf14f03ea9f456d47aab6491ee9317cd36638cccf0bc3740a790e65c3c8ffa1,indexed
-glottolog:bora1271,gujii,gax,bora1271,prepared/corpora/gax/gax.txt,10000,71867,76b8474ac10e82f98481657a9224ae9181de43ce74bd5c3574bf08f097a57294,indexed
-glottolog:gami1242,Gamit,gbl,gami1242,prepared/corpora/gbl/gbl.txt,10000,58368,f8ecb6ebd60c4279108418723873d34bde7411ee1a30e64d7a06b595b7935226,indexed
-glottolog:gudu1252,Guduf-Gava,gdf,gudu1252,prepared/corpora/gdf/gdf.txt,10000,52981,4b5a26512a09bcc95089f9c5036bd6898338972b4bda0d7ae05f5a5939227354,indexed
-glottolog:kagf1238,ut-Ma'in,gel,kagf1238,prepared/corpora/gel/gel.txt,10000,61038,f92e4d21413ef9581e9a38a3b49bb6dcb1518ddcdfb8acd82c2bed68a63926e4,indexed
-glottolog:ghan1242,Ghanongga,ghn,ghan1242,prepared/corpora/ghn/ghn.txt,10000,52192,2507147748ccbbe79b3ee549c113ad2165786cf16587d8f9dd63fd33a015c5d9,indexed
-glottolog:glav1244,Glavda,glw,glav1244,prepared/corpora/glw/glw.txt,10000,62556,cd3014bd06c2859d873988b2724f2bc612ecd5651863570154366b5a9a9b509c,indexed
-glottolog:gowl1242,Gowlan,goj,gowl1242,prepared/corpora/goj/goj.txt,10000,46545,6a05f11b87dc1b31a1a8db11c2ec6e67724f41765f475d6bd18d341ca1a6a134,indexed
-glottolog:gowl1241,Gowli,gok,gowl1241,prepared/corpora/gok/gok.txt,10000,70286,25d8c48aa33a01e102d484fcf713d0e6f7a57010089b5f635cee3d1e4ffd2648,indexed
-glottolog:gaan1243,Ga'anda,gqa,gaan1243,prepared/corpora/gqa/gqa.txt,10000,59631,534cdd7ca5729afd2c96b2cb89609af410867bf61374143d2265060215cb5c64,indexed
-glottolog:gayi1237,Gayil,gyl,gayi1237,prepared/corpora/gyl/gyl.txt,10000,50976,f128dbb4c1d5bdcac42ad6004479a9714e8907bea38932b6d19c84e9c8aef886,indexed
-glottolog:nucl1692,Geji,gyz,nucl1692,prepared/corpora/gyz/gyz.txt,10000,49498,a3957c63e1a68467ba586f686a9ac537ca17ab1fd94295822aae6185999cb12e,indexed
-glottolog:halb1244,Halbi,hlb,halb1244,prepared/corpora/hlb/hlb.txt,10000,43975,fb8dd175ca6c21796be19fa3a75b9b547373618bf825fa6220510d6c7c06d633,indexed
-glottolog:holi1239,Holiya,hoy,holi1239,prepared/corpora/hoy/hoy.txt,10000,53545,441f15140cb240cd333ef4ada04a4e89d99839b1f9dfa2cfefeeb1e59384bc0b,indexed
-glottolog:hrus1242,Hruso,hru,hrus1242,prepared/corpora/hru/hru.txt,10000,54743,5e0e839b048812594d8e97b1dadc50f59d77e99d1d2491ad9ceb568ad42ff07d,indexed
-glottolog:hwan1240,Hwana,hwo,hwan1240,prepared/corpora/hwo/hwo.txt,10000,57597,5f9ea3fbd3430b2cc8e592adeb6449db4feac76924cb8e7e14de4a9c79a26b31,indexed
-glottolog:idon1238,Ajiya,idc,idon1238,prepared/corpora/idc/idc.txt,10000,47530,58225cb259089087c6b0d7fc3c6278d5763a14c538324666b5a5619bc6bc51ca,indexed
-glottolog:ikiz1238,Ikizu,ikz,ikiz1238,prepared/corpora/ikz/ikz.txt,10000,79715,fb846e504ec654ec0cffd4a0df1fc3d428e6a43768430ee04383a95082ad081b,indexed
-glottolog:isan1243,Isanzu,isn,isan1243,prepared/corpora/isn/isn.txt,10000,72799,fb64b0e9a58c04bd5ece5708785b44a1832f80d8030e45e8bed2ac1c4483011e,indexed
-glottolog:yaka1274,Yaka,iyx,yaka1274,prepared/corpora/iyx/iyx.txt,10000,53626,d14c9c35447bc727d5d22d5b475527bdc0a66a44d1d137cafffc69d435807df2,indexed
-glottolog:buuu1244,Bu,jid,buuu1244,prepared/corpora/jid/jid.txt,10000,43496,da5b5d5478a6b67295f4c2208dcf5118b69072e0d835e3e9d1eb786c7bac61bb,indexed
-glottolog:janj1240,Janji,jni,janj1240,prepared/corpora/jni/jni.txt,10000,49350,a75966e16bef8618c9504996db8ad6929ed89c8f09f44be9ec60292e4240e436,indexed
-glottolog:yems1235,Yemsa,jnj,yems1235,prepared/corpora/jnj/jnj.txt,10000,45732,872ccc3b888692357b4e090b414eebf19aff83bb5960410f9bda62bf544695db,indexed
-glottolog:jumj1238,Jumjum,jum,jumj1238,prepared/corpora/jum/jum.txt,10000,51913,b5ebae9dcacc6ec05e6e3484ca0fa2e7107d43d53e84b264dbb161560e8883a2,indexed
-glottolog:kond1295,Konda-Dora,kfc,kond1295,prepared/corpora/kfc/kfc.txt,10000,73504,1c95baf62b1a61c6f615c5fefcb7d869e096145aa4b72d56e72fe19c086890a5,indexed
-glottolog:kutu1262,Kuturmi,khj,kutu1262,prepared/corpora/khj/khj.txt,10000,54448,de81a81f06366fbc557e095db47c060d5e707cc5b20d43c54751cf4795d62665,indexed
-glottolog:kisi1243,Kisi,kiz,kisi1243,prepared/corpora/kiz/kiz.txt,10000,74193,485b1872101526694f32b52077dc97b0ea5320442fde1913667715f68f66baee,indexed
-glottolog:gugu1255,Guugu Yimidhirr,kky,gugu1255,prepared/corpora/kky/kky.txt,10000,70045,a9930f9712425f9a5ccb6e4d153c021b0a070de831b39af2b93636f5b53ad87c,indexed
-glottolog:gami1243,Gamilaraay,kld,gami1243,prepared/corpora/kld/kld.txt,2279,14208,1c84ba837db5b83bf51906b8042db0011a770aa1ca0ddb095cd5dad32d188042,indexed
-glottolog:taga1268,Tagakaulo,klg,taga1268,prepared/corpora/klg/klg.txt,10000,57656,b92fcca3c5d4b81f8fdf26ab6a1ae8d7999ddeaee2da1b06b3794788251cf367,indexed
-glottolog:mumm1238,Mum,kqa,mumm1238,prepared/corpora/kqa/kqa.txt,10000,79241,ea2a06d8710a577dfddb8ca09e38261533373b45e1bf3ca05f074b6089d441b2,indexed
-glottolog:kura1249,Kurama,krh,kura1249,prepared/corpora/krh/krh.txt,10000,57678,f85ed5a272a33318c2830c468d3d5af14d00de2f921f20c9436f407a548700e3,indexed
-glottolog:kuvi1243,Kuvi,kxv,kuvi1243,prepared/corpora/kxv/kxv.txt,10000,69442,264448eb380337216a04c8a5629937418fce5674a527cacd6f3b90c2b7e25fed,indexed
-glottolog:lang1320,Rangi,lag,lang1320,prepared/corpora/lag/lag.txt,10000,67319,c11707a341919515598ad1ffbb7b396d4d64d15d11bd383ffd5846308968a0ff,indexed
-glottolog:lodh1246,Lodhi,lbm,lodh1246,prepared/corpora/lbm/lbm.txt,10000,45563,e65c5c1fc7f0b28a93f2251e5d12308c0cfd9ede4fd0a7ff567917a71dda9e80,indexed
-glottolog:idun1241,Duya,ldb,idun1241,prepared/corpora/ldb/ldb.txt,10000,59404,e17bf0036387ebc5b9e1521a9b190fbd794cea015ea777365236c89d0d0fcb5e,indexed
-glottolog:lung1249,Lungga,lga,lung1249,prepared/corpora/lga/lga.txt,10000,51973,4d1e03fd16f296cf03314a40b7632f8094d1b73d7b08da00c3230c1ca0105018,indexed
-glottolog:labw1238,Thur,lth,labw1238,prepared/corpora/lth/lth.txt,10000,49696,4c241846c1a901c800e39d25db6705ae456ab8e5db8e10f63534b6f8e09d8b29,indexed
-glottolog:luya1241,Luyana,lyn,luya1241,prepared/corpora/lyn/lyn.txt,10000,62164,6296002c12da2ae380b624994b41cc7736dde9da2b9e47a27b118b277074579b,indexed
-glottolog:mbul1260,Mbula-Bwazza,mbu,mbul1260,prepared/corpora/mbu/mbu.txt,10000,55698,46e6aed2b2298f0651b7c14a10ff0c01a4f97242ce4e2e628a1beeaee1b2b7f9,indexed
-glottolog:hass1238,Hassaniyya,mey,hass1238,prepared/corpora/mey/mey.txt,10000,56429,6de2ce4afec2d57581cf7ec2548edea79670a65efe78575e6b1e581348b6961f,indexed
-glottolog:marg1266,Marghi South,mfm,marg1266,prepared/corpora/mfm/mfm.txt,10000,50509,68b9fb0ed4d5bdd55bc9221f3fff15a8b51f05bd8c2bc82f0cb920775ae51dd7,indexed
-glottolog:mbee1249,Mbe,mfo,mbee1249,prepared/corpora/mfo/mfo.txt,10000,65052,a08b9cabb9d5faa0dc8532eb5e388e62796a570503f9eeb9e64d63e19bb8b51e,indexed
-glottolog:melo1242,Melo,mfx,melo1242,prepared/corpora/mfx/mfx.txt,10000,41788,f9190b62bd20d435179f928500da5d2466d637b3ab02ab23700b77c42c2dc07d,indexed
-glottolog:abur1244,Abureni,mgj,abur1244,prepared/corpora/mgj/mgj.txt,10000,63861,1c7119cf07de45a9ceb48d3ec1c7ae9326b8f2113602c41235e1714af79aba33,indexed
-glottolog:mate1258,Matengo,mgv,mate1258,prepared/corpora/mgv/mgv.txt,10000,72003,af1926000a52084df36473fb3cbd05e0ef6468f627396fe6fcb43fa9f9afe904,indexed
-glottolog:matu1259,Matumbi,mgw,matu1259,prepared/corpora/mgw/mgw.txt,10000,73266,a7bd7a1647ba2b23a6b27627cc653945952e5ed723cf01b520bf42b265c85a8b,indexed
-glottolog:kitu1245,Kituba,mkw,kitu1245,prepared/corpora/mkw/mkw.txt,10000,57266,0f8be6a7e43a36361db9f582d3ce3ff4a9292b0b967674ff3874048f8eea53f2,indexed
-glottolog:mpot1240,Mpoto,mpa,mpot1240,prepared/corpora/mpa/mpa.txt,10000,76971,6355e1646dc00acf4c95b0717e60338e641e8499d31a0dda91f5bee7c9538527,indexed
-glottolog:mwer1248,Mwera,mwe,mwer1248,prepared/corpora/mwe/mwe.txt,10000,82894,beb11315c7797408b03277af1737f1161a1e2544c688e7da589a3cde1b61f42c,indexed
-glottolog:mori1269,Mori Atas,mzq,mori1269,prepared/corpora/mzq/mzq.txt,10000,65365,eba663280498a2b88ff9b8e4ba59a5367008e4002d7468111154868a6d5302bf,indexed
-glottolog:naga1394,Naga Pidgin,nag,naga1394,prepared/corpora/nag/nag.txt,10000,55937,6eb5d30601515ea98ab1028a057c0d8c669be4a0c98b3d043a130ee0fa884d05,indexed
-glottolog:narr1259,Narrinyeri,nay,narr1259,prepared/corpora/nay/nay.txt,6939,49067,da88b90b3f7f17ce463fea0a1c328ffe9ee2c73f00c39dafa957fcbf503f6dc5,indexed
-glottolog:yale1246,Yale,nce,yale1246,prepared/corpora/nce/nce.txt,10000,59787,b7d1bc3a0d083bd2b5962e2842f674cc83ea392e17529cfe27e539bf1cf766f8,indexed
-glottolog:ncan1245,Ncane,ncr,ncan1245,prepared/corpora/ncr/ncr.txt,10000,44205,97093bc13c2d99ae5daf2b994caa135a8428ea564b17bfa2d4ff7e8baa038f25,indexed
-glottolog:nden1248,Ndengereko,ndg,nden1248,prepared/corpora/ndg/ndg.txt,10000,66607,a770d866e70081f4d6e0cb71abc0229a19a4d75d803a6fd1e5204a5128bdc931,indexed
-glottolog:sout1549,"Kolami, Southeastern",nit,sout1549,prepared/corpora/nit/nit.txt,10000,71401,099e070978489afad9ee51cddf106cc8cf32eca71026a1af19cbc89cb56fc9f6,indexed
-glottolog:ndon1252,Ndonde Hamba,njd,ndon1252,prepared/corpora/njd/njd.txt,10000,81469,71adb2813bfb556eab4016cd94bb7b009ce1fdfbdda2d72de206a23c0438a9d1,indexed
-glottolog:nkan1238,Nkangala,nkn,nkan1238,prepared/corpora/nkn/nkn.txt,10000,68942,94186d07c02cd2f18ed867669d9e21e3772a7eede2824434a53e88f1ad993dc2,indexed
-glottolog:naha1261,Nahali,nlx,naha1261,prepared/corpora/nlx/nlx.txt,10000,53827,95298aeea4908789a8fdad4b298808955c220884add14ec56d8133d2ec44bdcb,indexed
-glottolog:ndwe1234,Ndwewe,nww,ndwe1234,prepared/corpora/nww/nww.txt,10000,77069,d5f1fad35ed4eca0bbeade40815c451693037548f1fa79b7972ec5af0a3b5815,indexed
-glottolog:oyda1235,Oyda,oyd,oyda1235,prepared/corpora/oyd/oyd.txt,10000,42211,318e8f3bcfdafa120645745189825691c5097a52f353005d786c697298868ade,indexed
-glottolog:pado1242,Padoe,pdo,pado1242,prepared/corpora/pdo/pdo.txt,10000,64599,72d80aaf6d486483fc86d5e4f0d4c2326be4aeb7c8599d6bbd15730b14a75c78,indexed
-glottolog:peng1244,Pengo,peg,peng1244,prepared/corpora/peg/peg.txt,10000,70355,2e08ce117d6563acb33c0bd38f6cb84735eb6ac1766164b8f07063b7f9256462,indexed
-glottolog:suda1237,"Arabic, Sudanese Creole",pga,suda1237,prepared/corpora/pga/pga.txt,10000,50834,af892befcf843cdc6eb7e26c77057157ddc4d050e0e82cec20780b767ae9ac7d,indexed
-iso639-3-retired:plj,Polci,plj,,prepared/corpora/plj/plj.txt,10000,45978,5b5d32f206fe45116f6aed2f1f3ced152d51bd3914d41948dbda2cbed0de181a,indexed
-glottolog:shwe1236,"Palaung, Shwe",pll,shwe1236,prepared/corpora/pll/pll.txt,6047,91076,067b71351fdfd80be6a5ddc61836fd19a7a0c3fc4f830c7dfda2411dabea9dcc,indexed
-glottolog:puru1266,Purum,pub,puru1266,prepared/corpora/pub/pub.txt,10000,63570,fe2bd4fba95d56cb134eb5a9fd844239cac7ef4c587be5b17c70bb5db7457ba5,indexed
-glottolog:punu1239,Yipunu,puu,punu1239,prepared/corpora/puu/puu.txt,10000,70228,80c359c44ef7a2dcffd5dfd0489c7bc07ee71f752281abc2facea28d433bd0af,indexed
-glottolog:powa1246,Powari,pwr,powa1246,prepared/corpora/pwr/pwr.txt,10000,48121,64ba84d978f122f369f7beb34003e729709c89e4b16a99de739442fad269c73a,indexed
-glottolog:kara1481,Kara,reg,kara1481,prepared/corpora/reg/reg.txt,10000,75818,4e395439018f9b866699e8647f767bbaa98a50bc9b6c987ebe6ca5ad2adc5a14,indexed
-glottolog:reli1238,Reli,rei,reli1238,prepared/corpora/rei/rei.txt,10000,76485,55c744a14baca9cff1e5668332b01343258a69c587b8d92cad0c59db45bc0c52,indexed
-glottolog:saaf1238,Saafi-Saafi,sav,saaf1238,prepared/corpora/sav/sav.txt,10000,50382,321a5ac661b2ee07675820bebbdbc381ff457db6e51d5c8016496b4d945c56ad,indexed
-glottolog:safw1238,Safwa,sbk,safw1238,prepared/corpora/sbk/sbk.txt,10000,72958,7c882bdc0d021f86dd9b8617431e1f33a2df24a134225873e6879d1590cfe91c,indexed
-glottolog:dong1285,Dongxiang,sce,dong1285,prepared/corpora/sce/sce.txt,10000,69407,a2b35f3eeb7712c63061232a90386150add39cc59619ae976c826d8c3e52091d,indexed
-glottolog:saka1283,Sakachep,sch,saka1283,prepared/corpora/sch/sch.txt,10000,57486,ff04bce661aaba2b599c79b3f14f0894cec0ab50c07ddee636d55edd2f829a89,indexed
-glottolog:shii1238,Shi,shr,shii1238,prepared/corpora/shr/shr.txt,10000,74447,4661fff098623dd160f9f385bec0b6eb3a8a60728dbf2ea60479f839676a50c7,indexed
-glottolog:suma1270,Somau Karia,six,suma1270,prepared/corpora/six/six.txt,10000,71349,de2d698047513b8c8a12b0237cddfaa3e0ece53654f95f146aad71332e43e184,indexed
-glottolog:shol1240,Sholaga,sle,shol1240,prepared/corpora/sle/sle.txt,10000,63893,038f5d10da44c584a5aacd8bc5a83573ab28b2594efe5380af5943a73e1ce25f,indexed
-glottolog:sata1237,Satawalese,stw,sata1237,prepared/corpora/stw/stw.txt,10000,62102,17e6d138bd9e805194cbdf9c908a45bb577946d55ad6c6c6b84eb0177f1be7b3,indexed
-glottolog:kapi1250,Kapin,tbx,kapi1250,prepared/corpora/tbx/tbx.txt,10000,50111,51295454c3d9ebe589fcdf1c37a9e88d9d732d7a214e53ca8f621f334fc52974,indexed
-glottolog:tich1238,Tichurong,tcn,tich1238,prepared/corpora/tcn/tcn.txt,10000,60833,b9514873517c10f1ad6b790e919aef67d3847f6e03e7e1743bdb098575895198,indexed
-glottolog:tagi1241,Tagin,tgj,tagi1241,prepared/corpora/tgj/tgj.txt,10000,62195,f4727ad419f6e069774ccdcf3096d25d8ff7ee6f5cccd5b106a5ee51d56f1a86,indexed
-glottolog:thay1249,Thayore,thd,thay1249,prepared/corpora/thd/thd.txt,4249,28696,859d6cce385fceec0efc74a1be92fb4e8bc0b58485ff863536b7476c39de1ca7,indexed
-glottolog:rana1246,"Tharu, Rana",thr,rana1246,prepared/corpora/thr/thr.txt,10000,47447,40b5fb7f4dd88e792bf915404f28d3916abebf210750bcdfb23bb8c0ee5fd97a,indexed
-glottolog:tsis1238,Tsishingini,tsw,tsis1238,prepared/corpora/tsw/tsw.txt,10000,47605,dc061b0ce18c1357258065e2916ae2bca2d651d792596e76bb736c55f3395c7f,indexed
-glottolog:tavo1242,Tavoyan,tvn,tavo1242,prepared/corpora/tvn/tvn.txt,10000,130338,cde67bc26b6b4db764ed9fa3415fbe34a9ff87f391bdc936f31abef39a17c0d4,indexed
-glottolog:tuts1235,"Naga, Tutsa",tvt,tuts1235,prepared/corpora/tvt/tvt.txt,10000,54555,2e58bca2928058346aa23367ff2228cdeb52a8c7969faa4b3a3eafde02317431,indexed
-glottolog:teke1276,Teke-Tyee,tyx,teke1276,prepared/corpora/tyx/tyx.txt,10000,52604,f34ea995dd66e7607c67295d3822301eed0efdbc5a9943be009c52db51b05686,indexed
-glottolog:meri1244,Meriam,ulk,meri1244,prepared/corpora/ulk/ulk.txt,10000,57479,399d986db7dfea3b30b6035416232ec5bdea17cdb4f775715c8f285e569744db,indexed
-glottolog:mund1321,Munda,unx,mund1321,prepared/corpora/unx/unx.txt,10000,78892,8cb0a13179caf2ddd8d56ede20aa97fd0270403a16e98165919bedf512d1f182,indexed
-glottolog:etul1245,Etulo,utr,etul1245,prepared/corpora/utr/utr.txt,10000,49814,e1c9b3f669a45fdcb5487bcc5a31ef28f4250f1559adbf575cf6d60c603c4467,indexed
-glottolog:vaag1238,Vaagri Booli,vaa,vaag1238,prepared/corpora/vaa/vaa.txt,10000,73217,5eef6abe90e8e7bc6382da9354a75dacc65133ef7d59db3473fd0ead4343e6d6,indexed
-glottolog:vagh1246,Vaghri,vgr,vagh1246,prepared/corpora/vgr/vgr.txt,10000,76203,0dd1b32f1d750515ceae9854989c3ae7bc37ca43482306a0cc1f9f6e314777bb,indexed
-glottolog:vwan1235,Vwanji,wbi,vwan1235,prepared/corpora/wbi/wbi.txt,10000,75020,55867aeeae7b191cca3e7886bb3646771a971c1c1fbfd3cdf4192759868e4be3,indexed
-glottolog:wadd1237,Waddar,wbq,wadd1237,prepared/corpora/wbq/wbq.txt,10000,61586,ce38af75d46e495f910d558d8d347ee8135c3850f73e1c9210489105aeb503b4,indexed
-glottolog:waja1259,Waja,wja,waja1259,prepared/corpora/wja/wja.txt,10000,57844,3882d1a85e5233c8842c636b61fc60cc2e11487b35893c690bdd9e755bfa1c83,indexed
-glottolog:woli1241,Wolio,wlo,woli1241,prepared/corpora/wlo/wlo.txt,10000,71488,c2349ddf406749200f0ec67f814f4e44d2a42ddb29f613ff63aa2c8da1b6c444,indexed
-glottolog:worr1237,Worrorra,wro,worr1237,prepared/corpora/wro/wro.txt,10000,82178,de0b0e4617ddacec75a4c027a5c813598ccf0f495548f2fb520c87ab4b25c2d1,indexed
-glottolog:tanz1241,Ngoni,xnj,tanz1241,prepared/corpora/xnj/xnj.txt,10000,71523,5b66755bfb9554a4ce5e62cf986a12662cd1b2d57ed2fa74f0bba22eb5dd7cc6,indexed
-glottolog:sang1329,Sanga,xsn,sang1329,prepared/corpora/xsn/xsn.txt,10000,49044,865378a66cd345db8af396e84ef27049f841fc8618aff4ba63b25ed0f175f3ea,indexed
-glottolog:yaka1269,Yaka,yaf,yaka1269,prepared/corpora/yaf/yaf.txt,10000,65535,ca546925c2c9b11606a2085b2b47afb36a90743df4ebc8bccb6077d2788ab58c,indexed
-glottolog:taro1263,Tarok,yer,taro1263,prepared/corpora/yer/yer.txt,10000,48815,e05e7d7ac2eeced44ad7f3c5d27c0f12155038ee4961bcdc13447b014736eea9,indexed
-glottolog:yind1247,Yindjibarndi,yij,yind1247,prepared/corpora/yij/yij.txt,410,3432,557bf1d94ac3e2be54affd1cceb118c2ff1be8c50475cf6c2467635a31c89e0c,indexed
-glottolog:yans1239,Yansi,yns,yans1239,prepared/corpora/yns/yns.txt,10000,57715,0fee470682b401d58456e6e553488617b2e051bcfed06f58d3ce2eae559624d2,indexed
-glottolog:zara1247,Kizalamo,zaj,zara1247,prepared/corpora/zaj/zaj.txt,10000,68285,50b0d673ba978b44110097cc4106b6019358ba97b1a47bc2de67d912d9911df8,indexed
-glottolog:zana1238,Zanaki,zak,zana1238,prepared/corpora/zak/zak.txt,10000,80887,c8c9f069a0b707d6ed3abe2b3edad16054440eb6ace90aa34a8aed57142fca64,indexed
-glottolog:zara1252,Bu (Bauchi State),zbu,zara1252,prepared/corpora/zbu/zbu.txt,10000,53422,c19e38b62ef56bb1a43214da20cde884b67282ccac764acda66c23b6acfc1bd4,indexed
-glottolog:nucl1379,Kinga,zga,nucl1379,prepared/corpora/zga/zga.txt,10000,79299,f79610c97bd4c31022a41b1927b4d4687c4ac0a2aadbf6f14700ae54bacd3890,indexed
-glottolog:zinz1238,Zinza,zin,zinz1238,prepared/corpora/zin/zin.txt,10000,75389,710ca32a98c063d1be036977189858fcf5a5a8a12790697b48c6deb4eb92883f,indexed
-glottolog:loxi1235,"Zapotec, Loxicha",ztp,loxi1235,prepared/corpora/ztp/ztp.txt,10000,48559,4d14aa2e906d8e9caf9be6ad6a95a40cadeac9dc50ce6a7630d44979d24b1d76,indexed
+iso639-3:aab,Alumu-Tesu,aab,alum1246,prepared/corpora/aab/aab.txt,10000,45993,1a9828c12e43bfff27bd53af9310cd1995225752423ca3ac547582437ad2b960,indexed
+iso639-3:acw,Hijazi Arabic,acw,hija1235,prepared/corpora/acw/acw.txt,10000,62093,30e03c4684133ae497adfaad61d066f8d86f31b99ed8e4e961380ca7b5829852,indexed
+iso639-3:acy,Cypriot Arabic,acy,cypr1248,prepared/corpora/acy/acy.txt,1088,6795,3889e6e6ba372f7c47cf9ebbf358f353f5b5988c5a9ee44a9fbfad6adf238d0a,indexed
+iso639-3:afh,Afrihili,afh,afri1275,prepared/corpora/afh/afh.txt,780,4798,558fbfc773d88f6fe398a100c928a09a34fd97e2e4b5c263ad09b067f50cd0c7,indexed
+iso639-3:afo,Eloyi,afo,eloy1241,prepared/corpora/afo/afo.txt,10000,46069,51b9b0ef1ec7390b0138f1f84b529f3d94e91385d7f9ca84b96a0ccf90b5acb6,indexed
+iso639-3:ahr,Ahirani,ahr,ahir1243,prepared/corpora/ahr/ahr.txt,10000,59937,93f36965adcd8227e8df2c48bb2fc8c21dae49d8a546cfba04844ac195042457,indexed
+iso639-3:aig,Antigua and Barbuda Creole English,aig,anti1245,prepared/corpora/aig/aig.txt,1705,8923,ad77887089365434dfb0da7a47b579dcd0db8a6386ebb81787c7776d724880de,indexed
+iso639-3:ala,Alago,ala,alag1242,prepared/corpora/ala/ala.txt,10000,51482,78a24443cf272b75f42c3a4152d9b6bbfc67e7c91edda42cd9df9b75c5a910c2,indexed
+iso639-3:alw,Alaba-K'abeena,alw,alab1254,prepared/corpora/alw/alw.txt,10000,46376,f7012c6c2eeda8e3f5d3af113ca86b7fc936fcb36f573c15f01f8d4ecd37fa03,indexed
+iso639-3:amo,Amo,amo,amoo1242,prepared/corpora/amo/amo.txt,10000,54857,4516af7b8af5d2cf6599edbb86bedb2555b4d5bf039cfafe11d5b6f90c40948b,indexed
+iso639-3:and,Ansus,and,ansu1237,prepared/corpora/and/and.txt,10000,58058,abb5cdfa8fa1d88bb6f78e168d83cdc86bfd67f2740a1043d4d9959390713f8f,indexed
+iso639-3:anh,Nend,anh,nend1239,prepared/corpora/anh/anh.txt,10000,65491,5db96955a2cdc128940de5d165c4d92483cdc1398b90a0d32611a9407c84487b,indexed
+iso639-3:anl,"Chin, Anu-Hkongso",anl,anuu1241,prepared/corpora/anl/anl.txt,10000,47155,6c5b8baa237ee294260aa4c1e13f5305d9d07b38d0a9b21c3824235f81386ce8,indexed
+iso639-3:aon,Bumbita Arapesh,aon,bumb1241,prepared/corpora/aon/aon.txt,9949,64654,747b7b4c6ddfc7a7a7c56252dacd9d2ca2fbc176fdedb956c6ee450ebefd05c6,indexed
+iso639-3:apd,سوداني,apd,suda1236,prepared/corpora/apd/apd.txt,10000,50430,13121b4530b2366159028931b58d1fdbc47aa99fa7e90d4b5d9b1eb467fc2605,indexed
+iso639-3:app,Apma,app,apma1240,prepared/corpora/app/app.txt,1313,6951,d25db979858a6c7b524728883cc55f301a1d95600c4b46acdedf617cc62d2759,indexed
+iso639-3:aqk,Aninka,aqk,anin1242,prepared/corpora/aqk/aqk.txt,10000,47795,6ca503560cdfa6690739b3d03cfefbbbb8c6ea418f7dd8775fb3d6c57095ad29,indexed
+iso639-3:ars,Najdi Arabic,ars,najd1235,prepared/corpora/ars/ars.txt,9995,57616,7f8cd1a83f228e9bc723c01028f6dde5d7fb4d903d3dc72eb7104ceb2310f5ae,indexed
+iso639-3:asj,Sari,asj,nsar1238,prepared/corpora/asj/asj.txt,10000,44975,4162f79814db46d25a16581132c4729546561a39c65a57160e2b81ef76871f94,indexed
+iso639-3:atv,Northern Altai,atv,nort2686,prepared/corpora/atv/atv.txt,2761,18223,deb9d75f478df5102042bd6c331fd36897f8e09d42e1f6fd25aea3301e37b8be,indexed
+iso639-3:awg,Anguthimri,awg,angu1242,prepared/corpora/awg/awg.txt,486,3118,3cbb88728922483b045453b458eef2e21b5f7ac4129e235403ea6525af0aa785,indexed
+iso639-3:axm,Middle Armenian,axm,midd1364,prepared/corpora/axm/axm.txt,10000,60475,cc00dd9ae069dede382bb199e9ccec16eac87b8c4fbd1d39b103b798c62cdd8b,indexed
+iso639-3:bbl,Bats,bbl,bats1242,prepared/corpora/bbl/bbl.txt,2680,14067,2cca9f226cd2c82a6bbbd355740cbaf4af2bbdd68a04dd8bdcc7187dbf20a88b,indexed
+iso639-3:bbo,Northern Bobo Madaré,bbo,nort2819,prepared/corpora/bbo/bbo.txt,510,2571,b03632ec803a4c3061ea568e6fe530277f4b2fa1e1ea02995bbf165f840018fb,indexed
+iso639-3:bdv,Bodo Parja,bdv,bodo1266,prepared/corpora/bdv/bdv.txt,10000,68941,201662f37dc2286a4870f8ac54c88112c3a40aca7bda12b7627ca52daf36d506,indexed
+iso639-3:beo,Beami,beo,beam1240,prepared/corpora/beo/beo.txt,10000,59147,a1b7d9b7a7f35e16a14f09ba59b1ae1bea59913cb84c7a25d7472d425ee0cb78,indexed
+iso639-3:beu,Blagar,beu,blag1240,prepared/corpora/beu/beu.txt,9944,61177,a29e79caa09739f4f57868d9d626161a54e9dc0717569487a6e28d06c5e7438a,indexed
+iso639-3:bfz,"Pahari, Mahasu",bfz,maha1287,prepared/corpora/bfz/bfz.txt,10000,48223,4651f38a99bca2a2db4227985280c283e195eda37a65a4e502169652d54b30d7,indexed
+iso639-3:bgc,Haryanvi,bgc,hary1238,prepared/corpora/bgc/bgc.txt,10000,48910,12956f4c89cfcce6c98c49e4f9a9b902b67d45f1dd75d7930882dac42c5f52e8,indexed
+iso639-3:bgg,Bugun,bgg,bugu1246,prepared/corpora/bgg/bgg.txt,10000,51659,ee4b4d94abe545264b8045ff0a34d5d91ee232636fd61086c2c4edaaa743a561,indexed
+iso639-3:bhd,Bhadrawahi,bhd,bhad1241,prepared/corpora/bhd/bhd.txt,10000,53981,7ea30acc391249c1afb76ca4ab4cd1fd7959af5058fd1ad25423ce7763daab4e,indexed
+iso639-3:bhi,Bhilali,bhi,bhil1253,prepared/corpora/bhi/bhi.txt,10000,52968,e89150d893345189a3c2a766bddff704391480458e710c14c2be8eb3b54e6ba8,indexed
+iso639-3:bht,Bhattiyali,bht,bhat1263,prepared/corpora/bht/bht.txt,10000,48573,d2ad056441adf93ab04038e96f5a454af7f677ecf6d0b73fcfd1e112f9a9785d,indexed
+iso639-3:bhu,Bhunjia,bhu,bhun1242,prepared/corpora/bhu/bhu.txt,10000,45904,c523b953b369d30528e8bcec91f2951d8e43cb957ba90321b617458cada4e598,indexed
+iso639-3:bjk,Barok,bjk,baro1253,prepared/corpora/bjk/bjk.txt,9987,49115,84d3fc456f20a3048891c60470905fedcf5d4a44b494736bb51b1514f5be4529,indexed
+iso639-3:bjz,Baruga,bjz,baru1269,prepared/corpora/bjz/bjz.txt,9993,65482,06dae4551ee7c71cdf0fb57a0ad60d23f8c9ec1635d931e6a83449fd2ef82601,indexed
+iso639-3:bki,Baki,bki,baki1244,prepared/corpora/bki/bki.txt,9953,58657,1cb1fdb2d821006efe2c9b16de2527fa37bc84c3d7ce040754870e2dd60694c9,indexed
+iso639-3:bkw,Bekwel,bkw,bekw1242,prepared/corpora/bkw/bkw.txt,10000,48677,c24add6bebb6fbfb9ec406979d807ff4b05867a65b36e122fda4df6a8135e097,indexed
+iso639-3:blc,Nuxalk,blc,bell1243,prepared/corpora/blc/blc.txt,901,6818,e37f1311cc4ba0af2ac9b9ae2fefae3914151ed382f66d5e5929ec93f1025b05,indexed
+iso639-3:bmq,Bomu,bmq,bomu1247,prepared/corpora/bmq/bmq.txt,5686,26236,625cedf3c7a5747aaf3fdd5e64efdf9ad1806a9f1fab54518c35032fc21c2d8f,indexed
+iso639-3:bou,Bondei,bou,bond1247,prepared/corpora/bou/bou.txt,10000,65539,118dbf983b24accb8d0fc55ac3aa33e11d99553b98da15d9ea352ad333cb7b8d,indexed
+iso639-3:bpx,"Bareli, Palya",bpx,paly1238,prepared/corpora/bpx/bpx.txt,10000,50307,78908de03f2da69f2e9efc41b41fc7504748723b08d856b869f7e1a2737135db,indexed
+iso639-3:bsj,Bangwinji,bsj,bang1348,prepared/corpora/bsj/bsj.txt,10000,51680,c0c6742864eb2ddc6b660463283c7b7219c6f741cc8e6625789405cf58e9214b,indexed
+iso639-3:bsw,Baiso,bsw,bais1246,prepared/corpora/bsw/bsw.txt,10000,46973,339334fe765ab71e8a0d740ae186dece82ab40170183479d5877779d97a01621,indexed
+iso639-3:buj,Basa-Gurmana,buj,basa1281,prepared/corpora/buj/buj.txt,10000,51381,2df6a926f7a68735098a265ee11900d074442153937809cd6ee36f9e2e9d7069,indexed
+iso639-3:bvw,Boga,bvw,boga1251,prepared/corpora/bvw/bvw.txt,10000,68139,f45bd6d9fa158d406473988740099bfedd581f09e08dfc17794f00c2e70ad895,indexed
+iso639-3:bvy,Baybayanon,bvy,bayb1234,prepared/corpora/bvy/bvy.txt,543,3082,916436295401e68594449451eb7c4ecee4696b2de4b9a33acc09e03e3af6d886,indexed
+iso639-3:bwc,Bwile,bwc,bwil1245,prepared/corpora/bwc/bwc.txt,10000,77931,97a52d6308441ab539b1a1529a4f26091908002530b40859b4367694dd48acd8,indexed
+iso639-3:bwo,Borna,bwo,boro1277,prepared/corpora/bwo/bwo.txt,10000,74894,dd5c19e083fa3849706bc14f201fa05e751adfd0af8c88ff0749b9645edbeaca,indexed
+iso639-3:bzt,Brithenig,bzt,brit1244,prepared/corpora/bzt/bzt.txt,5800,30112,9479ee7a78f93124ea373fee24262b92d4f67a3a8e9f8aac9dff26eb62b11bef,indexed
+iso639-3:cdz,Koda,cdz,koda1236,prepared/corpora/cdz/cdz.txt,10000,56646,7333aa31c6073d50b5d4fda3c6b0a8d3a804ec640c5cf60f221e1c5ed0f76da5,indexed
+iso639-3:chg,Chagatai,chg,chag1247,prepared/corpora/chg/chg.txt,10000,104470,d5df9f18e5439180233693c44c0e78512ea362c642c9034ff993f171964de484,indexed
+iso639-3:chl,Cahuilla,chl,cahu1264,prepared/corpora/chl/chl.txt,2123,20553,eb9fa0035e6b1421b58534d5ce5c787abbb49fc15ccbf31dbc2a06f967d9d8b2,indexed
+iso639-3:chn,Creolized Grand Ronde Chinook Jargon,chn,chin1272,prepared/corpora/chn/chn.txt,252,1697,099e27129020d3b8ab5227ae401864cd5e3c0810567bec19a2ab8770bc37ded9,indexed
+iso639-3:ckv,Kavalan,ckv,kava1241,prepared/corpora/ckv/ckv.txt,937,6087,b6a5b3913e430070521e39be33252857df4063ba7379b497cce9057521f1382f,indexed
+iso639-3:cpi,Chinese Pidgin English,cpi,chin1253,prepared/corpora/cpi/cpi.txt,130,829,c6563026c8d7dc93b3f238fe5e4373509f0e35a0086d5c42065a30fe44bc600e,indexed
+iso639-3:crn,El Nayar Cora,crn,elna1235,prepared/corpora/crn/crn.txt,9969,69375,9df84532bf34a53df09c81fd2276757577c8ae8f8fa2de8c962de26ba8bbd710,indexed
+iso639-3:cth,"Chin, Thaiphum",cth,thai1262,prepared/corpora/cth/cth.txt,10000,51636,e3a602e842097959633fec86edf3ac30fc72002f41f11e31e25270809871f823,indexed
+iso639-3:cuc,Usila Chinantec,cuc,usil1237,prepared/corpora/cuc/cuc.txt,9989,76952,ed36458666b7e574641a1d9026a95b196a54e66a7e31fd56d329121586178f96,indexed
+iso639-3:cug,Cung,cug,,prepared/corpora/cug/cug.txt,10000,44866,60fb830988ad877281801d3c5ab97b58334238d1f0c1cb4e5978bc8d20bd9766,indexed
+iso639-3:dao,"Chin, Daai",dao,daai1236,prepared/corpora/dao/dao.txt,10000,51634,96433cc7da0d96e0e5a44edbc797f7e012b35ff9eeeee451bad60c28b6d78a51,indexed
+iso639-3:dgz,Daga,dgz,daga1275,prepared/corpora/dgz/dgz.txt,9990,56935,ee2483d1186e5859970de7431aa52bbb882b33682c856382c5030124b54aeb7b,indexed
+iso639-3:dhn,Dhanki,dhn,dhan1264,prepared/corpora/dhn/dhn.txt,10000,49651,3405a88924d86eacadb0b273c608cc0d16c15d89ef116f0cccd3836bdf701f0d,indexed
+iso639-3:dif,Dieri,dif,dier1241,prepared/corpora/dif/dif.txt,10000,76267,30c7971449f066d251a54c1ea7c90e819860d10081ad6df90291dae0cbe0cee3,indexed
+iso639-3:dji,Djinang,dji,djin1253,prepared/corpora/dji/dji.txt,10000,81774,c7908455df63ad7089404f2067b72f0642b7c895a56408be8b2f48ca1f63776b,indexed
+iso639-3:dne,Ndendeule,dne,nden1249,prepared/corpora/dne/dne.txt,10000,77334,0f7ef6b4b9f281c529c23b0606800eaa9173745802e431a8ceaa1a73a2586266,indexed
+iso639-3:dnv,Danu,dnv,danu1251,prepared/corpora/dnv/dnv.txt,10000,117558,7178b117e49bf2aad978ffc73f7bd01678eb502829ca2b07c7227527c8541b9b,indexed
+iso639-3:drt,Drents,drt,dren1238,prepared/corpora/drt/drt.txt,196,1080,1b92f6bdd3faf95eaf0a53de0c10ae990236409fa800608a8a823e23c0385035,indexed
+iso639-3:dso,Desiya,dso,desi1235,prepared/corpora/dso/dso.txt,10000,61905,52b2f71868f56578bdab079ab125059f1f4f21ed4f5185ed4a0e064236300ede,indexed
+iso639-3:dur,Dii,dur,diii1241,prepared/corpora/dur/dur.txt,1404,7018,eefba403b2ea98bd9854473568e86da8de49c5c61e114607016d62ff1bbcfc92,indexed
+iso639-3:dws,Dutton World Speedwords,dws,dutt1234,prepared/corpora/dws/dws.txt,416,1347,aa9d8427c8c2007cd26d2e027ab1b011980db8ab38e41374ec4a3561d3a8c14a,indexed
+iso639-3:dwu,Nuclear Dhuwal,dwu,nucl1333,prepared/corpora/dwu/dwu.txt,184,1727,b296934d05bf0ddbfcbcc7c1142a66e492f38eb6a76567a9cc5b35cf35aad740,indexed
+iso639-3:dwy,Dhuwaya,dwy,dhuw1250,prepared/corpora/dwy/dwy.txt,9969,78855,1d992b17fe0101f9fcf2856c608221140a6184fa7bd6160408d931625de52d66,indexed
+iso639-3:egl,Emiliano,egl,emil1241,prepared/corpora/egl/egl.txt,622,2927,26ff7e7d0b7c63cfb45a72987ae4f71de5693e750ff4b4e64e6b5e97f5043758,indexed
+iso639-3:ena,Apal,ena,apal1256,prepared/corpora/ena/ena.txt,10000,64244,87071a626661c49ce3baac08d610676383557e7d3e03222dae7d31c5f34e7ba8,indexed
+iso639-3:fax,Fala,fax,fala1241,prepared/corpora/fax/fax.txt,6600,58870,7e3e30845d417e1749dc9716213caccc6a19554ce4122af740257dd71fc94c7c,indexed
+iso639-3:frs,German Northern Low Saxon,frs,nort2628,prepared/corpora/frs/frs.txt,6021,34881,bd9b2bd1e18365975868cbbd370ea2a3c6281e1a5a19ad0f11a12d22ec60968a,indexed
+iso639-3:gaq,Gata',gaq,gata1239,prepared/corpora/gaq/gaq.txt,10000,68670,4cf14f03ea9f456d47aab6491ee9317cd36638cccf0bc3740a790e65c3c8ffa1,indexed
+iso639-3:gax,gujii,gax,bora1271,prepared/corpora/gax/gax.txt,10000,71867,76b8474ac10e82f98481657a9224ae9181de43ce74bd5c3574bf08f097a57294,indexed
+iso639-3:gbl,Gamit,gbl,gami1242,prepared/corpora/gbl/gbl.txt,10000,58368,f8ecb6ebd60c4279108418723873d34bde7411ee1a30e64d7a06b595b7935226,indexed
+iso639-3:gdf,Guduf-Gava,gdf,gudu1252,prepared/corpora/gdf/gdf.txt,10000,52981,4b5a26512a09bcc95089f9c5036bd6898338972b4bda0d7ae05f5a5939227354,indexed
+iso639-3:gel,ut-Ma'in,gel,kagf1238,prepared/corpora/gel/gel.txt,10000,61038,f92e4d21413ef9581e9a38a3b49bb6dcb1518ddcdfb8acd82c2bed68a63926e4,indexed
+iso639-3:ghn,Ghanongga,ghn,ghan1242,prepared/corpora/ghn/ghn.txt,10000,52192,2507147748ccbbe79b3ee549c113ad2165786cf16587d8f9dd63fd33a015c5d9,indexed
+iso639-3:gho,Ghomara,gho,ghom1257,prepared/corpora/gho/gho.txt,10000,75591,0a7065b0e395edf85d18f84ea696b54878865e4ea2891cec48a244fb14d56568,indexed
+iso639-3:gid,Gidar,gid,gida1247,prepared/corpora/gid/gid.txt,861,5087,ad11c83882d0f9a997432f62afb2c97cd1073e1511ab48e50084d59fcdf99c92,indexed
+iso639-3:glw,Glavda,glw,glav1244,prepared/corpora/glw/glw.txt,10000,62556,cd3014bd06c2859d873988b2724f2bc612ecd5651863570154366b5a9a9b509c,indexed
+iso639-3:gmy,Mycenaean Greek,gmy,myce1241,prepared/corpora/gmy/gmy.txt,3304,17543,a504efef28853a0c8d5233bb4317553ce1cd294d4c3c625945516bef436d1fb3,indexed
+iso639-3:goj,Gowlan,goj,gowl1242,prepared/corpora/goj/goj.txt,10000,46545,6a05f11b87dc1b31a1a8db11c2ec6e67724f41765f475d6bd18d341ca1a6a134,indexed
+iso639-3:gok,Gowli,gok,gowl1241,prepared/corpora/gok/gok.txt,10000,70286,25d8c48aa33a01e102d484fcf713d0e6f7a57010089b5f635cee3d1e4ffd2648,indexed
+iso639-3:gqa,Ga'anda,gqa,gaan1243,prepared/corpora/gqa/gqa.txt,10000,59631,534cdd7ca5729afd2c96b2cb89609af410867bf61374143d2265060215cb5c64,indexed
+iso639-3:gup,Bininj Kun-Wok,gup,gunw1252,prepared/corpora/gup/gup.txt,9997,81525,917900b9871e5c53ba080c6fe83fcc7c0919259d71d42efdb60ef5954816ab18,indexed
+iso639-3:gvs,Gumawana,gvs,guma1254,prepared/corpora/gvs/gvs.txt,9975,68067,8c4cf853135d44bee1d6e3fb8365ea19813b9d596a190aa0827904db3bd49be3,indexed
+iso639-3:gwt,Gawar-Bati,gwt,gawa1247,prepared/corpora/gwt/gwt.txt,2272,14445,440283fb65cc6da5a319ec76f11cc1b2a64faaf16e422a9f2f88c48c39373c00,indexed
+iso639-3:gyl,Gayil,gyl,gayi1237,prepared/corpora/gyl/gyl.txt,10000,50976,f128dbb4c1d5bdcac42ad6004479a9714e8907bea38932b6d19c84e9c8aef886,indexed
+iso639-3:gyz,Geji,gyz,nucl1692,prepared/corpora/gyz/gyz.txt,10000,49498,a3957c63e1a68467ba586f686a9ac537ca17ab1fd94295822aae6185999cb12e,indexed
+iso639-3:hlb,Halbi,hlb,halb1244,prepared/corpora/hlb/hlb.txt,10000,43975,fb8dd175ca6c21796be19fa3a75b9b547373618bf825fa6220510d6c7c06d633,indexed
+iso639-3:hoy,Holiya,hoy,holi1239,prepared/corpora/hoy/hoy.txt,10000,53545,441f15140cb240cd333ef4ada04a4e89d99839b1f9dfa2cfefeeb1e59384bc0b,indexed
+iso639-3:hru,Hruso,hru,hrus1242,prepared/corpora/hru/hru.txt,10000,54743,5e0e839b048812594d8e97b1dadc50f59d77e99d1d2491ad9ceb568ad42ff07d,indexed
+iso639-3:hwo,Hwana,hwo,hwan1240,prepared/corpora/hwo/hwo.txt,10000,57597,5f9ea3fbd3430b2cc8e592adeb6449db4feac76924cb8e7e14de4a9c79a26b31,indexed
+iso639-3:idc,Ajiya,idc,idon1238,prepared/corpora/idc/idc.txt,10000,47530,58225cb259089087c6b0d7fc3c6278d5763a14c538324666b5a5619bc6bc51ca,indexed
+iso639-3:igs,Interglossa,igs,inte1261,prepared/corpora/igs/igs.txt,107,523,3b10d2499c5daed67a9010027dc26eb7cc845589aecc63fb956d01da9db8b382,indexed
+iso639-3:ikz,Ikizu,ikz,ikiz1238,prepared/corpora/ikz/ikz.txt,10000,79715,fb846e504ec654ec0cffd4a0df1fc3d428e6a43768430ee04383a95082ad081b,indexed
+iso639-3:iry,Iraya,iry,iray1237,prepared/corpora/iry/iry.txt,2222,12780,863e5af1a653fe8667e09b92cd3b4ffa7052efb0254abce18fed3dd0f51862d1,indexed
+iso639-3:isn,Isanzu,isn,isan1243,prepared/corpora/isn/isn.txt,10000,72799,fb64b0e9a58c04bd5ece5708785b44a1832f80d8030e45e8bed2ac1c4483011e,indexed
+iso639-3:ist,Istriot,ist,istr1244,prepared/corpora/ist/ist.txt,1511,9979,abdf74176603680f1301b2fcb7a7b655658ea726c8773f452fb88836aef9c2a4,indexed
+iso639-3:iyx,Yaka,iyx,yaka1274,prepared/corpora/iyx/iyx.txt,10000,53626,d14c9c35447bc727d5d22d5b475527bdc0a66a44d1d137cafffc69d435807df2,indexed
+iso639-3:izh,Ingrian,izh,ingr1248,prepared/corpora/izh/izh.txt,10000,72261,f726f2825352c88529f231fa38fd2c8f88b34d4b7930136e796d1006d24da1d6,indexed
+iso639-3:jao,Yanyuwa,jao,yany1243,prepared/corpora/jao/jao.txt,9981,94945,d2cdb01a92c223ca3a60b8dfe0b95bdbd7f49a64d2bfe579e3e6973ecc695e3c,indexed
+iso639-3:jid,Bu,jid,buuu1244,prepared/corpora/jid/jid.txt,10000,43496,da5b5d5478a6b67295f4c2208dcf5118b69072e0d835e3e9d1eb786c7bac61bb,indexed
+iso639-3:jni,Janji,jni,janj1240,prepared/corpora/jni/jni.txt,10000,49350,a75966e16bef8618c9504996db8ad6929ed89c8f09f44be9ec60292e4240e436,indexed
+iso639-3:jnj,Yemsa,jnj,yems1235,prepared/corpora/jnj/jnj.txt,10000,45732,872ccc3b888692357b4e090b414eebf19aff83bb5960410f9bda62bf544695db,indexed
+iso639-3:jpa,Jewish Palestinian Aramaic,jpa,pale1261,prepared/corpora/jpa/jpa.txt,271,1892,5ac5cf1545393a021c0b66adb365ab1cdd53bd7d06638fcfe1c611bf44595fee,indexed
+iso639-3:jum,Jumjum,jum,jumj1238,prepared/corpora/jum/jum.txt,10000,51913,b5ebae9dcacc6ec05e6e3484ca0fa2e7107d43d53e84b264dbb161560e8883a2,indexed
+iso639-3:kbo,Keliko,kbo,keli1248,prepared/corpora/kbo/kbo.txt,4681,22142,0b469fe25906e12d75f820c1cb973c2277bbf65b33427fb5b8a38a0d1a2b4b76,indexed
+iso639-3:kew,West Kewa,kew,west2599,prepared/corpora/kew/kew.txt,9996,59959,c7beccc0b23624fd1be802ca47b36870224d077c486c1783d699a6ac67a433fb,indexed
+iso639-3:kfc,Konda-Dora,kfc,kond1295,prepared/corpora/kfc/kfc.txt,10000,73504,1c95baf62b1a61c6f615c5fefcb7d869e096145aa4b72d56e72fe19c086890a5,indexed
+iso639-3:kfw,Kharam Naga,kfw,khar1288,prepared/corpora/kfw/kfw.txt,9986,68006,3a972650cc872cda391e61d223511b6bbce418c380bf93d2819e71a06441cfb6,indexed
+iso639-3:khj,Kuturmi,khj,kutu1262,prepared/corpora/khj/khj.txt,10000,54448,de81a81f06366fbc557e095db47c060d5e707cc5b20d43c54751cf4795d62665,indexed
+iso639-3:khk,Halh Mongolian,khk,halh1238,prepared/corpora/khk/khk.txt,9998,70087,e6e20da817d9ef7ceaa8a294fd0a63c92c2d07e6b54027ab2360c0a379462ba7,indexed
+iso639-3:kiw,Northeast Kiwai,kiw,nort2930,prepared/corpora/kiw/kiw.txt,9999,72980,5aaa7d292a098415414c8e5153512dfad01f58d43ffe7b61845e4959fa2ee183,indexed
+iso639-3:kiz,Kisi,kiz,kisi1243,prepared/corpora/kiz/kiz.txt,10000,74193,485b1872101526694f32b52077dc97b0ea5320442fde1913667715f68f66baee,indexed
+iso639-3:kjf,Khalaj,kjf,khal1270,prepared/corpora/kjf/kjf.txt,10000,93754,b75722ea1ddbea427f0b94e0e7536ed7f3b77a8daac5ffc88495c605cddc668d,indexed
+iso639-3:kjn,Kunjen,kjn,kunj1245,prepared/corpora/kjn/kjn.txt,2993,18753,f2d0e0035b0f89c1544980d6438fcc084f90ebec0b9cc7281cd3171d057a34eb,indexed
+iso639-3:kky,Guugu Yimidhirr,kky,gugu1255,prepared/corpora/kky/kky.txt,10000,70045,a9930f9712425f9a5ccb6e4d153c021b0a070de831b39af2b93636f5b53ad87c,indexed
+iso639-3:kld,Gamilaraay,kld,gami1243,prepared/corpora/kld/kld.txt,2279,14208,1c84ba837db5b83bf51906b8042db0011a770aa1ca0ddb095cd5dad32d188042,indexed
+iso639-3:klg,Tagakaulo,klg,taga1268,prepared/corpora/klg/klg.txt,10000,57656,b92fcca3c5d4b81f8fdf26ab6a1ae8d7999ddeaee2da1b06b3794788251cf367,indexed
+iso639-3:kqa,Mum,kqa,mumm1238,prepared/corpora/kqa/kqa.txt,10000,79241,ea2a06d8710a577dfddb8ca09e38261533373b45e1bf3ca05f074b6089d441b2,indexed
+iso639-3:krh,Kurama,krh,kura1249,prepared/corpora/krh/krh.txt,10000,57678,f85ed5a272a33318c2830c468d3d5af14d00de2f921f20c9436f407a548700e3,indexed
+iso639-3:kue,Kuman,kue,kuma1280,prepared/corpora/kue/kue.txt,9998,59719,9ca7d62d975bbc3c2a83426b200702cdda0f0a7ef2111791ae4bc01cd8d4731b,indexed
+iso639-3:kuj,Kuria,kuj,kuri1259,prepared/corpora/kuj/kuj.txt,307,2541,ca5a00cabbb862256468c7c4f31a086f9c0fa727ced34f3b796dd7e0ae9f41ac,indexed
+iso639-3:kup,Kunimaipa,kup,kuni1267,prepared/corpora/kup/kup.txt,9973,61069,04776a4a3b10b89aa1651ae2caa81cb471fca4382594dceae213fae94f2f5944,indexed
+iso639-3:kvg,Kuni-Boazi,kvg,kuni1265,prepared/corpora/kvg/kvg.txt,9988,78954,e436bee2cfae9145c6f0e35b48896091a16c3af14fdac2aa0fb582da5fc18d9f,indexed
+iso639-3:kxd,Brunei Malay,kxd,brun1242,prepared/corpora/kxd/kxd.txt,558,3628,f3bb4e65637958beb4282d09729fc6c0cd8935d087ad9eea2690c7f79da3185d,indexed
+iso639-3:kxv,Kuvi,kxv,kuvi1243,prepared/corpora/kxv/kxv.txt,10000,69442,264448eb380337216a04c8a5629937418fce5674a527cacd6f3b90c2b7e25fed,indexed
+iso639-3:kyj,Karao,kyj,kara1487,prepared/corpora/kyj/kyj.txt,928,6447,31c67416f15993bb60001cc0b66cf004afc5fbf341dd699f489d746eeb63e632,indexed
+iso639-3:laa,Lapuyan Subanun,laa,lapu1236,prepared/corpora/laa/laa.txt,135,771,e2f28ff7ff4e5e2f0ebdfb87cf20cfa268afec12f8171b75764da3f60a0c9798,indexed
+iso639-3:lag,Rangi,lag,lang1320,prepared/corpora/lag/lag.txt,10000,67319,c11707a341919515598ad1ffbb7b396d4d64d15d11bd383ffd5846308968a0ff,indexed
+iso639-3:lbm,Lodhi,lbm,lodh1246,prepared/corpora/lbm/lbm.txt,10000,45563,e65c5c1fc7f0b28a93f2251e5d12308c0cfd9ede4fd0a7ff567917a71dda9e80,indexed
+iso639-3:ldb,Duya,ldb,idun1241,prepared/corpora/ldb/ldb.txt,10000,59404,e17bf0036387ebc5b9e1521a9b190fbd794cea015ea777365236c89d0d0fcb5e,indexed
+iso639-3:lga,Lungga,lga,lung1249,prepared/corpora/lga/lga.txt,10000,51973,4d1e03fd16f296cf03314a40b7632f8094d1b73d7b08da00c3230c1ca0105018,indexed
+iso639-3:lkt,Lakota,lkt,lako1247,prepared/corpora/lkt/lkt.txt,1372,9780,eb7adf63734f4f0e4ad37ce45148635c0db29cb1d6d3013ca79e47abcbfd6495,indexed
+iso639-3:lok,Loko,lok,loko1255,prepared/corpora/lok/lok.txt,798,4158,63d1e831fb668e1d53c9e3ae5989bd326ad8137fbcc5aa52498d260f2d140405,indexed
+iso639-3:lou,Louisiana Creole French,lou,loui1240,prepared/corpora/lou/lou.txt,101,567,bcb5d9f9b1e6722696a3d6d1e6b99341c51078e3a2de1d46aa1e53f0789fc294,indexed
+iso639-3:lrg,Laragia,lrg,lara1258,prepared/corpora/lrg/lrg.txt,103,859,ca18ce52cdf66f80baab3abf50ea08068acef79f534fa65ed161804577698a49,indexed
+iso639-3:lth,Thur,lth,labw1238,prepared/corpora/lth/lth.txt,10000,49696,4c241846c1a901c800e39d25db6705ae456ab8e5db8e10f63534b6f8e09d8b29,indexed
+iso639-3:lut,Northern Lushootseed,lut,lush1252,prepared/corpora/lut/lut.txt,191,1233,f3915c5ca0389a9873e09f062be2fd2abc6905eb28881d1353150bf663928c5f,indexed
+iso639-3:lyn,Luyana,lyn,luya1241,prepared/corpora/lyn/lyn.txt,10000,62164,6296002c12da2ae380b624994b41cc7736dde9da2b9e47a27b118b277074579b,indexed
+iso639-3:mbb,Western Bukidnon Manobo,mbb,west2555,prepared/corpora/mbb/mbb.txt,9982,54259,d44a1eaf77c073258fbc6c5c03c7a5180b5207bd10479acab5d59326a56234ab,indexed
+iso639-3:mbu,Mbula-Bwazza,mbu,mbul1260,prepared/corpora/mbu/mbu.txt,10000,55698,46e6aed2b2298f0651b7c14a10ff0c01a4f97242ce4e2e628a1beeaee1b2b7f9,indexed
+iso639-3:mch,Ye'kwana,mch,maqu1238,prepared/corpora/mch/mch.txt,2348,16840,2468685271fb0ea6ad91d02e728c99a8b71b712f9b26bc973c7167f1da80a824,indexed
+iso639-3:mcr,Menya,mcr,meny1245,prepared/corpora/mcr/mcr.txt,9997,71841,bdd672dd9c9fcca0f7f8cfa7f3e6639b1fa352c6dec451d41fd005f5ec146174,indexed
+iso639-3:mey,Hassaniyya,mey,hass1238,prepared/corpora/mey/mey.txt,10000,56429,6de2ce4afec2d57581cf7ec2548edea79670a65efe78575e6b1e581348b6961f,indexed
+iso639-3:mfa,Kelantan-Pattani Malay,mfa,patt1249,prepared/corpora/mfa/mfa.txt,1393,7721,a5b935ed2d0781bf4d67d2cd45a73617f733476aee8baf682258eb68d5c19127,indexed
+iso639-3:mfm,Marghi South,mfm,marg1266,prepared/corpora/mfm/mfm.txt,10000,50509,68b9fb0ed4d5bdd55bc9221f3fff15a8b51f05bd8c2bc82f0cb920775ae51dd7,indexed
+iso639-3:mfo,Mbe,mfo,mbee1249,prepared/corpora/mfo/mfo.txt,10000,65052,a08b9cabb9d5faa0dc8532eb5e388e62796a570503f9eeb9e64d63e19bb8b51e,indexed
+iso639-3:mfx,Melo,mfx,melo1242,prepared/corpora/mfx/mfx.txt,10000,41788,f9190b62bd20d435179f928500da5d2466d637b3ab02ab23700b77c42c2dc07d,indexed
+iso639-3:mgj,Abureni,mgj,abur1244,prepared/corpora/mgj/mgj.txt,10000,63861,1c7119cf07de45a9ceb48d3ec1c7ae9326b8f2113602c41235e1714af79aba33,indexed
+iso639-3:mgv,Matengo,mgv,mate1258,prepared/corpora/mgv/mgv.txt,10000,72003,af1926000a52084df36473fb3cbd05e0ef6468f627396fe6fcb43fa9f9afe904,indexed
+iso639-3:mgw,Matumbi,mgw,matu1259,prepared/corpora/mgw/mgw.txt,10000,73266,a7bd7a1647ba2b23a6b27627cc653945952e5ed723cf01b520bf42b265c85a8b,indexed
+iso639-3:mik,Mikasuki,mik,mika1239,prepared/corpora/mik/mik.txt,328,3247,de3c1bc9a7558dc5827de56ee098a8bd040512ee0184edd8a88530ee0c2c5bc8,indexed
+iso639-3:mkj,Mokilese,mkj,moki1238,prepared/corpora/mkj/mkj.txt,2845,21502,8eee458dec0c31d60ed5f7332cd20a4ef6b735d05ec8fa3048ce82deb6ba2646,indexed
+iso639-3:mkw,Kituba,mkw,kitu1245,prepared/corpora/mkw/mkw.txt,10000,57266,0f8be6a7e43a36361db9f582d3ce3ff4a9292b0b967674ff3874048f8eea53f2,indexed
+iso639-3:mnc,Manchu,mnc,manc1252,prepared/corpora/mnc/mnc.txt,10000,70143,4f74673db2f3072c08e5606fcc3992bebdaa613fc682fe49ac9da49910822e95,indexed
+iso639-3:mpa,Mpoto,mpa,mpot1240,prepared/corpora/mpa/mpa.txt,10000,76971,6355e1646dc00acf4c95b0717e60338e641e8499d31a0dda91f5bee7c9538527,indexed
+iso639-3:mpj,Martu Wangka,mpj,mart1256,prepared/corpora/mpj/mpj.txt,9993,103989,5f5a3c0620614753fa74dc594ccbe09460d5f039562979efb95cbba38b416414,indexed
+iso639-3:mqs,West Makian,mqs,west2600,prepared/corpora/mqs/mqs.txt,4234,28885,3e6f433f348ba43ab027a4b52611f8c0a589e0f7e069b3351791282f41916b1f,indexed
+iso639-3:mvv,Tagal Murut,mvv,taga1273,prepared/corpora/mvv/mvv.txt,154,908,67330a2fb8f65fbdd8d75a41205ebc1ce40b91e8dcfd67122736b4d4f5e527fd,indexed
+iso639-3:mwe,Mwera,mwe,mwer1248,prepared/corpora/mwe/mwe.txt,10000,82894,beb11315c7797408b03277af1737f1161a1e2544c688e7da589a3cde1b61f42c,indexed
+iso639-3:mwf,Murriny Patha,mwf,murr1258,prepared/corpora/mwf/mwf.txt,9986,72655,ccb17860a8ffcf6cf7bb3878d17f22ab4a0bf9faec1fc97a0c0d5ab5c0c9c993,indexed
+iso639-3:mxb,Tezoatlán Mixtec,mxb,tezo1238,prepared/corpora/mxb/mxb.txt,9980,51679,2465508847d38664d97507db22a55e95eaada753f4bf36f79e4bc9f3e402b0ba,indexed
+iso639-3:myu,Mundurukú,myu,mund1330,prepared/corpora/myu/myu.txt,9962,61543,7b46394ebc411694d04120d4cad4776f1309b65664652b483bbb74b26271d1f8,indexed
+iso639-3:mzq,Mori Atas,mzq,mori1269,prepared/corpora/mzq/mzq.txt,10000,65365,eba663280498a2b88ff9b8e4ba59a5367008e4002d7468111154868a6d5302bf,indexed
+iso639-3:mzs,Macanese,mzs,maca1262,prepared/corpora/mzs/mzs.txt,4816,28295,5897b59f1a97845dfbc15596dfd12cedb03882ccad8cf809ece5c60fe8c507ae,indexed
+iso639-3:mzz,Maiadomu,mzz,maia1251,prepared/corpora/mzz/mzz.txt,9992,84840,4bcfa2b57654bb6345703747074c03a86f19e1758a2470b6b9fd446487b4f9a8,indexed
+iso639-3:nag,Naga Pidgin,nag,naga1394,prepared/corpora/nag/nag.txt,10000,55937,6eb5d30601515ea98ab1028a057c0d8c669be4a0c98b3d043a130ee0fa884d05,indexed
+iso639-3:nal,Nalik,nal,nali1244,prepared/corpora/nal/nal.txt,9960,56352,79ae56c91e53a4b084a50fb7b3675da0014ea9a6a6b8f499e46db6fe157aa47c,indexed
+iso639-3:nay,Narrinyeri,nay,narr1259,prepared/corpora/nay/nay.txt,6939,49067,da88b90b3f7f17ce463fea0a1c328ffe9ee2c73f00c39dafa957fcbf503f6dc5,indexed
+iso639-3:nbu,Rongmei Naga,nbu,rong1266,prepared/corpora/nbu/nbu.txt,586,3399,66ce618a1503799b4187a0d098141ffdf09f8e55dc21ba5cf47f8f6bda13073b,indexed
+iso639-3:nca,Iyo,nca,iyoo1238,prepared/corpora/nca/nca.txt,10000,63160,143ce0411705b9ad790572e07bec808636b26cdfe54da9a5e985fd8f2788196a,indexed
+iso639-3:nce,Yale,nce,yale1246,prepared/corpora/nce/nce.txt,10000,59787,b7d1bc3a0d083bd2b5962e2842f674cc83ea392e17529cfe27e539bf1cf766f8,indexed
+iso639-3:nci,Classical Nahuatl,nci,clas1250,prepared/corpora/nci/nci.txt,10000,78859,121d639774cf1ac7f604ea6ae0660ecab8977ba4bf22e48ab5af640b08725c37,indexed
+iso639-3:ncr,Ncane,ncr,ncan1245,prepared/corpora/ncr/ncr.txt,10000,44205,97093bc13c2d99ae5daf2b994caa135a8428ea564b17bfa2d4ff7e8baa038f25,indexed
+iso639-3:ndg,Ndengereko,ndg,nden1248,prepared/corpora/ndg/ndg.txt,10000,66607,a770d866e70081f4d6e0cb71abc0229a19a4d75d803a6fd1e5204a5128bdc931,indexed
+iso639-3:nit,"Kolami, Southeastern",nit,sout1549,prepared/corpora/nit/nit.txt,10000,71401,099e070978489afad9ee51cddf106cc8cf32eca71026a1af19cbc89cb56fc9f6,indexed
+iso639-3:njd,Ndonde Hamba,njd,ndon1252,prepared/corpora/njd/njd.txt,10000,81469,71adb2813bfb556eab4016cd94bb7b009ce1fdfbdda2d72de206a23c0438a9d1,indexed
+iso639-3:njh,Lotha Naga,njh,loth1237,prepared/corpora/njh/njh.txt,2269,20759,6da20f735a2d66edeb43f629921a0a9e3436d3a783858db5c20c4447bdac2677,indexed
+iso639-3:nkn,Nkangala,nkn,nkan1238,prepared/corpora/nkn/nkn.txt,10000,68942,94186d07c02cd2f18ed867669d9e21e3772a7eede2824434a53e88f1ad993dc2,indexed
+iso639-3:nlx,Nahali,nlx,naha1261,prepared/corpora/nlx/nlx.txt,10000,53827,95298aeea4908789a8fdad4b298808955c220884add14ec56d8133d2ec44bdcb,indexed
+iso639-3:nmh,Monsang Naga,nmh,mons1234,prepared/corpora/nmh/nmh.txt,1731,11899,faf30a35606ba399efde5528aaee6fbce6c90c3532b34388d7a79d0e5eb19ad3,indexed
+iso639-3:nna,Nyangumarta,nna,nyan1301,prepared/corpora/nna/nna.txt,9984,101160,fd7a30500da2c5afae41cd5529f5511f950626c34e76f5ff0110123050f26964,indexed
+iso639-3:nnq,Ngindo,nnq,ngin1244,prepared/corpora/nnq/nnq.txt,9991,74930,3a31236e4767df8ee41541935c43fb84f801cc791b4d17cd8c5aa97ead3d5c85,indexed
+iso639-3:ntj,Ngaanyatjarra,ntj,ngaa1240,prepared/corpora/ntj/ntj.txt,9996,106356,57bcf86832b1e7e5cf0baba37bc1854b6fa4f912f7a22ad8895b928a4a08dcb1,indexed
+iso639-3:nvm,Namiae,nvm,nami1258,prepared/corpora/nvm/nvm.txt,9959,53036,5e58bdbe1c69cef3d58d6e7a89aa4b927fe01e02d4f8b2d3b4be22b9ac151246,indexed
+iso639-3:nww,Ndwewe,nww,ndwe1234,prepared/corpora/nww/nww.txt,10000,77069,d5f1fad35ed4eca0bbeade40815c451693037548f1fa79b7972ec5af0a3b5815,indexed
+iso639-3:nys,Nyunga,nys,nyun1247,prepared/corpora/nys/nys.txt,10000,87745,2a2349e16c81f8adb1021ccfed456ab0da19cbddbbdc8a9d5530588b5a38bf84,indexed
+iso639-3:nyy,Nyakyusa-Ngonde,nyy,nyak1260,prepared/corpora/nyy/nyy.txt,940,6975,ec584ed584ca44fdce3a4b9ec7c20780727a7d867b6e42ab7f4dca617ca3b14d,indexed
+iso639-3:oge,Old Georgian,oge,oldg1234,prepared/corpora/oge/oge.txt,2808,19435,0c981e70632cdcdb9b67f0ff9028a44ddf963153ec53af3ecbb188d6f76df884,indexed
+iso639-3:oku,Oku,oku,okuu1243,prepared/corpora/oku/oku.txt,674,2969,70b1cbda83cb9a292900ecd7e74e1be00484e7cd465f34f5c94d5b21b4705418,indexed
+iso639-3:okz,Old Khmer,okz,oldk1249,prepared/corpora/okz/okz.txt,563,3476,d07abd6f748b6dc885bf014e0da7eca00f279d68de4dc90af374a4d0a08ca750,indexed
+iso639-3:ons,Ono,ons,onoo1246,prepared/corpora/ons/ons.txt,9994,59944,3654bc83c75e86841239bbc2597ce7414cece9767698e3c4fd2adf4fd3d96b4a,indexed
+iso639-3:ovd,Elfdalian,ovd,elfd1234,prepared/corpora/ovd/ovd.txt,1707,10889,59d51fd40fbb5a4e138cb3940c16959dd78b7708bf9c9f827b672c6c573d63e5,indexed
+iso639-3:oyd,Oyda,oyd,oyda1235,prepared/corpora/oyd/oyd.txt,10000,42211,318e8f3bcfdafa120645745189825691c5097a52f353005d786c697298868ade,indexed
+iso639-3:pdo,Padoe,pdo,pado1242,prepared/corpora/pdo/pdo.txt,10000,64599,72d80aaf6d486483fc86d5e4f0d4c2326be4aeb7c8599d6bbd15730b14a75c78,indexed
+iso639-3:peg,Pengo,peg,peng1244,prepared/corpora/peg/peg.txt,10000,70355,2e08ce117d6563acb33c0bd38f6cb84735eb6ac1766164b8f07063b7f9256462,indexed
+iso639-3:pfe,Peere,pfe,peer1241,prepared/corpora/pfe/pfe.txt,412,2287,65613722e977c40e46cb959f2236b708025ff6ddc7f56239f312d700858d1f37,indexed
+iso639-3:pga,"Arabic, Sudanese Creole",pga,suda1237,prepared/corpora/pga/pga.txt,10000,50834,af892befcf843cdc6eb7e26c77057157ddc4d050e0e82cec20780b767ae9ac7d,indexed
+iso639-3:phl,Palula,phl,phal1254,prepared/corpora/phl/phl.txt,10000,76452,9a855c98f62a19296474d723a2476281c9ab74493a5d2a52ee65ff8218cdd77b,indexed
+iso639-3:plg,Pilagá,plg,pila1245,prepared/corpora/plg/plg.txt,596,4166,b25e2fd433eceae1b12cd1677bd0aa0de27630286df28b701ad9c6790b69037e,indexed
+iso639-3:plj,Polci,plj,,prepared/corpora/plj/plj.txt,10000,45978,5b5d32f206fe45116f6aed2f1f3ced152d51bd3914d41948dbda2cbed0de181a,indexed
+iso639-3:pll,"Palaung, Shwe",pll,shwe1236,prepared/corpora/pll/pll.txt,6047,91076,067b71351fdfd80be6a5ddc61836fd19a7a0c3fc4f830c7dfda2411dabea9dcc,indexed
+iso639-3:pos,Sayula Popoluca,pos,sayu1241,prepared/corpora/pos/pos.txt,400,2773,712e185588e90887feebedd199cdeef6220a40e76080b23657587d5b09c1da08,indexed
+iso639-3:pox,Polabian,pox,pola1255,prepared/corpora/pox/pox.txt,1253,8060,a58fc6c08b044c32f698a69f94edbde71202f6c45478913ddd7fd9c782439609,indexed
+iso639-3:pub,Purum,pub,puru1266,prepared/corpora/pub/pub.txt,10000,63570,fe2bd4fba95d56cb134eb5a9fd844239cac7ef4c587be5b17c70bb5db7457ba5,indexed
+iso639-3:pui,Puinave,pui,puin1248,prepared/corpora/pui/pui.txt,4054,32535,43819d1ebb6a1433beea9805a83cc04f2769e1dae4aaa520c5d83107a9692f44,indexed
+iso639-3:puu,Yipunu,puu,punu1239,prepared/corpora/puu/puu.txt,10000,70228,80c359c44ef7a2dcffd5dfd0489c7bc07ee71f752281abc2facea28d433bd0af,indexed
+iso639-3:pwr,Powari,pwr,powa1246,prepared/corpora/pwr/pwr.txt,10000,48121,64ba84d978f122f369f7beb34003e729709c89e4b16a99de739442fad269c73a,indexed
+iso639-3:qya,Quenya,qya,quen1234,prepared/corpora/qya/qya.txt,1030,6239,e6acb128ad5fb72bb53106fceb0520fcbd488d709bb97d3b46180e8ec6c263f9,indexed
+iso639-3:rai,Ramoaaina,rai,ramo1244,prepared/corpora/rai/rai.txt,9993,49244,99da15fb055619afe82aca9105d22dd8c043426576b49a8e1feae713a1bd0820,indexed
+iso639-3:reg,Kara,reg,kara1481,prepared/corpora/reg/reg.txt,10000,75818,4e395439018f9b866699e8647f767bbaa98a50bc9b6c987ebe6ca5ad2adc5a14,indexed
+iso639-3:rei,Reli,rei,reli1238,prepared/corpora/rei/rei.txt,10000,76485,55c744a14baca9cff1e5668332b01343258a69c587b8d92cad0c59db45bc0c52,indexed
+iso639-3:rej,Rejang,rej,reja1240,prepared/corpora/rej/rej.txt,9981,51650,19abc0bf08ec1fa7bdc1c8d98e4670a3353a28a79ffbca933155e997c6689689,indexed
+iso639-3:rif,Tarifiyt-Beni-Iznasen-Eastern Middle Atlas Berber,rif,tari1263,prepared/corpora/rif/rif.txt,9999,61128,d7af4f37b3b34add5cb5a4609176bad7680ff3cb537c883aeb1ad51d861c2a48,indexed
+iso639-3:sab,Buglere,sab,bugl1243,prepared/corpora/sab/sab.txt,9907,52946,f1bf610082fed7bd0c6ff43c871e5426e7a7fd37e18c4c3eb6e2a0fc52799609,indexed
+iso639-3:sav,Saafi-Saafi,sav,saaf1238,prepared/corpora/sav/sav.txt,10000,50382,321a5ac661b2ee07675820bebbdbc381ff457db6e51d5c8016496b4d945c56ad,indexed
+iso639-3:sbk,Safwa,sbk,safw1238,prepared/corpora/sbk/sbk.txt,10000,72958,7c882bdc0d021f86dd9b8617431e1f33a2df24a134225873e6879d1590cfe91c,indexed
+iso639-3:sce,Dongxiang,sce,dong1285,prepared/corpora/sce/sce.txt,10000,69407,a2b35f3eeb7712c63061232a90386150add39cc59619ae976c826d8c3e52091d,indexed
+iso639-3:sch,Sakachep,sch,saka1283,prepared/corpora/sch/sch.txt,10000,57486,ff04bce661aaba2b599c79b3f14f0894cec0ab50c07ddee636d55edd2f829a89,indexed
+iso639-3:sdo,Bukar-Sadung Bidayuh,sdo,buka1257,prepared/corpora/sdo/sdo.txt,5480,33319,f29651080e5f58defcad612b5485b028d100e5284b17b051e44d90fdab1fca18,indexed
+iso639-3:shj,Shatt,shj,shat1244,prepared/corpora/shj/shj.txt,9973,63106,5552f8bfd517e34899db82edff41a9c7f0e25b885f5b1f9331c8d3084171a78e,indexed
+iso639-3:shr,Shi,shr,shii1238,prepared/corpora/shr/shr.txt,10000,74447,4661fff098623dd160f9f385bec0b6eb3a8a60728dbf2ea60479f839676a50c7,indexed
+iso639-3:shs,Shuswap,shs,shus1248,prepared/corpora/shs/shs.txt,325,2289,9167448119e80b5dce2863a8524ae37405437bb36acec7a5afe5d50a50f315f3,indexed
+iso639-3:shy,Chaouia of the Aures,shy,tach1249,prepared/corpora/shy/shy.txt,3188,19501,625f1124bd63e1510be810e13fbf8ede6bdff6f3784611e762c7c35e3f40bc67,indexed
+iso639-3:sip,Sikkimese,sip,sikk1242,prepared/corpora/sip/sip.txt,2518,13903,db52ea26f8592557db9ddc6e75a59177b1a688e7d45ca3489bd95dabb4bb266b,indexed
+iso639-3:six,Somau Karia,six,suma1270,prepared/corpora/six/six.txt,10000,71349,de2d698047513b8c8a12b0237cddfaa3e0ece53654f95f146aad71332e43e184,indexed
+iso639-3:sjn,Sindarin,sjn,sind1281,prepared/corpora/sjn/sjn.txt,828,4276,dd37e545d248f11aeb84087c540e977089857d4241d5e38cfd1964ea44636608,indexed
+iso639-3:sle,Sholaga,sle,shol1240,prepared/corpora/sle/sle.txt,10000,63893,038f5d10da44c584a5aacd8bc5a83573ab28b2594efe5380af5943a73e1ce25f,indexed
+iso639-3:snx,Sam,snx,samm1244,prepared/corpora/snx/snx.txt,9989,60357,029f9f85a60930b626c277318f3703079e17d26e9a23c6006823ca5250d492cf,indexed
+iso639-3:soy,Miyobe,soy,miyo1238,prepared/corpora/soy/soy.txt,9995,53836,7da4303573d861f1203d094cf37777ad68596b59cdf6bb01fbb135ec533a4d84,indexed
+iso639-3:spl,Selepet,spl,sele1250,prepared/corpora/spl/spl.txt,9984,65478,c8a53168bd7f5d70471ea67bf10d34c23eafd6996f85d1dd8b3675317d87d373,indexed
+iso639-3:stp,Southeastern Tepehuan,stp,sout2976,prepared/corpora/stp/stp.txt,9984,50207,fffba9cadbaacda7c74ad2d0a711f040c0f565bec4cabdc6be78ac423c964233,indexed
+iso639-3:str,Saanich,str,stra1244,prepared/corpora/str/str.txt,1650,10911,685b1596be9c2b3e2609d348ff52e2d16077673e0603c4788129faf189369ce5,indexed
+iso639-3:stw,Satawalese,stw,sata1237,prepared/corpora/stw/stw.txt,10000,62102,17e6d138bd9e805194cbdf9c908a45bb577946d55ad6c6c6b84eb0177f1be7b3,indexed
+iso639-3:suc,Western Subanon,suc,west2557,prepared/corpora/suc/suc.txt,9997,48515,0802dcaccd28d36e00ec3e4e984f6ea58bf1a2c2ee8345be7031b4d8cf7c33d7,indexed
+iso639-3:sva,Svan,sva,svan1243,prepared/corpora/sva/sva.txt,1293,8576,a85077467115a6309deaaaaa6323f28c736701004582932a3fbeaaef71ee77c7,indexed
+iso639-3:swp,Suau,swp,suau1242,prepared/corpora/swp/swp.txt,9979,58885,a6dfdc7344a02434ed41b8faafd1ac2695391fc927183ec702bb52440667bb5c,indexed
+iso639-3:taa,Lower Tanana,taa,lowe1425,prepared/corpora/taa/taa.txt,4752,37252,5e4e2a63f1382d33c5c7c2b6cd8236807097762e9c328046481a5ed8e2dae513,indexed
+iso639-3:tbf,Mandara,tbf,mand1440,prepared/corpora/tbf/tbf.txt,9969,48948,405879ca78568a16183d278d52a3603e861fbbd318b36bb80f8b51be956ce6a1,indexed
+iso639-3:tbw,Tagbanwa,tbw,tagb1258,prepared/corpora/tbw/tbw.txt,890,5446,fdd357035eb871e97faa2feaa5baa68343192055f06c6f9263fc7d8f9a9e08d1,indexed
+iso639-3:tbx,Kapin,tbx,kapi1250,prepared/corpora/tbx/tbx.txt,10000,50111,51295454c3d9ebe589fcdf1c37a9e88d9d732d7a214e53ca8f621f334fc52974,indexed
+iso639-3:tcn,Tichurong,tcn,tich1238,prepared/corpora/tcn/tcn.txt,10000,60833,b9514873517c10f1ad6b790e919aef67d3847f6e03e7e1743bdb098575895198,indexed
+iso639-3:tfn,Dena'ina,tfn,tana1289,prepared/corpora/tfn/tfn.txt,1555,11511,27fcee1c064dddb6cfb3111f61457b027d89a0dfc4164d680fb211f6db369c49,indexed
+iso639-3:tfr,Teribe,tfr,teri1250,prepared/corpora/tfr/tfr.txt,9984,54803,d7d08c6837fd42fd518cd2205c6b325011d786c2598a6f30c4788b31dd30aeb4,indexed
+iso639-3:tft,Ternate,tft,tern1247,prepared/corpora/tft/tft.txt,6947,48128,c14eecc2b79329548ea22b2c67a4a0e3460df958017876357914c7ff4c6c8bda,indexed
+iso639-3:tgj,Tagin,tgj,tagi1241,prepared/corpora/tgj/tgj.txt,10000,62195,f4727ad419f6e069774ccdcf3096d25d8ff7ee6f5cccd5b106a5ee51d56f1a86,indexed
+iso639-3:thd,Thayore,thd,thay1249,prepared/corpora/thd/thd.txt,4249,28696,859d6cce385fceec0efc74a1be92fb4e8bc0b58485ff863536b7476c39de1ca7,indexed
+iso639-3:thr,"Tharu, Rana",thr,rana1246,prepared/corpora/thr/thr.txt,10000,47447,40b5fb7f4dd88e792bf915404f28d3916abebf210750bcdfb23bb8c0ee5fd97a,indexed
+iso639-3:thv,Tahaggart Tamahaq,thv,taha1241,prepared/corpora/thv/thv.txt,2311,13922,44dfc8fff8a47f9a4804ac9ba56294d16a201faebb6e6e6d0f6b23c6a4396ff5,indexed
+iso639-3:tik,Tikar,tik,tika1246,prepared/corpora/tik/tik.txt,8304,39040,bb788b77b8ecb0004d99727b9ebb320c541b5bfcee033d4989f8d382189765eb,indexed
+iso639-3:tiw,Tiwi,tiw,tiwi1244,prepared/corpora/tiw/tiw.txt,9961,79861,c051e9b7900e33391390820db5b84a4ca3bebeab553b227b7a4961091292a23c,indexed
+iso639-3:tke,Takwane,tke,takw1238,prepared/corpora/tke/tke.txt,9993,78499,6c765bc938552447c54119fee3504b8af23daf40bc43f03accf8d565a2880c23,indexed
+iso639-3:tlf,Telefol,tlf,tele1256,prepared/corpora/tlf/tlf.txt,9989,59724,3321f18c648bb40e61e9dc7c4d9db663bbbebe1b31ce005890bf139fc13724c3,indexed
+iso639-3:tof,Gizrra,tof,gizr1240,prepared/corpora/tof/tof.txt,9998,64261,55c6f5b38cc58916850f6b83c7e929763b0bddd5a3deafe3a82a5491c03567fb,indexed
+iso639-3:tog,Tonga (Nyasa),tog,tong1321,prepared/corpora/tog/tog.txt,9958,72431,8f40faab3e767cdcbdc796bb40059a103d187fd2957e90acb821eface9fae644,indexed
+iso639-3:tpa,Taupota,tpa,taup1242,prepared/corpora/tpa/tpa.txt,9988,61369,81f14e309a9118a9babbfb4718044a1a67fc6252428a53037cc956c9f6412f91,indexed
+iso639-3:tpn,Tupinambá,tpn,tupi1273,prepared/corpora/tpn/tpn.txt,2032,13196,b9b9dc27f02c94e93cd7adc7e91bece9ac4229b76185a404775933ebeae7aacd,indexed
+iso639-3:tpz,Tinputz,tpz,tinp1237,prepared/corpora/tpz/tpz.txt,9938,44068,1013a54ad22b85cb59466dda4ed4db91221ef592abf0c331184b306a62f83dba,indexed
+iso639-3:tqo,Toaripi,tqo,toar1246,prepared/corpora/tqo/tqo.txt,157,927,cb539695ac79787426f72c0e9bd604bd5013b975bc33af9f05dbd680b4f3947b,indexed
+iso639-3:trc,Copala Triqui,trc,copa1237,prepared/corpora/trc/trc.txt,9984,54198,fe85693b66a39e63b19005ec852df9b637a39b780839e61a4cdfd7daad9641b2,indexed
+iso639-3:tsw,Tsishingini,tsw,tsis1238,prepared/corpora/tsw/tsw.txt,10000,47605,dc061b0ce18c1357258065e2916ae2bca2d651d792596e76bb736c55f3395c7f,indexed
+iso639-3:tvn,Tavoyan,tvn,tavo1242,prepared/corpora/tvn/tvn.txt,10000,130338,cde67bc26b6b4db764ed9fa3415fbe34a9ff87f391bdc936f31abef39a17c0d4,indexed
+iso639-3:tvt,"Naga, Tutsa",tvt,tuts1235,prepared/corpora/tvt/tvt.txt,10000,54555,2e58bca2928058346aa23367ff2228cdeb52a8c7969faa4b3a3eafde02317431,indexed
+iso639-3:twf,Taos,twf,nort1550,prepared/corpora/twf/twf.txt,887,7390,3d7d09f2aea997193f23d3f89c332edd56a334d08947b3e1e8b1ff3e827ac139,indexed
+iso639-3:tyx,Teke-Tyee,tyx,teke1276,prepared/corpora/tyx/tyx.txt,10000,52604,f34ea995dd66e7607c67295d3822301eed0efdbc5a9943be009c52db51b05686,indexed
+iso639-3:uby,Ubykh,uby,ubyk1235,prepared/corpora/uby/uby.txt,3643,28308,ca56b0def6673ea5dcd4fab0b52fdf6dcd2dc55648bd47b9b26e72b40d522c7f,indexed
+iso639-3:uli,Ulithian,uli,ulit1238,prepared/corpora/uli/uli.txt,9999,53385,73686d1d3132eeae4df5ea569d9b69cccc86807a2f9fbc3d05100b41e564e1e0,indexed
+iso639-3:ulk,Meriam,ulk,meri1244,prepared/corpora/ulk/ulk.txt,10000,57479,399d986db7dfea3b30b6035416232ec5bdea17cdb4f775715c8f285e569744db,indexed
+iso639-3:unm,Unami,unm,unam1242,prepared/corpora/unm/unm.txt,6799,66432,73ebcbc93d341cef42eeb6e88f5bea78aa5a8d0465c6ceb455236dc1a2634b99,indexed
+iso639-3:unx,Munda,unx,mund1321,prepared/corpora/unx/unx.txt,10000,78892,8cb0a13179caf2ddd8d56ede20aa97fd0270403a16e98165919bedf512d1f182,indexed
+iso639-3:urb,Urubú-Kaapor,urb,urub1250,prepared/corpora/urb/urb.txt,9995,51001,4be5c999dae9bc066c0119bef1b8221ebfd8a4fb902882166a1ee0e839b07b86,indexed
+iso639-3:uro,Ura (Papua New Guinea),uro,urap1240,prepared/corpora/uro/uro.txt,9992,48131,425bc98c975156d407e27bd0a12994f419e4b46a471fdbd7b9f98e0f0b5523d9,indexed
+iso639-3:ush,Ushojo,ush,usho1238,prepared/corpora/ush/ush.txt,6720,38891,6ef520e21594748b250e6359bd77eedaed4bd614a4ac24e72e6f7070674bddc4,indexed
+iso639-3:utr,Etulo,utr,etul1245,prepared/corpora/utr/utr.txt,10000,49814,e1c9b3f669a45fdcb5487bcc5a31ef28f4250f1559adbf575cf6d60c603c4467,indexed
+iso639-3:vaa,Vaagri Booli,vaa,vaag1238,prepared/corpora/vaa/vaa.txt,10000,73217,5eef6abe90e8e7bc6382da9354a75dacc65133ef7d59db3473fd0ead4343e6d6,indexed
+iso639-3:vgr,Vaghri,vgr,vagh1246,prepared/corpora/vgr/vgr.txt,10000,76203,0dd1b32f1d750515ceae9854989c3ae7bc37ca43482306a0cc1f9f6e314777bb,indexed
+iso639-3:wbi,Vwanji,wbi,vwan1235,prepared/corpora/wbi/wbi.txt,10000,75020,55867aeeae7b191cca3e7886bb3646771a971c1c1fbfd3cdf4192759868e4be3,indexed
+iso639-3:wbq,Waddar,wbq,wadd1237,prepared/corpora/wbq/wbq.txt,10000,61586,ce38af75d46e495f910d558d8d347ee8135c3850f73e1c9210489105aeb503b4,indexed
+iso639-3:wes,Cameroon Pidgin,wes,came1254,prepared/corpora/wes/wes.txt,281,1584,544234e9a1c304cc7530957c3b113205b91f89bb3aab8aab440437a98cde0db2,indexed
+iso639-3:wim,Wik-Mungkan,wim,wikm1247,prepared/corpora/wim/wim.txt,9985,72369,e5c27a0ff28802cf4ddd4b00de3a3053e95dac4933989f095848117f6c34a726,indexed
+iso639-3:wiv,Muduapa,wiv,mudu1242,prepared/corpora/wiv/wiv.txt,9985,52121,76f99db3d6144011d519c2b78cc5cbd46a052de96fce901ae52c8b1b3c5a1cc0,indexed
+iso639-3:wja,Waja,wja,waja1259,prepared/corpora/wja/wja.txt,10000,57844,3882d1a85e5233c8842c636b61fc60cc2e11487b35893c690bdd9e755bfa1c83,indexed
+iso639-3:wlo,Wolio,wlo,woli1241,prepared/corpora/wlo/wlo.txt,10000,71488,c2349ddf406749200f0ec67f814f4e44d2a42ddb29f613ff63aa2c8da1b6c444,indexed
+iso639-3:wmw,Mwani,wmw,mwan1247,prepared/corpora/wmw/wmw.txt,9999,71443,78aed2cd82590f307da7c7774fecf799ec065918aa31d89e440dc74a19dbf8a8,indexed
+iso639-3:wro,Worrorra,wro,worr1237,prepared/corpora/wro/wro.txt,10000,82178,de0b0e4617ddacec75a4c027a5c813598ccf0f495548f2fb520c87ab4b25c2d1,indexed
+iso639-3:wyi,Woiwurrung,wyi,woiw1237,prepared/corpora/wyi/wyi.txt,3599,29673,4deb02aef105f05f0c821e94565acd65fdbdc9f45c64986b777a0c3ceddd317e,indexed
+iso639-3:xnj,Ngoni,xnj,tanz1241,prepared/corpora/xnj/xnj.txt,10000,71523,5b66755bfb9554a4ce5e62cf986a12662cd1b2d57ed2fa74f0bba22eb5dd7cc6,indexed
+iso639-3:xsn,Sanga,xsn,sang1329,prepared/corpora/xsn/xsn.txt,10000,49044,865378a66cd345db8af396e84ef27049f841fc8618aff4ba63b25ed0f175f3ea,indexed
+iso639-3:yaf,Yaka,yaf,yaka1269,prepared/corpora/yaf/yaf.txt,10000,65535,ca546925c2c9b11606a2085b2b47afb36a90743df4ebc8bccb6077d2788ab58c,indexed
+iso639-3:yat,Yambeta,yat,yamb1252,prepared/corpora/yat/yat.txt,1249,7621,43a78cf4a41c9fe0f66388fdc5956fe09410b06d0296e82221011c58eb2f6896,indexed
+iso639-3:yaz,Lokaa,yaz,loka1252,prepared/corpora/yaz/yaz.txt,2157,11611,e284d64e8cce4bdb70e4afecce1568fc3697bde4d8371a1f0a63a7f1ef0ee1dd,indexed
+iso639-3:yer,Tarok,yer,taro1263,prepared/corpora/yer/yer.txt,10000,48815,e05e7d7ac2eeced44ad7f3c5d27c0f12155038ee4961bcdc13447b014736eea9,indexed
+iso639-3:yij,Yindjibarndi,yij,yind1247,prepared/corpora/yij/yij.txt,410,3432,557bf1d94ac3e2be54affd1cceb118c2ff1be8c50475cf6c2467635a31c89e0c,indexed
+iso639-3:yns,Yansi,yns,yans1239,prepared/corpora/yns/yns.txt,10000,57715,0fee470682b401d58456e6e553488617b2e051bcfed06f58d3ce2eae559624d2,indexed
+iso639-3:yog,Yogad,yog,yoga1237,prepared/corpora/yog/yog.txt,1026,6997,6bff11df997519c7367b7b0e2adab3a177e944cdf9c83df9214ae2ba740876f5,indexed
+iso639-3:yol,Yola,yol,east2834,prepared/corpora/yol/yol.txt,7662,46936,effa8c876288102c15b2d0d89bbceb10e87987f62f557d13c8fb9524db19c71f,indexed
+iso639-3:yur,Yurok,yur,yuro1248,prepared/corpora/yur/yur.txt,770,6648,84a97c89a7b7b7c2de7dbcc40f0cc0ce8d6fcb5ece474ef4f75f7cb63c8ab58b,indexed
+iso639-3:zaj,Kizalamo,zaj,zara1247,prepared/corpora/zaj/zaj.txt,10000,68285,50b0d673ba978b44110097cc4106b6019358ba97b1a47bc2de67d912d9911df8,indexed
+iso639-3:zak,Zanaki,zak,zana1238,prepared/corpora/zak/zak.txt,10000,80887,c8c9f069a0b707d6ed3abe2b3edad16054440eb6ace90aa34a8aed57142fca64,indexed
+iso639-3:zbu,Bu (Bauchi State),zbu,zara1252,prepared/corpora/zbu/zbu.txt,10000,53422,c19e38b62ef56bb1a43214da20cde884b67282ccac764acda66c23b6acfc1bd4,indexed
+iso639-3:zga,Kinga,zga,nucl1379,prepared/corpora/zga/zga.txt,10000,79299,f79610c97bd4c31022a41b1927b4d4687c4ac0a2aadbf6f14700ae54bacd3890,indexed
+iso639-3:zin,Zinza,zin,zinz1238,prepared/corpora/zin/zin.txt,10000,75389,710ca32a98c063d1be036977189858fcf5a5a8a12790697b48c6deb4eb92883f,indexed
+iso639-3:ztp,"Zapotec, Loxicha",ztp,loxi1235,prepared/corpora/ztp/ztp.txt,10000,48559,4d14aa2e906d8e9caf9be6ad6a95a40cadeac9dc50ce6a7630d44979d24b1d76,indexed
