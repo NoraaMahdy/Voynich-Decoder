@@ -1,0 +1,238 @@
+{{Short description|Extinct languages of South America}}
+{{Multiple issues|
+{{More sources needed|date=September 2024}}
+{{Cleanup rewrite|date=April 2026}}
+}}
+[[File:South America satellite orthographic.jpg|200px|right]]
+{{Language Endangerment status}}
+This article is a list of [[language]]s and [[dialect]]s that have [[Language death|no native speakers]], no [[Historical language|spoken descendants]], and that diverged from their parent language in South America.
+
+There are 176 languages listed.
+
+==Argentina==
+According to [[Ethnologue]] 2024,<ref>{{Cite web |date=2024 |title=Argentina (country) - Ethnologue |url=https://www.ethnologue.com/country/AR/}}</ref> the following languages of Argentina are currently believed or confirmed to be extinct:
+*[[Abipón language|Abipón]]
+*[[Chané language|Chané]]
+*[[Lule language|Lule]] 
+*[[Selkʼnam language|Selkʼnam]]
+*[[Puelche language|Puelche]]
+*[[Vilela language|Vilela]]
+*[[Yahgan language|Yámana]]
+
+==Bolivia==
+{{columns-list|colwidth=120pt|
+*[[Canichana language|Canichana]]
+*[[Cayubaba language|Cayubaba]]
+*[[Chane language|Chane]]
+*[[Itene language|Itene]]
+*[[Saraveca language|Saraveca]]
+*[[Sirionó language|Sirinó]]
+}}
+
+==Brazil==
+Ethnologue 2024<ref>{{Cite web |date=2024 |title=Brazil - Ethnologue |url=https://www.ethnologue.com/country/BR/}}</ref> classifies the following Brazilian languages as extinct:
+{{columns-list|colwidth=120pt|
+*[[Acroá language|Acroá]]
+*[[Arawakan languages|Agavotaguerra]]
+*[[Mamaindê language|Alapmunte]]
+*[[Tupi–Guarani languages|Ararandewára]]
+*[[Arikem language|Arikem]]
+*[[Arawá language|Aruá]]
+*[[Aurá language|Aurá]]
+*[[Kagwahiva language|Kagwahiva]]
+*[[Kaingang language|Kaingáng]]
+*[[Kamakã language|Kamakã]]
+*[[Kepkiriwát language|Kepkiriwát]]
+*[[Koropó language|Koropó]]
+*[[Máku language|Máku]]
+*[[Oti language|Oti]]
+*[[Otuke language|Otuke]]
+*[[Pawishiana language|Pawishiana]] 
+*[[Kagwahiva language|Tukumanféd]]
+*[[Tupi language|Tupinambá]]
+*[[Tuxinawa language|Tuxináwa]]
+*[[Urumi language|Urumi]]
+*[[Apiaká language|Wiraféd]]
+*[[Mamaindê language|Yalakalore]]}}
+
+== Chile ==
+*[[Kakauhua language|Kakauhua]]
+*[[Chono language|Chono]]
+*[[Selkʼnam language|Selkʼnam]]
+
+==Colombia==
+{{columns-list|colwidth=120pt|
+*[[List of unclassified languages of South America|Aarufi]]
+*[[Andaqui language|Andaqui]]
+*[[Anserma language|Anserma]]
+*[[Arma language|Arma-Pozo]]
+*[[Atanque language|Atanque]]
+*[[List of unclassified languages of South America|Atunceta]]
+*[[Barbacoas language|Barbacoas]]
+*[[Cabre language|Cabre]]
+*[[Malibu languages|Calamari]]
+*[[Chibcha language|Chibcha]]
+*[[List of unclassified languages of South America|Chitarero]]
+*[[List of unclassified languages of South America|Ciaman]]
+*[[Malibu languages|Coanoa]]
+*[[Malibu languages|Cospique]]
+*[[Duit language|Duit]]
+*[[List of unclassified languages of South America|Envuelto]]
+*[[List of unclassified languages of South America|Guaca]]
+*[[Guanaca language|Guanaca]]
+*[[List of unclassified languages of South America|Guane]]
+*[[List of unclassified languages of South America|Guenta]]
+*[[List of unclassified languages of South America|Hacaritama]]
+*[[List of unclassified languages of South America|Idabaez]]
+*[[List of unclassified languages of South America|Irra]]
+*[[List of unclassified languages of South America|Jamundi]]
+*[[List of unclassified languages of South America|Jitirijiti]]
+*[[List of unclassified languages of South America|Lache]]
+*[[List of unclassified languages of South America|Lili]]
+*[[Macaguaje language|Macaguaje]]
+*[[List of unclassified languages of South America|Masaya]]
+*[[Malibu languages|Mompox]]
+*[[List of unclassified languages of South America|Morcote]]
+*[[List of unclassified languages of South America|Muzo]]
+*[[List of unclassified languages of South America|Nori]]
+*[[Old Catio]]
+*[[Opón language|Opón]]
+*[[List of unclassified languages of South America|Otegua]]
+*[[List of unclassified languages of South America|Panche]]
+*[[List of unclassified languages of South America|Pantágora]]
+*[[Malibu languages|Malibú]]
+*[[Malibu language|Moconá]]
+*[[Nutabe language|Nutabe]]
+*[[Pacabuey language|Pacabuey]]
+*[[Malibu languages|Papale]]
+*[[Pasto language|Pasto]]
+*[[Pijao language|Pijao]]
+*[[List of unclassified languages of South America|Pubenza]]
+*[[Quimbaya language|Quimbaya]]
+*[[List of unclassified languages of South America|Quindío]]
+*[[List of unclassified languages of South America|Sinú]]
+*[[Tama language (Colombia)|Tama]]
+*[[List of unclassified languages of South America|Tamaní]]
+*[[List of unclassified languages of South America|Tegua]]
+*[[List of unclassified languages of South America|Timaná]]
+*[[List of unclassified languages of South America|Yalcón]]
+*[[List of unclassified languages of South America|Yamesí]]
+*[[List of unclassified languages of South America|Yariguí]]
+*[[Yauna language|Yauna]]
+*[[List of unclassified languages of South America|Yenmu]]
+*[[Yurumanguí language|Yurumanguí]]
+*[[Yupuá language|Yupuá]]
+*[[Malibu languages|Zamirua]]
+}}
+
+==Ecuador==
+{{columns-list|colwidth=120pt|
+*[[Bolona language|Bolona]]
+*[[Campaces language|Campaces]]
+*[[Canelo language|Canelo]]
+*[[Cañari language|Cañar]]
+*[[Caranqui language|Caranqui]]
+*[[List of unclassified languages of South America|Colima]]
+*[[Esmeralda language|Esmeralda]]
+*[[List of unclassified languages of South America|Huacavilca]]
+*[[List of unclassified languages of South America|Malaba]]
+*[[Rabona language|Rabona]]
+*[[Extinct languages of the Marañón River basin|Malacato]]
+*[[List of unclassified languages of South America|Manta]]
+*[[Palta language|Palta]]
+*[[Panzaleo language|Panzaleo]]
+*[[Puná language|Puná]]
+*[[Puruhá language|Puruhá]]
+*[[Quijo language|Quijo]]
+*[[List of unclassified languages of South America|Quillacinga]]
+*[[Xiroa language|Xiroa]]
+*[[List of unclassified languages of South America|Yumbo]]
+}}
+
+==French Guiana==
+*[[Yaio language|Yaio]]
+
+==Guyana==
+*[[Skepi Creole Dutch]]
+*[[Berbice Creole Dutch]]
+
+==Peru==
+{{columns-list|colwidth=120pt|
+*[[Aguano language|Aguano]]
+*[[Andoa language|Andoa]]
+*[[Atsahuaca language|Atsahuaca]]
+*[[Aushiri language|Aushiri]]
+*[[Extinct languages of the Marañón River basin|Bagua]]
+*[[Catacao language|Catacao]]
+*[[Extinct languages of the Marañón River basin|Chacha]]
+*[[Catacaoan languages|Chira]]
+*[[Extinct languages of the Marañón River basin|Chirino]]
+*[[Cholón language|Cholón]]
+*[[Colán language|Colán]]
+*[[Conambo language|Conambo]]
+*[[Extinct languages of the Marañón River basin|Copallén]]
+*[[Culle language|Culle]]
+*[[Hibito language|Hibito]]
+*[[Maynas language|Maynas]]
+*[[Mochica language|Mochica]] 
+*[[Nocaman language|Nocaman]]
+*[[List of unclassified languages of South America|Olmos]]
+*[[Omurano language|Omurano]]
+*[[Panobo language|Panobo]]
+*[[Puquina language|Puquina]]
+*[[Môa Remo language|Remo]]
+*[[List of unclassified languages of South America|Pantanagua]]
+*[[Extinct languages of the Marañón River basin#Patagón|Patagón]]
+*[[Quingnam language|Quingnam]]
+*[[Extinct languages of the Marañón River basin|Sácata]]
+*[[Sechura language|Sechura]]
+*[[Sensi language|Sensi]]
+*[[Extinct languages of the Marañón River basin|Tabancale]]
+*[[Tallán language|Tallán]]
+*[[Tequiraca language|Tequiraca]]
+*[[Yameo language|Yameo]]
+}}
+
+==Southern Cone==
+*[[Kunza language|Kunza]] (Argentina & Chile)
+*[[Yahgan language|Yahgan]] (Argentina & Chile)
+
+==Uruguay==
+*[[Charrúa language|Charrúa]]
+*[[Güenoa language|Güenoa]]
+
+==Venezuela==
+{{columns-list|colwidth=120pt|
+*[[Anauyá language|Anauyá]]
+*[[Betoi language|Betoi]]
+*[[Cumanagoto language|Cumanagoto]]
+*[[Máku language|Máku]]
+*[[Mainatari language|Mainatari]]
+*[[Maipure language|Maipure]]
+*[[Otomaco language|Otomaco]]
+*[[Paraujano language|Paraujano]]
+*[[Tamanaku language|Tamanaku]]
+*[[Taparita language|Taparita]]
+*[[Yavitero language|Yavitero]]
+}}
+
+==See also==
+*[[Extinct languages of the Marañón River basin]]
+*[[List of unclassified languages of South America]]
+*[[List of indigenous languages of South America]]
+
+==References==
+{{reflist}}
+
+{{South American languages}}
+{{Continent topic| title = Lists of [[extinct languages]] by [[continent]] | prefix = List of extinct languages of | state = expanded }}
+{{World topic| title = Lists of [[endangered languages]] by [[country]] | List of endangered languages in |noredlinks=!}}
+{{Continent topic| title = Lists of [[endangered languages]] by [[continent]] | prefix = List of endangered languages in }}
+{{Americas topic| Languages of }}
+{{Continent topic| title = [[Languages]] by [[continent]] | prefix = Languages of | state = expanded }}
+{{continents}}
+{{Authority control}}
+
+[[Category:Lists of extinct languages|South America]]
+[[Category:Languages of South America]]
+[[Category:South America-related lists|Extinct languages]]

@@ -1,0 +1,237 @@
+{{Short description|none}}
+[[File:Oceania satellite.jpg|300px|right]]
+{{Language Endangerment status}}
+This article is a list of [[language]]s and [[dialect]]s that have [[Language death|no native speakers]], no [[Historical language|spoken descendants]], and that diverged from their parent language in Oceania. The languages listed are spoken in [[Australia]], [[Hawaii]], [[Kiribati]], [[New Caledonia]], [[New Zealand]], [[Papua New Guinea]], [[Samoa]], the [[Solomon Islands]],[[Tonga]], and [[Western New Guinea]].
+
+{{Portal|Australia|New Zealand|Papua New Guinea|Oceania|languages}}
+== Australia ==
+{{div col|colwidth=16em}}
+=== New South Wales ===
+*[[Awabakal language|Awabakal]]<ref>{{cite web |date=26 July 2019 |title=S66: Awabakal |url=https://collection.aiatsis.gov.au/austlang/language/S66 |access-date=2 October 2024 |publisher=[[Australian Institute of Aboriginal and Torres Strait Islander Studies|AIATSIS]]}}</ref>
+*[[Barranbinja language|Barranbinja]]<ref>{{cite web |author=Lynette F. Oates |date=1 January 1985 |title=Barranbinya: Fragments of A N.S.W. Aboriginal Language |url=https://www.proquest.com/docview/1297867320 |access-date=9 October 2024 |page=185 |id={{ProQuest|1297867320}} }}</ref>
+*[[Darkinjung language|Darkinjung]]<ref>{{cite web |title=Endangered Languages Project - Darkinyung |url=https://www.endangeredlanguages.com/lang/6678 |access-date=4 October 2024 |publisher=[[Endangered Languages Project|ELP]]}}</ref>
+*[[Dhanggati language|Dhanggati]]<ref>{{cite web |title=Dyangadi |url=https://www.ethnologue.com/language/dyn/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Dharug language|Dharug]]<ref>{{cite web |title=Dharuk |url=https://www.ethnologue.com/language/xdk/ |access-date=25 September 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Dhurga language|Dhurga]]<ref>{{cite web |title=Endangered Languages Project - Dhurga |url=https://www.endangeredlanguages.com/lang/6659 |access-date=4 October 2024 |publisher=[[Endangered Languages Project|ELP]]}}</ref>
+*[[Dyirringany language|Dyirringany]]<ref>{{cite web |date=26 July 2019 |title=S51: Dyirringañ |url=https://collection.aiatsis.gov.au/austlang/language/S51 |access-date=9 October 2024 |publisher=[[Australian Institute of Aboriginal and Torres Strait Islander Studies|AIATSIS]]}}</ref>
+*[[Latji-Latji language|Latji-Latji]]<ref name="ABS">{{cite web |title=Census 2016, Language spoken at home by Sex (SA2+) |url=http://stat.data.abs.gov.au/Index.aspx?DataSetCode=ABS_C16_T09_SA |url-status=dead |archive-url=https://web.archive.org/web/20181226044803/http://stat.data.abs.gov.au/Index.aspx?DataSetCode=ABS_C16_T09_SA |archive-date=26 December 2018 |access-date=8 October 2024 |publisher=[[Australian Bureau of Statistics|ABS]]}}</ref>
+*[[Ngarigo language|Ngarigo]]<ref>{{cite web |title=Ngarigu |url=https://www.ethnologue.com/language/xni/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Ngunnawal language|Ngunnawal]]<ref>{{cite web |title=Ngunawal |url=https://www.ethnologue.com/language/xul/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Yugambal language|Yugambal]]<ref>{{cite web |title=Yugambal |url=https://www.ethnologue.com/language/yub/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+
+=== Northern Territory ===
+*[[Lower Arrernte language|Alenjerntarrpe]]<ref>{{cite web |title=Endangered Languages Project - Lower Southern Aranda |url=https://www.endangeredlanguages.com/lang/6788 |access-date=4 October 2024 |publisher=[[Endangered Languages Project|ELP]]}}</ref>
+*[[Amurdak language|Amurdak]]<ref name="ABS" /> 
+*[[Andegerebinha dialect|Andegerebinha]]<ref>{{cite web |title=Endangered Languages Project - Antekerrepenh |url=https://www.endangeredlanguages.com/lang/3592 |access-date=4 October 2024 |publisher=[[Endangered Languages Project|ELP]]}}</ref>
+*[[Doolboong language|Doolboong]]<ref>{{cite web |date=26 July 2019 |title=K50: Doolboong |url=https://collection.aiatsis.gov.au/austlang/language/K50 |access-date=9 October 2024 |publisher=[[Australian Institute of Aboriginal and Torres Strait Islander Studies|AIATSIS]]}}</ref>
+*[[Gaagudju language|Gaagudju]]<ref>{{cite web |title=Gagadu |url=https://www.ethnologue.com/language/gbu/ |access-date=4 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Giyug language|Giyug]]<ref>{{cite web |title=Giyug |url=https://www.ethnologue.com/language/giy/ |access-date=4 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Gunbarlang language|Gunbarlang]]<ref name="ABS" /> 
+*[[Ilgar language|Ilgar]]<ref>{{cite web |title=Garig-Ilgar |url=https://www.ethnologue.com/language/ilg/ |access-date=1 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Kamu language|Kamu]]<ref>{{cite web |title=Kamu |url=https://www.ethnologue.com/language/xmu/ |access-date=1 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Kungarakany language|Kungarakany]]<ref>{{cite web |title=Kungarakany |url=https://www.ethnologue.com/language/ggk/ |access-date=1 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Limilngan language|Limilngan]]<ref>{{cite web |title=Limilngan |url=https://www.ethnologue.com/language/lmc/ |access-date=1 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Marrgu language|Marrgu]]<ref>{{cite web |title=Margu |url=https://www.ethnologue.com/language/mhg/ |access-date=1 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Matngala language|Matngala]]<ref>{{cite web |title=Matngala |url=https://www.ethnologue.com/language/zml/ |access-date=1 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Ngalakgan language|Ngalakgan]]<ref>{{cite web |title=Ngalakgan |url=https://www.ethnologue.com/language/nig/ |access-date=1 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Ngandi language|Ngandi]]<ref>{{cite web |date=24 April 2019 |title=Cherry Wulumirr Daniels laid to rest |url=https://yugulmangi.com.au/index.php/2019/04/24/cherry-wulumirr-daniels-laid-to-rest/ |access-date=26 September 2024 |website=Yugul Mangi Development Aboriginal Corporation}}</ref>
+*[[Ngomburr language|Ngomburr]]<ref>{{cite web |title=Ngurmbur |url=https://www.ethnologue.com/language/nrx/ |access-date=4 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Nhangu language|Nhangu]]<ref>{{cite web |date=26 July 2019 |title=N211: Nhangu |url=https://collection.aiatsis.gov.au/austlang/language/N211 |access-date=4 October 2024 |publisher=[[Australian Institute of Aboriginal and Torres Strait Islander Studies|AIATSIS]]}}</ref>
+*[[Nungali language|Nungali]]<ref>{{cite web |title=Nungali |url=https://www.ethnologue.com/language/nug/ |access-date=4 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Umbugarla language|Umbugarla]]<ref>{{cite web |title=Umbugarla |url=https://www.ethnologue.com/language/umr/ |access-date=4 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Wagaya language|Wagaya]]<ref>{{cite web |title=Wagaya |url=https://www.ethnologue.com/language/wga/ |access-date=4 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Wulna language|Wulna]]<ref>{{cite web |title=Wulna |url=https://www.ethnologue.com/language/wux/ |access-date=4 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Wurrugu language|Wurrugu]]<ref>{{cite web |title=Wurrugu |url=http://www.ethnologue.com/show_language.asp?code=wur |url-status=dead |archive-url=https://web.archive.org/web/20071223173204/http://www.ethnologue.com/show_language.asp?code=wur |archive-date=23 December 2007 |access-date=4 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Wardaman language|Yangman]]<ref>{{cite web |date=26 July 2019 |title=N68: Yangman |url=https://collection.aiatsis.gov.au/austlang/language/N68 |access-date=4 October 2024 |publisher=[[Australian Institute of Aboriginal and Torres Strait Islander Studies|AIATSIS]]}}</ref>
+
+=== Queensland ===
+*[[Adithinngithigh language|Adithinngithigh]]<ref>{{cite web |title=Adithinngithigh |url=https://www.ethnologue.com/language/dth/ |access-date=1 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Aghu Tharrnggala language|Aghu Tharrnggala]]<ref>{{cite web |title=Aghu-Tharnggala |url=https://www.ethnologue.com/language/gtu/ |access-date=4 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Alngith dialect|Alngith]]<ref name="ABS" /> 
+*[[Arritinngithigh language|Arritinngithigh]]<ref>{{cite web |title=Arritinngithigh |url=https://www.ethnologue.com/language/rrt/ |access-date=4 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Ayabadhu language|Ayabadhu]]<ref>{{cite web |title=Ayabadhu |url=https://www.ethnologue.com/language/ayd/ |access-date=4 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Bidjara language|Bidjara]]<ref>{{cite web |title=Bidjara |url=https://www.ethnologue.com/language/bym/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Bigambal language|Bigambal]]<ref>{{cite web |title=Bigambal |url=https://www.ethnologue.com/language/xbe/ |access-date=2 December 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Bindal language|Bindal]]<ref>{{cite web |title=Bindal |url=https://www.ethnologue.com/language/xbd/ |access-date=2 December 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Damin]]<ref>{{cite web |author=Ken Hale |author-link=Kenneth L. Hale |title=Damin |url=http://www.rickharrison.com/language/damin.html |url-status=dead |archive-url=https://web.archive.org/web/20080705113421/http://www.rickharrison.com/language/damin.html |archive-date=5 July 2008 |access-date=8 October 2024 |quote=It seems pretty clear that Damin was an invented language, and a cleverly built one, but unfortunately it has become extinct. This is a compilation of the information I’ve been able to find about Damin.}}</ref>
+*[[Dhangu-Djangu language|Dhangu-Djangu]]<ref name="ABS" /> 
+*[[Dhungaloo language|Dhungaloo]]<ref>{{cite web |title=Endangered Languages Project - Dhungaloo |url=https://www.endangeredlanguages.com/lang/6777 |access-date=4 October 2024 |publisher=[[Endangered Languages Project|ELP]]}}</ref>
+*[[Djinba language|Djinba]]<ref name="ABS" /> 
+*[[Flinders Island language|Flinders Island]]<ref name="Tasaku Tsunoda">{{cite web |title=Language revitalization: revival of Warrungu (Australia) and maintenance of Maori (New Zealand) |url=http://www.sgu.ac.jp/com/ksasaki/kaken/essay/essay-tsn.htm |url-status=dead |archive-url=https://web.archive.org/web/20181010072711/http://www.sgu.ac.jp/com/ksasaki/kaken/essay/essay-tsn.htm |archive-date=10 October 2018 |access-date=25 September 2024}}</ref>
+*[[Gkuthaarn language|Gkuthaarn]]<ref>{{cite web |title=Kuthant |url=https://www.ethnologue.com/language/xut/ |access-date=4 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Gubbi Gubbi language|Gubbi Gubbi]]<ref>{{cite web |title=Endangered Languages Project - Gubbi Gubbi |url=https://www.endangeredlanguages.com/lang/6779 |access-date=5 October 2024 |publisher=[[Endangered Languages Project|ELP]]}}</ref>
+*[[Gudang language|Gudang]]<ref>{{cite web |title=Gudang |url=https://www.ethnologue.com/language/xgd/ |access-date=2 December 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Gugu Thaypan language|Gugu Thaypan]]<ref>{{cite web |title=Endangered Languages Project - Awu Laya |url=https://www.endangeredlanguages.com/lang/3446 |access-date=8 October 2024 |publisher=[[Endangered Languages Project|ELP]]}}</ref>
+*[[Kalali language|Kalali]]<ref>{{cite web |title=Garlali |url=https://www.ethnologue.com/language/gll/ |access-date=5 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Kok-Nar language|Kok-Nar]]<ref>{{cite web |title=Kok-Nar |url=https://www.ethnologue.com/language/gko/ |access-date=5 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Kukatj language|Kukatj]]<ref>{{cite web |title=Gugadj |url=https://www.ethnologue.com/language/ggd/ |access-date=5 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Mayi-Kutuna language|Mayi-Kutuna]]<ref>{{cite web |title=Mayaguduna |url=https://www.ethnologue.com/language/xmy/ |access-date=5 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Mbabaram language|Mbabaram]]<ref>{{cite web |title=Barbaram |url=https://www.ethnologue.com/language/vmb/ |access-date=26 September 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Mbara-Yanga language|Mbara-Yanga]]<ref>{{cite web |title=Mbara |url=https://www.ethnologue.com/language/mvl/ |access-date=8 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Mbariman-Gudhinma language|Mbariman-Gudhinma]]<ref>{{cite web |title=Mbariman-Gudhinma |url=https://www.ethnologue.com/language/zmv/ |access-date=8 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Mbiywom language|Mbiywom]]<ref>{{cite web |title=Endangered Languages Project - Mbiywom |url=https://www.endangeredlanguages.com/lang/6700 |access-date=8 October 2024 |publisher=[[Endangered Languages Project|ELP]]}}</ref>
+*[[Morrobolam language|Morrobolam]]<ref>{{cite web |title=Morrobalama |url=https://www.ethnologue.com/language/umg/ |access-date=8 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Mpalitjanh dialect|Mpalityan]]<ref>{{cite web |title=Mpalitjanh |url=http://www.multitree.org/codes/xpj.html |url-status=dead |archive-url=https://web.archive.org/web/20190605214554/http://www.multitree.org/codes/xpj.html |archive-date=5 June 2019 |access-date=9 October 2024 |publisher=[[Linguist List|LINGUIST List]]}}</ref>
+*[[Barrow Point language|Mutumui]]<ref>{{cite web |title=Barrow Point |url=https://www.ethnologue.com/language/bpt/ |access-date=8 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Ndra'ngith language|Ndra'ngith]]<ref>{{cite web |title=Ndra'ngith |url=https://www.ethnologue.com/language/dgt/ |access-date=8 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Ngawun language|Ngawun]]<ref>{{cite web |title=Ngawun |url=https://www.ethnologue.com/language/nxn/ |access-date=8 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Nyawaygi language|Nyawaygi]]<ref>{{cite book |last1=Dixon |first1=R.M.W |url=https://books.google.com/books?id=L4zytHZWB4QC&pg=PA160 |title=I Am a Linguist |date=10 December 2010 |publisher=BRILL |isbn=978-9004192355 |page=160}}</ref>
+*[[Pakanha language|Pakanha]]<ref>{{cite web |date=26 July 2019 |title=Y64: Pakanh |url=https://collection.aiatsis.gov.au/austlang/language/Y64 |access-date=9 October 2024 |publisher=[[Australian Institute of Aboriginal and Torres Strait Islander Studies|AIATSIS]]}}</ref>
+*[[Pirriya language|Pirriya]]<ref>{{cite web |title=Pirriya |url=https://www.ethnologue.com/language/xpa/ |access-date=2 December 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Pitta Pitta language|Pitta Pitta]]<ref name="Australian Languages Handbook">{{cite book |author1=R.M.W. Dixon |title=Handbook of Australian Languages |author2=Barry J. Blake |publisher=[[John Benjamins Publishing Company]] |year=1979 |isbn=978-90-272-0512-4 |volume=1}}</ref>
+*[[Umpithamu language|Umpithamu]]<ref>{{cite web |title=Umbindhamu |url=https://www.ethnologue.com/language/umd/ |access-date=8 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Uradhi language|Uradhi]]<ref>{{cite web |title=Uradhi |url=https://www.ethnologue.com/language/urf/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Wakka Wakka language|Wakka Wakka]]<ref>{{cite web |title=Wakawaka |url=https://www.ethnologue.com/language/wkw/ |access-date=25 September 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Walangama language|Walangama]]<ref>{{cite web |title=Walangama |url=https://www.ethnologue.com/language/nlw/ |access-date=8 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Warluwarra language|Warluwarra]]<ref>{{cite web |title=Waluwarra |url=https://www.ethnologue.com/language/wrb/ |access-date=8 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Warrgamay language|Warrgamay]]<ref name="Australian Languages Handbook" />
+*[[Warrongo language|Warrongo]]<ref name="Tasaku Tsunoda" />
+*[[Wilson River language|Wilson River]]<ref>{{cite web |title=Wangkumara |url=https://www.ethnologue.com/language/xwk/ |access-date=8 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Wulguru language|Wulguru]]<ref>{{cite web |title=The Wulguru Language |url=http://linguistlist.org/forms/langs/LLDescription.cfm?code=qgu |url-status=dead |archive-url=https://web.archive.org/web/20080409141056/http://linguistlist.org/forms/langs/LLDescription.cfm?code=qgu |archive-date=9 April 2008 |access-date=9 September 2024 |publisher=[[Linguist List|LINGUIST List]]}}</ref>
+*[[Yalarnnga language|Yalarnnga]]<ref>{{cite web |title=Yalarnnga |url=https://www.ethnologue.com/language/ylr/ |access-date=8 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Yandruwandha language|Yandruwandha]]<ref>{{cite web |title=Yandruwandha |url=https://www.ethnologue.com/language/ynd/ |access-date=8 October 2024 |publisher=[[Ethnologue]]}}</ref>
+: (was also spoken in South Australia)
+*[[Yir-Yoront language|Yir-Yoront]]<ref>{{cite web |date=26 July 2019 |title=Y72: Yir Yoront |url=https://collection.aiatsis.gov.au/austlang/language/Y72 |access-date=8 October 2024 |publisher=[[Australian Institute of Aboriginal and Torres Strait Islander Studies|AIATSIS]]}}</ref>
+
+=== South Australia ===
+*[[Antakarinya language|Antakarinya]]<ref name="ABS" /> 
+*[[Barngarla language|Barngarla]]<ref>{{cite web |author=Alex Rawlings |date=22 March 2019 |title=The man bringing dead languages back to life |url=https://www.bbc.com/future/article/20190320-the-man-bringing-dead-languages-back-to-life |access-date=25 September 2024 |publisher=[[BBC]]}}</ref>
+*[[Bungandidj language|Bungandidj]]<ref>{{cite web |title=Bunganditj |url=https://www.ethnologue.com/language/xbg/ |access-date=2 December 2024 |publisher=[[Ethnologue]]}}</ref>
+: (was also spoken in Victoria) 
+*[[Diyari language|Diyari]]<ref>{{cite web |date=26 July 2019 |title=L14: Dhirari |url=https://collection.aiatsis.gov.au/austlang/language/L14 |access-date=3 October 2024 |publisher=[[Australian Institute of Aboriginal and Torres Strait Islander Studies|AIATSIS]]}}</ref>
+*[[Kaurna language|Kaurna]]<ref>{{cite book |author1=Amery |first=Rob |url=http://www.adelaide.edu.au/press/system/files/2019-04/uap-kaurna-ebook.pdf |title=Warraparna Kaurna! : reclaiming an Australian language |author2=University of Adelaide, (issuing body.) |publisher=University of Adelaide Press |year=2016 |isbn=978-1-925261-24-0 |publication-date=2016 |pages=1, 17 |access-date=25 September 2024}}</ref>
+*[[Narungga language|Narungga]]<ref>{{cite web |date=26 July 2019 |title=L1: Narungga/Nharangga |url=https://collection.aiatsis.gov.au/austlang/language/L1 |access-date=3 October 2024 |publisher=[[Australian Institute of Aboriginal and Torres Strait Islander Studies|AIATSIS]]}}</ref>
+*[[Nauo language|Nauo]]<ref>{{cite web |title=Nauo |url=https://www.ethnologue.com/language/nwo/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Ngadjuri language|Ngadjuri]]<ref>{{cite web |title=Ngadjuri |url=https://www.ethnologue.com/language/jui/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Ngamini language|Ngamini]]<ref>{{cite web |title=Ngamini |url=https://www.ethnologue.com/language/nmv/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Nukunu language|Nukunu]]<ref>{{cite web |title=Nugunu |url=https://www.ethnologue.com/language/nnv/ |access-date=2 December 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Pilatapa#Language|Pilatapa]]<ref>{{cite web |title=Pirlatapa |url=https://www.ethnologue.com/language/bxi/ |access-date=25 September 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Warray language|Warray]]<ref>{{cite web |title=Waray |url=https://www.ethnologue.com/language/wrz/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+
+=== Tasmania ===
+*[[Bruny Island Tasmanian language|Bruny Island Tasmanian]]<ref name="Australian Languages Handbook" />
+*[[Tasmanian languages#Lingua franca|Flinders Island lingua franca]]<ref>{{cite web |title=Fanny Cochrane Smith |url=http://www.dpac.tas.gov.au/divisions/cdd/women/leadership/significant_tasmanian_women/significant_tasmanian_women_-_research_listing/fanny_cochrane_smith |url-status=dead |archive-url=https://web.archive.org/web/20100719153158/http://www.dpac.tas.gov.au/divisions/cdd/women/leadership/significant_tasmanian_women/significant_tasmanian_women_-_research_listing/fanny_cochrane_smith |archive-date=19 July 2010 |access-date=25 September 2024}}</ref>
+*[[Lhotsky/Backhouse Tasmanian language|Lhotsky/Backhouse]]<ref name="Australian Languages Handbook" />
+*[[Little Swanport language|Little Swanport]]<ref name="Australian Languages Handbook" />
+*[[Norman Tasmanian language|Norman]]<ref name="Australian Languages Handbook" />
+*[[Nuenonne language|Nuenonne]]<ref name="Australian Languages Handbook" />
+*[[Paredarerme language|Paredarerme]]<ref name="Australian Languages Handbook" />
+*[[Peerapper language|Peerapper]]<ref name="Australian Languages Handbook" />
+*[[Port Sorell language|Port Sorell]]<ref name="Australian Languages Handbook" />
+*[[Pyemmairre language|Pyemmairre]]<ref name="Australian Languages Handbook" />
+*[[Tommeginne language|Tommeginne]]<ref name="Australian Languages Handbook" />
+*[[Toogee language|Toogee]]<ref name="Australian Languages Handbook" />
+*[[Tyerrernotepanner language|Tyerrernotepanner]]<ref name="Australian Languages Handbook" />
+
+=== Victoria ===
+*[[Barababaraba language|Barababaraba]]<ref name="ABS" /> 
+*[[Bunurong language|Bunurong]]<ref>{{cite web |title=Endangered Languages Project - Boonwurrung |url=https://www.endangeredlanguages.com/lang/6677# |access-date=4 October 2024 |publisher=[[Endangered Languages Project|ELP]]}}</ref>
+*[[Dhudhuroa language|Dhudhuroa]]<ref>{{cite web |title=S44: Dhudhuroa |url=https://collection.aiatsis.gov.au/austlang/language/S44 |access-date=2 December 2024 |publisher=[[Australian Institute of Aboriginal and Torres Strait Islander Studies|AIATSIS]]}}</ref>
+*[[Djabwurrung language|Djabwurrung]]<ref name="ABS" /> 
+*[[Gulidjan language|Gulidjan]]<ref>{{cite web |title=Endangered Languages Project - Kolakngat |url=https://www.endangeredlanguages.com/lang/6693 |access-date=4 October 2024 |publisher=[[Endangered Languages Project|ELP]]}}</ref>
+*[[Pallanganmiddang language|Pallanganmiddang]]<ref>{{cite web |title=Pallanganmiddang |url=https://www.ethnologue.com/language/pmd/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Woiwurrung–Taungurung language|Taungurung]]<ref>{{cite web |date=26 July 2019 |title=S37: Taungurung |url=https://collection.aiatsis.gov.au/austlang/language/S37 |access-date=4 October 2024 |publisher=[[Australian Institute of Aboriginal and Torres Strait Islander Studies|AIATSIS]]}}</ref>
+*[[Wadawurrung language|Wadawurrung]]<ref>{{cite web |title=Wathawurrung |url=https://www.ethnologue.com/language/wth/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Dhauwurd Wurrung language|Warrnambool]]<ref>{{cite web |title=Endangered Languages Project - Warrnambool |url=https://www.endangeredlanguages.com/lang/6731 |access-date=4 October 2024 |publisher=[[Endangered Languages Project|ELP]]}}</ref>
+*[[Wemba Wemba language|Wemba Wemba]]<ref>{{cite web |title=Endangered Languages Project - Wemba-Wemba |url=https://www.endangeredlanguages.com/lang/6733 |access-date=4 October 2024 |publisher=[[Endangered Languages Project|ELP]]}}</ref>
+*[[Woiwurrung–Taungurung language|Woiwurrung]]<ref>{{cite web |date=26 July 2019 |title=S36: Woiwurrung |url=https://collection.aiatsis.gov.au/austlang/language/S36 |access-date=4 October 2024 |publisher=[[Australian Institute of Aboriginal and Torres Strait Islander Studies|AIATSIS]]}}</ref>
+*[[Yorta Yorta language|Yorta Yorta]]<ref>{{cite web |title=Yorta Yorta |url=https://www.ethnologue.com/language/xyy/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+
+=== Western Australia ===
+*[[Burduna language|Burduna]]<ref>{{cite web |title=Burduna |url=https://www.ethnologue.com/language/bxn/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Djugun dialect|Djugun]]<ref>{{cite web |title=Dyugun |url=https://www.ethnologue.com/language/dyd/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Galaagu language|Galaagu]]<ref>{{cite web |title=Kalarko |url=https://www.ethnologue.com/language/kba/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Wunambal language|Gambera]]<ref name="ABS" />
+*[[Jabirr Jabirr language|Jabirr Jabirr]]<ref>{{cite web |title=Dyaberdyaber |url=https://www.ethnologue.com/language/dyb/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Jawi dialect|Jawi]]<ref>{{cite web |title=Djawi |url=https://www.ethnologue.com/language/djw/ |access-date=27 September 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Jiwarli dialect|Jiwarli]]<ref>{{cite web |title=Djiwarli |url=https://www.ethnologue.com/language/dze/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Jurruru language|Jurruru]]<ref>{{cite web |title=Tjurruru |url=https://www.ethnologue.com/language/tju/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Malgana language|Malgana]]<ref>{{cite web |title=Malgana |url=https://www.ethnologue.com/language/vml/ |access-date=2 December 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Martuthunira language|Martuthunira]]<ref>{{cite web |title=Martuyhunira |url=https://www.ethnologue.com/language/vma/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Mirning language|Mirning]]<ref name="ABS" />
+*[[Ngadjunmaya language|Ngadjunmaya]]<ref name="ABS" /> 
+*[[Ngumbarl language|Ngumbarl]]<ref>{{cite web |title=Ngumbarl |url=https://www.ethnologue.com/language/xnm/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Nimanburru language|Nimanburru]]<ref>{{cite web |title=Nimanbur |url=https://www.ethnologue.com/language/nmp/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Nyulnyul language|Nyulnyul]]<ref>{{cite web |title=Nyulnyul |url=https://www.ethnologue.com/language/nyv/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+*[[Warrwa language|Warrwa]]<ref>{{cite web |title=Warrwa |url=https://www.ethnologue.com/language/wwr/ |access-date=2 October 2024 |publisher=[[Ethnologue]]}}</ref>
+
+{{div col end}}
+
+==Hawaii==
+*[[Pidgin Hawaiian]]<ref name="Pidgins and Creoles">{{cite book|url=https://books.google.com/books?id=TDA2K3Y0CAYC|access-date=20 November 2024|author=Smith, Norval|date=1994|chapter=An annotated list of creoles, pidgins, and mixed languages|title=Pidgins and Creoles|editor=Jacque Arends, Pieter Muysken & Norval Smith|publisher=John Benjamins|pages=344, 360|isbn=90-272-9950-1 }}</ref>
+
+==Kiribati==
+*[[Banaban language|Banaban]]<ref>{{cite web|url=https://www.banaban.com/banaban-lost-language|title=Banaban Lost Language|author1=K. Sigrah|author2=Stacey M. King|website=Banaban Voice|date=2001|access-date=12 April 2026}}</ref>
+
+==New Caledonia==
+*[[Waamwang language|Waamwang]]<ref>{{cite web|url=https://www.ethnologue.com/language/wmn/|title=Waamwang|publisher=[[Ethnologue]]|access-date=26 September 2024}}</ref>
+*[[Zire language|Zire]]<ref>{{cite web|url=https://www.endangeredlanguages.com/lang/5370|title=Endangered Languages Project - Sîshëë|publisher=[[Endangered Languages Project|ELP]]|access-date=8 October 2024}}</ref>
+
+==New Zealand==
+*[[Maritime Polynesian Pidgin]]<ref>{{cite web |title=Pidgin: Maritime Polynesian Pidgin |url=https://glottolog.org/resource/languoid/id/mari1446 |access-date=28 April 2025 |publisher=[[Glottolog]]}}</ref>
+*[[Moriori language|Moriori]]<ref>{{cite web|title=HIRAWANU TAPU PEACE SCHOLARSHIP|url=http://www.moriori.co.nz/_w/wp-content/uploads/2009/08/HIRAWANU-TAPU-PEACE-SCHOLARSHIP.pdf|archive-url=https://web.archive.org/web/20160122172222/http://www.moriori.co.nz/_w/wp-content/uploads/2009/08/HIRAWANU-TAPU-PEACE-SCHOLARSHIP.pdf|url-status=dead|archive-date=22 January 2016|access-date=25 September 2024}}</ref>
+
+==Papua New Guinea==
+*[[Aribwatsa language|Aribwatsa]]<ref>{{cite web|url=https://www.ethnologue.com/language/laz/|title=Aribwatsa|publisher=[[Ethnologue]]|access-date=26 September 2024}}</ref>
+*[[Bina language (Papua New Guinea)|Bina]]<ref>{{cite web|url=https://www.ethnologue.com/language/bmn/|title=Bina|publisher=[[Ethnologue]]|access-date=26 September 2024}}</ref>
+*[[Butam language|Butam]]<ref>{{glotto|buta1242|Butam}}</ref>
+*[[Guramalum language|Guramalum]]<ref>{{cite web|url=https://www.ethnologue.com/language/grz/|title=Guramalum|publisher=[[Ethnologue]]|access-date=11 October 2024}}</ref>
+*[[Hermit language|Hermit]]<ref>{{cite web|url=https://www.ethnologue.com/language/llf/|title=Hermit|publisher=[[Ethnologue]]|access-date=26 September 2024}}</ref>
+*[[Kaniet language|Kaniet]]<ref>{{cite web|url=https://www.ethnologue.com/language/ktk/|title=Kaniet|publisher=[[Ethnologue]]|access-date=25 September 2024}}</ref>
+*[[Karami language|Karami]]<ref>{{cite web|url=http://linguistlist.org/forms/langs/LLDescription.cfm?code=xar|archive-url=https://web.archive.org/web/20080409170053/http://linguistlist.org/forms/langs/LLDescription.cfm?code=xar|url-status=dead|archive-date=9 April 2008|title=The Karami Language|publisher=[[Linguist List|LINGUIST List]]|access-date=9 September 2024}}</ref>
+*[[Laua language|Laua]]<ref>{{cite web|url=https://www.ethnologue.com/language/luf/|title=Laua|publisher=[[Ethnologue]]|access-date=1 October 2024}}</ref>
+*[[Makolkol language|Makolkol]]<ref>{{cite web|title=Makolkol|url=https://www.endangeredlanguages.com/elp-language/makolkol|access-date=18 October 2025|publisher=[[Endangered Languages Project|ELP]]}}</ref>
+*[[Mulaha language|Mulaha]]<ref>{{cite web|url=http://linguistlist.org/forms/langs/LLDescription.cfm?code=mfw|archive-url=https://web.archive.org/web/20080410163331/http://linguistlist.org/forms/langs/LLDescription.cfm?code=mfw|url-status=dead|archive-date=10 April 2008|title=The Mulaha Language|publisher=[[Linguist List|LINGUIST List]]|access-date=9 September 2024}}</ref>
+*[[Ouma language|Ouma]]<ref>{{cite web|url=https://www.ethnologue.com/language/oum/|title=Ouma|publisher=[[Ethnologue]]|access-date=11 October 2024}}</ref>
+*[[Papuan Pidgin English]]<ref name="Pidgins and Creoles"/>
+*[[Rema language|Rema]]<ref>{{cite web|url=http://linguistlist.org/forms/langs/LLDescription.cfm?code=bow|archive-url=https://web.archive.org/web/20080409165447/http://linguistlist.org/forms/langs/LLDescription.cfm?code=bow|url-status=dead|archive-date=9 April 2008|title=The Rema Language|publisher=[[Linguist List|LINGUIST List]]|access-date=9 September 2024}}</ref>
+*[[Sene language|Sene]]<ref>{{cite web|url=https://www.ethnologue.com/language/sej/|title=Sene|publisher=[[Ethnologue]]|access-date=29 May 2026}}</ref>
+*[[Uruava language|Uruava]]<ref>{{cite web|url=https://www.ethnologue.com/language/urv/|title=Uruava|publisher=[[Ethnologue]]|access-date=11 October 2024}}</ref>
+*[[Yoba language|Yoba]]<ref>{{cite web|url=https://www.ethnologue.com/language/yob/|title=Yoba|publisher=[[Ethnologue]]|access-date=11 October 2024}}</ref>
+
+==Samoa==
+*[[Samoan Plantation Pidgin]]<ref name="Pidgins and Creoles"/>
+
+==Solomon Islands==
+*[[Kazukuru language|Kazukuru]]<ref>{{cite web|url=https://www.ethnologue.com/language/kzk/|title=Kazukuru|publisher=[[Ethnologue]]|access-date=26 September 2024}}</ref>
+*[[Laghu language|Laghu]]<ref>{{cite web|url=https://www.ethnologue.com/language/lgb/|title=Laghu|publisher=[[Ethnologue]]|access-date=26 September 2024}}</ref>
+*[[Marau Wawa language|Marau Wawa]]<ref>{{glotto|mara1417|Marau Wawa}}</ref>
+*[[Rennellese Sign Language]]<ref>{{cite web|url=https://www.atomicscribe.com/extinct-languages-the-languages-we-have-lost-in-the-21st-century/#3|title=Extinct Languages: The Languages We Have Lost in the 21st Century|publisher=Atomic Scribe|access-date=5 October 2024|date=31 January 2022}}</ref>
+
+==Tonga==
+
+*[[Niuatoputapu language|Niuatoputapu]]<ref>{{cite web|url=https://www.ethnologue.com/language/nkp/|title=Niuatoputapu|publisher=[[Ethnologue]]|access-date=25 September 2024}}</ref>
+
+==Vanuatu==
+*[[Aore language|Aore]]<ref>{{cite web|url=https://www.ethnologue.com/language/aor/|title=Aore|publisher=[[Ethnologue]]|access-date=11 October 2024}}</ref>
+*[[Nethalp language|Nethalp]]<ref>{{glotto|lore1244|Nethalp}}</ref>
+*[[Olrat language|Olrat]]<ref>{{cite web|url=https://pangloss.cnrs.fr/corpus/Olrat?lang=en&mode=pro&seeMore=true|title=Presentation of the Olrat language and audio archive|date=2022|website=[[Pangloss Collection]]|location=Paris|publisher=CNRS|access-date=26 September 2024|ref=pangloss}}</ref>
+*[[Sowa language|Sowa]]<ref>{{cite web|url=https://www.endangeredlanguages.com/lang/2510|title=Endangered Languages Project - Sowa|publisher=[[Endangered Languages Project|ELP]]|access-date=4 October 2024}}</ref>
+*[[Utaha language|Utaha]]<ref>{{cite web|url=https://www.ethnologue.com/language/iff/|title=Ifo|publisher=[[Ethnologue]]|access-date=25 September 2024}}</ref>
+*[[Volow language|Volow]]<ref>{{cite journal|last=François|first=Alexandre|year=2012|title=The dynamics of linguistic diversity: Egalitarian multilingualism and power imbalance among northern Vanuatu languages|journal=International Journal of the Sociology of Language|issue=214|doi=10.1515/ijsl-2012-0022|pages=85–110|s2cid=145208588|url=https://www.academia.edu/1471606}}</ref>
+
+==Western New Guinea==
+*[[Air Matoa language|Air Matoa]]<ref>{{Cite journal |last=Kurniawati |first=Wati |last2=Karsana |first2=Deni |last3=Maerina |first3=Ryen |last4=Fatinah |first4=Siti |last5=Zabadi |first5=Fairul |last6=Endardi |first6=Joni |last7=Wijayatiningsih |first7=Yenni Febtaria |last8=Wardhani |first8=Aditya |last9=Roveneldo |last10=Sumadi |date=1 February 2026 |title=Phonological Reconstruction of the Air Matoa Language: A Contribution to the Documentation and Preservation of a Dormant Papuan Language |url=https://tpls.academypublication.com/index.php/tpls/article/view/11690 |journal=Theory and Practice in Language Studies |volume=16 |issue=2 |pages=617–628 |doi=10.17507/tpls.1602.27 |issn=2053-0692|doi-access=free }}</ref>
+*[[Duriankari language|Duriankari]]<ref>{{cite web|title=Duriankere|url=https://www.ethnologue.com/language/dbn/|publisher=[[Ethnologue]]|access-date=18 July 2026}}</ref>
+*[[Mapia language|Mapia]]<ref>{{cite web|url=https://www.ethnologue.com/language/mpy/|title=Mapia|publisher=[[Ethnologue]]|access-date=27 September 2024}}</ref>
+*[[Mawes language|Mawes]]<ref name="JakartaGlobe">{{cite web|date=8 March 2024|title=11 Indigenous Languages Declared Extinct: Education Ministry|url=https://jakartaglobe.id/news/11-indigenous-languages-declared-extinct-education-ministry#:~:text=Muksin%20specifically%20mentioned%2011%20extinct,in%20different%20areas%20of%20Maluku.|access-date=27 September 2024|website=Jakarta Globe}}</ref>
+*[[Onin language|Pidgin Onin]]<ref>{{cite web|url=https://www.ethnologue.com/language/onx|title=Onin Based Pidgin|publisher=[[Ethnologue]]|archive-url=https://web.archive.org/web/20190606050126/https://www.ethnologue.com/language/onx|archive-date=6 June 2019|url-status=dead|access-date=14 January 2025}}</ref>
+*[[Saponi language|Saponi]]<ref>{{cite web|url=https://www.ethnologue.com/language/spi/|title=Saponi|publisher=[[Ethnologue]]|access-date=11 October 2024}}</ref>
+*[[Tandia language|Tandia]]<ref name="JakartaGlobe"/>
+
+==See also==
+*[[Languages of Oceania]]
+*[[List of endangered languages in Oceania]]
+
+==References==
+{{Reflist}}
+
+{{ Oceania topic | Languages of }}
+{{ Continent topic | state = expanded | title = Lists of [[extinct languages]] by [[continent]] | prefix = List of extinct languages of }}
+{{ World topic | state = expanded | title = Lists of [[extinct languages]] by [[country]] | prefix = List of endangered languages in |noredlinks=€}}
+{{ Continent topic | state = expanded | title = Lists of [[endangered languages]] by [[continent]] | prefix = List of endangered languages in }}
+{{ Continent topic | state = collapsed | title = [[languages]] by [[continent]] | prefix = Languages of }}
+{{ Authority control }}
+
+[[Category:Lists of extinct languages|Oceania]]
+[[Category:Oceania-related lists|Extinct languages and dialects]]

@@ -1,0 +1,36 @@
+{
+ "total_unified": 23635,
+ "status": {
+  "living": 20531,
+  "extinct": 2053,
+  "ancient/historical": 287,
+  "unknown": 737,
+  "constructed": 23,
+  "special": 4
+ },
+ "level": {
+  "language": 8746,
+  "dialect": 13773,
+  "language/dialect": 1116
+ },
+ "not_in_registry": 1087,
+ "with_corpus": 2081,
+ "registry_total": 27761,
+ "registry_status": {
+  "not_yet_indexed": 25672,
+  "indexed": 2089
+ },
+ "iso_total": 7928,
+ "iso_types": {
+  "L": 7083,
+  "E": 602,
+  "C": 24,
+  "H": 215,
+  "S": 4
+ },
+ "wiki_extinct_seen": 2622,
+ "wiki_added": 1116,
+ "undeciphered": 48,
+ "iso15924": 226,
+ "elcat_rows": 4018
+}

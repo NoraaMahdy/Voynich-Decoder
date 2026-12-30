@@ -1,0 +1,495 @@
+{{Short description|Extinct languages of Africa}}
+{{Multiple issues|
+{{More citations needed|date=July 2023}}
+{{Sources exist|date=July 2023}}
+}}
+[[File:Africa satellite orthographic.jpg|200px|right]]
+{{Language Endangerment status}}
+This article is a list of [[language]]s and [[dialect]]s that have [[Language death|no native speakers]], no [[Historical language|spoken descendants]], and that diverged from their parent language in Africa. There are 75 languages listed.
+
+==List==
+{|class="wikitable sortable"
+!Language/dialect
+!Family
+!data-sort-type=number|Date of extinction
+!Region
+!Ethnic group(s)
+|-
+|[[African Romance]]
+|[[Indo-European languages|Indo-European]]
+|data-sort-value="1400.00001"|1400s AD<ref>{{cite book|first=Michele|last=Loporcaro|title=Vowel Length from Latin to Romance|publisher=[[Oxford University Press]]|quote=...as well as by the evidence for a spoken Romance variety which developed locally out of Latin and persisted, in rural areas of Tunisia, as late as the last two decades of the 15th century|page=47|date=2015}}</ref>
+|[[Africa (Roman province)|Roman Africa]]
+|[[Roman Africans]]
+|-
+|[[Ajawa language|Ajawa]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="1920.00001"|1920–1940s<ref>{{cite web|url=http://www.ethnologue.com/show_language.asp?code=ajw|title=Ajawa|publisher=[[Ethnologue]]|access-date=2024-06-09|archive-url=https://web.archive.org/web/20090130115546/http://www.ethnologue.com/show_language.asp?code=ajw|archive-date=2009-01-30|url-status=dead|quote=Became extinct between 1920 and 1940.}}</ref>
+|[[Bauchi State]]
+|[[Nigerians]]
+|-
+|[[Akpondu language|Akpondu]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="2005.00001"|after 2005<ref>Blench, Roger M. 2012. [http://www.rogerblench.info/Language/Niger-Congo/BC/Plateau/Alumic/Akpondu.pdf Akpondu, Nigbo, Bəbər and Nisam: moribund or extinct languages of central Nigeria Babur].</ref>
+|[[Kaduna State]]
+|People from Akpondu
+|-
+|[[Asa language|Asa]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="1999.00001"|after 1999<ref>{{cite web|url=http://www.ethnologue.com/show_language.asp?code=aas|title=Aasáx|publisher=[[Ethnologue]]|access-date=2024-06-09|archive-url=https://web.archive.org/web/20080927222304/http://www.ethnologue.com/show_language.asp?code=aas|archive-date=2008-09-27|url-status=dead|quote=	Reported in 1999 to still be spoken in the central Massai Steppe.}}</ref>
+|[[Tanzania]]
+|[[Asa people|Asa]]
+|-
+|[[Auyokawa language|Auyokawa]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="_"|after 1924<ref name=":0">{{Citation |last=Schuh |first=Russell G. |title=Shira, Teshena, Auyo: Hausa's (former) eastern neighbors |date=2001 |work=Historical Language Contact in Africa |volume=16/17 |pages=387–435 <!--|url= |access-date=2025-05-25 --> |series=Sprache und Geschichte in Afrika |place=Köln |publisher=Rüdiger Köppe}}</ref>
+|[[Jigawa State]]
+|[[Nigerians]]
+|-
+|[[Basa-Gumna language|Basa-Gumna]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="1987.00001"|1987<ref>{{cite web|url=https://www.ethnologue.com/language/bsl|title=Basa-Gumna|publisher=[[Ethnologue]]|access-date=2024-11-29|archive-url=https://web.archive.org/web/20190704010106/https://www.ethnologue.com/language/bsl|archive-date=2019-07-04|url-status=dead|quote=The last fluent speaker shifted to Hausa [hau] by 1987.}}</ref>
+|[[Chanchaga]]
+|[[Nigerians]]
+|-
+|[[Beigo language|Beigo]]
+|[[Eastern Sudanic languages|Eastern Sudanic]]?
+|data-sort-value="1987.00001"|1960s<ref>{{cite web|url=https://www.ethnologue.com/language/byg|title=Baygo|publisher=[[Ethnologue]]|access-date=2024-11-29|archive-url=https://web.archive.org/web/20190606211502/https://www.ethnologue.com/language/byg|archive-date=2019-06-06|url-status=dead|quote=The last speakers probably survived into the 1960s}}</ref>
+|[[Darfur]]
+|Beigo speakers
+|-
+|[[Berakou language|Berakou]]
+|[[Central Sudanic languages|Central Sudanic]]
+|data-sort-value="1950.00001"|1950s<ref name="UNESCO"/>
+|[[Chad]]
+|Babalia people
+|-
+|[[Berti language|Berti]]
+|[[Saharan languages|Saharan]]
+|data-sort-value="1990.00001"|1990s<ref>{{cite web|title=Sudan - The Muslim Peoples|url=https://countrystudies.us/sudan/38.htm|access-date=7 June 2024}}</ref>
+|[[South Darfur]]
+|[[Berti people]]
+|-
+|[[Bikya language|Bikya]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="1987.00001"|1987<ref>{{cite web|url=https://www.ethnologue.com/language/byb|title=Bikya|publisher=[[Ethnologue]]|access-date=2024-11-29|archive-url=https://web.archive.org/web/20190703164658/https://www.ethnologue.com/language/byb|archive-date=2019-07-03|url-status=dead|quote=Last known speakers survived into the late 1980s}}</ref>
+|[[Cameroon]]
+|Bikya speakers
+|-
+|[[Birgid language|Birgid]]
+|[[Eastern Sudanic languages|Eastern Sudanic]]
+|data-sort-value="1970.00001"|1970s<ref>{{cite web|url=https://www.ethnologue.com/language/brk|title=Birked|publisher=[[Ethnologue]]|access-date=2024-11-29|archive-url=https://web.archive.org/web/20190606205903/https://www.ethnologue.com/language/brk|archive-date=2019-06-06|url-status=dead|quote=Last speakers survived into the 1970s}}</ref>
+|[[North Darfur]]
+|Birgid speakers
+|-
+|[[Bishuo language|Bishuo]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="_"|{{Data missing|date=June 2024}}
+|[[Cameroon]]
+|Bishuo speakers
+|-
+|[[Boro language (Ghana)|Boro]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]?
+|data-sort-value="_"|{{Data missing|date=November 2024}}
+|[[Ghana]]
+|Boro speakers
+|-
+|[[Bosha language|Bosha]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="_"|{{Data missing|date=December 2024}}
+|[[Kingdom of Garo]]
+|[[Oromo people]]
+|-
+|[[Bung language|Bung]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="1970.00001"|1970s<ref>{{cite web|url=https://www.ethnologue.com/language/bqd|title=Bung|publisher=[[Ethnologue]]|access-date=2026-07-26|archive-url=https://web.archive.org/web/20190606210109/https://www.ethnologue.com/language/bqd|archive-date=2019-06-06|url-status=dead|quote=Last speaker probably died in the 1970s.}}</ref>
+|[[Adamawa Region|Adamawa]]
+|Bung speakers
+|-
+|[[Busuu language|Busuu]]
+|[[Niger–Congo languages|Niger–Congo]] (Probable)
+|data-sort-value="2008.0001"|late 2000s<ref>[https://www.ethnologue.com/25/language/bju Busuu] at ''[[Ethnologue]]'' (25th ed., 2022) </ref>
+|Native to [[Cameroon]]
+|Busuu speakers
+|-
+|[[Coptic language|Coptic]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="1600.00001"|1600s<ref>{{cite book|title=CCoptic: A Grammar of Its Six Major Dialects|first=James|last=P. Allen|page=1|date=25 November 2020|quote=Coptic is the name of the final stage of the ancient Egyptian language, spoken and written from the fourth century AD until perhaps sometime in the seventeenth century.}}</ref>{{ref label|Liturgic|L}}
+|[[Egypt]]
+|[[Copts]] 
+|-
+|[[Duli language|Duli]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="1970.00001"|1970–1990s<ref>{{cite web|url=https://www.ethnologue.com/language/duz|title=Duli-Gey|publisher=[[Ethnologue]]|access-date=2024-11-30|archive-url=https://web.archive.org/web/20190704021907/https://www.ethnologue.com/language/duz|archive-date=2019-07-04|url-status=dead|quote=Probably became extinct in the latter half of the 20th century.}}</ref>
+|northern [[Cameroon]]
+|Duli speakers
+|-
+|[[El Molo language|El Molo]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="1999.00001"|1999s<ref>{{cite web|title=El Molo|url=https://www.ethnologue.com/language/elo|archive-url=https://web.archive.org/web/20190606035626/https://www.ethnologue.com/language/elo|url-status=dead|archive-date=6 June 2019|access-date=16 December 2024|quote=No known L1 speakers. Last fluent speaker, Kaayo, died in 1999 (2012 M. Tosco).}}</ref>
+|[[Lake Turkana]]
+|[[El Molo people]]
+|-
+|[[Esuma language|Esuma]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="1800.00001"|1800s<ref>{{cite web|title=Esuma|url=http://multitree.org/codes/esm|archive-url=https://web.archive.org/web/20190604190150/http://multitree.org/codes/esm|url-status=dead|archive-date=4 June 2019|access-date=6 June 2024|publisher=[[Linguist List|LINGUIST List]]|quote=Until c. 1800 AD.}}</ref>
+|[[Assinie-Mafia]]
+|People of the [[Ivory Coast]]
+|-
+|[[Egyptian language|Egyptian]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="400.00001"|400s AD<ref>{{cite web|title=Hieroglyphics Cracked 1,000 Years Earlier Than Thought|url=https://www.sciencedaily.com/releases/2004/10/041007085716.htm|date=2004-10-07|access-date=7 June 2024|publisher=[[ScienceDaily]]|quote=Following the Roman invasion of Egypt in 30 BC the use of hieroglyphics began to die out with the last known writing in the fifth century AD.}}</ref>
+|[[Ancient Egypt]]
+|[[Egyptians]]
+|-
+|[[Gafat language|Gafat]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="1947.00001"|after 1947<ref>{{cite book|title=Semitic Languages: Outline of a Comparative Edward|first=Rajend|last=Lipiński|date=2001|quote=Gafat was a Semitic language spoken in the region of the Blue Nile, in western Ethiopia. At present, the language disappeared completely in favour of Amharic. Its study is based mainly on a translation of the Song of Songs made from Amharic into Gafat in 1769-72 at the request of James Bruce and on the ample documentation collected in 1947 by W. Leslau from four native speakers.|page=89}}</ref>
+|[[Ethiopia]]
+|[[Gafat people]]
+|-
+|[[Gamo-Ningi language|Gamo-Ningi]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="1980.00001"|1980s<ref>{{cite web|title=Gamo-Ningi|url=https://www.ethnologue.com/language/bte|archive-url=https://web.archive.org/web/20190703235312/https://www.ethnologue.com/language/bte|url-status=dead|archive-date=3 July 2019|access-date=16 December 2024|quote=Last known speaker survived into the early 1980s.}}</ref>
+|[[Bauchi State]]
+|[[Nigerians]]
+|-
+|[[Gbin language|Gbin]]
+|[[Mande languages|Mande]]
+|data-sort-value="1900.00001"|1900s<ref>{{cite web|title=One Hundred Years Old Language Documentation: Preliminary Notes on the Gbin Language|url=http://paperno.bol.ucla.edu/gbin_walc.pdf|archive-url=https://web.archive.org/web/20160304034048/http://paperno.bol.ucla.edu/gbin_walc.pdf|url-status=dead|archive-date=4 March 2016|access-date=6 June 2024|quote=The now-dead language Gbin belonged to the South branch of the Mande linguistic family; as recently as one hundred years ago Gbin speakers lived in the city of Bondoukou and its surroundings.}}</ref>
+|[[Bondoukou]]
+|Gbin speakers
+|-
+|[[Geʽez]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="2000.00001"|2000<ref>{{cite book|title=Comparative grammar of the Semitic languages|first=De Lacy|last=O'Leary|page=23|date=1923|quote=...Ge'ez or Ethiopic. It ceased to be a spoken tongue in the fourteenth century A.D.}}</ref>{{ref label|Liturgic|L}}
+|[[Eritrea]] and [[Ethiopia]]
+|[[Ethiopians]] and [[Eritreans]] 
+|-
+|[[Guanche language|Guanche]]
+|[[Afroasiatic languages|Afro-Asiatic]]?
+|data-sort-value="1500.00001"|1500s<ref>{{cite web|url=http://www.ethnologue.com/show_language.asp?code=gnc|title=Guanche|publisher=[[Ethnologue]]|access-date=2024-06-06|archive-url=https://web.archive.org/web/20080927222506/http://www.ethnologue.com/show_language.asp?code=gnc|archive-date=2008-09-27|url-status=dead|quote=Extinct in the 16th century.}}</ref>
+|[[Canary Islands]]
+|[[Guanches]]
+|-
+|[[Gule language|Gule]]
+|[[Koman languages|Koman]]?
+|data-sort-value="1932.00001"|after 1932<ref>Evans-Pritchard, 'Ethnological observations in Dar Fung', ''Sudan Notes and Records'' 15 (1932: 51–52)</ref>
+|[[Sudan]]
+|Gule speakers
+|-
+|[[Homa language|Homa]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="1975.00001"|1975<ref>{{cite web|url=http://www.ethnologue.com/show_language.asp?code=hom|title=Homa|publisher=[[Ethnologue]]|access-date=2024-06-09|archive-url=https://web.archive.org/web/20081005195922/http://www.ethnologue.com/show_language.asp?code=hom|archive-date=2008-10-05|url-status=dead|quote=Extinct in 1975.}}</ref>
+|[[South Sudan]]
+|Homa speakers
+|-
+|[[Horo language|Horo]]
+|[[Central Sudanic languages|Central Sudanic]]
+|data-sort-value="1940.00001"|1940–1960s<ref>{{cite web|title=Horo|url=https://www.ethnologue.com/language/hor|archive-url=https://web.archive.org/web/20190704014900/https://www.ethnologue.com/language/hor|url-status=dead|archive-date=4 July 2019|access-date=16 December 2024|quote=Probably became extinct in the early 20th century.}}</ref>
+|[[Chad]]
+|Horo speakers
+|-
+|[[Italian Eritrean]]
+|[[Italian language|Italian]] based [[Pidgin]]
+|data-sort-value="_"|{{Data missing|date=June 2024}}
+|[[Eritrea]]
+|[[Italians]] and [[Eritreans]]
+|-
+|[[Jalaa language|Jalaa]]
+|[[Language isolate]]
+|1992
+|[[Nigeria]]
+|Jalabe
+|-
+|[[Kasabe language|Kasabe]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="1995.11051"|5 November 1995<ref>{{cite book|title=Language Death: Factual and Theoretical Explorations with Special Reference to East Africa|first=David|last=Crystal|page=1|date=2002|quote=On 4 November 1995, Kasabe existed; on 5 November, it did not.}}</ref>
+|[[Cameroon]]
+|Kasabe people
+|-
+|[[Kehek language|Kehek]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="-1001.00001"|1st millennium BC{{citation needed|date=November 2025}}
+|[[Ancient Libya]]
+|[[Kehek|Kehek Libyans]]
+|-
+|[[Kpati language|Kpati]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="1971.00001"|1971<ref>{{cite book|title=Language Death: Factual and Theoretical Explorations with Special Reference to East Africa|first=Matthias|last=Brenzinger|date=1992}}</ref>
+|[[Taraba State]]
+|[[Nigerians]]
+|-
+|[[Kubi language|Kubi]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="1995.00001"|1995<ref>{{cite web |url=https://www.endangeredlanguages.com/lang/5021|title=Kubi|website=Endangered Languages Project|access-date=2024-06-06}}</ref>
+|[[Bauchi State]]
+|[[Nigerians]]
+|-
+|[[Kwadi language|Kwadi]]
+|[[Khoe–Kwadi languages|Khoe–Kwadi]]
+|data-sort-value="1981.00001"|1981<ref>{{cite web|url=http://www.ethnologue.com/show_language.asp?code=kwz|title=Kwadi|publisher=[[Ethnologue]]|access-date=2024-06-09|archive-url=https://web.archive.org/web/20090131064558/http://www.ethnologue.com/show_language.asp?code=kwz|archive-date=2009-01-31|url-status=dead|quote=J. C. Winter (1981) says it is extinct. There were 3 speakers in 1971 who used it regularly (E. O. J. Westphal).}}</ref>
+|[[Angola]]
+|Kwadi speakers
+|-
+|[[Kwʼadza language|Kwʼadza]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="1980.00001"|1980s<ref>{{cite web|url=https://www.ethnologue.com/language/wka|title=Kw'adza|publisher=[[Ethnologue]]|access-date=2024-12-23|archive-date=2019-07-03|url-status=dead|quote=The last speakers probably died in the 1980s (…) C. Ehret was reported to be working with the last speaker (M. L. Bender 1976:280). Confirmed by R. Kiessling (1999).|archive-url=https://web.archive.org/web/20190703211736/https://www.ethnologue.com/language/wka}}</ref>
+|[[Tanzania]]
+|Kwʼadza speakers
+|-
+|[[Lisan al-Gharbi]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="1301.00001"|1300–1500s<ref>J. Aguadé, [https://books.google.com/books?id=3PXADGB1FOsC Peuplement et arabisation au Maghreb occidental: dialectologie et histoire] (Casa de Velázquez, 1998), p.17</ref>
+|[[Morocco]]
+|[[Berbers]]
+|-
+|[[Lower Nossob language|Lower Nossob]]
+|[[Tuu languages|Tuu]]
+|2005
+|[[South Africa]] and [[Botswana]]
+|Lower Nossob speakers
+|-
+|[[Lung language|Lung]]
+|[[Niger–Congo languages|Niger–Congo]] (Probable)
+|data-sort-value="1940.0001"|early 20th century<ref>Pierpaolo Di Carlo & Jeff Good. 2012. [http://www.acsu.buffalo.edu/~jcgood/DiCarloGood-LFIdeology.pdf What are we trying to preserve?: Diversity, change, and ideology at the edge of the Cameroonian Grassfields]</ref>
+|[[Cameroon]]
+|Lung speakers
+|-
+|[[Mamluk-Kipchak language|Mamluk-Kipchak]]
+|[[Turkic languages|Turkic]]
+|data-sort-value=1516.00001"|after 1516<ref>{{cite web|url=https://www.researchgate.net/publication/344715953|title=STATUS OF THE KYPCHAK LANGUAGE IN MAMLUK EGYPT: LANGUAGE - BARRIER OR LANGUAGE - CONTACT?|author=Gulnar Nadirova Logo|access-date=25 April 2024|quote=Even towards the end of the Mamluk period, during the reign of the last sultan al-Ghawri (1501-1516), the Mamluk, called Asanbay min Sudun, copied the religious Hanbali tract of Abu al-Layth in Kypchak language for the royal library.}}</ref>
+|[[Egypt]]
+|[[Mamluk]]
+|-
+|[[Mawa language (Nigeria)|Mawa]]
+|[[Unclassified language|unclassified]]
+|data-sort-value="_"|{{Data missing|date=June 2024}}
+|[[Nigeria]]
+|[[Nigerians]]
+|-
+|[[Meroitic language|Meroitic]]
+|[[Unclassified languages|unclassified]]
+|data-sort-value="300.00001"|300s AD<ref>{{cite web|title=Meroitic|url=http://multitree.org/codes/xmr|archive-url=https://archive.today/20150418172752/http://multitree.org/codes/xmr|url-status=dead|archive-date=18 April 2015|access-date=7 June 2024|quote=200 BC - 4th century AD.}}</ref>
+|[[Kingdom of Kush]]
+|Meroitic people
+|-
+|[[Mesmes language|Mesmes]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="2000.00001"|2000<ref>{{cite book|title=Language death in Mesmes: A sociolinguistic and historical-comparative examination of a disappearing language|first=Michael Bryan|last=Ahland|date=2010}}</ref>
+|[[Kingdom of Kush]]
+|Mesmes
+|-
+|[[Morokodo language|Mittu]]
+|[[Central Sudanic languages|Central Sudanic]]
+|data-sort-value="1940.00001"|1940s<ref>{{cite web|title=Mittu|url=https://www.ethnologue.com/language/mwu|archive-url=https://web.archive.org/web/20190606223248/https://www.ethnologue.com/language/mwu|url-status=dead|archive-date=6 June 2019|access-date=16 December 2024|quote=The last speaker survived into the 1940s.}}</ref>
+|[[South Sudan]]
+|[[Morokodo people|Morokodo]] and [[Madi people|Madi]]
+|-
+|[[Andalusi Romance|Mozarabic]]
+|[[Indo-European languages|Indo-European]]
+|data-sort-value="1400.00001"|1400s<ref>{{cite web|title=Mozarabic|url=http://multitree.org/codes/mxi|archive-url=https://web.archive.org/web/20210224200034/http://multitree.org/codes/mxi|publisher=[[Linguist List|LINGUIST List]]|url-status=dead|archive-date=24 February 2021|access-date=7 June 2024|quote=Extinct c 1400 AD..}}</ref>
+|[[North Africa]]
+|[[Mozarabs]]
+|-
+|[[Muskum language|Muskum]]
+|[[Chadic languages|Chadic]]
+|data-sort-value="1981.00001"|1981<ref>{{cite web|url=http://www.ethnologue.com/show_language.aspcode=mje|title=Muskum|publisher=[[Ethnologue]]|access-date=2024-06-09|archive-url=https://web.archive.org/web/20081023221717/http://www.ethnologue.com/show_language.asp?code=mje|archive-date=2008-10-23|url-status=dead|quote=There was 1 speaker in 1976.}}</ref>
+|[[Chad]]
+|Muskum speakers
+|-
+|[[Nagumi language|Nagumi]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="1977.00001"|after 1977<ref>{{cite web|title=Nagumi|url=http://archive.ethnologue.com/16/show_language.asp?code=ngv|archive-url=https://web.archive.org/web/20160304203648/http://archive.ethnologue.com/16/show_language.asp?code=ngv|publisher=[[Ethnologue]]|url-status=dead|archive-date=4 March 2016|access-date=9 June 2024}}</ref>
+|[[North Region (Cameroon)|Cameroon's Northern region]]
+|Nagumi people
+|-
+|[[Ngasa language|Ngasa]]
+|[[Afroasiatic languages|Afro-Asiatic]]?
+|data-sort-value="1950.00001"|1950s<ref>{{cite web|archive-url=https://web.archive.org/web/20070821031348/http://www.ethnologue.com/show_language.asp?code=nsg|url=http://www.ethnologue.com/show_language.asp?code=nsg|title=Ngasa|publisher=[[Ethnologue]]|access-date=2024-06-09|archive-date=21 August 2007|url-status=dead|quote=Use began to diminish in the 1950s.}}</ref>
+|[[Tanzania]]
+|[[Ngasa people|Ngasa]]
+|-
+|[[Ngbee language|Ngbee]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="1960.00001"|1960s<ref>{{cite web|url=https://www.ethnologue.com/language/jgb|title=Ngbee|publisher=[[Ethnologue]]|access-date=2024-11-29|archive-url=https://web.archive.org/web/20190704023622/https://www.ethnologue.com/language/jgb|archive-date=2019-07-04|url-status=dead|quote=The last speaker probably died by the 1960s}}</ref>
+|[[Democratic Republic of the Congo]]
+|Mangbele
+|-
+|[[Nhlangwini language|Nhlangwini]] 
+|[[Niger–Congo languages|Niger–Congo]]?
+|{{Data missing|date=March 2025}}
+|[[South Africa]]
+|Nhlangwini/Ntlangwini
+|-
+|[[Numidian language|Numidian]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="300.00001"|300s AD<ref>{{cite web|title=Berbère|url=http://multitree.org/codes/nxm|archive-url=https://archive.today/20150124231249/http://multitree.org/codes/nxm|publisher=[[Linguist List|LINGUIST List]]|url-status=dead|archive-date=24 January 2015|access-date=7 June 2024|quote=c. 200 BC.}}</ref>
+|[[Numidia]]
+|[[Numidians]]
+|-
+|[[Palmyrene Aramaic]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="274.00001"|after 274 AD<ref>{{cite web|title=THE ARABIC WORDS IN PALMYRENE INSCRIPTIONS |url=https://www.researchgate.net/publication/250135739 |access-date=7 June 2024 |quote=The earliest dated Palmyrene inscription is from the year 44 BC and the latest discovery has been dated to the year 274 AD.|website=[[ResearchGate]]}}</ref>
+|[[Palmyrene Empire]]
+|Palmyrenes
+|-
+|[[Punic language|Punic]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="600.00001"|600s AD<ref>{{cite web|url=http://multitree.org/codes/xpu|archive-url=https://web.archive.org/web/20110811122641/http://multitree.org/codes/xpu|url-status=dead|publisher=[[Linguist List|LINGUIST List]]|archive-date=11 August 2011|title=Punic|access-date=2024-06-06|quote=1st Millennium BC - 600 AD.}}</ref>
+|[[Ancient Carthage|Carthage]]
+|[[Punic people|Carthaginians]]
+|-
+|[[Sabaic]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="600.00001"|600s AD<ref>{{cite web|title=Sabaic|url=http://multitree.org/codes/xsa|archive-url=https://archive.today/20150124203025/http://multitree.org/codes/xsa|url-status=dead|archive-date=24 January 2015|publisher=[[Linguist List|LINGUIST List]]|access-date=7 June 2024|quote= 100 BC - 600 AD.}}</ref>
+|[[Horn of Africa]]
+|[[Sabaeans]]
+|-
+|[[Mediterranean Lingua Franca|Sabir]]
+|[[Romance languages|Romance]]-based [[Pidgin]]
+|data-sort-value="1800.00001"|1800s<ref>{{Cite book|title=The Lingua Franca|publisher=Natalie Operstein|year=2021}}</ref>
+|[[Mediterranean Basin]]
+|[[Medieval]] traders and Crusaders
+|-
+|[[Sened language|Sened]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="1990.00001"|1990<ref>{{cite web|title=The ASJP Database - Wordlist Sened|url=https://asjp.clld.org/languages/SENED|access-date=2025-01-09|website=asjp.clld.org|quote=status extinct since 1990}}</ref>
+|[[Tunisia]]
+|Speakers in [[Sened, Tunisia|Sened]]
+|-
+|[[Seroa language|Seroa]]
+|[[Tuu languages|Tuu]]
+|data-sort-value="1870.00001"|1870s<ref>{{cite web|url=https://www.ethnologue.com/language/kqu|title=Seroa|publisher=[[Ethnologue]]|access-date=2024-11-30|archive-url=https://web.archive.org/web/20190703175900/https://www.ethnologue.com/language/kqu|archive-date=2019-07-03|url-status=dead|quote=The last speaker died in the 1870s (Traill 2002).}}</ref>
+|[[South Africa]]
+|Seroa speakers
+|-
+|[[Singa language|Singa]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="_"|{{Data missing|date=June 2024}}
+|[[Rusinga Island]]
+|Singa speakers
+|-
+|[[Socotra Swahili language|Socotra Swahili]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="2009.00001"|by 2009<ref>{{cite web|first=Jouni Filip|last=Maho|title=The 2nd New Updated Guthrie List|url=http://goto.glocalnet.net/mahopapers/nuglonline.pdf|archive-url=https://web.archive.org/web/20180203191542/http://goto.glocalnet.net/mahopapers/nuglonline.pdf|archive-date=February 3, 2018|date=2009|url-status=dead|page=49|access-date=2024-08-20}}</ref>
+|[[Socotra]] 
+|[[Soqotri people]]
+|-
+|[[Sokna language|Sokna]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="_"|{{Data missing|date=February 2025}}
+|[[Fezzan]]
+|Sokna speakers
+|-
+|[[Teshenawa language|Teshenawa]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="_"|{{Data missing|date=June 2024}}
+|[[Jigawa State]]
+|[[Nigerians]]
+|-
+|[[Togoyo language|Togoyo]]
+|[[Ubangian languages|Ubangian]]
+|data-sort-value="1985.00001"|1985<ref>{{cite web|url=https://www.ethnologue.com/language/tgy|title=Togoyo|publisher=[[Ethnologue]]|access-date=2024-11-30|archive-url=https://web.archive.org/web/20190606053751/https://www.ethnologue.com/language/tgy|archive-date=2019-06-06|url-status=dead|quote=The last speaker probably died in the mid 1980s.}}</ref>
+|[[South Sudan]]
+|Togoyo people
+|-
+|[[Tonjon language|Tonjon]]
+|[[Mande languages|Mande]]
+|data-sort-value="1950.00001"|since the 1950s<ref name="UNESCO">{{cite web|title=Atlas of the world's languages in danger|url=https://unesdoc.unesco.org/ark:/48223/pf0000187026|website=[[UNESCO]]|page=191|date=2010|access-date=2024-12-23|author1=Christopher Moseley|author2=Alexandre Nicolas}}</ref>
+|[[Vallée du Bandama District]]
+|[[Djimini people|Djimini]]
+|-
+|[[Torona language|Torona]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="2014.00001"|January 2014<ref>{{cite web|title=Torona|url=https://www.ethnologue.com/language/tqr|archive-url=https://web.archive.org/web/20190701173747/https://www.ethnologue.com/language/tqr|url-status=dead|archive-date=1 July 2019|access-date=16 December 2024|quote=No known L1 speakers. The last known proficient speaker died in January 2014 (Norton and Alaki 2015).}}</ref>
+|[[South Kordofan]]
+|Torona people
+|-
+|[[Vandalic language|Vandalic]]
+|[[Indo-European languages|Indo-European]]
+|data-sort-value="400.00001"|400s AD<ref>{{cite web|title=Vandalic|url=http://multitree.org/codes/xvn|archive-url=https://archive.today/20130704084848/http://multitree.org/codes/xvn|url-status=dead|archive-date=4 July 2013|access-date=6 June 2024|publisher=[[Linguist List|LINGUIST List]]|quote=5th century AD.}}</ref>
+|[[North Africa]]
+|[[Vandals]]
+|-
+|Vazimba
+|[[Austronesian languages|Austronesian]]
+|data-sort-value="_"|{{Data missing|date=June 2024}}
+|[[Madagascar]]
+|[[Vazimba]]
+|-
+|[[Weyto language|Weyto]]
+|[[Unclassified language|unclassified]]
+|data-sort-value="_"|{{Data missing|date=June 2024}}
+|[[Lake Tana]]
+|[[Weyto caste]]
+|-
+|[[ǀXam language|ǀXam]]
+|[[Tuu languages|Tuu]]
+|data-sort-value="1910.00001"|1910s<ref>{{cite web|title=ǀXam|url=https://www.ethnologue.com/language/xam|archive-url=https://web.archive.org/web/20190703161707/https://www.ethnologue.com/language/xam|url-status=dead|archive-date=3 July 2019|access-date=16 December 2024|quote=The last speakers survived into the 1910s (Traill 1995).}}</ref>
+|[[South Africa]] and [[Lesotho]]
+|ǀXam speakers
+|-
+|[[ǁKā language|ǁKā]]
+|[[Tuu languages|Tuu]]
+|data-sort-value="1990.0001"|late 20th century{{citation needed|date=November 2025}}
+|[[South Africa]]
+|ǁKā speakers
+|-
+|[[ǁXegwi language|ǁXegwi]]
+|[[Tuu languages|Tuu]]
+|data-sort-value="1988.00001"|1988<ref>{{cite book|title=Language in South Africa|first=Rajend|last=Mesthrie|date=2002|quote=In 1975 I interviewed Jopi Mabinda, the last ǁXegwi speaker. He was able to reproduce perfectly the linguistic material he had given to Lanham and Hallowes and he was fluent in Zulu. He told me he was the only speaker of the language and that he spoke it to his sister and brother-in-law, who only had a passive knowledge of it. He was murdered at Lothair, in the eastern Transvaal, in 1988|page=42}}</ref>
+|[[Lake Chrissie]]
+|ǁXegwi
+|-
+|[[ǃGãǃne language|ǃGãǃne]]
+|[[Tuu languages|Tuu]]
+|data-sort-value="1931.00011"|after 1931
+|[[South Africa]], near [[Tsolo]]
+|ǃGãǃne speakers
+|-
+|[[ǂUngkue language|ǂUngkue]]
+|[[Tuu languages|Tuu]]
+|data-sort-value="1940.00001"|mid 20th century<ref>{{e25|gku|‡Ungkue}}</ref>
+|[[South Africa]], [[Vaal River]]
+|ǂUngkue speakers
+|-
+|[[Yeni language|Yeni]]
+|[[Atlantic–Congo languages|Atlantic–Congo]]
+|data-sort-value="_"|{{Data missing|date=June 2024}}
+|[[Cameroon]]
+|Yeni speakers
+|-
+|[[Zumaya language|Zumaya]]
+|[[Afroasiatic languages|Afro-Asiatic]]
+|data-sort-value="2006.00001"|by 2006<ref>{{cite web|first1=Roger|last1=Blench|first2=Mallam|last2=Dendo|title=The Afro-Asiatic Languages|url=https://rogerblench.info/Language/Afroasiatic/General/AALIST.pdf|access-date=7 July 2024|date=14 November 2006}}</ref>
+|[[Cameroon]]
+|Zumaya speakers
+|}
+
+==See also==
+*[[Languages of Africa]]
+*[[List of endangered languages in Africa]]
+*[[Language endangerment and extinction in Africa]]
+
+==Notes==
+:{{note label|Liturgic|L}} These languages can still be spoken today, but are only used [[Sacred language|liturgically]].
+
+== References ==
+{{Reflist}}
+
+{{ Africa topic | Languages of }}
+{{ Continent topic | state = expanded
+ | title = [[extinct languages]] by [[continent]]
+ | prefix = List of extinct languages of }}
+{{ Continent topic | state = expanded
+ | title = [[endangered languages]] by [[continent]]
+ | prefix = List of endangered languages in }}
+{{ Continent topic | state = collapsed
+ | title = [[languages]] by [[continent]]
+ | prefix = Languages of }}
+{{ Authority control }}
+
+{{DEFAULTSORT:Extinct languages of Africa}}
+[[Category:Lists of extinct languages|Africa]]
+[[Category:Extinct languages of Africa]]
+[[Category:Africa-related lists]]
