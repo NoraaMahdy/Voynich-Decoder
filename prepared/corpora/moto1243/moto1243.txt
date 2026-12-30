@@ -1,0 +1,1064 @@
+#(te=)nok
+#ajau
+#ak'al
+#am
+#bak
+#balam
+#bucuc
+#c'aj
+#ca-vinak-e7
+#cab
+#cabe7
+#caj ik
+#can
+#cane
+#ch'i
+#ch-al
+#chex
+#chich
+#chiv
+#cuc
+#is
+#ixim
+#ja7
+#jun=lajun-e'
+#k'an
+#k'um
+#kek
+#lococ
+#mam
+#man
+#mis
+#much
+#nal
+#on
+#ox-e7
+#ox-vinak-e7
+#pataj
+#quej
+#sak
+#si
+#sic
+#tan
+#tunuc
+#tzim
+#uch
+#uitz
+#une7
+#us
+#vuajxak-e
+#vuuke
+#xip
+'a
+(ch-o:q) pata:n
+(u ~ a)
+(x-)q'a:q'-i:l ~ (x-)q'a:q'-a:l
+(x-)tz'a7ik-a:l ~ x-tz'e7k-a:l
+- laq
+-taq
+77e:ch
+77us
+7a(:)ch
+7a(:)ch n=o:nh
+7a(:)ch ta:
+7a(:)k'
+7a(:)nh
+7a7l
+7a7tz'
+7a7tz'.i'
+7a:Nq'a7l
+7a:j
+7a:jax.i'
+7a:jax.i:l
+7a:k'um-a-:n
+7a:l
+7a:l-a'
+7a:l-o:m
+7a:ma=jiy
+7a:maq'
+7a:nh-i'
+7a:q'e7n
+7a:q'en=te:7 ~ 7aq'an=te:7 ta s1
+7a:qo:q
+7a:w
+7a:w-a'
+7aaq'
+7aat
+7ab'i7
+7ach-el-a:l
+7achi:n
+7achi:n-o:m
+7achi:n-sa'
+7achin-bal
+7aj(a:)w
+7aj.ta'
+7aja=te(:)7-laq
+7aja=te:7
+7ajan
+7ajax ~ 77ajax
+7ajqab'
+7ajw.a:l
+7ak'
+7ak' *
+7ak'-a7l
+7ak'-ach
+7ak'-ach-i-:n
+7ak'-ach-i-b-isa'
+7ak'-sa' (+wi7)
+7ak'-sa'-nhe:j
+7al
+7ali:b'
+7ali:b'-a'
+7ali:b'-a:l
+7am
+7an(a)t
+7anat
+7ant.i:l
+7aq'
+7aq' a:ch
+7aq' n=a:ch
+7aq' n=o:k
+7aq'b.a:l
+7aw
+7aw-al
+7aw-bal
+7aw-omAn ~ 7aw-o:m
+7e(:)l
+7e(:)l ta:
+7e(:)l(e:)q'
+7e:l # si7k
+7e:l ERG-cha7j ti ERG-i7nh
+7e:l-isa' ~ 7es
+7e:qan
+7e:t
+7e:t-a'
+7e:t-i'
+7e:t-oba:l
+7e:wi:
+7ek'
+7el-el-a:l
+7elq'-a'
+7elq'-o:m
+7elw-a-:n
+7i(:)nh(a:)t
+7i7nh
+7i7nh-i'
+7i7q'-a:w
+7i:b'anh
+7i:ch(-a:)m
+7i:ch-am-taq
+7i:ch-am-taq 7anat-taq
+7i:ch.am-taq 7anat-taq
+7i:k
+7i:k-b
+7i:k-b-isa'
+7i:k-u' ~ 7i:k-i'
+7i:l
+7i:l-i'
+7i:m
+7i:p
+7i:p-a'
+7i:s
+7i:tz'-a'
+7i:tz'-bal
+7i:tz'-be'
+7i:tz'-o:m
+7ich
+7ich-m-a:l
+7ik'
+7ik' ma:q
+7ik' n=o:nh
+7ik' ta:
+7ik' ta=7a:ch
+7ik' ta=ma:q
+7ik' te=7e:l
+7ikaj
+7il
+7il-be'
+7inht-i:l
+7isna7m
+7itz'-le'
+7ix(i7)m
+7ixm-a'
+7ixoq
+7o(:)k
+7o(:)q
+7o(:)q'
+7o:ch
+7o:nh
+7o:x-e'
+7o:x-eje:
+7o:x-i:j
+7ojob'
+7ok-el-a:l
+7ok-s-oba:l
+7ok-sa'
+7oktal
+7onh
+7onh-sa'
+7ooja7n
+7oq'-sa'
+7ox-ox-e'
+7ox=lajunh-e'
+7ox=wa7-a:nh-e'
+7u(:)l
+7u7ch ~ 77u7ch
+7u:la(:)7
+7uk'
+7uk'-e:j
+7uk'-umAn
+7ul.ul
+7ul.ul-b
+7um
+7une:' : ERG-u:ne'
+7usi:j ~ 77usi:j
+7ut
+<b'al->
+EGR-a:lanh
+ERG-a:lanh
+ERG-cha7j-i:l
+ERG-e:t
+ERG-i:nhat-i:l
+ERG-ku7ul
+ERG-mu(:)n(i:)l
+ERG-nhi:7-a:l
+ERG-wa:7
+ERG-xi(7)-x-e:l
+ERG-yo:q'
+a(a)k'
+aab'(ii)
+aalanh
+aamaq' (?)
+aaqooq
+aliib'
+anat
+b'a7al
+b'al=lajunh-e7
+b'alunh-e7
+b'aq'(e)ch
+b'i:t
+b'itz' ~ b'i7tz'
+bal=lajunh-e'
+ch'a7
+ch'a7-
+ch'a7-ch'-i' ~ ch'a7-ch'a7-i'
+ch'a:7-u'
+ch'a:b'i7n
+ch'a:j
+ch'a[j]a:nh
+ch'aj
+ch'aj-w
+ch'aja:nh(-i:l) ERG-tza:7
+ch'ak
+ch'ak-sa' ~ tz'ak-sa'
+ch'am ~ ch'om
+ch'ap
+ch'ee7e7ch
+ch'el
+ch'ep ~ ch'op
+ch'i7
+ch'ik *
+ch'ik-bal
+ch'ik-ol
+ch'ik-u'
+ch'in
+ch'it * (ken-eCH)
+ch'oj *
+ch'ok *
+ch'u7k
+ch'u7u:y
+ch'u:y-i'
+ch'upaq
+ch'ut
+ch'uta:t
+ch'uy
+ch'uy-ba'
+ch-a:l ka:7
+cha7j
+cha7m
+cha7p
+cha:k'-u'
+cha:k-u'
+chaj-ch ~ xajx
+chak
+chak' *
+chak-An
+chak-ba'
+chan
+chap
+chaq
+chaq'=te:7
+chaq'a:nh
+chax
+chi7
+chi7j
+chikin
+chikiri:n
+chikl-e'
+chinhchinh
+chitaam [from Ch'olan]
+cho7j
+cho7j-i-:n ~ cha7j-u-:n
+cho7w
+cho:nh
+cho:p-i'
+cholan
+chonh [from pre-Ch'olan]
+chonh.bal [from pre-Ch'olan]
+chop
+chu7
+chu7l
+chu:m-u'
+chu:q'-i'
+chuk
+chuk-bal
+chuk-ul
+chum (ma:q)
+chum-chum(-)ix
+chunh
+chuq'ub'
+chuq'ub'-a'
+chuukul
+eeh
+eeqan
+i7nh
+i7s
+ib'ooy
+ik'
+itooj < *et=mooh
+ix=na7m
+ixoq
+ja'
+ja' n(i) la N
+ja' n(i) te'
+ja' n(i) we'
+ja' n(i)li' 'a
+ja' ni(:) te'
+ja' ni(:) we'
+ja'-e'
+ja:b'.u7
+ja:ch'-u'
+ja:l
+ja:p-i' ~ ja:p-u'
+jab'il
+jach'
+jach-e'
+jajan
+jal
+jal-bal
+jam
+jam-bal
+jap
+jap *
+jaq-be'
+jatz'
+jayum
+jayum-a-:n
+je:ch'-u'
+jech'
+jek'
+jemch.u.bal
+jemch.u7
+jet
+ji7j
+ji:ch'-u'
+ji:m-u' (n=o:nh)
+ji:m.u7
+ji:q' ~ ji7q'
+ji:q'-u' ~ ji:q'-a'
+ji:tz'
+ji:tz'-u'
+jik' # 7i:q'aw
+jil
+jilich
+jim
+jim (e:l)
+jim *
+jiq' (n=o:nh)
+jitz'
+jiy
+jo7-e'
+jo7-jo7-e'
+jo7=lajunh-e'
+jo7w
+jo7x
+jo:'
+jo:ch-i'
+jo:j
+jo:k'-i'
+jo:m
+jo:non
+jo:s-i'
+jo:x-o'
+jo:y-i'
+jo:yom
+joch
+joch-och-a'
+joch.och.a'
+jok' (e:l)
+jol
+jol-An
+jol-eb'
+jol-q'
+jol-q'-isa'
+jos
+jos-bal po:m
+jot *
+jot-p
+jotz'
+joy
+ju7ch'
+ju7ch'-u'
+ju:k
+ju:k-i'
+ju:n(e') to
+ju:n-e' che jun.jun-e'
+ju:ne' na'a
+jub'ej
+juch
+juk.an (7ik'-oQ)
+juku:b'
+jul
+jun=a7b'
+jun=lajunh-e'
+junanh
+junanh {countable objects} +
+jup.a-:n
+juq-e'
+juy
+k'a:jol
+k'a:s ~ k'a7s
+k'ab'.An
+k'aj ~ k'a:j
+k'am (ta:)
+k'am.bal
+k'aq
+k'aqach
+k'aqach-i-:n
+k'as
+k'e7n
+k'e7n ~ k'e7nh
+k'e:x
+k'emtum
+k'ex
+k'ex-p
+k'i(:)x-o(7)l
+k'i7x
+k'il(i7)m
+k'ilm-a'
+k'im
+k'isi:s
+k'isiis
+k'iwix
+k'ix-w
+k'ix-w-isa'
+k'o7 *
+k'o7m
+k'o:j
+k'oj.An
+k'ojan
+k'ol
+k'ol-An
+k'ol-k'-o7ch
+k'ol.An
+k'ot
+k'u7ul
+k'u:j.u7
+k'u:l-a'
+k'u:l=
+k'u:m
+k'uk'um
+k'up
+k'ux
+k'ux-u:n
+ka7#kab'-e'
+ka7=wa7a:nh-e7
+ka7b'-e'
+ka7b'-i:n
+ka7nh
+ka7nh ERG-wa:7
+ka7nh-b
+ka:7
+ka:j=7i7q'
+ka:n
+ka:nh-e'
+ka:nh-i:n
+ka:yumpa7
+ka:yumpa7.a-:n
+kaa7
+kaayumpa7
+kab'=lajunh-e'
+kabech'
+kach
+kaj-b
+kam
+kam-el-a:l
+kam-o:m
+kam-sa'
+kanh-kanh-e'
+kanh=lajunh-e'
+kaq
+kaqa:j
+kaw
+kaw-al
+ke7m
+ke7m-u'
+ke:j
+kech
+kech (n=o:nh)
+kele:m
+ken.eCH
+ki7
+ki7-b
+ki7-b-isa' (ERG-k'u7ul)
+ki:h
+ki:s
+ki:s-i'
+ki:s-i=te:7
+kiih
+kiis
+kik'
+kis-iy
+ko
+ko7l
+ko:j
+ko:nh-eje:
+kok'
+kol-An ti ERG-k'u7ul
+kol-p
+kol.ta'
+kot
+kot *
+ku7k
+kuch
+kuch (n=o:nh)
+kule7ch
+laj
+laj *
+laj-be'
+laj-omAn
+lajan
+lajunh-e'
+lak'
+lak'ak'
+lap
+latz'
+le7nh
+le:nh
+le:nh-u'
+le:q'
+le:q'-a'
+leenh
+lek *
+lenh
+leq'
+leq'-bal
+lich'
+lich' *
+lik.lik
+lik.lik [diffused]
+lo7
+lo7-e:j
+lo:l
+lo:q'
+lo:qoq
+loql-o-:n
+lu7-An [ERG-o:q
+lu7.lu7
+luup
+ma7y
+ma:l-i'-be' ~
+ma:l-u'
+ma:m
+ma:n-a:b'
+ma:p-i:l ERG-o:q
+ma:tz'a=jiy
+ma:yu:l
+machin
+maj
+maj-le'
+maj.le'
+mala:j
+mala:j-i-:n
+mala:j-o:m
+malaj=q'a7w
+man
+map
+maq.An
+mas ~ mes
+me:7-u'
+me:b'a(:)7
+mel *
+mel ~ mul
+mel-p
+mel-tz
+mel-tz-u'
+mi7
+mi7m
+mi:ch
+mim ~ mi7m ~ mi*ma
+mis
+mo7ch
+mo:7
+mo:ch'-i' (ERG-o:q)
+mo:y
+mo:y-i'
+mo:y.b.isa'
+moch'
+moch' (ERG-o:q)
+moj
+moj *
+moj-i'
+moj-tz'
+moj-tz'-e:j
+mol
+mol o:k
+mooy
+mu7
+mu:7-i'
+mu:j
+mu:ku:7
+mu:l
+mu:tz'-i'
+mu:x-i'
+munl-a'
+munl-o:m-e'
+muq
+mutz'
+mutz' (ERG-chet)
+mutz'-mutz'-i-:n
+muul
+muxuk
+na7
+na:7
+na:7-a'
+najat
+nan
+naq'
+naq'.al
+naq'.l.i.be'
+ne:n-u' (n=o:nh)
+nhab'
+nhab'.a:l
+nhab'.a:l.i:l
+nhal
+nhamil
+nhamil-ch
+nhi7q-i'
+nhi7q-u'
+nhi:7
+nhiq
+nhiq (ERG-i7nh)
+nhub'
+nhuq.b'al
+nik
+nik'
+nik'.b.isa'
+noj *
+noj-b
+noj-b-inaq
+noj-b-isa'
+nom
+noq' *
+nuq'
+nuuq'
+o7q
+o:k)
+onh
+ooch
+oonh
+pa7q'-u'
+pa:j
+pa:k'-u'
+pa:q
+pa:q-o:m
+pa:q-oba:l
+pa:q-u'
+paach
+pach
+pach *
+pachaq'
+paj
+paj-q'-u'
+pajak'
+pak' *
+pak'anach
+palach
+palanh
+panh *
+panh.An
+paq
+paq'
+paqay
+pataan
+pataj
+patz'an
+pax (e:l)
+pe:7
+pe:7-u'
+pe:chaq
+pe:t-u'
+pe:tz'
+pe:tz'-u' ~ pi:tz'-u' ~ pe:tz
+pe:y
+pe:y.u'
+pech
+penek
+pet *
+petz' *
+petz'-a':n
+petz'-ba'
+pi7m
+pi7tz' ~ pi:tz'
+pi:t
+pi:tz'
+pi:tz'-u' ~ pe:tz'-u' ~ pe:tz
+pitz'
+pix
+pix-e:l
+po7.po7m
+po7n
+po:m
+po:m-i'
+po:m-o:m
+poj
+poj(o)w
+poj-le'
+poj-w
+pojoj
+pojop
+pok'
+poom
+poopo7m
+poq'
+poq' a:ch
+poq'-w
+potz
+potz-el
+poy *
+pu:ch'
+pu:ch'-bal pix ~ pu:ch'-bal 7i:k
+pu:ch'-i'
+pu:k'
+pu:k'-el (ERG-)ti:7
+pu:l-i'
+pu:lub'
+pu:lub'-i-:n
+puch'
+puku:j
+pukuuj
+pul
+puq.uq
+puq.uq-i-:n
+puuquq
+q'a(:)ch
+q'a7j
+q'a7j-u' ~:
+q'a7w
+q'a:q'
+q'a:q'-i'
+q'a:t-u'
+q'aab'
+q'aach
+q'aaq'
+q'aj
+q'aj-el
+q'an
+q'an-b
+q'an-b-isa'
+q'an=te:7
+q'an=ti:7
+q'an=tzuj
+q'at *
+q'eq
+q'i:nh
+q'i:nh-i'
+q'o(:)l ~ x-q'ol-a:l (te:7)
+q'o7ch
+q'ojoq'
+q'ol
+q'ol ERG-a:t
+q'ol-p ~ q'ol-w
+q'u:7
+q'u:ch
+q'u:ch-i'
+q'u:x
+q'uch
+q'uch *
+q'ul
+q'up
+qa-na:n
+qa-ta:t
+qas ~ qus
+qesejach
+qich
+qitz'
+qo:l-i'
+qol
+qol * ~ qoy *
+qu:ch
+qu:ch-i'
+qu:l
+quy *
+s
+sa7
+sa7m
+sa:l
+sa:q'
+sa:t
+saal
+saj=7u:k'
+sak'.An
+sak'.An ERG-wi7
+sak'.w
+sanik
+saq
+saq'
+saq-b e:l
+saq-b-isa-:n
+saq=ba:q-o:m
+saq=la7j
+saq=la7j=b
+saq=la7j=i:n
+saq=wi7
+saqaqichum ~ saqochuchum
+saqi:l
+sat
+sawin
+sawin-a'
+se:k'
+se:t-u'
+se:tere7ch
+seeyub'
+sep
+set *
+set-a(a)n
+si(7)k-b e:l
+si(:)p
+si7k
+si:7
+si:7-i'
+si:k'-u'
+si:na7m
+si:p
+sik'
+sil
+sip-el(-a:l)
+sip-naq
+so7t
+so:j
+so:tz'
+soch
+sotan
+su7t
+su7t-i'
+su7t-i-:n
+su:7
+su:7-a' ~ su:7-i'
+sul
+sul (n=o:nh
+t'as * (ERG-i7nh)
+t'i:w
+t'os-p-i'
+t'u:q ~ t'u7q
+t+ 7a:maq'
+t+ 7aq'b'-a:l
+ta*ta
+taa7iinh
+taj
+taq'-be'
+taq'-w
+taq'a(7)nh
+taq'a:nh ~ taq'anh-b
+taqi(7)nh
+taqi:nh
+taqinh-b
+taqinh-sa'
+tat
+tat ~ ta*ta7
+te(:)7
+te7=no:q' [te:no:q']
+te:q-u'
+tee7
+teq
+ti x-k'u7ul
+ti+ ka7nh
+ti:l
+tiil
+tik
+tik-sa'
+to:nh
+to=ma:q
+tom=lo:k'
+toonh
+toqu'
+tos
+tos-An-tos-An
+tos=7aq'
+tu(:)-tu7 : ERG-tu:tu:7
+tu7
+tu7j
+tu7t
+tu7x
+tu:kul
+tu:l(i)sa'
+tu:l-i'
+tu:n
+tu:nuk
+tujk'.a
+tukuruju:7
+tul
+tup
+tuus
+tz'a7
+tz'a7ik
+tz'a:qa7l
+tz'aq
+tz'aq *
+tz'aq-w
+tz'i7p
+tz'i:s
+tz'ikin
+tz'ilap
+tz'in=te7
+tz'is
+tz'is-bal
+tz'u7
+tz'u:j
+tz'u:nun
+tz'u:q-i'
+tz'uj-p no:nh
+tz'uj-p-isa' na:ch
+tz'ul
+tz'up
+tz'uq-ba'
+tz'utz'
+tz'uulaa7
+tza:7
+tza:k
+tza=:Nq'a7l
+tzak
+tze7-e'
+tzi7m
+tzo:yol
+tzon
+tzu:b'
+uhuman
+umaa7
+usiij
+var:
+var: je'-e'
+wa(:)ch-i(:)k
+wa7
+wa7 *
+wa7-(:)x
+wa7-bal
+wa7-s-e:j
+wa7-sa'
+wa7i:nh
+wa:7i7l
+wa:ch-a'
+wa:ch-e:j
+wa:ch-o:m
+wa:ch.o:m
+waachiik
+wach
+wach'-a
+wach'=q'ab'
+wach-sa' ~ watz-ba'
+wajaq-e7
+waq'
+waq'-p
+waqx=lajunh-e'
+waqxaq-e'
+wayu7
+wayub' ~ wayu7
+we'
+we:ch
+wex
+wi7
+wi7=tzi7m
+winaq
+winaq-i:l
+winaq.i:l
+witz
+woj
+wojb-oman
+wol
+wol ~ wo:l-i'
+wol-o:x
+woq(o)ch
+woqch
+woqoch=ti7
+x-ch'u7k ...
+x-chet (ERG-)to:nh
+x-k'u7ul + N
+x-ka7b'-i:l
+x-ka:j=7i7q'
+x-ka:nh-i:l
+x-ke7m 7am
+x-ma:p
+x-maq-e:l
+x-mi7m [N
+x-mu:l
+x-naq' ERG-chet
+x-nhamil ~ xamil
+x-nhamil-a:l
+x-noq'-a:l (ka:b')
+x-penek(-a:l) ERG-o:q
+x-pojw-e:l
+x-ti:7 [N
+x-to:nh-a:l ERG-a:t
+x-wa:ch-bal tz'ikin
+x-wi7 [N
+x-xa:q pata:n
+x-xa:q taj
+x-xi(7)-x-e:l ERG-wi7
+x-xi7x-e:l ERG-a:t
+x=k'i7l
+xa7n [PH odd]
+xa:q
+xaaq
+xaja:n
+xaja:n [N
+xajaan
+xanhab'
+xe7n
+xe:le:k'
+xe:w
+xi'
+xi(:)w
+xi7
+xi7=yet
+xi:ch'
+xi:k'
+xiw-ek-a:l
+xiw-el(-a:l)
+xiw-ik-a:l
+xo:l [N
+xool ~ xooheel
+xot
+xu:lub'
+xul
+xululi7
+xux=q'ab'.i'
+yaab'
+ye7-b'a7
+ye7.An
+ye7an ~ yo7an
+yeq'
+yeq' ~ ye:q'-i' ~ ye:q'-u'
+yo7p
+yol ~ yul
+yoq'
+yoq'-omAn
+yu:ch-i'
+yu:q'-i'
+yu:tz-i'
+yuch
+yul ch-ik'-i
+yul o:k
+yuq'
+yutz
+yutz'
+yutz' *
