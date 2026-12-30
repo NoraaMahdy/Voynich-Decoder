@@ -1,0 +1,512 @@
+Kono yogorewa kantanni hukeru.
+Sono musumewa yogoreo hukeru.
+Sono musumewa kareni yogoreo hukaseta.
+Yogorewa sono musumeniyotte hukareta.
+*Madoga iside wareta.
+*Darekaga syo:nenni okaneo otokoni motomesaseta.
+*Madoga iside warasatta.
+Zyose:wa syo:neno donari tukerareru.
+Zyose:wa syo:neno donari tuketa.
+Zyose:wa kareni syo:neno donari tukesaseta.
+Syo:nenwa zyose:ni donarii tukerareta.
+Nikuga tatakasatteru.
+Imo:toga oyuo wakaseru.
+Bokuwa imo:toni oyuo wakasaseta.
+Oyuga wakasatta.
+Bokuga oyuo wakasita.
+Oyuga waita.
+Imo:towa sakanao ryo:ri dekiru.
+Sakanaga imo:toniyotte ryo:ri sareta.
+Bokuwa imo:toni sakanao ryo:ri saseta.
+Bokuga sakanao ryo:ri sita.
+Bokuwa sono otoo ki:ta.
+Bokuniwa sono otoga kikoeta.
+Sono sense:wa watasini su:gakuo osierareru.
+Watasiwa sono sense:ni su:gakuo osierareta.
+Watasiwa sono sense:{ni/kara} su:gakuo osowatta.
+Darekaga sono sense:ni watasini su:gakuo osiesaseta.
+Sono sense:ga watasini su:gakuo osieta.
+Sono musumewa hono nusumeru.
+Honga sono musumeni nusumareta.
+Darekaga sono musumeni sense:no hono nusumaseta.
+Honga nusumasatta.
+Sono musumega sense:no hono nusunda.
+Sono syukudaiwa sense:no tokoroni motteikeru.
+Sono musumewa sense:no tokoroni hono motteikeru.
+Sono honwa musumeniyotte sense:no tokoroni motteikareta.
+Darekaga sono musumeni sense:no tokoroni hono motteikaseta.
+Sono musumega sense:no tokoroni hono motteitta.
+Kono hankowa rakuni oseru.
+Sono otokowa hankoo oseru.
+Titini katteni hankoo osareta.
+Darekaga sono otokoni hankoo osaseta.
+Hankoga osasatta.
+Sono otokoga hankoo osita.
+Sono kodomowa bebi:ka:o oseru.
+Sono musumeni senakaga osareta.
+Darekaga sono musumeni sono otokono senakao osaseta.
+Sono musumega sono otokono senakao osita.
+Sono zyose:wa zyo:zuni imoo horeru.
+Darekaga sono zyose:ni imoo horaseta.
+Imowa mo: horasatteru.
+Sono zyose:wa imoo hotte iru.
+Sono otokowa zimenni anao horeru.
+Anaga otokoniyotte horareta.
+Darekaga sono otokoni zimenni anao horaseta.
+Zimenni anaga horasatta.
+Sono otokoga zimenni anao hotta.
+Ano te:buruwa kantanni hukeru.
+Sono musumewa te:buruo kire:ni hukeru.
+Sono musumeni te:buru{ga/o} hukareta.
+Darekaga sono musumeni te:buruo hukaseta.
+Yogorega hukasatteru.
+Sono musumega te:buruo huita.
+Sono otokowa yamaimoo sureru.
+Yamaimoga sono otokoniyotte surareta.
+Darekaga otokoni yamaimoo suraseta.
+Yamaimoga surasatta.
+Sono otokoga yamaimoo sutta.
+Sono otokowa karyu:dodatta.
+Amagoisiga ameo huraseta.
+Amega hutta.
+Sono hukuwa sugu kawakaseru.
+Sono otokowa zimeno horeru.
+Hukuga syo:nenni kawakasareta.
+Zimenga otokoniyotte horareta.
+Sono otokoga hukuo kawakasita.
+Darekaga sono otokoni zimeno horaseta.
+Bokuwa syo:nenni hukuo kawakasaseta.
+Zimenga horasatta.
+Hankatiga kawakasatta.
+Sono otokoga zimeno hotta.
+Hukuga kawaite iru.
+Te:buruga hukasatteru.
+Kono iewa sugu moeru.
+Sono musumega yogoreo huita.
+Darekaga ieo moyasita.
+Honwa gakko:ni okureru.
+Iega moete iru.
+Musumesanwa hono gakko:ni hono okureru.
+Samma, toketakara, yakeruyo.
+Musumesanniyotte honga gakko:ni okurareta.
+Utino kowa mo: hitoride sammao yakeru.
+Darekaga sono musumeni hono gakko:ni okuraseta.
+Hosite okitakattanoni, darekani samma{ga/o} yakareta.
+Honga sense:no tokoroni okurasatta.
+Sense:ga watasini hono kureta.
+Darekaga oka:sanni sammao yakaseta.
+Danse:wa syo:zyoo tasukerareru.
+Sammaga yakasatta.
+Oka:sanga sammao yaita.
+Sammaga yaketa.
+Karewa sono huneo sizumerareru.
+Hunega kareniyotte sizumerareta.
+Darekaga kareni huneo sizumesaseta.
+Karewa huneo sizumeta.
+Karega huneo sizumaseta.
+Hunega sizumasatta.
+Hunega sizunda.
+Kodomowa, mo: o:kiku nattanode, hitoride bo:ruo korogaseru.
+Bo:ruga otoko{ni/niyotte} korogasareta.
+Darekaga sono otokoni bo:ruo koroga(sa)seta.
+Bo:ruga korogasatteru.
+Sono ko:enniwa suro:puga arunode, korogareru.
+Sono otokoga bo:ruo korogasu.
+Sense:ga mattono uede kodomoo korogaraseta.
+Bo:ruga korogatta.
+Sono syo:nenwa onakao sukasete ita.
+Sono syo:nenwa onakao herasite ita.
+Sono syo:nenwa onakaga hetta.
+Kareno siwa koibitoni kanasimareta.
+Darekaga kareo kanasimaseta.
+Koibitowa kareno sio kanasinda.
+Watasiwa kanasi.
+Ano kodomowa hitoridemo asoberu.
+Bokuwa kodomoo asobaseta.
+Kodomoga asonde iru.
+Sono otokowa sineru.
+Darekaga sono otokoo sinaseta.
+Sono otokoga sinda.
+Mahuyunanoni wazato sohutokuri:muo dasite samugaraseta.
+Kanozyoga samugatta.
+Orewa udeo itameta.
+Orewa udega {itai/itamu}.
+Otokowa nanzikandemo sakeberu.
+Darekaga otokoni sakebaseta.
+Otokoga sakenda.
+Sono e:gawa waraeru.
+Bokuwa sono musumeni warawareta.
+Sono musumega bokuno kotoo waratta.
+Darekaga sono musume{o/ni} warawaseta.
+Sono musumega waratta.
+Sono murawa, ko:kyo:ryo:kinga yasuinode, sigotoga nai hitonimo sumeru.
+Sono syo:nenwa sono murani sumeru.
+Darekaga sono syo:nen{ni/o} sono murani sumaseta.
+Sono syo:nenwa sono murani sunde ita.
+Syo:nenwa murakara dete ikeru.
+Darekaga syo:nen{o/ni} murakara dete ikaseta.
+Syo:nenga murao dete itta.
+Sono syo:nenwa ekini ikeru.
+Darekaga sono syo:neno ekini ikaseta.
+Sono syo:nenwa ekini itta.
+Sono utawa kodomonimo utaeru.
+Syo:nenwa utao utaeru.
+Sono utaga minnani utawarete iru.
+Darekaga syo:nenni utao utawaseta.
+Sono syo:nenga utao utatta.
+Kodomoga yukano uede hanerareru.
+Darekaga kodomoo yukano uede hanesaseta.
+Kodomoga yukano uede haneta.
+Kodomotatiwa zibunde bentini kosikakerareru.
+Otonatatiwa kodomotati{o/ni} bentini kosikakesaseta.
+Kodomotatiwa bentini kosikaketa.
+Sono otokowa yukani suwareru.
+Darekaga sono otokoo yukani suwaraseta.
+Sono otokoga suwatta.
+Sono kodomowa ko:te:o hayaku hasireru.
+Sense:ga kodomoni ko:te:o hasiraseta.
+Sono kodomoga ko:te:o hasitta.
+Otokowa okao noboreru.
+Darekaga sono otokoni okao noboraseta.
+Sono otodoga okao nobotta.
+Otokowa okani noboreru.
+Darekaga sono otokoo okani noboraseta.
+Sono otodoga okani nobotta.
+Darekaga sono otokoni sekio saseta.
+Sono otokoga sekio sita.
+Kantokuga zyoyu:ni mabatakio saseta.
+Sono musumega mabatakio sita.
+Sono hosikusawa nigurumani tumeru.
+Sono otokowa hosikusao nigurumani tumeru.
+Sono otokoniyotte hosikusaga nigurumani tumareta.
+Darekaga sono otokoni hosikusao nigurumani tumaseta.
+Hosikusaga nigurumani tumasatta.
+Sono otokoga nigurumani hosikusao tunda.
+Sono akanbo:wa gurasuo mizude mitaseru.
+Gurasuga mizude mitasareta.
+Gurasuga mizude mitite ita.
+Darekaga sono otokoni gurasuo mizude mitasaseta.
+Gurasuga mizude mitasatta.
+Sono otokoga gurasuo mizude mitasita.
+Sono syo:nenwa, kobosazuni, mizuo koppuni mitaseru.
+Mizuga gurasuni mitasareta.
+Mizuga gurasuni mitite ita.
+Darekaga sono otokoni mizuo gurasuni mitasaseta.
+Mizuga gurasuni mitasatta.
+Sono otokoga gurasuni mizuo mitasita.
+Mo:huga kodomoni kakerareru.
+Utino hahawa sotto sizukani kodomoni mo:huo kakerareru.
+Sono otokoniyotte mo:huga kodomoni kakerareta.
+Kodomoga mo:huo sono otoko{ni/niyotte} kakerareta.
+Mo:huga kodomoni kakatteru.
+Darekaga sono otokoni kodomoni mo:huo kakesaseta.
+Sono otokoga kodomoni mo:huo kaketa.
+Sono otokowa gurasuni mizuo tugeru.
+Sono otokoniyotte mizuga gurasuni tugareta.
+Darekaga sono otokoni gurasuni mizuo tugaseta.
+Mizuga gurasuni tugasatta.
+Sono otokoga gurasuni mizuo tuida.
+Honga tukueno ueni okeru.
+Sono otokoga hono tukueno ueni okeru.
+Sono otokoniyotte honga tukueno ueni okareta.
+Darekaga sono otokoni hono tukueno ueni okaseta.
+Honga tukueno ueni okasatta.
+Sono otokoga hono tukueno ueni oita.
+Musumewa hahani hukuo kiserareta.
+Sono omotyawa dono kodomonimo kini irareru.
+Titiwa kodomoni omotyao kini iraseta.
+Kodomoga sono omotyao kini itte iru.
+Sono umawa kini tunageru.
+Sono otokowa umao kini tunageru.
+Umaga sono otokoniyotte kini tunagareta.
+Umaga kini tunagatteru.
+Darekaga sono otokoni umao kini tunagaseta.
+Umaga kini tunagasatta.
+Sono otokoga umao kini tunaida.
+Omotakunaikara sono isiwa madoni nagerareru.
+Sono otokowa isio madoni nage(ra)reru.
+Sono otokoniyotte isiga madoni nagerareta.
+Darekaga sono otokoni isio madoni nagesaseta.
+Sono otokoga madoni isio nageta.
+Sono musumewa hono gakko:ni hakoberu.
+Sono musumeniyotte honga gakko:ni hakobareta.
+Darekaga sono musumeni hono gakko:ni hakobaseta.
+Honga gakko:ni hakobasatta.
+Sono musumega gakko:ni hono hakonda.
+Sono musumewa hono sense:no tokoroni hakoberu.
+Sono musumeniyotte honga sense:no tokoroni hakobareta.
+Darekaga sono musumeni hono sense:no tokoroni hakobaseta.
+Honga sense:no tokoroni hakobasatta.
+Sono musumega sense:no tokoroni hono hakonda.
+Honwa sense:no tokoroni okureru.
+Musumesanwa hono sense:no tokoroni hono okureru.
+Musumesanniyotte honga sense:no tokoroni okurareta.
+{Sense:wa/gakko:wa} musumesanniyotte hono okurareta.
+Darekaga sono musumeni hono sense:no tokoroni okuraseta.
+Honga gakko:ni okurasatta.
+Sono nusumega {sense:/gakko:}ni hono okutta.
+Sono honwa musukoni yareru.
+Sono musumewa hono sense:ni yareru.
+Watasiga musukoni hono yatta.
+Kono honwa sense:ni miserareru.
+Sono musumewa sense:ni hono miserareru.
+Sense:wa musumesanni hono miserareta.
+Sense:ga hono miru.
+Honga sense:ni miserasaru.
+Sono musumega sense:ni hono miseta.
+Sono honwa kakuseru.
+Sono musumewa sense:no hono kakuseru.
+Sono otokoniyotte sense:no honga kakusareta.
+Darekaga musumeni sense:no hono kakusaseta.
+Sono musumega sense:no hono kakusita.
+Sono musumewa ringono kawao mukeru.
+Ringono kawaga sono musumeni mukareta.
+Hiyake site kawaga mukeru.
+Darekaga sono musumeni ringono kawao mukaseta.
+Ringono kawaga mukasatta.
+Sono musumega ringono kawao muita.
+Ano honno pe:ziwa hikitigireru.
+Sono musumewa, kowaimonosirazudakara, donna daizina hondemo hikitigireru.
+Hon{kara/no} pe:ziga sono musumeni hikitigirareta.
+Darekaga sono musumeni hon{no/kara} pe:zio hikitigiraseta.
+Hon{no/kara} pe:ziga hikitigirasatta.
+Sono musumega hon{kara/no} pe:zio hikitigitta.
+Ano kyu:riwa mo: mogeruyo.
+Musumewa sono kyu:rio mogeru.
+Kyu:riga musume{ni/niyotte} mogareta.
+Edaga mogeta.
+Darekaga sono musumeni kyu:rio mogaseta.
+Kyu:riga mogasatta.
+Sono syo:nenga kikara ringoo moida.
+Musumekara penga toreta.
+Musumega syo:nenkara peno torareta.
+{posuta:/kobu}ga toreta.
+Darekaga syo:nenni musumekara peno toraseta.
+Sono syo:nenga sono musumekara {pen/kobu}o totta.
+Panga kireru.
+Sono syo:nenga pano kireru.
+Panga kireta.
+Darekaga sono syo:nenni pano kiraseta.
+Panga naihude kirasatta.
+Sono syo:nenga naihude pano kitta.
+Ano hebiwa sawareru (kowakunaikara).
+Syo:nenwa hebini sawareru.
+Hebiga syo:nen{ni/niyotte} sawarareta.
+Darekaga syo:neno hebini sawaraseta.
+Sono syo:nenga hebini sawatta.
+Ano hebiwa, amari ugokanaikara, bo:de tatakeru.
+Syo:nenwa bo:de hebio tatakeru.
+Hebiwa syo:nenni bo:de tatakareta.
+Darekaga syo:nenni hebio bo:de tatakaseta.
+Sono syo:nenga bo:de hebio tataita.
+Syo:nenwa hebio bo:de koroseru.
+Hebiwa syo:nenni bo:de korosareta.
+Darekaga syo:nenni hebio bo:de korosaseta.
+Sono syo:nenga bo:de hebio korosita.
+Madowa iside wareru.
+Syo:nenwa madoo iside wareru.
+Madoga syo:nenniyotte iside warareta.
+Madoga wareta.
+Darekaga syo:nenni madoo iside waraseta.
+Madoga warasatta.
+Sono syo:nenga iside madoo watta.
+Karewa ieo taterareru.
+Kareni iega taterareta.
+Iega tatta.
+Darekaga kareni ieo tatesaseta.
+Bo:kkirega tatasatta.
+Karega ieo tateta.
+Syo:nenwa bakato yoberu (sonzaida).
+Syo:zyowa syo:neno bakato yoberu.
+Syo:nenwa syo:zyoni bakato yobareta.
+Darekaga syo:zyoni syo:neno bakato yobaseta.
+Sono musumega sono syo:neno bakato yonda.
+Syo:nenwa syo:zyoni nanika ieta.
+Syo:zyoga syo:nenni nanika iwareta.
+Darekaga syo:nenni nanikao syo:zyoni iwaseta.
+Syo:nenga syo:zyoni nanika itta.
+Sono otokowa sono musumeni monogatario hanaseru.
+Monogatariga sono otokoniyotte musumeni hanasareta.
+Darekaga sono otokoni musumeni monogatario hanasaseta.
+Sono otokoga sono musumeni monogatario hanasita.
+Darekaga syo:nenni okaneo motomesaseta.
+Syo:zyono kotowa syo:nenni hanaseru.
+Sono danse:wa syo:nenni syo:zyono kotoo hanaseru.
+Syo:zyono kotoga danse:niyotte syo:nenni hanasareta.
+Syo:nenwa danse:ni syo:zyono kotoo hanasareta.
+Darekaga sono otokoni syo:nenni syo:zyono kotoo hanasaseta.
+Sono otokoga sono syo:nenni syo:zyono kotoo hanasita.
+Sono otokowa musume{to/ni} aeru.
+Darekaga sono otokoo musume{to/ni} awaseta.
+Sono otokoga musume{to/ni} atta.
+Danse:wa syo:zyoo oikakerareru.
+Syo:zyowa otokoni oikakerareta.
+Darekaga danse:ni syo:zyoo oikakesaseta.
+Sono otokoga sono musumeo oikaketa.
+Danse:wa syo:zyoni tuite ikeru.
+Syo:zyowa otokoni tuite korareta.
+Darekaga danse:o syo:zyoni tuite ikaseta.
+Sono otokoga sono musumeni tuite itta.
+Watasiwa sono syo:nentatio tetudaeru.
+Kodomotatiwa kareni tetudawareta.
+Hahawa watasini syo:nentatio tetudawaseta.
+Watasiwa syo:nentatio tetudatta.
+Ano syo:zyowa tasukerareru.
+Danse:niwa syo:zyoga tasukerareru.
+Syo:zyowa danse:ni tasukerareta.
+Sono musumega tasukatta.
+Darekaga danse:ni syo:zyoo tasukesaseta.
+Sono otokoga sono musumeo tasuketa.
+Sono otokowa higeo soreru.
+Higega otokoni sorareta.
+Darekaga sono otokoni higeo soraseta.
+Higega sorasattenai.
+Sono otokoga higeo sotta.
+Hahawa musumeni hukuo kiserareru.
+Musumewa hukuo kita.
+Titiwa hahani musumeni hukuo kisesaseta.
+Manekinga hukuo kiserasatte iru.
+Hahawa musumeni hukuo kiseta.
+Sono hukuwa araeru.
+Sono syo:zyowa hukuo araeru.
+Hukuwa syo:zyoni arawareta.
+Darekaga syo:zyoni hukuo arawaseta.
+Kono koppuwa arawasatta.
+Sono musumega hukuo aratta.
+Takutiwa sagaseru.
+Otokowa syo:neno sagaseru.
+Syo:nenga otokoniyotte sagasarete iru.
+Darekaga otokoni syo:neno sagasaseta.
+Sono otokoga sono syo:neno sagasite ita.
+Otoko{ga/wa} syo:nenno syo:rainituite kangaerareru.
+Byo:kino kansengenga kasitukito minnani kangaerarete iru.
+Darekaga otokoni syo:nenno syo:rainituite kangaesaseta.
+Sono otokoga sono syo:nenno syo:rainituite kangaeta.
+Sono syo:nenga sono otokoni sirarete iru.
+Sono musumega sono otokoni syo:nen{no kotoo/nituite} siraseta.
+Sono otokowa sono syo:neno sitteru.
+Tonarino onnanokoga sono syo:nenni sukarete iru.
+Sono syo:nenwa tonarino onnanokoga sukidatta.
+Ano syo:nenwa, okubyo:dakara, kowagaraserareru.
+Sono otokowa syo:nenwo kowagaraserareru.
+Syo:nenga otokoniyotte kowagarasareta.
+Syo:nenga otokoo kowagatta.
+Darekaga sono otokoni syo:neno kowagaraseaseta.
+Sono otokoga sono syo:neno kowagaraseta.
+Darekaga sono syo:nenni otokoo kowagaraseta.
+Sono otokowa syo:nenni kowagarareru.
+Syo:nenwa sono otokoga kowai.
+Sono syo:nenwa sono otokoo kowagatte ita.
+Tosio totta kumadakedo, imadani nioio kageru.
+Karewa inuni nioio kagaseta.
+Syo:nenwa kumani nioio kagareta.
+Kumawa syo:nenno nioio kaida.
+Yu:re:wa mieru.
+Sono danse:(ni)wa yu:re:ga mieru.
+Darekaga danse:ni syo:neno misaseta.
+Syo:nenwa otokoni mirareta.
+Syo:nenga mieta.
+Sono otokoga sono syo:neno mita.
+(Noromananode) ano otokowa dakitukeru.
+(Subasikkoinode) musumewa otokoni dakitukeru.
+Darekaga musumeo otokoni dakitukaseta.
+Otokoga musumeni dakitukareta.
+Sono musumega sono otokoni dakituita.
+Syo:nenwa otokoni okaneo motome(ra)reru.
+Otokoga syo:nenni okaneo motomerareta.
+Sono syo:nenga sono otokoni okaneo motometa.
+Ano kinokowa tabe(ra)reru.
+Ano onnanokowa natto:{o/ga} tabe(ra)reru.
+Darekaga syo:zyoni pano tabesaseta.
+Panwa onnanokoni taberareta.
+Sono musumega pano tabeta.
+a-u
+ame=ga hur-u
+ara-u
+asob-u
+dakituk-u
+de-te ik-u
+donar-u
+hakob-u
+hanas-u
+hane-ru
+hasir-u
+hikitigir-u
+hor-u
+huk-u
+i-u
+ik-u
+ita-i
+itam-u
+kag-u
+kake-ru
+kakus-u
+kanasi-i
+kanasim-u
+kangae-ru
+karyu:do=da
+kawak-u
+ki=ni ir-u
+kikoe-ru
+kir-u
+kise-ru
+korogar-u
+korogas-u
+koros-u
+kosikake-ru
+kowagar-u
+kowagarase-ru
+kure-ru
+mabataki=o su-ru
+mi-ru
+mise-ru
+mitas-u
+moe-ru
+mog-u
+motome-ru
+motteik-u
+muk-u
+nage-ru
+nobor-u
+nusum-u
+oikake-ru
+ok-u
+okur-u
+onaka=ga her-u
+onaka=o sukase-ru
+os-u
+osie-ru
+ryo:ri su-ru
+sagas-u
+sakeb-u
+samugar-u
+sawar-u
+seki=o su-ru
+sin-u
+sir-u
+sizum-u
+sizume-ru
+sor-u
+suki=da
+sum-u
+sur-u
+suwar-u
+tabe-ru
+tasuke-ru
+tatak-u
+tate-ru
+tetuda-u
+tor-u
+tug-u
+tui-te ik-u
+tum-u
+tunag-u
+uta-u
+wak-u
+wakas-u
+war-u
+wara-u
+yak-u
+yake-ru
+yar-u
+yob-u

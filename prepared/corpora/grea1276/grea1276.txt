@@ -1,0 +1,270 @@
+#(h)ach'ix-am
+#7amolooh
+#ja7aj
+#jech'
+#u-k'ux FOOT
+*(ix=)patiix
+*7ab'.iix
+*7ach.iij < **7aaty
+*7achib'il.a
+*7ahl
+*7ahq
+*7aj.iij < *7aaj
+*7aj=ty'a7.ooj
+*7ajmaq
+*7ak'axa
+*7al.a.x
+*7aq'.ut
+*7aq'oom
+*7ati7it
+*7atz
+*7aw.an
+*7ehr.e ~ *7ehr.a
+*7ety=7al.aal
+*7ihq
+*7ik'ooy
+*7ix=pa7ach
+*7ix=tohlook
+*7ohch'
+*7ooy.V.b'e ~ *7ooy.V.7e
+*7uhq
+*7uleew
+*7uul
+*7uxl.ab'
+*ABS-ERG-ya7 r-utz.iil u-Haty
+*ERG-ab'iin
+*ERG-muunh-aal
+*ERG-toxl
+*ERG-uk'.iin
+*Ha7 + versive
+*atyik'.a
+*b'aj.i
+*b'eh
+*b'iix
+*b'iq
+*b'oHl.a
+*b'oHl.aaj < **bohl.aanh
+*b'ol
+*ch'aab'
+*ch'aak or *ty'aak
+*ch'an or *ty'an
+*ch'aq
+*ch'ar ~ *ch'ir
+*ch'oop or *ty'oop
+*ch'op
+*ch'uut or *ty'uut
+*ch(')ub'
+*chak
+*chakach
+*char(.ar).e
+*chik
+*cho7 or *tyo7
+*chohl.aanh
+*chol.ob'a7
+*chooh or *tyooh
+*hup
+*ix=pin(=ko7k)
+*jas
+*jee7
+*jich' or *jity'
+*jo7 <= *7onh +o7nh
+*jooch' or *jooty'
+*jos.q'i
+*juch'
+*k'a..
+*k'ahaam
+*k'aht
+*k'am + rn
+*k'as-e7b'
+*k'el
+*k'oj.o
+*k'ol
+*k'ol.o7ch
+*k'ol.ok'.ik
+*k'u
+*k'uhl
+*k'uhl(.aanh)
+*k'ul.e7b'
+*k'ut.b'al
+*k'uul
+*k'uux
+*ka7=(7o)q'oob'
+*kaaty'
+*kam.isa.b'.al
+*kan.a
+*kan.ab'a7
+*kan.anh
+*kaq=xihk'
+*katy'.u
+*ket
+*kihr.a
+*kis.k'
+*kohs
+*koht
+*koj
+*kool
+*kot
+*kotz'
+*kun
+*kun.a.b'al
+*kux
+*kuy
+*kuyuty'
+*laab'-i t(z)ees
+*li7.loj
+*looq'
+*looq'.V
+*looq'.olaj
+*lootz
+*mahk
+*maj
+*majk'uy. etc
+*mat=q'aab'
+*mees
+*mes.a.b'.al
+*min
+*mol ERG-tyii7
+*molo..
+*muhx
+*mulul
+*muuch'
+*na7.oj.i
+*na7.ooj
+*nak'
+*naq' Haty
+*nik'.V
+*nim u-paam
+*nim-a ch'uumiil
+*nim.a
+*p'uus
+*pVtz'
+*pa7
+*pa7xlaq
+*paj
+*pak
+*palaw
+*paq
+*paq'
+*par=kiih
+*per...
+*pis
+*pixtuun
+*po7ot
+*pooch
+*pooq' ~ *puq'
+*poq'
+*poq'.pot
+*puur Ha7
+*q'ahiis
+*q'an(-V) Ha7
+*q'eq.u7um
+*q'oor 7ajn ~ *7ajn q'oor
+*qaaj
+*qaj
+*qor
+*r-eh < *r-ehty
+*r-el.e.b'.aal (kahoq=)7i7q'
+*r-ism-aal Haty
+*raab' ~ *raa7
+*raaq'
+*rah.i
+*rap
+*raq.oj chi7-VVj
+*re7
+*req'
+*rip
+*riq
+*sa=q'iinh
+*sa=q'oor
+*saal-a tu7lul
+*sak'
+*sam-a hib'
+*sanan
+*saq molob'
+*saq'uul
+*saq-V 7ism
+*saq-a q'oor
+*set
+*set.es.ik
+*si7ik
+*sihp
+*sihp.a
+*siiponh
+*siis
+*sik'aj
+*sik'i
+*sita7al
+*siwaan
+*sol
+*sot
+*suj.u.Vn
+*t'oy-oom
+*t'ub'
+*t'uq
+*tahq.e
+*tan
+*teh
+*ti7-ooj
+*tiij
+*tik vt
+*tim-VVl
+*tinaamit
+*to7
+*tohl
+*tok'
+*tok'ox
+*tokaan
+*toq'
+*tuhkur
+*tuhx
+*tun ty'ok
+*tuu7
+*ty'uu7 or *ch'uu7
+*tya+ r-i7nh
+*tya+ u-paam
+*tyiinh
+*tz'aaq
+*tz'aj
+*tz'ap.V
+*tz'aq.at
+*tz'ihk
+*tz'ite7
+*tzah
+*tzap.e7b'
+*tzih
+*tzij.o
+*u-paam q'ab'
+*wa7.i.b'.al
+*waw
+*wech' ~ *wach'
+*winaq kaab'
+*woh
+*wolqoti
+*woq
+*wul
+*xa ~ *xe
+*xa7an
+*xaar
+*xanan
+*xib'.i ~ *xi7.i
+*xohkaq'a(a)b'
+*xoht
+*xol.o.b'e
+*xuk
+*xuk.ul
+*xuk.ul.i.b'.al
+*xul.k'V..
+*xulaan-ik
+*xun
+*xuut'
+*ya7al
+*yak
+*yawaab'
+*yenh
+*yeq'
+*yoj
+*yol-ow
+*yunh
+*yut' ~ *yut
+caus
+etc.
