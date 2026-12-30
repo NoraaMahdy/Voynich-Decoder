@@ -1,0 +1,275 @@
+script,code_or_note,source
+Adlam,Adlm,ISO 15924
+Afaka,Afak,ISO 15924
+Caucasian Albanian,Aghb,ISO 15924
+"Ahom, Tai Ahom",Ahom,ISO 15924
+Arabic,Arab,ISO 15924
+Arabic (Nastaliq variant),Aran,ISO 15924
+Imperial Aramaic,Armi,ISO 15924
+Armenian,Armn,ISO 15924
+Avestan,Avst,ISO 15924
+Balinese,Bali,ISO 15924
+Bamum,Bamu,ISO 15924
+Bassa Vah,Bass,ISO 15924
+Batak,Batk,ISO 15924
+Bengali (Bangla),Beng,ISO 15924
+Beria Erfe,Berf,ISO 15924
+Bhaiksuki,Bhks,ISO 15924
+Blissymbols,Blis,ISO 15924
+Bopomofo,Bopo,ISO 15924
+Brahmi,Brah,ISO 15924
+Braille,Brai,ISO 15924
+Buginese,Bugi,ISO 15924
+Buhid,Buhd,ISO 15924
+Chakma,Cakm,ISO 15924
+Unified Canadian Aboriginal Syllabics,Cans,ISO 15924
+Carian,Cari,ISO 15924
+Cham,Cham,ISO 15924
+Cherokee,Cher,ISO 15924
+Chisoi,Chis,ISO 15924
+Chorasmian,Chrs,ISO 15924
+Cirth,Cirt,ISO 15924
+Coptic,Copt,ISO 15924
+Cypro-Minoan,Cpmn,ISO 15924
+Cypriot syllabary,Cprt,ISO 15924
+Cyrillic,Cyrl,ISO 15924
+Cyrillic (Old Church Slavonic variant),Cyrs,ISO 15924
+Devanagari (Nagari),Deva,ISO 15924
+Dives Akuru,Diak,ISO 15924
+Dogra,Dogr,ISO 15924
+Deseret (Mormon),Dsrt,ISO 15924
+"Duployan shorthand, Duployan stenography",Dupl,ISO 15924
+Egyptian demotic,Egyd,ISO 15924
+Egyptian hieratic,Egyh,ISO 15924
+Egyptian hieroglyphs,Egyp,ISO 15924
+Elbasan,Elba,ISO 15924
+Elymaic,Elym,ISO 15924
+Ethiopic (Geʻez),Ethi,ISO 15924
+Garay,Gara,ISO 15924
+Khutsuri (Asomtavruli and Nuskhuri),Geok,ISO 15924
+Georgian (Mkhedruli and Mtavruli),Geor,ISO 15924
+Glagolitic,Glag,ISO 15924
+Gunjala Gondi,Gong,ISO 15924
+Masaram Gondi,Gonm,ISO 15924
+Gothic,Goth,ISO 15924
+Grantha,Gran,ISO 15924
+Greek,Grek,ISO 15924
+Gujarati,Gujr,ISO 15924
+Gurung Khema,Gukh,ISO 15924
+Gurmukhi,Guru,ISO 15924
+Han with Bopomofo (alias for Han + Bopomofo),Hanb,ISO 15924
+"Hangul (Hangŭl, Hangeul)",Hang,ISO 15924
+"Han (Hanzi, Kanji, Hanja)",Hani,ISO 15924
+Hanunoo (Hanunóo),Hano,ISO 15924
+Han (Simplified variant),Hans,ISO 15924
+Han (Traditional variant),Hant,ISO 15924
+Hatran,Hatr,ISO 15924
+Hebrew,Hebr,ISO 15924
+Hiragana,Hira,ISO 15924
+"Anatolian Hieroglyphs (Luwian Hieroglyphs, Hittite Hieroglyphs)",Hluw,ISO 15924
+Pahawh Hmong,Hmng,ISO 15924
+Nyiakeng Puachue Hmong,Hmnp,ISO 15924
+Han (Traditional variant) with Latin (alias for Hant + Latn),Hntl,ISO 15924
+Japanese syllabaries (alias for Hiragana + Katakana),Hrkt,ISO 15924
+Old Hungarian (Hungarian Runic),Hung,ISO 15924
+Indus (Harappan),Inds,ISO 15924
+"Old Italic (Etruscan, Oscan, etc.)",Ital,ISO 15924
+Jamo (alias for Jamo subset of Hangul),Jamo,ISO 15924
+Javanese,Java,ISO 15924
+Japanese (alias for Han + Hiragana + Katakana),Jpan,ISO 15924
+Jurchen,Jurc,ISO 15924
+Kayah Li,Kali,ISO 15924
+Katakana,Kana,ISO 15924
+Kawi,Kawi,ISO 15924
+Kharoshthi,Khar,ISO 15924
+Khmer,Khmr,ISO 15924
+Khojki,Khoj,ISO 15924
+Khitan large script,Kitl,ISO 15924
+Khitan small script,Kits,ISO 15924
+Kannada,Knda,ISO 15924
+Korean (alias for Hangul + Han),Kore,ISO 15924
+Kpelle,Kpel,ISO 15924
+Kirat Rai,Krai,ISO 15924
+Kaithi,Kthi,ISO 15924
+Tai Tham (Lanna),Lana,ISO 15924
+Lao,Laoo,ISO 15924
+Latin (Fraktur variant),Latf,ISO 15924
+Latin (Gaelic variant),Latg,ISO 15924
+Latin,Latn,ISO 15924
+Leke,Leke,ISO 15924
+Lepcha (Róng),Lepc,ISO 15924
+Limbu,Limb,ISO 15924
+Linear A,Lina,ISO 15924
+Linear B,Linb,ISO 15924
+Lisu (Fraser),Lisu,ISO 15924
+Loma,Loma,ISO 15924
+Lycian,Lyci,ISO 15924
+Lydian,Lydi,ISO 15924
+Mahajani,Mahj,ISO 15924
+Makasar,Maka,ISO 15924
+"Mandaic, Mandaean",Mand,ISO 15924
+Manichaean,Mani,ISO 15924
+Marchen,Marc,ISO 15924
+Mayan hieroglyphs,Maya,ISO 15924
+"Medefaidrin (Oberi Okaime, Oberi Ɔkaimɛ)",Medf,ISO 15924
+Mende Kikakui,Mend,ISO 15924
+Meroitic Cursive,Merc,ISO 15924
+Meroitic Hieroglyphs,Mero,ISO 15924
+Malayalam,Mlym,ISO 15924
+"Modi, Moḍī",Modi,ISO 15924
+Mongolian,Mong,ISO 15924
+"Moon (Moon code, Moon script, Moon type)",Moon,ISO 15924
+"Mro, Mru",Mroo,ISO 15924
+"Meitei Mayek (Meithei, Meetei)",Mtei,ISO 15924
+Multani,Mult,ISO 15924
+Myanmar (Burmese),Mymr,ISO 15924
+Nag Mundari,Nagm,ISO 15924
+Nandinagari,Nand,ISO 15924
+Old North Arabian (Ancient North Arabian),Narb,ISO 15924
+Nabataean,Nbat,ISO 15924
+"Newa, Newar, Newari, Nepāla lipi",Newa,ISO 15924
+"Naxi Dongba (na²¹ɕi³³ to³³ba²¹, Nakhi Tomba)",Nkdb,ISO 15924
+"Naxi Geba (na²¹ɕi³³ gʌ²¹ba²¹, 'Na-'Khi ²Ggŏ-¹baw, Nakhi Geba)",Nkgb,ISO 15924
+N’Ko,Nkoo,ISO 15924
+Nüshu,Nshu,ISO 15924
+Ogham,Ogam,ISO 15924
+"Ol Chiki (Ol Cemet’, Ol, Santali)",Olck,ISO 15924
+Ol Onal,Onao,ISO 15924
+"Old Turkic, Orkhon Runic",Orkh,ISO 15924
+Oriya (Odia),Orya,ISO 15924
+Osage,Osge,ISO 15924
+Osmanya,Osma,ISO 15924
+Old Uyghur,Ougr,ISO 15924
+Palmyrene,Palm,ISO 15924
+Pau Cin Hau,Pauc,ISO 15924
+Proto-Cuneiform,Pcun,ISO 15924
+Proto-Elamite,Pelm,ISO 15924
+Old Permic,Perm,ISO 15924
+Phags-pa,Phag,ISO 15924
+Inscriptional Pahlavi,Phli,ISO 15924
+Psalter Pahlavi,Phlp,ISO 15924
+Book Pahlavi,Phlv,ISO 15924
+Phoenician,Phnx,ISO 15924
+Miao (Pollard),Plrd,ISO 15924
+Klingon (KLI pIqaD),Piqd,ISO 15924
+Inscriptional Parthian,Prti,ISO 15924
+Proto-Sinaitic,Psin,ISO 15924
+Reserved for private use (start),Qaaa,ISO 15924
+Reserved for private use (end),Qabx,ISO 15924
+Ranjana,Ranj,ISO 15924
+"Rejang (Redjang, Kaganga)",Rjng,ISO 15924
+Hanifi Rohingya,Rohg,ISO 15924
+Rongorongo,Roro,ISO 15924
+Runic,Runr,ISO 15924
+Samaritan,Samr,ISO 15924
+Sarati,Sara,ISO 15924
+Old South Arabian,Sarb,ISO 15924
+Saurashtra,Saur,ISO 15924
+(Small) Seal,Seal,ISO 15924
+SignWriting,Sgnw,ISO 15924
+Shavian (Shaw),Shaw,ISO 15924
+"Sharada, Śāradā",Shrd,ISO 15924
+Shuishu,Shui,ISO 15924
+"Siddham, Siddhaṃ, Siddhamātṛkā",Sidd,ISO 15924
+Sidetic,Sidt,ISO 15924
+"Khudawadi, Sindhi",Sind,ISO 15924
+Sinhala,Sinh,ISO 15924
+Sogdian,Sogd,ISO 15924
+Old Sogdian,Sogo,ISO 15924
+Sora Sompeng,Sora,ISO 15924
+Soyombo,Soyo,ISO 15924
+Sundanese,Sund,ISO 15924
+Sunuwar,Sunu,ISO 15924
+Syloti Nagri,Sylo,ISO 15924
+Syriac,Syrc,ISO 15924
+Syriac (Estrangelo variant),Syre,ISO 15924
+Syriac (Western variant),Syrj,ISO 15924
+Syriac (Eastern variant),Syrn,ISO 15924
+Tagbanwa,Tagb,ISO 15924
+"Takri, Ṭākrī, Ṭāṅkrī",Takr,ISO 15924
+Tai Le,Tale,ISO 15924
+New Tai Lue,Talu,ISO 15924
+Tamil,Taml,ISO 15924
+Tangut,Tang,ISO 15924
+Tai Viet,Tavt,ISO 15924
+Tai Yo,Tayo,ISO 15924
+Telugu,Telu,ISO 15924
+Tengwar,Teng,ISO 15924
+Tifinagh (Berber),Tfng,ISO 15924
+"Tagalog (Baybayin, Alibata)",Tglg,ISO 15924
+Thaana,Thaa,ISO 15924
+Thai,Thai,ISO 15924
+Tibetan,Tibt,ISO 15924
+Tirhuta,Tirh,ISO 15924
+Tangsa,Tnsa,ISO 15924
+Todhri,Todr,ISO 15924
+Tolong Siki,Tols,ISO 15924
+Toto,Toto,ISO 15924
+Tulu-Tigalari,Tutg,ISO 15924
+Ugaritic,Ugar,ISO 15924
+Vai,Vaii,ISO 15924
+Visible Speech,Visp,ISO 15924
+Vithkuqi,Vith,ISO 15924
+Warang Citi (Varang Kshiti),Wara,ISO 15924
+Wancho,Wcho,ISO 15924
+Woleai,Wole,ISO 15924
+Old Persian,Xpeo,ISO 15924
+"Cuneiform, Sumero-Akkadian",Xsux,ISO 15924
+Yezidi,Yezi,ISO 15924
+Yi,Yiii,ISO 15924
+"Zanabazar Square (Zanabazarin Dörböljin Useg, Xewtee Dörböljin Bicig, Horizontal Square Script)",Zanb,ISO 15924
+Code for inherited script,Zinh,ISO 15924
+Mathematical notation,Zmth,ISO 15924
+Symbols (Emoji variant),Zsye,ISO 15924
+Symbols,Zsym,ISO 15924
+Code for unwritten documents,Zxxx,ISO 15924
+Code for undetermined script,Zyyy,ISO 15924
+Code for uncoded script,Zzzz,ISO 15924
+Jiahu symbols,"[[Peiligang culture]], {{circa|6600|6200 BCE}}.<ref>{{cite book",Wikipedia undeciphered (secondary)
+Damaidi symbols,"[[Damaidi]], earliest estimated dates range from the [[Paleolithic]] to approximately 3000 years ago.{{citation needed|d",Wikipedia undeciphered (secondary)
+Dadiwan symbols,"[[Dadiwan]], {{circa|5800|5400 BCE}}.{{citation needed|date=February 2026}}",Wikipedia undeciphered (secondary)
+Banpo symbols,"[[Yangshao culture]], 5th millennium BCE.<ref>{{cite book",Wikipedia undeciphered (secondary)
+Jiangzhai symbols,"[[Yangshao culture]], 4th millennium BCE.{{citation needed|date=February 2026}}",Wikipedia undeciphered (secondary)
+Dawenkou symbols,"[[Dawenkou culture]], {{circa|2800|2500 BCE}}.<ref>{{cite book",Wikipedia undeciphered (secondary)
+Longshan symbols,"[[Longshan culture]], {{circa|2500|1900 BCE}}.<ref name=""Tan"">{{cite book",Wikipedia undeciphered (secondary)
+Wucheng symbols,"[[Wucheng culture]], China, {{circa|1600 BCE}}.{{citation needed|date=February 2026}}",Wikipedia undeciphered (secondary)
+Sawgoek,"[[Guangxi]], China; reported as possible proto-writing or writing in some local traditions and secondary sources; status",Wikipedia undeciphered (secondary)
+Vinča symbols,"[[Neolithic Europe]] (Central and Southeastern Europe), {{circa|4500|4000 BCE}}. Often treated as proto-writing or symbo",Wikipedia undeciphered (secondary)
+Indus script,{{circa|2800|1900 BCE}}.<ref>{{cite journal,Wikipedia undeciphered (secondary)
+Vikramkhol Cave Inscription,{{circa|1500 BCE}}.{{citation needed|date=February 2026}},Wikipedia undeciphered (secondary)
+Megalithic graffiti symbols,"{{circa|1000 BCE|300 CE}}; proposed as possible writing and sometimes hypothesized as related to the Indus tradition, th",Wikipedia undeciphered (secondary)
+Pushkarasari script,"[[Gandhara]], 3rd century BCE to 8th century CE.{{citation needed|date=February 2026}}",Wikipedia undeciphered (secondary)
+Shankhalipi,{{circa|4th|8th}} century CE.{{citation needed|date=February 2026}},Wikipedia undeciphered (secondary)
+Proto-Elamite script,{{circa|3100|2900 BCE}}.<ref>{{cite journal,Wikipedia undeciphered (secondary)
+Byblos syllabary,"Byblos, {{circa|1700 BCE}}.<ref>{{Cite web |title=The Byblos syllabary |url=https://www.abjads.org/byblos-syllabary/}}</",Wikipedia undeciphered (secondary)
+Proto-Sinaitic script,A catchall term for a corpus of inscriptions only 400 characters long from [[Serabit el-Khadim|Serabit El-Khadim]] and o,Wikipedia undeciphered (secondary)
+Trojan script,Troy (Early Bronze Age); status disputed and it is unclear whether the marks constitute a single writing system or writi,Wikipedia undeciphered (secondary)
+Ba–Shu scripts,5th to 4th century BCE.{{citation needed|date=February 2026}},Wikipedia undeciphered (secondary)
+Khitan large script,"and [[Khitan small script]] – [[Khitan language|Khitan]], 10th century; partially understood but not fully deciphered.{{",Wikipedia undeciphered (secondary)
+Singapore Stone,"fragment of a [[sandstone]] slab inscribed with an ancient Southeast Asian script, possibly [[Old Javanese language|Old ",Wikipedia undeciphered (secondary)
+Issyk inscription,"Kazakhstan, {{circa|4th century BCE}}.<ref name=""Bonmann et al."">{{Cite journal |last1=Bonmann |first1=Svenja |last2=Hal",Wikipedia undeciphered (secondary)
+Kushan script,"{{circa|2nd century BCE|7th century CE}}; partially deciphered, with recent proposals identifying a substantial portion ",Wikipedia undeciphered (secondary)
+Cretan hieroglyphs,{{circa|2100 BCE}}.<ref>{{cite book,Wikipedia undeciphered (secondary)
+Linear A,"{{circa|1800|1450 BCE}}; the sign values are often transcribed using correspondences with [[Linear B]], but the underlyi",Wikipedia undeciphered (secondary)
+Phaistos Disc,"{{circa|1850|1300 BCE}}; no consensus decipherment, though numerous proposals exist.<ref>{{cite book",Wikipedia undeciphered (secondary)
+Cypro-Minoan syllabary,"{{circa|1550 BCE}}.<ref name=""Palaima"">{{cite book",Wikipedia undeciphered (secondary)
+Grakliani Hill,"[[Grakliani Hill]], {{circa|11th|10th century BCE}}.<ref name=""NatGeo"">{{cite web|url=http://news.nationalgeographic.com",Wikipedia undeciphered (secondary)
+Paleohispanic scripts,"several scripts are partly deciphered (sign values largely known), but many inscriptions and underlying languages remain",Wikipedia undeciphered (secondary)
+Sitovo inscription,{{circa|300|100 BCE}}.<ref>{{cite journal,Wikipedia undeciphered (secondary)
+Newton Stone,"{{circa|6th|7th century AD}}; Pictish stone containing two inscriptions, one [[Ogham]] and another in an unknown writing",Wikipedia undeciphered (secondary)
+Alekanovo inscription,{{circa|10th|11th century CE}}.{{citation needed|date=February 2026}},Wikipedia undeciphered (secondary)
+Rohonc Codex,17th–19th centuries.{{citation needed|date=February 2026}},Wikipedia undeciphered (secondary)
+Voynich manuscript,radiocarbon dated (parchment) to the early 15th century.<ref>{{cite web,Wikipedia undeciphered (secondary)
+The Starving of Saqqara,a privately held sculpture claimed to be ancient and bearing an unidentified inscription; provenance and authenticity ha,Wikipedia undeciphered (secondary)
+Wadi el-Hol inscriptions,"Egypt; early alphabetic inscriptions (often dated to the late Middle Kingdom, roughly early 2nd millennium BCE) with pro",Wikipedia undeciphered (secondary)
+Eghap script,"[[Cameroon]], {{circa|1900}}; partially deciphered.{{citation needed|date=February 2026}}",Wikipedia undeciphered (secondary)
+Ancient inscriptions in Somalia,inscriptions reported on ''Taalo Tiiriyaad'' structures; independent archaeological verification and interpretation vary,Wikipedia undeciphered (secondary)
+Quipu,Knotted-cord recording devices used in the [[Inca Empire]] and by several earlier Andean societies such as the [[Wari cu,Wikipedia undeciphered (secondary)
+Olmec hieroglyphs,"{{circa|1000|400 BCE}}; sometimes proposed as a ""mother script"" of other Mesoamerican writing systems, though the eviden",Wikipedia undeciphered (secondary)
+Zapotec script,"{{circa|500 BCE|800 CE}}; often described as logosyllabic, with varying degrees of interpretation.<ref>{{Cite book |last",Wikipedia undeciphered (secondary)
+Isthmian script,"{{circa|400 BCE|500 CE}}; partial readings have been proposed, but the overall decipherment remains disputed.<ref>{{Cite",Wikipedia undeciphered (secondary)
+Mesoamerican writing systems,[[Mesoamerican chronology|Late Preclassic]]; often proposed as related to Isthmian traditions and later Lowland Maya dev,Wikipedia undeciphered (secondary)
+Mesoamerican writing systems,{{circa|100 BCE|700 CE}}; sometimes described as partially logosyllabary and partially a pictography; its relationship t,Wikipedia undeciphered (secondary)
+Cotzumalhuapa,{{circa|0|1000 CE}}; sometimes discussed as influenced by Teotihuacan and Lowland Maya traditions; seemingly of autonomo,Wikipedia undeciphered (secondary)
+Mesoamerican chronology,"hieroglyphs of [[Xochicalco]], [[Cacaxtla]], [[Teotenango]], [[Tula (Mesoamerican site)|Tula]] and [[Chichen Itza|Chiché",Wikipedia undeciphered (secondary)
+Rongorongo,[[Rapa Nui language|Rapa Nui]]. Attested by the 19th century; often hypothesized to encode language but remains undeciph,Wikipedia undeciphered (secondary)

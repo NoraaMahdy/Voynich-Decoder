@@ -1,0 +1,5 @@
+#REDIRECT [[List of languages by first written account]]
+
+{{Redirect category shell|
+{{R from move}}
+}}

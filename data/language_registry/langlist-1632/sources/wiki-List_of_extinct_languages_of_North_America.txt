@@ -1,0 +1,1700 @@
+{{Short description|none}}
+{{Multiple issues|
+{{More citations needed|date=July 2023}}
+{{Sources exist|date=July 2023}}
+}}
+[[File:North America satellite orthographic.jpg|200px|right]]
+{{Language Endangerment status}}
+This article is a list of [[language]]s and [[dialect]]s that have [[Language death|no native speakers]], no [[Historical language|spoken descendants]], and that diverged from their parent language in North America. Most of these languages are languages of former [[Indigenous peoples of the Americas|Native American]] tribes.
+
+There are 220 [[Indigenous languages of the Americas|Indigenous]], 2 [[Creole language|Creole]], 3 [[Languages of Europe|European]], 5 [[Sign language|Sign]] and 13 [[Pidgin]] languages listed. In total 243 languages.
+
+==Canada==
+'''Indigenous languages'''
+{| class="wikitable sortable"
+|-
+!Language name
+!Language family
+!Extinction date
+!Notes
+!References
+|-
+|[[Beothuk language|Beothuk]]
+|[[Unclassified language|unclassified]]
+|6 June 1829
+|
+|<ref name=globe>{{cite news |title=DNA deepens mystery of lost Beothuk people in Newfoundland| author=Ivan Semeniuk |date=October 13, 2017 |page=A1 |publisher=Globe and Mail}}</ref>
+|-
+|[[Laurentian language|Laurentian]]
+|[[Iroquoian languages|Iroquoian]]
+|late 16th century
+|
+|<ref>{{cite journal |last=Pendergast |first=James F. |title=The Confusing Identities Attributed to Stadacona and Hochelaga |date=January 1998 |journal=Journal of Canadian Studies |volume=32 |page=149 }}</ref>
+|-
+|[[Neutral Huron language|Neutral Huron]]
+|[[Iroquoian languages|Iroquoian]]
+|1671
+|
+|<ref>[https://www.thecanadianencyclopedia.ca/en/article/neutral "The Neutral Confederacy"]. ''The Canadian Encyclopedia''</ref>
+|-
+|[[Nicola language|Nicola]]
+|[[Na-Dene languages|Na-Dene]]
+|early 20th century
+|
+|<ref>{{Cite web|url=https://www.ydli.org/langs/nicola.htm|title = The Nicola Language}}</ref>
+|-
+|[[Pentlatch language|Pentlatch]]
+|[[Salishan languages|Salishan]]
+|1940
+|Revival attempts underway
+|<ref>{{Cite web |title=Maclean's - November 2020 |url=https://magazine.macleans.ca/share/article/2895581a-89e4-45c9-a537-b0511fe1cfcf/c59ce1ca-9ade-4366-9392-d50e34575f12?fbclid=IwAR0m3INF8uh5Qw_qoFU1hcUkO-XFEDZw4DLDChDDbjJ5IlSxAWq7kyeviv0 |access-date=2022-10-03 |website=magazine.macleans.ca |language=en}}</ref>
+|-
+|[[Petun]]
+|[[Iroquoian languages|Iroquoian]]
+|17th century
+|
+|<ref name="McMillanYellowhorn">{{cite book |last1=McMillan |first1=Alan D. |last2=Yellowhorn |first2=Eldon |year=2004 |title=First Peoples In Canada |publisher=[[Douglas & McIntyre]] |edition=3rd |url=https://books.google.com/books?id=tvSrEUFH3vkC&pg=PA77 |isbn=1-55365-053-0 }}</ref>
+|-
+|[[Tagish language|Tagish]]
+|[[Na-Dene languages|Na-Dene]]
+|2008
+|
+|<ref>{{cite web |url=http://www.ynlc.ca/materials/lessons/wrenl/author.html |url-status=dead |archive-url=https://web.archive.org/web/20110524110558/http://www.ynlc.ca/materials/lessons/wrenl/author.html |archive-date=2011-05-24 |title=Lucy Wren • Biography}}</ref>
+|-
+|[[Southern Tsimshian dialect|Southern Tsimshian]]
+|[[Tsimshianic languages|Tsimshianic]]
+|2013
+|Revival attempts underway
+|<ref name="BCreport2">{{cite report |url=https://fpcc.ca/wp-content/uploads/2020/07/FPCC-LanguageReport-180716-WEB.pdf |title=Report on the status of B.C. First Nations Languages |last1=Dunlop |first1=Britt |last2=Gessner |first2=Suzanne |last3=Herbert |first3=Tracey |last4=Parker |first4=Aliana |publisher=First People's Cultural Council |edition=3rd |year=2018}}</ref>
+|}
+'''European language dialects'''
+{| class="wikitable sortable"
+|-
+!Language or dialect name
+!Dialect parent language
+!Language family
+!Extinction date
+!Notes
+!References
+|-
+|[[Newfoundland Irish]]
+|[[Irish language|Irish]]
+|[[Indo-European languages|Indo-European]]
+|20th century 
+|
+|<ref name="heritage language">{{Cite web |title=Language: Irish Gaelic |url=https://www.heritage.nf.ca/articles/society/language.php |access-date=2023-02-10 |website=Newfoundland and Labrador Heritage.}}</ref>
+|}
+'''[[Pidgin]] languages'''
+{| class="wikitable sortable"
+|-
+!Language name
+!Pidgin parent language(s)
+!Extinction date
+!Notes
+!References
+|-
+|[[Algonquian–Basque pidgin]]
+|[[Basque language|Basque]], [[Algonquian languages|Algonquian]]
+|approx. 1711
+|
+|<ref name="Bakker 1989">{{cite journal |last=Bakker |first=Peter |date=Fall–Winter 1989 |title='The Language of the Coast Tribes is Half Basque': A Basque-American Indian Pidgin in Use between Europeans and Native Americans in North America, ca. 1540-ca. 1640 |journal=Anthropological Linguistics |publisher=Trustees of Indiana University |volume=31 |number=3/4 |pages=117–147 |jstor=30027995}}</ref>
+|-
+|[[Haida Jargon]]
+|[[Haida language|Haida]]
+|1830s
+|
+|<ref name=Campbell1997>Lyle Campbell (1997) ''American Indian Languages'', p.  24</ref>
+|-
+|[[Inuktitut-English Pidgin]]
+|[[Inuktitut]], [[English language|English]]
+|1960s
+|
+|<ref>Marianne Mithun (2001) ''The Languages of Native North America'', p 595</ref>
+|-
+|[[Labrador Inuit Pidgin French]]
+|[[French language|French]], [[Inuktitut]]
+|18th century
+|
+|<ref>{{Cite book |last1=Arends |first1=Jacques |url=https://books.google.com/books?id=IGEiKkpNP-gC |title=Pidgins and Creoles: An Introduction |last2=Muysken |first2=Pieter |last3=Smith |first3=Norval |date=1995 |publisher=John Benjamins Publishing |isbn=978-90-272-5236-4 |pages=139 |language=en}}</ref>
+
+|-
+|[[Nootka Jargon]]
+|[[Nuu-chah-nulth language|Nuu-chah-nulth]]
+|(date missing)
+|
+|
+|-
+|[[Slavey Jargon]]
+|[[Slavey language|Slavey]], [[French language|French]]
+|19th century
+|
+|<ref name=":Rubbaboo">{{Cite journal|last=Mishler|first=Craig|date=2008-09-17|title='That's a Rubbaboo'|url=http://dx.doi.org/10.1075/jpcl.23.2.04mis|journal=Journal of Pidgin and Creole Languages|volume=23|issue=2|pages=264–287|doi=10.1075/jpcl.23.2.04mis|issn=0920-9034|url-access=subscription}}</ref>
+|}
+
+==Caribbean==
+'''Indigenous languages'''
+ {| class="wikitable sortable"
+|-
+!Language name
+!Language family
+!Extinction date
+!Locations
+!References
+|-
+|[[Caquetio language|Caquetio]]
+|[[Arawakan languages|Arawakan]]
+|1862
+|[[ABC islands (Leeward Antilles)]]
+|<ref>{{Cite web |title=The First Inhabitants of Aruba |url=http://www.namaruba.org/_media/first-inhabitants.pdf |url-status=dead |archive-url=https://web.archive.org/web/20131013105134/http://www.namaruba.org/_media/first-inhabitants.pdf |archive-date=2013-10-13 |access-date=2014-12-26 |publisher=The National Archaeological Museum Aruba |language=en}}</ref>
+|-
+|[[Ciguayo language|Ciguayo]]
+|[[Unclassified language|unclassified]]
+|16th century
+|[[Hispaniola]]
+|<ref>{{cite journal | url=http://www.h-net.org/reviews/showrev.php?id=11101 | title=Following Linguistic Trails across Half a Millennium Provides New Answers to Old Questions | author=Guitar, Lynne | journal=H-LatAm (H-Net) | year=2005}}</ref>
+|-
+|[[Guanahatabey language|Guanahatabey]]
+|[[Unclassified language|unclassified]]
+|16th century
+|[[Cuba]]
+|<ref>{{cite book |last1= Granberry |first1= Julian|last2= Vescelius |first2= Gary|date= 1992 |title= Languages of the Pre-Columbian Antilles |url= https://books.google.com/books?id=dAD_O9tQJqkC&q=granberry+and+vescelius |publisher= University of Alabama Press |isbn= 081735123X }}</ref>
+|-
+|[[Kalinago language|Kalinago]]/Island Carib/Iñeri
+|[[Arawakan languages|Arawakan]]
+|1920s
+|[[Windward Islands]] ([[Guadeloupe]] to [[Grenada]], except [[Barbados]])
+|<ref>{{Cite book |last=Taylor |first=Douglas MacRae |title=Languages of the West Indies |date=1977 |publisher=Johns Hopkins University Press |isbn=978-0-8018-1729-8 |series=Johns Hopkins studies in Atlantic history and culture |location=Baltimore}}</ref>
+|-
+|[[Macorix language|Macorix]]
+|[[Unclassified language|unclassified]]
+|16th century
+|[[Hispaniola]]
+|<ref name="Wilson">{{cite conference | url=http://uts.cc.utexas.edu/~swilson/wilson_iaca99.html | title=Cultural Pluralism and the Emergence of Complex Society in the Greater Antilles | publisher=University of Texas, Department of Anthropology | access-date=January 31, 2016 | author=Wilson, Samuel M. | year=1999 | conference=XVIII International Congress for Caribbean Archaeology | location=St. George's, Grenada | archive-date=March 30, 2015 | archive-url=https://web.archive.org/web/20150330035807/http://uts.cc.utexas.edu/~swilson/wilson_iaca99.html | url-status=dead }}</ref>
+|-
+|[[Shebayo language|Shebayo]]
+|[[Arawakan languages|Arawakan]]
+|attested 17th century
+|[[Trinidad]]
+|<ref name=":She">{{Cite book |last1=Laet |first1=Johannes : de |url=https://books.google.com/books?id=xLF8OiAonjIC |title=Nouus orbis seu Descriptionis Indiae occidentalis libri 18. Authore Ioanne de Laet Antuerp. nouis tabulis geographicis et variis animantium, plantarum fructuumque iconibus illustrati |last2=Dusent |first2=Cornelis Claessen |date=1633 |publisher=apud Elzevirios |pages=642 |language=la}}</ref>
+|-
+|[[Taíno language|Taíno]]
+|[[Arawakan languages|Arawakan]]
+|17th century
+|Widespread throughout [[Caribbean]] 
+|<ref name="Aikhenvald1">{{cite book |last=Aikhenvald |first=Alexandra Y. |author-link=Alexandra Aikhenvald |title=The Languages of the Amazon |publisher=[[Oxford University Press]] |page=31|location=Oxford |date=2012}}</ref>
+|-
+|[[Yao language (Cariban)|Yao]]
+|[[Cariban languages|Cariban]]
+|17th century
+|[[Trinidad]], [[French Guiana]]
+|<ref>Tassinari (2003) ''No Bom da Festa'', p 122–125</ref>
+|}
+
+==Central America==
+'''Indigenous languages'''
+{| class="wikitable sortable"
+|-
+!Language name
+!Language family
+!Extinction date
+!Locations
+!References
+|-
+|[[Alagüilac language|Alagüilac]]
+|[[Unclassified language|unclassified]]
+|before 16th century
+|[[Guatemala]]
+|
+|-
+|[[Cacaopera language|Cacaopera]]
+|[[Misumalpan languages|Misumalpan]]
+|20th century
+|[[El Salvador]]
+|
+|-
+|[[Chiquimulilla language|Chiquimulilla]]
+|[[Xincan languages|Xincan]]
+|1996
+|[[Guatemala]]
+|
+|-
+|[[Chʼoltiʼ language|Chʼoltiʼ]]
+|[[Mayan languages|Mayan]]
+|late 18th century
+|[[Guatemala]], [[Belize]]
+|
+|-
+|[[Corobicí language|Corobicí]]
+|[[Chibchan languages|Chibchan]]
+|(date missing)
+|[[Costa Rica]]
+|
+|-
+|[[Cueva language|Cueva]]
+|[[Unclassified language|unclassified]] ([[Choco languages|Choco]]?)
+|by 1535
+|[[Panama]]
+|<ref>{{Cite journal |last=Constela Umaña |first=Adolfo |last2=Margery Peña |first2=Enrique |date=2015-08-31 |title=Elementos de fonología comparada Chocó* |url=https://revistas.ucr.ac.cr/index.php/filyling/article/view/20972 |journal=Revista de Filología y Lingüística de la Universidad de Costa Rica |volume=17 |issue=1-2 |pages=137 |doi=10.15517/rfl.v17i1-2.20972 |issn=2215-2628|doi-access=free }}</ref>
+|-
+|[[Dorasque language|Dorasque]]
+|[[Chibchan languages|Chibchan]]
+|(date missing)
+|[[Panama]]
+|
+|-
+|[[Huetar language|Huetar]]
+|[[Chibchan languages|Chibchan]]
+|17th century
+|[[Costa Rica]]
+|
+|-
+|[[Guazacapán language|Guazacapán]]
+|[[Xincan languages|Xincan]]
+|1997
+|[[Guatemala]]
+|
+|-
+|[[Jumaytepeque language|Jumaytepeque]]
+|[[Xincan languages|Xincan]]
+|1997
+|[[Guatemala]]
+|
+|-
+|[[Honduran Lenca]]
+|[[Lencan languages|Lencan]]
+|20th century
+|[[Honduras]], [[El Salvador]]
+|
+|-
+|[[Mangue language|Mangue]]/Chorotega
+|[[Oto-Manguean languages|Oto-Manguean]]
+|19th century
+|[[Nicaragua]], [[Honduras]], and [[Costa Rica]]
+|
+|-
+|[[Matagalpa language|Matagalpa]]
+|[[Misumalpan languages|Misumalpan]]
+|1997
+|[[Nicaragua]]
+|
+|-
+|[[Sinacantán language|Sinacantán]]
+|[[Xincan languages|Xincan]]
+|20th century
+|[[Guatemala]]
+|
+|-
+|[[Subtiaba language|Subtiaba]]
+|[[Oto-Manguean languages|Oto-Manguean]]
+|20th century
+|[[Nicaragua]]
+|
+|-
+|[[Voto language|Voto]]
+|[[Chibchan languages|Chibchan]]
+|(date missing)
+|[[Costa Rica]]
+|
+|-
+|[[Western Jicaque language|Western Jicaque]]
+|[[Jicaquean languages|Jicaquean]]
+|late 19th centuery
+|[[Honduras]]
+|
+|-
+|[[Yupiltepeque language|Yupiltepeque]]
+|[[Xincan languages|Xincan]]
+|1920s
+|[[Guatemala]]
+|
+|}
+
+===Sign languages===
+{| class="wikitable sortable"
+|-
+!Language name
+!Extinction date
+!References
+|-
+|[[Bribri Sign Language]]
+|by 1991
+|
+|}
+
+==Greenland==
+'''European language dialects'''
+{| class="wikitable sortable"
+|-
+!Language name
+!Language family
+!Extinction date
+!Notes
+!References
+|-
+|[[Greenlandic Norse]]
+|[[North Germanic language|North Germanic]]
+|late 15th or early 16th century
+|
+|<ref>Hagland, Jan Ragnar (2002). "Language loss and destandardization in the Late Middle Ages and Early Modern Times". In ''The Nordic Languages : An International Handbook of the History of the North Germanic Languages : Volume 2'', pp. 1233–1237. {{ISBN|311017149X}}</ref>
+|}
+'''[[Pidgin]] languages'''
+{| class="wikitable sortable"
+|-
+!Language name
+!Pidgin parent language(s)
+!Extinction date
+!Notes
+!References
+|-
+|[[West Greenlandic Pidgin]] 
+|[[Greenlandic language|Greenlandic]]
+|19th century
+|
+|<ref>Hein van der Voort, "Eskimo pidgin", in Arends, Muysken, & Smith (eds), 1995, ''Pidgins and Creoles: an introduction''</ref>
+|}
+
+==Mexico==
+'''Indigenous languages'''
+{| class="wikitable sortable"
+|-
+!Language or dialect name
+!Dialect parent language
+!Language family
+!Extinction date
+!Notes
+!References
+|-
+|[[Acaxee]]
+|
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|17–18th century
+|
+|
+|-
+|[[Cabil language|Cabil]]
+|
+|[[Mayan languages|Mayan]]
+|(date missing)
+|May be [[Chicomuceltec language|Chicomuceltec]]
+|
+|-
+|[[Cazcan language|Cazcan]]/Caxcan/Kaskán
+|
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|16th or 17th century
+|
+|
+|-
+|[[Chiapanec language|Chiapanec]]
+|
+|[[Oto-Manguean languages|Oto-Manguean]]
+|20th century
+|
+|
+|-
+|[[Chicomuceltec language|Chicomuceltec]]
+|
+|[[Mayan language|Mayan]]
+|1970s or 1980s
+|
+|
+|-
+|[[Guerrero Chontal language|Chontal of Guerrero]]
+|
+|[[Unclassified languages|unclassified]]
+|After 1687
+|
+|-
+|[[Chumbia language|Chumbia]]
+|
+|[[Unclassified languages|unclassified]]
+|(date missing)
+|
+|-
+|[[Coca language|Coca]]
+|
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|(date missing)
+|
+|
+|-
+|[[Cochimí language|Cochimí]]
+|
+|[[Yuman–Cochimí languages|Yuman–Cochimí]]
+|early 20th century
+|
+|
+|-
+|[[Comecrudo language|Comecrudo]]
+|
+|[[Comecrudan languages|Comecrudan]]
+|19th century
+|
+|
+|-
+|[[Cuitlatec language|Cuitlatec]]/Cuitlateco
+|
+|[[Language isolate]]
+|1960s
+|
+|
+|-
+|[[Classical Nahuatl|Classical Náhuatl]]
+|[[Nahuatl]]
+|[[Uto-Aztecan language|Uto-Aztecan]]
+| late 16th century
+|used as the ''[[lingua franca]]'' of the [[Aztec Empire]] until its collapse
+|-
+|[[Eudeve language|Eudeve]]
+|
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|1930s
+|
+|
+|-
+|[[Guachichil language|Guachichil]]
+|
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|17th century
+|
+|
+|-
+|[[Mamulique language|Mamulique]]
+|
+|[[Comecrudan languages|Comecrudan]]
+|19th century
+|
+|
+|-
+|[[Maratino language|Maratino]]
+|
+|[[Unclassified language|unclassified]]
+|(date missing)
+|
+|
+|-
+|[[Monqui language|Monqui]]
+|
+|[[Unclassified language|unclassified]]
+|(date missing)
+|
+|
+|-
+|[[Naolan language|Naolan]]
+|
+|[[Unclassified language|unclassified]]
+|1950s
+|
+|
+|-
+|[[Otomi language (Jalisco)|Otomi (Jalisco)]]
+|
+|[[Unclassified language|unclassified]]
+|(date missing)
+|
+|
+|-
+|[[Quinigua language|Quinigua]]
+|
+|[[Unclassified language|unclassified]]
+|(date missing)
+|
+|
+|-
+|[[Pame languages|Southern Pame]]
+|[[Pame languages|Pame]]
+|[[Oto-Manguean language|Oto-Manguean]]
+|mid 20th century
+|
+|
+|-
+|[[Pericú language|Pericú]]
+|
+|[[Unclassified language|unclassified]]
+|before 1800
+|
+|
+|-
+|[[Pochutec language|Pochutec]]
+|
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|20th century
+|
+|
+|-
+|[[Solteco Zapotec]]
+|[[Zapotec languages|Zapotec]]
+|[[Oto-Manguean languages|Oto-Manguean]]
+|19th century
+|
+|
+|-
+|[[Tapachultec language|Tapachultec]]
+|
+|[[Mixe–Zoque languages|Mixe–Zoque]]
+|1930s
+|
+|
+|-
+|[[Teojomulco Chatino]]
+|[[Chatino language|Chatino]]
+|[[Oto-Manguean languages|Oto-Manguean]]
+|early 20th century
+|
+|
+|-
+|[[Tepecano language|Tepecano]]
+|
+|[[Uto-Aztecan language|Uto-Aztecan]]
+|20th century
+|
+|
+|-
+|[[Tequistlatec language|Tequistlatec]]
+|
+|[[Tequistlatecan languages|Tequistlatecan]]
+|(date missing)
+|
+|
+|-
+|[[Tubar language|Tubar]]
+|
+|[[Uto-Aztecan language|Uto-Aztecan]]
+|20th century
+|
+|
+|-
+|[[Waikuri language|Waikuri]]
+|
+|[[Unclassified language|unclassified]]
+|before 1800
+|
+|
+|-
+|[[Xiximes|Xixime]]
+|
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|17–18th century
+|
+|
+|-
+|[[Zacateco language|Zacateco]]
+|
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|(date missing)
+|
+|
+|-
+|[[Zapotec language (Jalisco)|Zapotec (Jalisco)]]
+|
+|[[Unclassified language|unclassified]]
+|(date missing)
+|
+|
+|}
+
+==United States==
+===Indigenous languages===
+{| class="wikitable sortable"
+|-
+!Language or dialect name
+!Language family
+!Extinction date
+!Notes
+!References
+|-
+|[[Achumawi language|Achumawi]]
+|[[Palaihnihan languages|Palaihnihan]]
+|2013
+|Revival attempts underway
+|
+|-
+|[[Adai language|Adai]]
+|[[Unclassified language|unclassified]]
+|19th century 
+|
+|
+|-
+|[[Ais language|Ais]]
+|[[Unclassified language|unclassified]]
+|18th century
+|
+|
+|-
+|[[Carolina Algonquian language|Carolina Algonquian]]/Pamlico/Croatoan
+|[[Algic languages|Algic]]
+|1790s
+|
+|
+|-
+|[[Alsea language|Alsea]]/Yaquina 
+|[[Language isolate]]
+|1942
+|Alsea and Yaquina are thought to be either two related languages or two dialects of the same language
+|
+|-
+|[[Apalachee language|Apalachee]]
+|[[Muskogean languages|Muskogean]]
+|18th century
+|Revival attempts underway
+|
+|-
+|[[Aranama language|Aranama]]
+|[[Unclassified language|unclassified]]
+|19th century
+|
+|
+|-
+|[[Atakapa language|Atakapa]]
+|[[Language isolate]]
+|20th century
+|
+|
+|-
+|[[Gros Ventre language|Atsina]]/Gros Ventre
+|[[Algic languages|Algic]]
+|2007
+|Revival attempts underway
+|
+|-
+|[[Atsugewi language|Atsugewi]]
+|[[Palaihnihan languages|Palaihnihan]]
+|1988
+|
+|
+|-
+|[[Awaswas language|Awaswas]]
+|[[Utian languages|Utian]]
+|19th century
+|formerly known as "Santa Cruz" 
+|
+|-
+|[[Barbareño language|Barbareño]]/Šmuwič
+|[[Chumashan languages|Chumashan]]
+|1965
+|Revival attempts underway. Barbareño and Ineseño may be related dialects of the same language or closely related languages 
+|
+|-
+|[[Bidai language|Bidai]]
+|[[Unclassified language|unclassified]]
+|19th century
+|
+|
+|-
+|[[Biloxi language|Biloxi]]
+|[[Siouan languages|Siouan]]
+|1930s
+|
+|
+|-
+|[[Caddo language|Caddo]]/Hasí꞉nay
+|[[Caddoan languages|Caddoan]]
+|14 July 2025
+|Revival attempts underway
+|<ref>{{Cite web |date=2025-07-16 |title=Caddo Nation mourns loss of last fluent language speaker |url=https://www.koco.com/article/caddo-nation-mourns-loss-last-fluent-language-speaker-edmond-johnson/65429206 |access-date=2025-07-16 |website=KOCO News |language=en}}</ref>
+|-
+|[[Cahto language|Cahto]]/Kato
+|[[Na-Dene languages|Na-Dene]]
+|1960s
+|
+|
+|-
+|[[Calusa language|Calusa]]
+|[[Unclassified language|unclassified]]
+|19th century
+|
+|
+|-
+|[[Catawba language|Catawba]]
+|[[Siouan languages|Siouan]]
+|1959
+|Revival attempts underway
+|
+|-
+|[[Cayuse language|Cayuse]]
+|[[Language isolate]]
+|1930s
+|
+|
+|-
+|[[Chalon language|Chalon]]
+|[[Utian languages|Utian]]
+|19th century
+|
+|
+|-
+|[[Upper Chehalis language|Upper Chehalis]]
+|[[Salishan languages|Salishan]]
+|2001
+|Revival attempts underway
+|
+|-
+|[[Lower Chehalis language|Lower Chehalis]]
+|[[Salishan languages|Salishan]]
+|1990s
+|
+|
+|-
+|[[Chemakum language|Chemakum]]/Chimakum/Chimacum
+|[[Chimakuan languages|Chimakuan]]
+|19th century
+|
+|-
+|[[Chico language|Chico]]/Valley Maidu
+|[[Maiduan languages|Maiduan]]
+|21st century
+|
+|
+|-
+|[[Chimariko language|Chimariko]]
+|[[Language isolate]]
+|1950s
+|
+|
+|-
+|[[Chitimacha language|Chitimacha]]/Sitimaxa
+|[[Language isolate]]
+|1940
+|Revival attempts underway
+|
+|-
+|[[Chiwere language|Chiwere]]/Iowa-Otoe-Missouria/Báxoje-Jíwere-Ñút'achi
+|[[Siouan languages|Siouan]]
+|1996
+|Revival attempts underway
+|
+|-
+|[[Chochenyo language|Chochenyo]]
+|[[Utian languages|Utian]]
+|1934
+|Revival attempts underway
+|
+|-
+|[[Coahuilteco language|Coahuilteco]]
+|[[Language isolate]]
+|18th century
+|
+|
+|-
+|[[Columbia-Moses language|Columbia-Moses]]
+|[[Salishan languages|Salishan]]
+|2 May 2023
+|Revival attempts underway
+|<ref>{{cite web|title=Last Fluent Speaker of Nxamxcin Language Dies at 96 |work=[[The Spokesman-Review|The Spokesman]]|url=https://www.spokesman.com/stories/2023/may/05/last-fluent-speaker-of-nxamxcin-language-dies-at-9/|date=5 May 2023|access-date=6 June 2024}}</ref>
+|-
+|[[Cowlitz language|Cowlitz]]
+|[[Salishan languages|Salishan]]
+|20th century
+|Revival attempts underway
+|
+|-
+|[[Cupeño language|Cupeño]]
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|1987
+|
+|
+|-
+|[[Esselen language|Esselen]]
+|[[Language isolate]]
+|19th century
+|
+|
+|-
+|[[Erie language|Erie]]
+|[[Iroquoian languages|Iroquoian]]
+|17th century
+|
+|
+|-
+|[[Etchemin language|Etchemin]]
+|[[Algic languages|Algic]]
+|17th century 
+|
+|
+|-
+|[[Eyak language|Eyak]]
+|[[Na-Dene languages|Na-Dene]]
+|2008
+|Revival attempts underway
+|
+|-
+|[[Galice language|Galice]]/Galice-Applegate/Upper Rogue River
+|[[Na-Dene languages|Na-Dene]]
+|1963
+|
+|
+|-
+|[[Halchidhoma language|Halchidhoma]]/Xalychidom
+|[[Yuman–Cochimí languages|Yuman–Cochimí]]
+|(date missing)
+|
+|
+|-
+|[[Hanis language|Hanis]]/Coos
+|[[Coosan languages|Coosan]]
+|1972
+|
+|
+|-
+|[[Holikachuk language|Holikachuk]]
+|[[Na-Dene languages|Na-Dene]]
+|2012
+|
+|
+|-
+|[[Houma language|Houma]]
+|[[Muskogean languages|Muskogean]]
+|after 1907
+|Revival attempts underway
+|
+|-
+|[[Hupa language|Hupa]]
+|[[Na-Dene languages|Na-Dene]]
+|7 March 2026
+|
+|
+|-
+|[[Ineseño language|Ineseño]]/Sʰamala
+|[[Chumashan languages|Chumashan]]
+|1965
+|Revival attempts underway. Barbareño and Ineseño may be related dialects of the same language or closely related languages 
+|
+|-
+|[[Island Chumash language|Island Chumash]]/Isleño/Cruzeño
+|[[Chumashan languages|Chumashan]]
+|1915
+|
+|
+|-
+|[[Central Kalapuya language|Central Kalapuya]]
+|[[Kalapuyan languages|Kalapuyan]]
+|1954
+|
+|
+|-
+|[[Kansa language|Kansa]]
+|[[Siouan languages|Siouan]]
+|1982
+|
+|
+|-
+|[[Karankawa language|Karankawa]]
+|[[Unclassified language|unclassified]]
+|1858
+|
+|
+|-
+|[[Karkin language|Karkin]]
+|[[Utian languages|Utian]]
+|1950s
+|
+|
+|-
+|[[Kathlamet language|Kathlamet]]
+|[[Chinookan languages|Chinookan]]
+|1930s
+|
+|
+|-
+|[[Kiksht]]/Upper Chinook/Columbia Chinook/Wasco-Wishram
+|[[Chinookan languages|Chinookan]]
+|2012
+|
+|
+|-
+|[[Kitanemuk language|Kitanemuk]]
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|1940s
+|
+|
+|-
+|[[Kitsai language|Kitsai]]
+|[[Caddoan languages|Caddoan]]
+|1940
+|
+|
+|-
+|[[Klallam language|Klallam]]/Clallam/Ns'Klallam/S'klallam
+|[[Salishan languages|Salishan]]
+|2014
+|Revival attempts underway
+|
+|-
+|[[Klamath language|Klamath]]/Klamath–Modoc/Lutuamian
+|[[Plateau Penutian languages|Plateau Penutian]]
+|2003
+|Revival attempts underway
+|
+|-
+|[[Konomihu language|Konomihu]]
+|[[Shastan languages|Shastan]]
+|1940s
+|
+|
+|-
+|[[Kwalhioqua-Clatskanie language|Kwalhioqua-Clatskanie]]
+|[[Na-Dene languages|Na-Dene]]
+|20th century
+|
+|
+|-
+|[[Loup language|Loup]]
+|[[Algic languages|Algic]]
+|18th century
+|May have been 5 different languages
+|
+|-
+|[[Lower Chinook]]
+|[[Chinookan languages|Chinookan]]
+|1930s
+|
+|
+|-
+|[[Luiseño language|Luiseño]]
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|2010s
+|
+|
+|-
+|[[Lushootseed]]
+|[[Salishan languages|Salishan]]
+|2008 
+|Revival attempts underway
+|
+|-
+|[[Maidu language|Maidu]]
+|[[Maiduan languages|Maiduan]]
+|2007
+|Revival attempts underway
+|
+|-
+|[[Makah language|Makah]]
+|[[Wakashan languages|Wakashan]]
+|2002
+|Revival attempts underway
+|
+|-
+|[[Mandan language|Mandan]]
+|[[Siouan languages|Siouan]]
+|2016
+|Revival attempts underway
+|
+|-
+|[[Massachusett language|Massachusett]]/Natick/Wôpanâak/Pokanoket/Nonantum/Indian
+|[[Algic languages|Algic]]
+|19th century
+|Revival attempts underway. As of 2014, 5 children are native speakers, 15 are proficient second-language speakers and 500 are adult second-language learners.<ref name="pbs">[https://www.pbs.org/newshour/arts/we-still-live-here Saskia De Melker, "'We Still Live Here' Traces Comeback of Wampanoag Indian Language"], [[PBS Newshour]], 11-10-2011, accessed 18 November 2011</ref><ref name="Rose">{{cite web |last=Rose |first=Christina |date=2014-02-25 |title=Sleeping Language Waking Up Thanks to Wampanoag Reclamation Project |url=http://indiancountrytodaymedianetwork.com/2014/02/25/sleeping-language-waking-thanks-wampanoag-reclamation-project-153715 |archive-url=https://web.archive.org/web/20140305133311/http://indiancountrytodaymedianetwork.com/2014/02/25/sleeping-language-waking-thanks-wampanoag-reclamation-project-153715 |archive-date=5 March 2014 |access-date=2014-02-26 |website=Indian Country Today Media Network}}</ref>
+|
+|-
+|[[Mattole language|Mattole]]/Mattole-Bear River
+|[[Na-Dene languages|Na-Dene]]
+|1930s
+|
+|
+|-
+|[[Miami-Illinois language|Miami-Illinois]]
+|[[Algic languages|Algic]]
+|20th century
+|Revival attempts underway
+|
+|-
+|[[Miluk language|Miluk]]/ Lower Coquille
+|[[Coosan languages|Coosan]]
+|1939
+|
+|
+|-
+|[[Mitchigamea language|Mitchigamea]]
+|[[Siouan languages|Siouan]]
+|18th century
+|
+|
+|-
+|[[Bay Miwok language|Bay Miwok]]
+|[[Utian languages|Utian]]
+|(date missing)
+|
+|
+|-
+|[[Coast Miwok language|Coast Miwok]]
+|[[Utian languages|Utian]]
+|1970
+|
+|
+|-
+|[[Lake Miwok language|Lake Miwok]]
+|[[Utian languages|Utian]]
+|1990s
+|
+|
+|-
+|[[Northern Sierra Miwok]]
+|[[Utian languages|Utian]]
+|1990s
+|
+|
+|-
+|[[Plains Miwok language|Plains Miwok]]
+|[[Utian languages|Utian]]
+|1990s
+|
+|
+|-
+|[[Mohican language|Mohican]]/Mahican
+|[[Algic languages|Algic]]
+|1940s
+|Revival attempts underway
+|
+|-
+|[[Mohegan-Pequot language|Mohegan-Pequot]]/Mohegan-Pequot-Montauk/Secatogue/Shinnecock-Poosepatuck
+|[[Algic languages|Algic]]
+|1908
+|Revival attempts underway
+|
+|-
+|[[Molala language|Molala]]
+|[[Plateau Penutian languages|Plateau Penutian]]
+|1958
+|
+|
+|-
+|[[Mutsun language|Mutsun]]
+|[[Utian languages|Utian]]
+|1930
+|Revival attempts underway
+|
+|-
+|[[Nanticoke language|Nanticoke]]/[[Piscataway language|Piscataway]]
+|[[Algic languages|Algic]]
+|1840s
+|Revival attempts underway. Nanticoke and Piscataway may be related dialects of the same language or closely related languages
+|
+|-
+|[[Nansemond language|Nansemond]]
+|[[Unclassified language|unclassified]]
+|before 20th century
+|May have been Algic
+|
+|-
+|[[Narragansett language|Narragansett]]
+|[[Algic languages|Algic]]
+|18th–19th century
+|
+|
+|-
+|[[Natchez language|Natchez]]
+|[[Language isolate]]
+|1957
+|Revival attempts underway
+|
+|-
+|[[Nawathinehena language|Nawathinehena]]
+|[[Algic languages|Algic]]
+|19th century
+|
+|
+|-
+|[[Nicoleño language|Nicoleño]]
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|1853
+|
+|
+|-
+|[[Nisenan language|Nisenan]]
+|[[Maiduan languages|Maiduan]]
+|2000s
+|Revival attempts underway
+|
+|-
+|[[Nooksack language|Nooksack]]
+|[[Salishan languages|Salishan]]
+|1988
+|Revival attempts underway
+|
+|-
+|[[Nomlaki language|Nomlaki]]
+|[[Wintuan languages|Wintuan]]
+|20th century
+|
+|
+|-
+|[[Northern Kalapuyan language|Northern Kalapuyan]]
+|[[Kalapuyan languages|Kalapuyan]]
+|1937
+|
+|
+|-
+|[[Nottoway language|Nottoway]]/Cheroenhaka
+|[[Iroquoian languages|Iroquoian]]
+|1838
+|Revival attempts underway
+|
+|-
+|[[Obispeño language|Obispeño]]/tiłhini
+|[[Chumashan languages|Chumashan]]
+|1917
+|
+|
+|-
+|[[Ofo language|Ofo]] 
+|[[Siouan languages|Siouan]]
+|20th century
+|
+|
+|-
+|[[Okwanuchu language|Okwanuchu]]
+|[[Shastan languages|Shastan]]
+|20th century
+|
+|
+|-
+|[[Osage language|Osage]]
+|[[Siouan languages|Siouan]]
+|3 November 2005
+|As of 2009, 15–20 [[second language|2L]] speakers and ongoing revival 
+|<ref name="endangeredlanguages">{{cite web|url=http://www.endangeredlanguages.com/lang/osa|title=Endangered Languages Project - Osage|publisher=endangeredlanguages.com|accessdate=2015-08-16}}</ref><ref name="typepad">{{cite web|url=http://ageoftheosage.typepad.com/blog/2011/09/words-of-the-tribe.html|title=Words of the Tribe - Age of the Osage|publisher=ageoftheosage.typepad.com|accessdate=2015-08-16}}</ref>
+|-
+|[[Pamunkey language|Pamunkey]]
+|[[Unclassified language|unclassified]]
+|before 20th century
+|May have been Algic
+|
+|-
+|[[Piro Pueblo language|Piro Pueblo]]
+|[[Tanoan languages|Tanoan]]
+|1900
+|
+|
+|-
+|[[Plains Apache language|Plains Apache]]
+|[[Na-Dene languages|Na-Dene]]
+|2008
+|
+|
+|-
+|[[Lipan language|Lipan Apache]]
+|[[Na-Dene languages|Na-Dene]]
+|early 21st century
+|Presumely
+|
+|-
+|[[Central Pomo language|Central Pomo]]
+|[[Pomoan languages|Pomoan]]
+|before 2000
+|
+|
+|-
+|[[Eastern Pomo language|Eastern Pomo]]/Clear Lake Pomo
+|[[Pomoan languages|Pomoan]]
+|2007
+|Revival attempts underway
+|
+|-
+|[[Northern Pomo language|Northern Pomo]]
+|[[Pomoan languages|Pomoan]]
+|2005
+|Revival attempts underway
+|
+|-
+|[[Northeastern Pomo language|Northeastern Pomo]]
+|[[Pomoan languages|Pomoan]]
+|1961
+|
+|
+|-
+|[[Southern Pomo language|Southern Pomo]]
+|[[Pomoan languages|Pomoan]]
+|2014
+|Revival attempts underway
+|
+|-
+|[[Powhatan language|Powhatan]]
+|[[Algic languages|Algic]]
+|18th century
+|
+|
+|-
+|[[Purisimeño language|Purisimeño]]
+|[[Chumashan languages|Chumashan]]
+|early 20th century
+|
+|
+|-
+|[[Quapaw language|Quapaw]]
+|[[Siouan language|Siouan]]
+|19 April 2022
+|
+|<ref name="obit">{{cite news |title=Ardina Revard Moore Obituary |url=https://osagenews.org/ardina-revard-moore-obituary/ |access-date=8 May 2022 |work=Osage News |date=21 April 2022}}</ref>
+|-
+|[[Quileute language|Quileute]]
+|[[Chimakuan languages|Chimakuan]]
+|1999
+|
+|
+|-
+|[[Quinault language|Quinault]]
+|[[Salishan languages|Salishan]]
+|1996
+|Revival attempts underway
+|
+|-
+|[[Quiripi language|Quiripi]]/Mattabesic/Quiripi-Unquachog/Quiripi-Naugatuck/Wampano
+|[[Algic languages|Algic]]
+| 20th century
+|
+|
+|-
+|[[Ramaytush language|Ramaytush]]
+|[[Utian languages|Utian]]
+|1915
+|
+|
+|-
+|[[Rumsen language|Rumsen]]/Rumsien/San Carlos Costanoan/Carmeleno
+|[[Utian languages|Utian]]
+|1939
+|
+|
+|-
+|[[Salinan language|Salinan]]
+|[[Language isolate]]
+|1958
+|
+|
+|-
+|[[Scahentoarrhonon]]
+|[[Iroquoian languages|Iroquoian]]
+|approx. 1652
+|
+|
+|-
+|[[Serrano language|Serrano]]
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|2002
+|Revival attempts underway
+|
+|-
+|[[Shasta language|Shasta]]
+|[[Shastan languages|Shastan]]
+|20th century
+|
+|
+|-
+|[[New River Shasta language|New River Shasta]]
+|[[Shastan languages|Shastan]]
+|1926
+|
+|
+|-
+|[[Siuslaw language|Siuslaw]]
+|[[Language isolate]]
+|1960
+|
+|
+|-
+|[[Southern Patwin language|Southern Patwin]]
+|[[Wintuan languages|Wintuan]]
+|(date missing)
+|
+|
+|-
+|[[Susquehannock language|Susquehannock]]/Conestoga
+|[[Iroquoian languages|Iroquoian]]
+|18th century
+|
+|
+|-
+|[[Taensa language|Taensa]]
+|[[Language isolate]]
+|late 19th century
+|Probably Natchez dialect.
+|
+|-
+|[[Takelma language|Takelma]]
+|[[Language isolate]]
+|1934
+|
+|
+|-
+|[[Tamien language|Tamien]]
+|[[Utian languages|Utian]]
+|(date missing)
+|
+|
+|-
+|[[Tataviam language|Tataviam]]
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|1916
+|
+|
+|-
+|[[Tawasa language|Tawasa]]
+|[[Language isolate]]
+|18th century
+|Possibly Timucuan dialect.
+|
+|-
+|[[Tillamook language|Tillamook]]
+|[[Salishan languages|Salishan]]
+|1972
+|
+|
+|-
+|[[Timucua language|Timucua]]
+|[[Language isolate]]
+|18th century
+|
+|
+|-
+|[[Tongva language|Tongva]]/Gabrielino/Gabrieleño
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|20th century
+|Revival attempts underway
+|
+|-
+|[[Tonkawa language|Tonkawa]]
+|[[Language isolate]]
+|1940s
+|
+|
+|-
+|[[Tübatulabal language|Tübatulabal]]
+|[[Uto-Aztecan languages|Uto-Aztecan]]
+|2008
+|Revival attempts underway<ref>{{Cite web|url=https://web.csulb.edu/colleges/cla/projects/lingresearch/pahka%27anil/|title=Pahka'anil (Tübatulabal) Text Project - Home|website=web.csulb.edu}}</ref>
+|
+|-
+|[[Tunica language|Tunica]]/Luhchi Yoroni/Tonica/Yuron
+|[[Language isolate]]
+|1948
+|Revival attempts underway
+|
+|-
+|[[Tuscarora language|Tuscarora]]
+|[[Iroquoian languages|Iroquoian]]
+|2020
+|
+|
+|-
+|[[Tutelo language|Tutelo]]/Tutelo–Saponi
+|[[Siouan languages|Siouan]]
+|1982
+|
+|
+|-
+|[[Tututni language|Tututni]]/(Lower) Rogue River/Upper Coquille/Nuu-wee-ya
+|[[Na-Dene languages|Na-Dene]]
+|1983
+|Revival attempts underway
+|
+|-
+|[[Twana language|Twana]]/Skokomish 
+|[[Salishan languages|Salishan]]
+|1980
+|
+|
+|-
+|[[Upper Umpqua language|Upper Umpqua]]
+|[[Na-Dene languages|Na-Dene]]
+|1950s
+|
+|
+|-
+|[[Unami language|Unami]]
+|[[Algic languages|Algic]]
+|2002
+|
+|
+|-
+|[[Ventureño language|Ventureño]]/Mitsqanaqa'n
+|[[Chumashan languages|Chumashan]]
+|20th century
+|
+|
+|-
+|[[Wailaki language|Wailaki]]/Eel River Athabaskan
+|[[Na-Dene languages|Na-Dene]]
+|1960s
+|
+|
+|-
+|[[Wappo language|Wappo]]
+|[[Yuki–Wappo languages|Yuki–Wappo]]
+|1990
+|
+|
+|-
+|[[Wenrohronon#Language|Wenro]]
+|[[Iroquoian languages|Iroquoian]]
+|17th century
+|
+|
+|-
+|[[Wichita language|Wichita]]
+|[[Caddoan languages|Caddoan]]
+|2016
+|
+|
+|-
+|[[Wintu language|Wintu]]
+|[[Wintuan languages|Wintuan]]
+|2003
+|Revival attempts underway
+|
+|-
+|[[Wiyot language|Wiyot]]/Wishosk/Soulatluk 
+|[[Algic languages|Algic]]
+|1962
+|Revival attempts underway
+|
+|-
+|[[Woccon language|Woccon]]
+|[[Siouan languages|Siouan]]
+|early 18th century
+|Revival attempts underway
+|
+|-
+|[[Yana language|Yana]]/Yanan
+|[[Language isolate]]
+|1916
+|
+|
+|-
+|[[Yoncalla language|Yoncalla]]/Southern Kalapuya/Yonkalla
+|[[Kalapuyan languages|Kalapuyan]]
+|1930s
+|
+|
+|-
+|[[Yuchi language|Yuchi]]
+|[[Language isolate]]
+|August 27, 2021
+|Revival attempts underway
+|
+|-
+|[[Northern Yukian language|Yuki]]/Ukomno'm
+|[[Yuki–Wappo languages|Yuki–Wappo]]
+|1983
+|
+|
+|-
+|[[Yurok language|Yurok]]/Chillula/Mita/Pekwan/Rikwa/Sugon/Weitspek/Weitspekan
+|[[Algic languages|Algic]]
+|2013
+|Revival attempts underway
+|
+|}
+
+===European languages or dialects===
+{| class="wikitable sortable"
+|-
+!Language name
+!Language family
+!Extinction date
+!References
+|-
+|[[Jersey Dutch language|Jersey Dutch]]
+|[[Indo-European languages|Indo-European]]
+|20th century
+|<ref>{{Cite web |url=http://www.mokeham.com/dutchthemag/tracks-and-traces-the-extinction-of-jersey-dutch/ |title=Jersey Dutch, still spoken near New York a century ago &#124; DUTCH the magazine |access-date=2016-12-22 |archive-url=https://web.archive.org/web/20161223062134/http://www.mokeham.com/dutchthemag/tracks-and-traces-the-extinction-of-jersey-dutch/ |archive-date=2016-12-23 |url-status=dead }}</ref>
+|}
+
+===[[Creole languages]] or dialects===
+{| class="wikitable sortable"
+|-
+!Language name
+!Creole parent language(s)
+!Extinction date
+!References
+|-
+|[[Mohawk Dutch language|Mohawk Dutch]]
+|[[Dutch creole]] and [[Mohawk language|Mohawk]]
+|19–20th century
+|<ref>{{cite book |last1=Pearson |first1=Jonathan |last2=MacMurray |first2=Junius W. |title=A History of the Schenectady Patent in the Dutch and English Times |date=1883 |publisher=Joel Munsell's Sons |location=Albany, NY |url=https://books.google.com/books?id=7RQCAAAAYAAJ |author1-link=Jonathan Pearson}}</ref>
+|}
+
+===[[Pidgin]] languages===
+{| class="wikitable sortable"
+|-
+!Language name
+!Pidgin parent language(s)
+!Extinction date
+!References
+|- 
+|[[Broken Oghibbeway]]
+|Ottawa [[Ojibwe language|Ojibwe]] and [[Fox language|Fox]]
+|after 1820s
+|<ref>Nichols, John. 1995. "The Ojibwe verb in 'Broken Oghibbeway.'" ''Amsterdam Creole Studies'' 12, pp. 1-2.</ref>
+|-
+|[[Pidgin Delaware]]
+|[[Delaware languages|Delaware]]
+|19th century
+|<ref>Goddard, Ives. 1977. "Some early examples of American Indian Pidgin English from New England." ''International Journal of American Linguistics''</ref>
+|-
+|[[Massachusett Pidgin]]
+|[[Massachusett language|Massachusett]]
+|early 18th century
+|<ref name=":Mass">Thomason, S. G. (1997). ''Contact Languages: A Wider Perspective.'' (p. 95). Philadelphia, PA: John Benjamins Publishing.</ref>
+|-
+|[[Massachusett Pidgin English]]
+|[[English language|English]] and [[Massachusett language|Massachusett]]
+|early 19th century
+|<ref name=":Mass" />
+|-
+|[[Mobilian Jargon]]
+|[[Muskogean language|Muskogean]]
+|1950s
+|<ref name=":MJ">{{cite book |last=Drechsel |first=Emanuel |title=An Integrated Vocabulary of Mobilian Jargon, a Native American Pidgin of the Mississippi Valley |publisher=The Trustees of Indiana University |year=1996 |pages=248–354}}</ref>
+|}
+
+===Sign languages===
+{| class="wikitable sortable"
+|-
+!Language name
+!Extinction date
+!References
+|-
+|[[Henniker Sign Language]]
+|20th century
+|<ref name="Why deaf">Lane, Pillard, & French, "Origins of the American Deaf-World: Assimilating and Differentiating Societies and Their Relation to Genetic Patterning". In Emmorey & Lane, eds, ''The Signs of Language Revisited'', 2000</ref>
+|-
+|[[Martha's Vineyard Sign Language]]
+|1952
+|<ref name="Kanye West">{{Cite news|url=https://www.theatlantic.com/health/archive/2015/09/marthas-vineyard-sign-language-asl/407191/|title=The Life and Death of Martha's Vineyard Sign Language|last=Romm|first=Cari|date=2015-09-25|work=The Atlantic|access-date=2018-07-04|language=en-US|archive-date=2018-07-04|archive-url=https://web.archive.org/web/20180704092932/https://www.theatlantic.com/health/archive/2015/09/marthas-vineyard-sign-language-asl/407191/|url-status=live}}</ref>
+|-
+|[[Plateau Sign Language]]
+|18th century
+|<ref>{{Cite web |title=Indigenous sign languages in Canada {{!}} Darin Flynn {{!}} University of Calgary |url=https://www.ucalgary.ca/people/darin-flynn/indigenous-sign-languages-in-Canada |access-date=2025-09-30 |website=www.ucalgary.ca |language=en}}</ref>
+|-
+|[[Sandy River Valley Sign Language]]
+|19th century
+|<ref name="Why deaf" />
+|}
+
+===U.S. Virgin Islands===
+'''Creole languages'''
+{| class="wikitable sortable"
+|-
+!Language name
+!Creole parent language(s)
+!Extinction date
+!References
+|-
+|[[Negerhollands]]
+|[[Dutch creole]], [[Danish language|Danish]], [[English language|English]], [[French language|French]], [[Spanish language|Spanish]], and [[African languages|African]]
+|1987
+|<ref>{{Cite book |last1=van Rossem |first1=C. |url=http://www.dbnl.org/tekst/ross026creo01_01/index.php |title=Die Creol Taal: 250 Years of Negerhollands Texts |last2=van der Voort |first2=H. |date=1996 |publisher=Amsterdam University Press |location=Amsterdam |via=Digitale Bibliotheek voor de Nederlandse Letteren|p=33}}</ref>
+|}
+
+==United States and Canada==
+'''Indigenous languages'''
+{| class="wikitable sortable"
+|-
+!Language or dialect name
+!Dialect parent language
+!Language family
+!Extinction date
+!Notes
+!References
+|-
+|[[Eastern Abenaki language|Eastern Abenaki]]
+|[[Abenaki language]]
+|[[Algic languages|Algic]]
+|1993
+|
+|<ref>{{cite web |title=Penobscot |work=Native Languages of the Americas |access-date=October 25, 2011 |url=https://www.native-languages.org/penobscot.htm }}</ref>
+|-
+|[[Wyandot language|Wyandot]]
+|
+|[[Iroquoian language|Iroquoian]]
+|1972
+|Revival attempts underway by the [[Wyandotte Nation|Wyandotte Nation (United States)]] and [[Huron-Wendat Nation|Huron-Wendat Nation (Canada)]]
+| <ref>Pulte, William. 1999. "The Last Speaker of Wyandot". ''Algonquian and Iroquoian Linguistics'' 24(4):43-44.</ref>
+|-
+|[[Tsetsaut language|Tsetsaut]]
+|
+|[[Na-Dene language|Na-Dene]]
+|early 1930s
+|
+|<ref name=TCE>{{Cite web |title=Tsetsaut |url=https://www.thecanadianencyclopedia.ca/en/article/tsetsaut |access-date=2025-02-18 |website=www.thecanadianencyclopedia.ca |language=en}}</ref>
+|}
+'''[[Pidgin]] languages'''
+{| class="wikitable sortable"
+|-
+!Language name
+!Pidgin parent language(s)
+!Extinction date
+!Notes
+!References
+|-
+|[[Eskimo Trade Jargon]]
+|[[Iñupiaq language|Iñupiaq]]
+|20th century
+|
+|<ref name=":ETJ">{{Cite journal |last=Stefánsson |first=V. |date=1909 |title=The Eskimo Trade Jargon of Herschel Island |url=https://www.jstor.org/stable/659464?seq=11 |journal=American Anthropologist |volume=41 |issue=2 |pages=217–227 |issn=0002-7294}}</ref>
+|}
+
+==United States and Mexico==
+'''Indigenous languages'''
+{| class="wikitable sortable"
+|-
+!Language or dialect name
+!Language family
+!Extinction date
+!Notes
+!References
+|-
+|[[Amotomanco language|Amotomanco]]
+|[[Unclassified language|unclassified]]
+|(date missing)
+|
+|<ref>{{Cite book |url=https://www.degruyter.com/document/doi/10.1515/9783110712742/html |title=The Languages and Linguistics of Indigenous North America: A Comprehensive Guide, Vol. 2 |date=2023-12-04 |publisher=De Gruyter |isbn=978-3-11-071274-2 |editor-last=Dagostino |editor-first=Carmen |doi=10.1515/9783110712742 |editor-last2=Mithun |editor-first2=Marianne |editor-last3=Rice |editor-first3=Keren}}</ref>
+|-
+|[[Cotoname language|Cotoname]]
+|[[Language isolate]]
+|20th century
+|
+|<ref>{{Citation |last=Zamponi |first=Raoul |chapter=5 Extinct lineages and unclassified languages of Mexico |date=2024-12-02 |title=The Languages and Linguistics of Mexico and Northern Central America |pages=99–158 |editor-last=Wichmann |editor-first=Søren |chapter-url=https://www.degruyterbrill.com/document/doi/10.1515/9783110421705-005/html |access-date=2025-06-08 |publisher=De Gruyter |doi=10.1515/9783110421705-005 |isbn=978-3-11-042170-5|chapter-url-access=subscription }}</ref>
+|-
+|[[Garza language|Garza]]
+|[[Comecrudan languages|Comecrudan]]
+|19th century
+|
+|
+|-
+|[[Opata language|Ópata]] 
+|[[Uto-Aztecan language|Uto-Aztecan]]
+|20th century
+|Revival attempts underway among [[Opata people]]
+|<ref>{{Cite web |date=2019-05-20 |title=Language - Official Opata Nation website |url=https://opatanation.org/language |access-date=2025-01-20 |language=en-US}}</ref>
+|-
+|[[Solano language|Solano]]
+|[[Unclassified language|unclassified]]
+|18th century
+|
+|<ref>{{cite book|last1=Campbell |first1=Lyle |url=https://books.google.com/books?id=vGxQDwAAQBAJ&pg=PA194|title=Language Isolates |date=3 October 2017 |publisher=Routledge |isbn=978-1-317-61091-5 }}</ref>
+|}
+
+==See also==
+*[[List of extinct Uto-Aztecan languages]]
+*[[List of extinct languages of South America]]
+*[[Extinct languages of the Marañón River basin]]
+*[[List of extinct languages of Central America and the Caribbean]]
+
+==References==
+{{Reflist}}
+
+{{North American languages}}
+{{Continent topic| title = Lists of [[extinct languages]] by [[continent]] | prefix = list of extinct languages of | state = expanded }}
+{{World topic| title = Lists of [[endangered languages]] by [[country]] | list of endangered languages in |noredlinks=¥}}
+{{Continent topic| title = Lists of [[endangered languages]] by [[continent]] | prefix = list of endangered languages in }}
+{{Americas topic| Languages of }}
+{{Continent topic| title = [[Languages]] by [[continent]] | prefix = Languages of | state = expanded }}
+{{Continents}}
+{{authority control}}
+
+{{DEFAULTSORT:Extinct languages of North America}}
+[[Category:Lists of extinct languages|North America]]
+[[Category:Extinct languages of North America| ]]
+[[Category:North America-related lists]]
+[[Category:Native American-related lists]]
