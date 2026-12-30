@@ -39,6 +39,19 @@ PREPARED = ROOT / "prepared"
 OUT = ROOT / "results" / "words"
 CORPORA = PREPARED / "corpora"
 
+# تحذير السحب: الأرقام دي مبنية على تقطيع آلي لمكوّنات مش حروف.
+# الأساس اتكشف واتوثّق في results/units/REPORT.md. التحذير إضافة فوق الأرقام، مفيش رقم بيتغيّر.
+WARNING_LINES = [
+    "> **تحذير — الأرقام في التقرير ده مش نتائج سارية.** كل الأرقام تحت مبنية على "
+    "تقطيع آلي لمكوّنات الكود (12,884 مكوّنًا)، والمكوّنات دي مش حروف.",
+    "> الأساس ده اتكشف واتوثّق في [`results/units/REPORT.md`](../units/REPORT.md)، "
+    "قسم «اللي بيسقط»؛ ونفس الحكم في `results/units/STATE.md`.",
+    "> يعني 3,544 كلمة / 2,239 مختلفة / 116 كلمة عابرة للأقسام / 45.3% تغطية: "
+    "أرقام ساقطة، مش صالحة للبناء عليها ولا للاقتباس كنتيجة.",
+    "> الأرقام والجداول سايبينها زي ما هي للأرشيف ومطابقة لـ`numbers.json`؛ "
+    "التحذير ده إضافة فوقها بس.",
+]
+
 # ---------------------------------------------------------------------------
 # الأقسام: حدود الفوليو من فهرس بيانيكي MS 408 (Part I..VI)
 # ---------------------------------------------------------------------------
@@ -796,6 +809,9 @@ def write_report(numbers, top, multi, sec_stats, stats, stream):
     A = L.append
     A("# كلمات المخطوط: المعجم الكامل، الكلمات العابرة للأقسام، وأقوى ٣٠٠ مرشح")
     A("")
+    for _w in WARNING_LINES:
+        A(_w)
+    A("")
     A("كل رقم في هذا الملف خرج من `python3 scripts/words_report.py` على "
       "`prepared/glyph_sequences.csv`، ومحفوظ في `results/words/numbers.json`. "
       "الكلمات مكتوبة بأسماء الأشكال نفسها (G001..G159) كما هي في ملف التسلسلات.")
@@ -1179,7 +1195,7 @@ def write_pdf(html, out_path):
     HTML(string=html, base_url=str(ROOT)).write_pdf(str(out_path))
 
 
-def md_to_html(md):
+def md_to_html(md, title="كلمات المخطوط"):
     """محوّل صغير لماركداون التقرير: عناوين، جداول، فقرات، كود."""
     import html as H
 
@@ -1187,6 +1203,7 @@ def md_to_html(md):
         t = H.escape(t)
         t = re.sub(r"`([^`]+)`", r'<code dir="ltr">\1</code>', t)
         t = re.sub(r"\*\*([^*]+)\*\*", r"<b>\1</b>", t)
+        t = re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', t)
         return t
 
     out = []
@@ -1196,6 +1213,14 @@ def md_to_html(md):
         ln = lines[i]
         if not ln.strip():
             i += 1
+            continue
+        if ln.startswith(">"):
+            block = []
+            while i < len(lines) and lines[i].startswith(">"):
+                block.append(lines[i].lstrip(">").strip())
+                i += 1
+            out.append('<div class="warn">' +
+                       "".join(f"<p>{inline(b)}</p>" for b in block if b) + "</div>")
             continue
         if ln.startswith("#"):
             level = len(ln) - len(ln.lstrip("#"))
@@ -1218,6 +1243,13 @@ def md_to_html(md):
                 out.append("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>")
             out.append("</tbody></table>")
             continue
+        if ln.startswith("- "):
+            items = []
+            while i < len(lines) and lines[i].startswith("- "):
+                items.append(inline(lines[i][2:]))
+                i += 1
+            out.append("<ul>" + "".join(f"<li>{x}</li>" for x in items) + "</ul>")
+            continue
         if ln.startswith("```"):
             i += 1
             code = []
@@ -1229,7 +1261,7 @@ def md_to_html(md):
             continue
         para = [ln]
         i += 1
-        while i < len(lines) and lines[i].strip() and not lines[i].startswith(("|", "#", "```")):
+        while i < len(lines) and lines[i].strip() and not lines[i].startswith(("|", "#", "```", ">", "- ")):
             para.append(lines[i])
             i += 1
         out.append("<p>" + inline(" ".join(para)) + "</p>")
@@ -1243,6 +1275,11 @@ def md_to_html(md):
     h2 { font-size: 13.5pt; margin: 16pt 0 6pt 0; border-bottom: 1px solid #bbb; padding-bottom: 3pt; }
     h3 { font-size: 11.5pt; margin: 12pt 0 4pt 0; }
     p { margin: 0 0 7pt 0; }
+    .warn { background: #fff4e0; border: 1px solid #d08a1d; border-right: 4px solid #d08a1d;
+            padding: 5pt 8pt; margin: 0 0 10pt 0; }
+    .warn p { margin: 0 0 3pt 0; }
+    .warn a { color: #0b5cad; }
+    ul { margin: 0 0 8pt 0; padding-right: 16pt; }
     table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt 0; font-size: 8.4pt; }
     th, td { border: 1px solid #999; padding: 2.5pt 3.5pt; text-align: center; vertical-align: middle; }
     th { background: #ececec; font-weight: bold; }
@@ -1256,7 +1293,7 @@ def md_to_html(md):
           border: 1px solid #ccc; font-size: 9pt; }
     """
     return ("<!doctype html><html lang=\"ar\" dir=\"rtl\"><head><meta charset=\"utf-8\">"
-            f"<title>كلمات المخطوط</title><style>{css}</style></head><body>"
+            f"<title>{H.escape(title)}</title><style>{css}</style></head><body>"
             + "\n".join(out) + "</body></html>")
 
 
