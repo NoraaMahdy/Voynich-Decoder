@@ -1,0 +1,18 @@
+Việt Nam, đh'nơc nắc âi nắc Cộng hòa Xã hội chủ nghĩa Việt Nam, nắc muy k'tiếc k'ruung ắt đhị đắh Đông âng bán đảo Đông Dương, âng Đông Nam Á. Doọ đăn lâng Lào lâng Campuchia chô ooy đắh Tây, Trung Quốc chô ooy đắh Bắc lâng biển Đông chô ooy đắh Đông lâng Nam.
+
+Bha ar nắc bấc ơl pa tơ vaih chữ căh câ hình ảnh bơơn xrặ teey căh câ in ấn, bơơn bh’rợ chọ căh câ lêết ta nih đha nâng rach chô đh’rưah lâng muy n’đăh.
+
+Hơnh déh tước lâng
+Wikipedia P'rá Cơtu!
+Xoọc đâu, Wikipedia vêy  bha ar xrặ.
+type=create
+width=50
+bgcolor=transparent
+preload=Template:Standard content for new page
+editintro=Template:Instructions
+default=Wp/ktv/
+buttonlabel=Bhrợ trang t'mêê
+
+Bh’riêng nắc muy đhr’năng pác bắc pr’hoọm âng apêê c’lá tr’ang tợơ mặt t’ngay ooy khúc xạ lâng phản xạ tợơ apêê tr’dzốh nhưr đác boo.
+
+K'rốc nắc muy achim ắt m'pâng lâng bơơn lêy mồi đhị ha bu.
