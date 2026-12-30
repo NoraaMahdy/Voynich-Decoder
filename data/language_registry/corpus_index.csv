@@ -1,4 +1,4 @@
-﻿record_id,language_name,iso639_3,glottolog_id,corpus_file,words_approx,characters,sha256,status
+record_id,language_name,iso639_3,glottolog_id,corpus_file,words_approx,characters,sha256,status
 glottolog:arif1239,Arifama-Miniafia,aai,arif1239,prepared/corpora/aai/aai.txt,2127,13923,499aab1217446d9b27ff6b3d50899ef09f5a447776ced3dfcb046112966b16e6,indexed
 glottolog:anka1246,Ankave,aak,anka1246,prepared/corpora/aak/aak.txt,1379,10170,e1c10f39d139fce2613e0313ed12ecb587bea0734b3c98d6f52735b1a1fd531e,indexed
 glottolog:afar1241,Afar,aar,afar1241,prepared/corpora/aar/aar.txt,1390,9393,f74b128830a28063d5b13a76bec0b644ed5c7b84ec813c6fcadf3d928d1ca1aa,indexed
@@ -2152,3 +2152,79 @@ glottolog:lydi1241,Lydian,xld,lydi1241,prepared/corpora/xld/xld.txt,1722,11519,0
 glottolog:part1239,Parthian,xpr,part1239,prepared/corpora/xpr/xpr.txt,817,4023,a552b73c8a9c0c809dc8f8287a0f752bd642baac87af272ef49600227e7dd119,indexed
 glottolog:umbr1253,Umbrian,xum,umbr1253,prepared/corpora/xum/xum.txt,10000,44554,c4468de14561510d800b48dee77b349b9077e1951577a1a4a50d3a460c6c02aa,indexed
 glottolog:kaur1267,Kaurna,zku,kaur1267,prepared/corpora/zku/zku.txt,466,3424,11defe70909c4db5feb6bc3f8e21bd204dbea8aefc03efcf3d0b53b563c449aa,indexed
+glottolog:oldn1244,Old Norse,non,,prepared/corpora/non/non-ancient.txt,10000,54697,9c74557eaa51125eef4c9b7b494f4ec770b9ec43204752d12d817fc850cd4dd2,indexed
+glottolog:oldh1241,Old High German,goh,,prepared/corpora/goh/goh-ancient.txt,9700,57158,073bba17116a91b41192b72c104755c6ed97707f362b91d8856ecc48826c99fa,indexed
+glottolog:prim1243,Primitive Irish,pgl,,prepared/corpora/pgl/pgl.txt,16,293,cad5f2abd22e5f4683e7ee8763f73449c63d517d6e14e4b133e4d9cee113b3dc,indexed
+glottolog:oldb1248,Old Breton,obt,,prepared/corpora/obt/obt.txt,217,1268,b1a6c0162b641f2b5bbe9f3a1c48ef97a583374660e64ae4014c30a3a1660e5b,indexed
+glottolog:midd1359,Middle Breton,xbm,,prepared/corpora/xbm/xbm.txt,4731,25653,11a524d62c2ea2197ebd624310ca13b7ff19eb1dc48a79037cbf539001af0d60,indexed
+iso639-3:syr,Syriac,syr,,prepared/corpora/syr/syr-ancient.txt,10000,72029,923a5c6a82bcd56edc64a74e66981df02b4c898ca1fde0504fa23a2a8aecc82c,indexed
+glottolog:clas1252,Classical Syriac,syc,,prepared/corpora/syc/syc-ancient.txt,10000,55701,1a29381c77a85ddb06c9a9635cc826f5e5be9a9af656944a77b463f419540854,indexed
+glottolog:jewi1240,Jewish Babylonian Aramaic,tmr,,prepared/corpora/tmr/tmr.txt,10000,82943,cb23e90ab42de65bb28a0e5c58b1eddf1c0f556f7274ff815bde8af976a0c00b,indexed
+iso639-3:xmn,Manichaean Middle Persian,xmn,,prepared/corpora/xmn/xmn.txt,5841,28284,cc0a935ac97df8a0b0b44485437e71f5c4c3453d72db960c8faea0a6147871ef,indexed
+glottolog:oldp1254,Old Persian,peo,,prepared/corpora/peo/peo-ancient.txt,7812,55539,6be10b5895d77ad82c196f3932c266d3951c96b8b802a67186611b659eff1991,indexed
+glottolog:clas1249,Classical Armenian,xcl,,prepared/corpora/xcl/xcl-ancient.txt,9996,54919,f054bfc2bc12588e8a8fc5d2c1a39b4a0014b8bcee6ebf5f69262ed1e3446412,indexed
+glottolog:saba1279,Sabaean,xsa,,prepared/corpora/xsa/xsa.txt,89,572,09be1058c2c41596e4035b07609c732e030e37f708d44d932845ec6e5c391746,indexed
+glottolog:anci1245,Ancient North Arabian,xna,,prepared/corpora/xna/xna.txt,56,219,c7314e986deddfa9cf170068cd4750b442ff14c6e9a713d0b2d791421c7325bb,indexed
+glottolog:olda1245,Old Aramaic,oar,,prepared/corpora/oar/oar.txt,606,2494,2e1e15da81b232c6db23772bac7ef9c38bfaf0e930246440dba283a3782a65e2,indexed
+glottolog:pubi1237,Punic (xpu),pun,,prepared/corpora/pun/pun.txt,1641,8273,1ddcbcbdace1452e9a3a70579fe83412b5df425d09879c688b76e7b801e4ce17,indexed
+glottolog:urar1245,Urartian,xur,,prepared/corpora/xur/xur.txt,15,188,14a17ae6118a4a06a47ae55bf67ea67ff382bd35c2dc1fbaeb06f5b314d186cf,indexed
+glottolog:ebla1238,Eblaite,xeb,,prepared/corpora/xeb/xeb.txt,3926,33145,7eef90c4323707916efebef1c80a056325b38b95a983d48aeb021ede8fac338f,indexed
+glottolog:hurr1240,Hurrian,xhu,,prepared/corpora/xhu/xhu.txt,51,600,1f5b2588652e226754fbec224ef88c669ebc297d34a7c5cdf52ca556b7d8f5d8,indexed
+glottolog:khow1242,Khwarezmian,khw,,prepared/corpora/khw/khw.txt,36,171,647d1a410031ba401ae4f583ccf08e491cdb1db354aad60316f3f50c1026269f,indexed
+glottolog:khwa1238,Chorasmian,xco,,prepared/corpora/xco/xco.txt,36,171,647d1a410031ba401ae4f583ccf08e491cdb1db354aad60316f3f50c1026269f,indexed
+iso639-3:zkh,Khorezmian (Turkic),zkh,,prepared/corpora/zkh/zkh.txt,10000,65062,e30c9e9ccfdbb3808a669071f3a937a51a729e296a6643350b29c51888c5a75a,indexed
+iso639-3:xwo,Written Oirat,xwo,,prepared/corpora/xwo/xwo.txt,10000,69639,7c9ef0246f101d207eaa114ec7cbe7d26d80228e2bddfbcba0c5357e76bb4e83,indexed
+glottolog:aleu1260,Aleut,ale,,prepared/corpora/ale/ale.txt,10000,79343,ff052c75a93879ab79787223acc220f6836973d156c4357c293a94d75cc4dc4b,indexed
+glottolog:arap1274,Arapaho,arp,,prepared/corpora/arp/arp-ancient.txt,10000,100716,3123302eb847db7353504af1a065446b67a7d4815731e91198bdd4d1e02ddb2c,indexed
+glottolog:atik1240,Atikamekw,atj,,prepared/corpora/atj/atj-ancient.txt,10000,74636,9e184ead7778aed135f093d92b0227024fa73c01fd28f7c003aa56d2611e77b6,indexed
+glottolog:siks1238,Blackfoot,bla,,prepared/corpora/bla/bla-ancient.txt,10000,108254,58496fe8d951647a046d0833fe1dd4c88c360bd33ee109781447a5e57f900180,indexed
+glottolog:cayu1261,Cayuga,cay,,prepared/corpora/cay/cay.txt,2862,33518,90242c425946c808fd2b2c9d84518d610bf6559140bd41dcc91f44f440cd37ac,indexed
+glottolog:choc1276,Choctaw,cho,,prepared/corpora/cho/cho-ancient.txt,10000,52614,e551e1832623a94be2fc70875c18369bd7b1db16be92d8ed09033b5435fabd58,indexed
+glottolog:chip1261,Chipewyan,chp,,prepared/corpora/chp/chp-ancient.txt,10000,43073,b6d36d1da97ed912b17486e53de4ac9623468f2332e6476b85e854bbdc27fb05,indexed
+glottolog:chey1247,Cheyenne,chy,,prepared/corpora/chy/chy-ancient.txt,10000,93070,368907e5c7bbaea4eea76955b8b18ad24bcf45adffaef1133d2bcd5214ac8fde,indexed
+glottolog:chuk1273,Chukchi,ckt,,prepared/corpora/ckt/ckt-ancient.txt,100,850,e52e5764aaab0dcd7a71c554ffd0e1a4bcbed1c1e61ff9e1c7a2c108e750491e,indexed
+glottolog:gwic1235,Gwich'in,gwi,,prepared/corpora/gwi/gwi-ancient.txt,10000,72732,8f08943d561c4aed1e419e7b1f8b2dae365f2ef1550572c7c8154a4c0556b153,indexed
+glottolog:itel1242,Itelmen,itl,,prepared/corpora/itl/itl.txt,723,5912,51791c0a17d49aca2a10015ac7df30d733afe3a81a3dfe55c5f379df0ed8ce9f,indexed
+glottolog:kala1399,Greenlandic,kal,,prepared/corpora/kal/kal-ancient.txt,10000,102818,22f4482b1b5ad22833d830e32f0dc2b7344517e295125c06c657da82ab521ac9,indexed
+glottolog:kara1464,Karaim,kdr,,prepared/corpora/kdr/kdr-ancient.txt,10000,58175,4f7e8ad936034171c561ff4f80c55e537b699fa2da270e950dc9e55c3832dfbf,indexed
+glottolog:kett1243,Ket,ket,,prepared/corpora/ket/ket.txt,196,1294,050f2583cf22af320774b0fe7ddf5473480050eb25796ef0949dc4342b826b66,indexed
+glottolog:koyu1237,Koyukon,koy,,prepared/corpora/koy/koy.txt,8108,73421,2825cf144a7d8cfccf96ca6f7e5a4c35f09a06590a65a14efc68de8d18b09027,indexed
+glottolog:kory1246,Koryak,kpy,,prepared/corpora/kpy/kpy-ancient.txt,5938,54774,ce9b02e153fb8681b6f2bcd48efed97e696848da0e8442f55ba91e34dce14801,indexed
+glottolog:mikm1235,Mi'kmaq,mic,,prepared/corpora/mic/mic-ancient.txt,10000,84077,9b9a718eb9187051aac45b80e82fe82f98e4c79b81d7a79f7180c4ea57341ded,indexed
+glottolog:moha1258,Mohawk,moh,,prepared/corpora/moh/moh-ancient.txt,10000,78780,276c4ccb3f05e0f9ae0dd83ef3075e7a04b3ce53d1e0c07b35704467de0499c6,indexed
+glottolog:cree1270,Muscogee/Creek,mus,,prepared/corpora/mus/mus-ancient.txt,10000,69515,10ab3b94534d48381cedc6c918d846df53d05129264fbbd4d0ed0d0f7f0de9fa,indexed
+glottolog:onei1249,Oneida,one,,prepared/corpora/one/one.txt,10000,39163,ded2bfa56bc1fca3f5c229615df3ec84e6592584cb279771b601495604a85945,indexed
+glottolog:nane1238,Seneca,sen,,prepared/corpora/sen/sen.txt,10000,52711,95f9646e409e111aee95ef51052e3ad05bad986c10d672205c19d72039ebd709,indexed
+glottolog:tlin1245,Tlingit,tli,,prepared/corpora/tli/tli.txt,10000,75644,d5b8560bfe99814fb94bed54de5e407477d3c4e32105de0d41ff69242f417d93,indexed
+glottolog:wyan1247,Wyandot,wya,,prepared/corpora/wya/wya.txt,2844,21840,57409a44ec4d30654ec8e384fb296e81045e02c9b5bf6e971aa5251a858d2f55,indexed
+glottolog:kalm1243,Kalmyk,xal,,prepared/corpora/xal/xal-ancient.txt,10000,57089,20a67352cc79d1ef9981330b1428fe7a4d58bb128d0568a845812bf08a17835c,indexed
+glottolog:nort2745,Northern Yukaghir,ykg,,prepared/corpora/ykg/ykg-ancient.txt,94,689,d20e77f4a576291a15ec2db2cd856e55b4acdedcd18b86d2cc148c4d753eeed4,indexed
+glottolog:adyg1241,Adyghe,ady,,prepared/corpora/ady/ady-ancient.txt,10000,77795,a7e89c91ead0c570afb79b02c5dd0bfd9f8f3a7b778a8e07ec9c4b2773c126ce,indexed
+glottolog:aghu1253,Aghul,agx,,prepared/corpora/agx/agx-ancient.txt,2666,16621,700c4f24916903f55f8d6d4b9f5b0084fac1e5a61ab6bc56865ab5df9097e92e,indexed
+glottolog:avar1256,Avar,ava,,prepared/corpora/ava/ava-ancient.txt,2413,13660,4852156eaf9565dcc000b2f9ecf82ce0f82975a0c8ba019c57e3cadfb7781551,indexed
+glottolog:bash1264,Bashkir,bak,,prepared/corpora/bak/bak-ancient.txt,10000,69420,82b7609e3d57e02ded61d907d1fdeb4b9fa02dac5cb534dd1274b9ee1194fe16,indexed
+glottolog:chuv1255,Chuvash,chv,,prepared/corpora/chv/chv-ancient.txt,10000,64614,c91a644eb878fe44752ee25355591afc268c433d8dea10943b029810d1cf7b66,indexed
+glottolog:crim1257,Crimean Tatar,crh,,prepared/corpora/crh/crh-ancient.txt,5696,40636,ce73565955b3ccf07d8a90bf8b9036363dfd2954862598ae25f6cd22bab1b6ab,indexed
+glottolog:darg1241,Dargwa,dar,,prepared/corpora/dar/dar-ancient.txt,10000,74052,89c7d917f4da2ebbc9cb1e8079f1126d012ffb561735705ffd7dafd375013084,indexed
+glottolog:even1260,Even,eve,,prepared/corpora/eve/eve-ancient.txt,10000,73844,1c1abda201f142de4d614b3b216e35d7aa8c8b05911350b629e1c41cc8b59117,indexed
+glottolog:even1259,Evenki,evn,,prepared/corpora/evn/evn-ancient.txt,10000,71601,47906e843fc2c40f721bf1ad5a4b93a1d5143656c57449bac027f01bfd2469ca,indexed
+glottolog:gaga1249,Gagauz,gag,,prepared/corpora/gag/gag-ancient.txt,10000,76636,860d230ab8cc8f27306124b2953925aed78d5708ee91c09f20e8c18dc815c294,indexed
+glottolog:ingu1240,Ingush,inh,,prepared/corpora/inh/inh-ancient.txt,8983,54445,b9b884b3b6aab91c4080925e14bab292beccac6c0ffcd23e255d9c8fa841fbde,indexed
+glottolog:kaba1278,Kabardian,kbd,,prepared/corpora/kbd/kbd-ancient.txt,10000,71493,2122784738e40b45f822ceca7fc63f98efb24f3eb58039b7d637b193c8814a21,indexed
+glottolog:komi1267,Komi,kom,,prepared/corpora/kom/kom-ancient.txt,7709,46842,07ea135d539d68b88cc10835c1fd09f607598764167601bfe85672765a899588,indexed
+glottolog:kara1465,Karachay-Balkar,krc,,prepared/corpora/krc/krc-ancient.txt,10000,68050,c2217a1277ee7a5c5adcc2da1b233f91e73ff263bec7ff5258ff2562c5a1abab,indexed
+glottolog:lezg1247,Lezgian,lez,,prepared/corpora/lez/lez-ancient.txt,10000,69773,b08e1aa8b148a6feeeb73296135159027e00728809003d9924890c45c7329d64,indexed
+glottolog:lazz1240,Laz,lzz,,prepared/corpora/lzz/lzz.txt,2813,21018,64e4086aa3523c19216da946853c691058d432bbe869e07df317f9ed0eea22c6,indexed
+glottolog:east2328,Meadow Mari,mhr,,prepared/corpora/mhr/mhr-ancient.txt,10000,67397,fac033dd005d058634e4bf7f58fd2b60c1d04b0b946f3a9b093e86409c765567,indexed
+glottolog:mans1258,Mansi,mns,,prepared/corpora/mns/mns-ancient.txt,10000,72914,539f35ed44d2bcb51d33381a2a834b04e00317e5080655fed330fff64e5702b2,indexed
+glottolog:erzy1239,Erzya,myv,,prepared/corpora/myv/myv-ancient.txt,3760,29746,113e5279a2e31d8066d047e5556b02a53b3ede67c8c8943c4d61f6c1ae4b0a19,indexed
+glottolog:noga1249,Nogai,nog,,prepared/corpora/nog/nog-ancient.txt,10000,68253,ad9cf9875625ccd1b8dff4e2660d9e4f63041d3cb05f918bf4e008d192298a55,indexed
+glottolog:selk1253,Selkup,sel,,prepared/corpora/sel/sel.txt,2094,11993,e5f59bd8c1ed65a16b466b6be5bd2c65a02de7b15faa37d773cc69688402d6b3,indexed
+glottolog:taba1259,Tabasaran,tab,,prepared/corpora/tab/tab-ancient.txt,5188,34861,d4d83e4c4f93a4f7f518eb0d981f34d7018d3ee304c42784e1794f60d8ec6063,indexed
+glottolog:tata1255,Tatar,tat,,prepared/corpora/tat/tat-ancient.txt,10000,75041,2ba43ca057ea4d1741c0a16c425cdac45bc909d6f8b6fea1e62af60a11cbbb27,indexed
+glottolog:tsak1249,Tsakhur,tkr,,prepared/corpora/tkr/tkr-ancient.txt,10000,77805,f213582042fc10720c8ff89529631cd433f2729b22e59f986c52d6be874fc299,indexed
+glottolog:tomb1244,Tocharian A,txa,,prepared/corpora/txa/txa.txt,9982,56162,142fa77c153e879ac9be720c3ef94dbd31de14984ac5bb5ef8d1ff0646028ec1,indexed
+glottolog:udii1243,Udi,udi,,prepared/corpora/udi/udi-ancient.txt,185,1088,db9b6e5b6d05b4c5bdf2e3dabde935b402365eeeabc6060f64adbdcfb94a7bdf,indexed
+glottolog:udmu1245,Udmurt,udm,,prepared/corpora/udm/udm-ancient.txt,10000,64810,1616d9bcf376c04a34844e649cb047abd25d37e3475b9113797463d25b49cd1f,indexed
+glottolog:ming1252,Mingrelian,xmf,,prepared/corpora/xmf/xmf-ancient.txt,10000,73616,f16a84977029e25615d86fabf9b6d45b6cf8db96449edfe6c5b73db9b1515197,indexed
+glottolog:nene1249,Nenets,yrk,,prepared/corpora/yrk/yrk-ancient.txt,10000,75872,d77687cda3aba73c5a34a75c3dd9f5796abfab53a8847f9d7a2b4418493d4d29,indexed
