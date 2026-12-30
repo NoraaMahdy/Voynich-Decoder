@@ -1,0 +1,52 @@
+此wikipedia是讓人試驗 巴布薩語 版的Wikipidia。歡迎你來貢獻寫。等到著作的文章量達到了維基的要求標準，巴布薩語Wikipidia就會獲准成立，全部的文章就會轉到正式的Wikipidia上頭。試驗中的 Wikipidia，文章的標題必須用 文章標題 的樣式。比如「Babuza」該篇文章的標題就是[[Babuza/Babuza]]。
+----
+type      = create
+width     = 90
+bgcolor   = #ffffff
+preload   = Template:Standard content for new page
+editintro = Template:Instructions
+default   = Wp/bzg/Babuza/
+
+Ri: Basenaidaaj mati senaidaaj x senaidaaj, agit senaidaajtirap.
+ai=axi
+au[aw]
+ae=axe
+ao=axo
+ia=ixo
+iu=ixu
+ie=ixe
+io=ixo
+ua[wa]
+ui[wi]
+ue[we]
+uo[wo]
+ea=exa
+ei=exi
+eu[ew]
+eo=exo
+oa=oxa
+oi=oxi
+ou[ow]
+oe=oxe
+-p[p]
+-t[t]
+-k[k]
+
+Dauganqana
+kola
+qjagau
+mura
+----
+type      = create
+width     = 90
+bgcolor   = #ffffff
+preload   = Template:Standard content for new page
+editintro = Template:Instructions
+default   = Wp/bzg/
+
+Dauganqana]]
+Dauganqana (Huuaj Dauganqana: Saisiyat) a nin Daugan qanaan magaba siröal Binsaol la Gilaba.
+
+Qjagau (Huuaj Gina: 酒, Huuaj Dajqi: Chiú) ga milranqi, max nin masö suvadini.
+
+Kola (Huuaj Gina: 可樂, Huuaj Jöng: Cola) ga milranqi.

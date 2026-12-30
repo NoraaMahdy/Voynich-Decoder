@@ -1,0 +1,169 @@
+देवनागरी भारतीय उपमहाद्वीप में प्रयुक्त प्राचीन ब्राह्मी लिपि पर आधारित बाएँ से दाएँ आबूगीदा है। यह प्राचीन भारत में पहली से चौथी शताब्दी ईस्वी तक विकसित किया गया था और ७वीं शताब्दी ईस्वी तक नियमित उपयोग में था।  देवनागरी लिपि, जिसमें १४ स्वर और ३३ व्यञ्जन सहित ४७ प्राथमिक वर्ण हैं, दुनिया में चौथी सबसे व्यापक रूप से अपनाई जाने वाली लेखन प्रणाली है, जिसका उपयोग १२० से अधिक भाषाओं के लिए किया जा रहा है।
+इस लिपि की शब्दावली भाषा के उच्चारण को दर्शाती है।  रोमन लिपि के विपरीत, इस लिपि में अक्षर केस की कोई अवधारणा नहीं है। यह बाएँ से दाएँ लिखा गया है, चौकोर रूपरेखा के भीतर सममित गोल आकृतियों के लिए एक दृढ़ प्राथमिकता है, और एक क्षैतिज रेखा द्वारा पहचाना जा सकता है, जिसे शिरोरेखा के रूप में जाना जाता है, जो पूर्ण अक्षरों के शीर्ष के साथ चलती है। एक सरसरी दृष्टि में, देवनागरी लिपि अन्य भारतीय लिपियों जैसे पूर्वी नागरी लिपि या गुरमुखी लिपि से अलग दिखाई देती है, लेकिन एक निकटतम अवलोकन से पता चलता है कि वे कोण और संरचनात्मक जोर को छोड़कर बहुत समान हैं।
+type=create
+width=40
+bgcolor=#ffffff
+preload=Template:Standard content for new page
+editintro=Template:Instructions
+default=Wp/wbl/
+buttonlabel=Create article
+
+X̌ikišt ev mыlыng woz nehang Asiai naslen yi maxso i. X̌ik ve obodi ce 100,000 en rex̌k 120,000 mыlыgri. De Afɣoniston, yemišteš de  Wыx̌, (Waxon) woz yo pelew jaiev obod. De Tojikiston, yemišt de Gorono Badaxšon. Ozod wolswoi, Rošt qelha woz de Iškošыm wolswoi ev tai. De Čin, yemišt de Singkiyong e Qošɣar, Ozod wыtanev de Dafador nыng diyorev obod. X̌ikišt de Pokiston e x̌iδ pelew, de Gilt-Baltiston, Kыnjыδ ṣ̌ang ev ce kыx̌ten č̣ak, X̌ikišt de Ṣ̌iqamal woz de Yasin ṣ̌angev be tai.
+De Čitror, yemišt de Brыɣel ev be Obod. Ɣa qidem waxt, X̌ikišt yi jain yi jairev kыč x̌akkыzgev tiwetk woz sek molholen, čaṭ, Kela, ʒыɣ̌ et yašev didɣ̌eyk kыzgev tiwetk. Tremis yemven buw halk jaieṣ̌t, sыreɣ̌ woz tobiston  destani tiwetk. De waxtən qiti de Wыx̌  ev hыkmat ba x̌etk. Afɣ̌on sardor Abdul Ramon, yemev watani zeytk woz yemišt titer biter vitk. Kыnjыδ mirve, Gojal ziminev zeytk. Nivev yemišt baf joyetkыng woz hunar mand xalgištev. De her korobor, yarkev woz ilmet huneri demev. Ɣafč xondoniešt yem waxt de lup ṣ̌ar obod vitk.
+
+Ingliston, kыmd sarkori nыngi (United Kingdom of Great Britain and Northern Ireland), de Europe yi mulk.Yemi 244,376 kilometers wыrxetk kыṣ̌oδ jai woz jai kыṣ̌oδ lehoz en de dыnyowi 78 (trыwist δas hat), de Europe 11 (δasyiw) šыmorer mulki.
+De 2023 mыrdum žыmыrn hisober yem obodi 68,265,209 nefarer, de šыmor hisober de Dыnyow yem 21 (wistδasyiw) et de Europe i yem 4 (cыbыr) lamberer. Oyine lihozer drem Miri nizom, woz Yurt e Marka hыkmati woz yemni trыw yewretk qonəni jaieṣ̌t England et Wales, Scotland, woz X̌iδ Ireland. Yem hыkmat taxt jai Landon.
+
+Keneḍa, kыmd sarkori nыngi (Canada), de Wuč rui Amerika yi mulk. Yemi 9,984,670 kilometers wыrxetk kыṣ̌oδ jai woz jai kыṣ̌oδ lehoz en de dыnyowi 2 (), de Wuč rui Amerika 1 () šыmorer mulki. De 2025 mыrdum žыmыrn hisober yem obodi 41,528,680 nefarer, de šыmor hisober de Dыnyow yem 37 () et de Wuč rui Amerika i yem 3 () lamberer. Yem hыkmat taxt jai Oṭawa.
+
+देवनागरी भारतीय उपमहाद्वीप में प्रयुक्त प्राचीन ब्राह्मी लिपि पर आधारित बाएँ से दाएँ आबूगीदा है। यह प्राचीन भारत में पहली से चौथी शताब्दी ईस्वी तक विकसित किया गया था और ७वीं शताब्दी ईस्वी तक नियमित उपयोग में था। देवनागरी लिपि, जिसमें १४ स्वर और ३३ व्यञ्जन सहित ४७ प्राथमिक वर्ण हैं, दुनिया में चौथी सबसे व्यापक रूप से अपनाई जाने वाली लेखन प्रणाली है
+
+Spain, kыmd sarkori nыngi (Reino de España), de Europe yi mulk. Yemi 506,030 kilometers wыrxetk kыṣ̌oδ jai woz jai kыṣ̌oδ lehoz en de dыnyowi 50 (), de Europe 4 () šыmorer mulki. De 2025 mыrdum žыmыrn hisober yem obodi 49,315,94 nefarer, de šыmor hisober de Dыnyow yem 31 () et de Europe i yem 7 () lamberer. Yem hыkmat taxt jai Maḍriḍ.
+==Torix==
+
+Isroil, kыmd sarkori nыngi (מְדִינַת יִשְׂרָאֵל), de Ašia yi mulk. Yemi 22,072 kilometers wыrxetk kыṣ̌oδ jai woz jai kыṣ̌oδ lehoz en de dыnyowi 148 (), de Ašia 41 () šыmorer mulki. De 2025 mыrdum žыmыrn hisober yem obodi 10,119,400 nefarer, de šыmor hisober de Dыnyow yem 93 () et de Ašia i yem 31 () lamberer. Yem hыkmat taxt jai Baytulmuqqadas.
+
+Qerɣezston, kыmd sarkori nыngi (Кыргыз Республикасы), de Ašia yi mulk. Yemi 200,105 kilometers wыrxetk kыṣ̌oδ jai woz jai kыṣ̌oδ lehoz en de dыnyowi 85 (), de Ašia 24 () šыmorer mulki. De 2025 mыrdum žыmыrn hisober yem obodi 7,300,000 nefarer, de šыmor hisober de Dыnyow yem 107 () et de Ašia i yem 34 () lamberer. Yem hыkmat taxt jai Biškыk.
+
+Misr, kыmd sarkori nыngi (جمهورية مصر العربية), de Afriqa yi mulk. Yemi 1,010,408 kilometers wыrxetk kыṣ̌oδ jai woz jai kыṣ̌oδ lehoz en de dыnyowi 30 (), de Afriqa 12 () šыmorer mulki. De 2025 mыrdum žыmыrn hisober yem obodi 109,450,000 nefarer, de šыmor hisober de Dыnyow yem 15 () et de Afriqa i yem 3 () lamberer. Yu poytaxt Kairo.
+
+Past Afriqa Republik, kыmd sarkori nыngi (Republic of South Africa), de Afriqa yi mulk. Yemi 1,221,037 kilometers wыrxetk kыṣ̌oδ jai woz jai kыṣ̌oδ lehoz en de dыnyowi 24 (), de Afriqa 9 () šыmorer mulki. De 2024 mыrdum žыmыrn hisober yem obodi 63,015,904 nefarer, de šыmor hisober de Dыnyow yem 23 () et de Afriqa i yem 6 () lamberer.
+
+Йисо йавəр х̌атəй:
+Ей бзыргв̌ор Тат ки дə осмонəт цəй!
+Ти бəзырг нунг бəр олам ымыт!
+Лəцəр дəв̌рони Ти подшойи г̌ат-əт
+зəмин-əт зəмон дə ҳыкми тав̌ ымыт!
+Спо рысқ-əт рызи сакəр нəсиб цар!
+Цə спо гəноəн шəхс!
+Сак бə куй, ки сакəр шакиг̌ цə кəрк!
+Кых̌тəр бахш̣əш̣ царəн.
+Цə банди нафс-əт ав̌асəн,
+Цə в̌асв̌асайи Иблисəн саки нига д̌ыр!
+
+Tillo i yi kimyayi unser, yem kimyayi niṣ̌ыni Au (Ce Latini zik: Aurum en) woz yem aṭomik lambari 79. Yem Aṭomik wazni 196.966. Yi qaimati daht wocen wajaen ɣa qedimken, de pыtыn dыnyo yemveṣ̌ har et pыl jaier istimol x̌etket wezgav. Tilo eṣ̌ dыndыk sыpыng woz yo jaireṣ̌ din. Dan qeti yemeṣ̌ de barqi mašinveṣ̌ be istimol wost.
+
+Pokiston, kыmd sarkori nыngi (Urdu zik: پاكستان/Pākistān), de Ašia yi mulk. Yemi 881,913 kilometers wыrxetk kыṣ̌oδ jai woz jai kыṣ̌oδ lehoz en de dыnyowi 33 (), de Ašia 9 () šыmorer mulki. De 2023 mыrdum žыmыrn hisober yem obodi 241,499,431 nefarer, de šыmor hisober de Dыnyow yem 5 () et de Ašia i yem 4 () lamberer.
+
+Ček Republik, kыmd sarkori nыngi (Česká Republika), de Europe yi mulk. Yemi 78,871 kilometers wыrxetk kыṣ̌oδ jai woz jai kыṣ̌oδ lehoz en de dыnyowi 115 (), de Europe 21 () šыmorer mulki. De 2024 mыrdum žыmыrn hisober yem obodi 10,900,555 nefarer, de šыmor hisober de Dыnyow yem 85 () et de Europe i yem 15 () lamberer.
+
+Eṭli, kыmd sarkori nыngi (Repubblica Italiana), de Europe yi mulk. Yemi 301,340 kilometers wыrxetk kыṣ̌oδ jai woz jai kыṣ̌oδ lehoz en de dыnyowi 71 (), de Europe 10 () šыmorer mulki. De 2025 mыrdum žыmыrn hisober yem obodi 58,934,177 nefarer, de šыmor hisober de Dыnyow yem 25 () et de Europe i yem 6 () lamberer.
+
+New York Ciṭi, yi ṣ̌ar de New York Watan, de Terleman vitk Amrika Mыlkiešt. Yemi, yem mыlken ce kыx̌ten č̣ak obodi ṣ̌ar, Yemi pыtыn dыnyo dawlat et tejorat, seqafat, maṣ̌ini, tafri et xubargiri, illmi et sainsi markaz. Yemi kыl 1,223.59 kilometers wыrxetk jai. De 2025 mыrdum žыmыrn hisober yem obodi 8,804,190 nefarer.
+
+Afɣoniston, de Ašia yi mulk. Yemi 652,864 kilometers wыrxetk kыṣ̌oδ jai woz jai kыṣ̌oδ lehoz en de dыnyowi 40 () de Ašia 12 () šыmorer mulki. De 2025 mыrdum žыmыrn hisober yem obodi 36,000,000 nefarer, de šыmor hisober de Dыnyow yem 36 () et de Ašia i yem 15 () lamberer.
+
+Bilgiem, de Europe yi mulk. Yemi 30,689 kilometers wыrxetk kыṣ̌oδ jai woz jai kыṣ̌oδ lehoz en de dыnyowi 136 (), de Europe 34 () šыmorer mulki. De 2025 mыrdum žыmыrn hisober yem obodi 11,825,551 nefarer, de šыmor hisober de Dыnyow yem 69 () et de Europe i yem 13 () lamberer.
+
+Turk, de Ašia yi mulk. Yemi 783,562 k㎡ kыṣ̌oδ jai woz jai kыṣ̌oδ lehoz en de dыnyowi 36 (), de Ašia 10 () šыmorer mulki. De 2024 mыrdum žыmыrn hisober yem obodi 85,664,944 nefarer, de šыmor hisober de Dыnyow yem 18 () et de Ašia i yem 10 () lamberer.
+
+Jerman zik, De pыtыn dыnyo 95 million xalgišteṣ̌ Jermaneṣ̌ x̌anen, acamve mыlыngen 85 million xalgištev nasli Jerman. Yemi 6 () mыlk e sarkori (daftari) zik.  Ce kыx̌ten č̣ak obodi yem nasli guruveni de Jermani, Ausṭria, woz Switzerlanḍ. Jerman ce indo-Europi zike ve xondonen, ce Jermanik yirniyыδ ɣ̌ena ṣ̌olxeve zikni.
+
+Ләвикәтор - ибодатхона хизматгоришт. Йав̌ишт цә руҳони йо хәлифагруән нә ту. Йав в̌әзифа дәо ҷойак-әт руҳонивәр дә кыли йарк, ца ҷәмлаән дә кла қәрбони црак йордам г̌әтвак ту. Ҷәҳыдишт 12 ав̌лодәр тақсим в̌оцән. А-ца 12 ав̌лодән йив̌ тәй а йәт Левикторишт. Дә ибодатхона хизмат цәрак йавәр амр витк.
+
+Riši Sunak (Inglišwor: Rishi Sunak; Č̣ыvetk 12 Tomыs 1980) i Ingliston siyosi xalg, kumd ki Ingliston e 57 Lup wizir, ce 2022 en 2024 mulыng wыrex̌tu. Sunak de Souθampton, Ingliston č̣ыvetk woz ce Winčester College ni joyetk. Sunak δasti ce Oxford University woz ce Stanford University.
+
+David Kameron (Inglišwor: David William Donald Cameron; Č̣ыvetk 9 δasyi Toqыš 1966) i Ingliston siyosi xalg, kumd ki Ingliston e 53 Lup wizir, ce 2010 en 2016  mulыng wыrex̌tu. Kameron de Landon, Ingliston č̣ыvetk woz ce Eton College ni joyetk. Kameron δasti ce Oxford University.
+
+Landon i Ingliston poya i taxt ṣ̌ar. Yemi, yem mыlken ce kыx̌ten č̣ak obodi ṣ̌ar, Yemi pыtыn dыnyo dawlat et tejorat, seqafat, maṣ̌ini, tafri et xubargiri, illmi et sainsi markaz.  Yemi kыl 1,572 kilometers wыrxetk jai.  De 2025 mыrdum žыmыrn hisober yem obodi 8,961,989 nefarer.
+
+Warsa i Polanḍ poya i taxt ṣ̌ar. Yemi, yem mыlken ce kыx̌ten č̣ak obodi ṣ̌ar, Yemi pыtыn dыnyo dawlat et tejorat, seqafat, maṣ̌ini, tafri et xubargiri, illmi et sainsi markaz. Yemi kыl 517.24 kilometers wыrxetk jai. De 2024 mыrdum žыmыrn hisober yem obodi 1,862,402 nefarer.
+
+Ɣ̌ordon Brāwn (Inglišwor: James Gordon Brown; Č̣ыvetk 20 Tru Toqыš 1951) i Ingliston siyosi xalg, kumd ki Ingliston e 52 Lup wizir, ce 2007 en 2010  mulыng wыrex̌tu. Brāwn de Gifnok, Skotland č̣ыvetk woz ce Kirkcaldy High School ni joyetk. Brāwn  δasti ce Edinburgh University.
+
+Portuguez zik, De pыtыn dыnyo 267 million xalgišteṣ̌ Portuguezeṣ̌ x̌anen, acamve mыlыngen 250 million xalgištev nasli Portuguez. Yemi 10 mыlk e sarkori (daftari) zik.  Ce kыx̌ten č̣ak obodi yem nasli guruveni de Portčugal, Brazil, woz Mozambik. Portuguez ce indo-Europi zike ve xondonen.
+
+Халг Зәман - Йисо ҙи-ш̣ә бәш̣тр в̌ахт цә х̌атән х̌атәй. Йәтән тәй бу сәбаб: ав̌ал Йисо а дәтән такид царт ки дә одаминзод бәйн-әт дам бәйн әч фарқ наст; дигар сәбаб йәм ки Донйол пәйғәмбар дә х̌ы китоб Масиәр «халқ зәман» х̌нәтк.
+
+Xalg Zəman - Yiso ʒi-ṣ̌ə bəṣ̌tr waxt cə x̌atən x̌atəy. Yətən təy bu səbab: awal Yiso a dətən takid cart ki də odaminzod bəyn-ət dam bəyn əč farq nast; digar səbab yəm ki Donyol pəyɣəmbar də x̌ы kitob Masiər «xalq zəman» x̌nətk.
+
+Čini zik / Xutoi zik (汉语/漢語), De pыtыn dыnyo 1.39 million xalgišteṣ̌ Čineṣ̌ x̌anen. Yemi 5 mыlk e sarkori (daftari) zik.  Ce kыx̌ten č̣ak obodi yem nasli guruveni de Çin Peoples Republik, Çin Republik, Singapor, Xong Kong woz Makau
+
+Frenč zik, De pыtыn dыnyo 312 million xalgišteṣ̌ Frenčeṣ̌ x̌anen, acamve mыlыngen 74 million xalgištev nasli Frenč. Yemi 26 () mыlkve woz 10 () digiri jaive sarkori  ziki. Ce kыx̌ten č̣ak obodi yem nasli guruveni de Frans, Bilgiem, woz Switzerlanḍ.
+
+Grik zik / Grikwor (Ελληνικά), De pыtыn dыnyo 14 million xalgišteṣ̌ Grikeṣ̌ x̌anen, acamve mыlыngen 13.5 million xalgištev nasli Grik. Yemi 4 mыlk e sarkori (daftari) zik.  Ce kыx̌ten č̣ak obodi yem nasli guruveni de Gress woz Kyprus.
+
+J̌aponi zik (日本語) , De pыtыn dыnyo 127 million xalgišteṣ̌ J̌aponeṣ̌ x̌anen, acamve mыlыngen 123 million xalgištev nasli J̌aponi. Yemi 1 mыlk e sarkori (daftari) zik.  Ce kыx̌ten č̣ak obodi yem nasli guruveni de J̌opon.
+
+Russi zik  (русский язык), De pыtыn dыnyo 253 million xalgišteṣ̌ Ruseṣ̌ x̌anen, acamve mыlыngen 145 million xalgištev nasli Russi. Yemi 5 mыlk e sarkori (daftari) zik.  Ce kыx̌ten č̣ak obodi yem nasli guruveni de Russia woz Belarus.
+
+Hindi zik  (हिन्दी), De pыtыn dыnyo 610 million xalgišteṣ̌ Hindeṣ̌ x̌anen, acamve mыlыngen 345 million xalgištev nasli Hindi. Yemi 1 mыlk e sarkori (daftari) zik.  Ce kыx̌ten č̣ak obodi yem nasli guruveni de Hinduston.
+
+Forsi wor, De pыtыn dыnyo 127 million xalgišteṣ̌ Forseṣ̌ x̌anen, acamve mыlыngen 91 million xalgištev nasli Forsi. Yemi 1 mыlk e sarkori (daftari) zik.  Ce kыx̌ten č̣ak obodi yem nasli guruveni de Iran.
+
+Swediš zik, De pыtыn dыnyo 13 million xalgišteṣ̌ Swedišeṣ̌ x̌anen, acamve mыlыngen 10 million xalgištev nasli Swediš. Yemi 1 mыlk e sarkori (daftari) zik.  Ce kыx̌ten č̣ak obodi yem nasli guruveni de Sweden.
+
+Seoul i Past Korya poya i taxt ṣ̌ar. Yemi, yem mыlken ce kыx̌ten č̣ak obodi ṣ̌ar.  Yemi kыl 605.21 kilometers wыrxetk jai.  De 2025 mыrdum žыmыrn hisober yem obodi 9,602,826 nefarer.
+
+Aδens i Gress poya i taxt ṣ̌ar. Yemi, yem mыlken ce kыx̌ten č̣ak obodi ṣ̌ar. Yemi kыl 38.964 kilometers wыrxetk jai. De 2021 mыrdum žыmыrn hisober yem obodi 643,452 nefarer.
+
+Dыšambey i Tojikiston poya i taxt ṣ̌ar. Yemi, yem mыlken ce kыx̌ten č̣ak obodi ṣ̌ar. Yemi kыl 203 kilometers wыrxetk jai.  De 2023 mыrdum žыmыrn hisober yem obodi 1,423,726 nefarer.
+
+30 (Wist δas) lambereṣ̌ ce Wist naw (29) lambaren cыbas woz Wist δas yiw (31) lambaren termiseṣ̌ wizit. De Roman lamberveṣ̌ yem  nivṣ̌en. 30 Wist δas i yi Jeft lamber.
+
+Maḍriḍ i Spain poya i taxt ṣ̌ar. Yemi, yem mыlken ce kыx̌ten č̣ak obodi ṣ̌ar. Yemi kыl 604.31 kilometers wыrxetk jai. De 2025 mыrdum žыmыrn hisober yem obodi 3,322,416 nefarer.
+
+Tašqand i Uzbekiston poya i taxt ṣ̌ar. Yemi, yem mыlken ce kыx̌ten č̣ak obodi ṣ̌ar. Yemi kыl 631.29 kilometers wыrxetk jai.  De 2024 mыrdum žыmыrn hisober yem obodi 3,095,498 nefarer.
+
+7 (ыb / hыb) lambereṣ̌ ce Ṣ̌aɣ̌ (6) lambaren cыbas woz Hat (8) lambaren termiseṣ̌ wizit. De Roman lamberveṣ̌ yem  nivṣ̌en. 7 ыb/hыb i yi Tok lamber.
+
+10 (δas) lambereṣ̌ ce Naw (9) lambaren cыbas woz δas yiw (11) lambaren termiseṣ̌ wizit. De Roman lamberveṣ̌ yem  nivṣ̌en. 10 δas i yi Jeft lamber.
+
+Oṭawa i Keneḍa poya i taxt ṣ̌ar. Yemi de Onṭario Wolswoi. Yemi kыl 2,790.31 kilometers wыrxetk jai. De 2025 mыrdum žыmыrn hisober yem obodi 1,017,449 nefarer.
+
+Urdu zik  (اُردُو), acamve mыlыngen 81 million xalgištev nasli Urdu. Yemi 1 mыlk e sarkori (daftari) zik.  Ce kыx̌ten č̣ak obodi yem nasli guruveni de Pokiston.
+
+5 (Panʒ) lambereṣ̌ ce Cыbыr (4) lambaren cыbas woz Ṣ̌aɣ̌ (6) lambaren termiseṣ̌ wizit. De Roman lamberveṣ̌ yem  nivṣ̌en. 5 Panʒi yi Tok lamber.
+
+2 (Buy) lambereṣ̌ ce Yiw (1) lambaren  cыbas woz Truy (3) lambaren termiseṣ̌ wizit. De Roman lamberveṣ̌ yem  nivṣ̌en. 2 Buy yi Jeft lamber.
+
+Boron i yi kimyayi unser, yem kimyayi niṣ̌ыni B (Ce Latini zik: Borium en) woz yem aṭomik lambari 5. Yem Aṭomik wazni 10.811.
+
+Argon i yi kimyayi unser, yem kimyayi niṣ̌ыni Ar (Ce Latini zik: Argon en) woz yem aṭomik lambari 18. Yem Aṭomik wazni 39.948.
+
+Bromin i yi kimyayi unser, yem kimyayi niṣ̌ыni Br (Ce Latini zik: Bromium en) woz yem aṭomik lambari 35. Yem Aṭomik wazni 79.901.
+
+Koper i yi kimyayi unser, yem kimyayi niṣ̌ыni Cu (Ce Latini zik: Cuprum en) woz yem aṭomik lambari 29. Yem Aṭomik wazni 63.546.
+
+Kalšium i yi kimyayi unser, yem kimyayi niṣ̌ыni Ca (Ce Latini zik: Calcium en) woz yem aṭomik lambari 20. Yem Aṭomik wazni 40.078.
+
+Kromium i yi kimyayi unser, yem kimyayi niṣ̌ыni Cr (Ce Latini zik: Chromium en) woz yem aṭomik lambari 24. Yem Aṭomik wazni 51.9961.
+
+Manganez i yi kimyayi unser, yem kimyayi niṣ̌ыni Mn (Ce Latini zik: Manganum en) woz yem aṭomik lambari 25. Yem Aṭomik wazni 54.938043.
+
+Kobalṭ i yi kimyayi unser, yem kimyayi niṣ̌ыni Co (Ce Latini zik: Cobaltum en) woz yem aṭomik lambari 27. Yem Aṭomik wazni 58.933195.
+
+Magnesium i yi kimyayi unser, yem kimyayi niṣ̌ыni Mg (Ce Latini zik: Magnesium en) woz yem aṭomik lambari 12. Yem Aṭomik wazni 24.305.
+
+Liθium i yi kimyayi unser, yem kimyayi niṣ̌ыni Li (Ce Latini zik: Lithium en) woz yem aṭomik lambari 3. Yem Aṭomik wazni 6.941.
+
+Germanium i yi kimyayi unser, yem kimyayi niṣ̌ыni Ge (Ce Latini zik: Germanium en) woz yem aṭomik lambari 32. Yem Aṭomik wazni 72.630.
+
+Pitrus - Yisoi Masi x̌ы awalыng šogird nungi cə Šimunən tər Pitrus ɣ̌irvətыw. Yət mani «ɣ̌ar», ʒi  ki ləcər ɣ̌ar rang ṣ̌ux wost.
+
+Plaṭinum i yi kimyayi unser, yem kimyayi niṣ̌ыni Pt (Ce Latini zik: Platinum en) woz yem aṭomik lambari 78. Yem Aṭomik wazni 195.084.
+
+Sыrb i yi kimyayi unser, yem kimyayi niṣ̌ыni Pb (Ce Latini zik: Plumbum en) woz yem aṭomik lambari 82. Yem Aṭomik wazni 54.938043.
+
+Oksygen i yi kimyayi unser, yem kimyayi niṣ̌ыni O (Ce Latini zik: Oxygenium en) woz yem aṭomik lambari 8. Yem Aṭomik wazni 15.99903.
+
+Niyon i yi kimyayi unser, yem kimyayi niṣ̌ыni Ne (Ce Latini zik: Neon en) woz yem aṭomik lambari 10. Yem Aṭomik wazni 20.180.
+
+Vanaḍium i yi kimyayi unser, yem kimyayi niṣ̌ыni V (Ce Latini zik: Vanadium en) woz yem aṭomik lambari 23. Yem Aṭomik wazni 50.9415.
+
+Yišen i yi kimyayi unser, yem kimyayi niṣ̌ыni Fe (Ce Latini zik: Ferrum en) woz yem aṭomik lambari 26. Yem Aṭomik wazni 55.845.
+
+Ṭin/Paš/Qalayi i yi kimyayi unser, yem kimyayi niṣ̌ыni Sn (Ce Latini zik: Stannum en) woz yem aṭomik lambari 50. Yem Aṭomik wazni 118.710.
+
+Astana i Qazaqiston poya i taxt ṣ̌ar. Yemi kыl 810.2 kilometers wыrxetk jai.  De 2023 mыrdum žыmыrn hisober yem obodi 1,423,726 nefarer.
+
+Руҳи мəқаддас - бзырг арв̌о. Хəд̌ой агар дə куй в̌ҷыд руҳи мəқаддас цə карт, йав̌ ғафч тəв̌оно-əт дилбино-əт бзырг в̌ост.
+
+Somari - yi toyfa də məlki Somariya. Somariišt cə šimol nag isroilivər amsoya twətk, amo yav mazab digar tu.
+
+Qaysar - yani podšo. ʒiəv-ṣ̌ə Rum podšovər, x̌atəy. Tər mis yət twətk Rum awalыng podšo-ən yaw awlodi nung.
+
+0 (Sifer) lambereṣ̌ ce Yiw (1) lambaren termiseṣ̌ wizit. De Roman lamberveṣ̌ yem NULLA nivṣ̌en.
+
+Хəшвулиг̌ - тəр мəрд̌а тан сых̌акəр йи сохт хəшвул мəлам.
+◌̌

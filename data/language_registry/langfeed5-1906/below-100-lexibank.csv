@@ -1,0 +1,463 @@
+record_id,name,distinct_forms,datasets
+glottolog:abai1241,Abai Tubu-Abai Sembuak,50,acd
+glottolog:abam1239,Abam,94,transnewguineaorg
+glottolog:abun1254,Abun Tat,39,transnewguineaorg
+glottolog:acom1246,Acoma Keres,90,utoaztecan
+glottolog:adan1252,West Alor,3,datsemshift
+glottolog:admi1239,Admiralty Islands,6,acd
+glottolog:aitu1237,Aitutaki,28,abvd
+glottolog:akoo1247,Ako,73,lsi
+glottolog:alab1255,Alabat-Manide Agta,42,abvd
+glottolog:alba1268,Albanian-Tosk,1,ielexfinal
+glottolog:alii1241,Ali (Papua New Guinea),35,tlopo
+glottolog:ambe1246,Ambermo,2,transnewguineaorg
+glottolog:ambr1240,Ambrym,1,tlopo
+glottolog:ampa1240,Ampana-Togian,98,baf2;baf2(via lexibank-analysed)
+glottolog:anam1251,Anambe of Ehrenreich,85,tuled;tuled(via lexibank-analysed)
+glottolog:anau1243,Anauyá,49,walkerarawakan
+glottolog:ando1254,Andoquero,65,northperulex
+glottolog:anga1314,Angal Mendi,1,datsemshift
+glottolog:apso1237,Apsokok,5,tlopo
+glottolog:arai1239,Araicu,68,walkerarawakan
+glottolog:aran1263,Upper Arrernte,2,datsemshift
+glottolog:arar1265,Arara-Shawanawa,46,panobodyparts
+glottolog:araw1283,Arawe,4,tlopo
+glottolog:arif1240,Arifama,3,tlopo
+glottolog:arom1238,Aroma,3,tlopo
+glottolog:arop1244,Arop (Poonoo),61,acd
+glottolog:arua1262,Aruáshi,10,tuled
+glottolog:arua1264,Aruan,55,walkerarawakan
+glottolog:aruu1241,Aru,6,acd
+glottolog:asma1256,Asmat-Kamrau Bay,32,abvd
+glottolog:atan1241,West Sogeram,61,transnewguineaorg
+glottolog:auni1244,Auni,1,datsemshift
+glottolog:awyu1264,Awyu,2,datsemshift
+glottolog:baal1234,Baale-Olam,1,datsemshift
+glottolog:bahu1238,Bahuanaic,1,huntergatherer
+glottolog:baic1239,Baic,1,datsemshift
+glottolog:bali1280,Bali-Vitu,4,tlopo
+glottolog:bamm1240,Bam,44,transnewguineaorg
+glottolog:bana1307,Banawa,1,huntergatherer
+glottolog:band1339,Bandjalangic,2,datsemshift
+glottolog:bani1262,Baniwa do Alto Icana,84,chaconnorthwestarawakan;chaconnorthwestarawakan(via lexibank-analysed)
+glottolog:bara1347,Barau,43,transnewguineaorg
+glottolog:bara1376,Baraic,96,transnewguineaorg
+glottolog:bare1275,Bareji (Gaina),23,transnewguineaorg
+glottolog:bart1238,Bartangi,1,datsemshift
+glottolog:baru1268,Baruga-Doghoro,1,datsemshift
+glottolog:bell1263,Bella Bella,1,datsemshift
+glottolog:biha1245,Bihari,1,ielexfinal
+glottolog:bili1252,Biliau,24,acd
+glottolog:bina1273,Binaharic,1,datsemshift
+glottolog:blaa1241,Blaan,1,tlopo
+glottolog:bobo1253,Bobo,3,datsemshift
+glottolog:bodo1270,Bodoe,1,datsemshift
+glottolog:boho1237,Boholano,5,acd
+glottolog:bohu1238,Bohuai,4,tlopo
+glottolog:boma1251,Boma Nord,88,grollemundbantu(via lexibank-analysed)
+glottolog:bona1252,Bonarua,1,tlopo
+glottolog:born1254,Borneo Coast Bajaw,6,datsemshift
+glottolog:boro1278,Boro (Papua New Guinea),97,transnewguineaorg
+glottolog:brou1236,Brou-So,1,datsemshift
+glottolog:bulu1255,Bulu,99,lieberherrkhobwa
+glottolog:bush1249,Bush Mengen,1,tlopo
+glottolog:cari1280,Cariay,51,walkerarawakan
+glottolog:cash1252,Cashibo,2,datsemshift
+glottolog:cent2073,Central Manggarai,1,acd
+glottolog:cent2080,Central Luzon,49,abvd
+glottolog:cent2104,Central Amis,10,acd
+glottolog:cent2110,Central Tariku,43,transnewguineaorg
+glottolog:cent2120,Chimbu-Wahgi,1,transnewguineaorg
+glottolog:cent2247,Central-Yaosakor Asmat,1,datsemshift
+glottolog:cent2300,Central Ju,1,datsemshift
+glottolog:cent2314,Central Chong,97,peirosaustroasiatic;peirosaustroasiatic(via lexibank-analysed)
+glottolog:cent2352,Central Northern Dutch,1,ielexfinal
+glottolog:cent2353,Central Southern Dutch,1,ielexfinal
+glottolog:chai1254,Chairel,85,lsi
+glottolog:chan1324,Changuena,39,pachechibchan
+glottolog:chap1269,Chapakura,83,birchallchapacuran;birchallchapacuran(via lexibank-analysed)
+glottolog:chia1261,Chiapas-Jitotolteco Zoque,1,datsemshift
+glottolog:chil1279,Chil (Koho),94,peirosaustroasiatic
+glottolog:chin1488,Chinantec Group V,5,datsemshift
+glottolog:chir1295,Chiriguanic,3,datsemshift
+glottolog:chon1248,Chono,1,datsemshift
+glottolog:clas1256,Classical Armenian,1,ielexfinal
+glottolog:coas1297,Coastal Binanderean,47,transnewguineaorg
+glottolog:coas1300,Coast Tsimshian,5,datsemshift
+glottolog:coat1239,Coatlín Mixe,7,datsemshift
+glottolog:coco1262,Coconucan,1,datsemshift
+glottolog:coer1236,Coeruna,60,northperulex
+glottolog:colo1257,Colombia-Ecuador Quechua,9,datsemshift
+glottolog:como1260,Comorian Bantu,3,datsemshift
+glottolog:cora1261,Corachol-Aztecan,48,pharaocoracholaztecan
+glottolog:cuda1238,Cudaxar,2,datsemshift
+glottolog:cuic1234,Cuicatec,5,datsemshift
+glottolog:dako1259,Santee-Sisseton,2,datsemshift
+glottolog:dang1263,Dangal,9,tlopo
+glottolog:daya1246,Dayang Pumi,54,simsrma
+glottolog:deba1238,Debao-Jingxi-Nung,7,datsemshift
+glottolog:dogo1299,Dogon,1,datsemshift
+glottolog:domb1240,Arandai,70,transnewguineaorg
+glottolog:doro1265,Dorogori,93,transnewguineaorg
+glottolog:east2446,Eastern Fijian,30,tlopo
+glottolog:east2478,East Manobo,1,datsemshift
+glottolog:east2493,East Formosan,1,acd
+glottolog:east2494,Eastern Eleman,14,transnewguineaorg
+glottolog:east2502,East Tariku,60,transnewguineaorg
+glottolog:east2716,Eastern Maric,1,datsemshift
+glottolog:east2733,Lakalei-Idate,2,datsemshift
+glottolog:east2767,East Sogeram,74,transnewguineaorg
+glottolog:east2898,East Viti Levu,2,tlopo
+glottolog:efat1236,Efate,1,tlopo
+glottolog:embe1258,Embera,6,datsemshift
+glottolog:emir1237,Emira,2,tlopo
+glottolog:enet1250,Enets,1,datsemshift
+glottolog:enga1251,Engan,23,transnewguineaorg
+glottolog:ennn1242,En (China),76,lsi
+glottolog:esca1235,Escarpment Dogon,1,datsemshift
+glottolog:farw1236,Far West Lakes Plain,57,transnewguineaorg
+glottolog:favo1235,Favorlang,56,acd;datsemshift
+glottolog:fini1244,Finisterre-Huon,1,transnewguineaorg
+glottolog:foii1242,Foi (Iau),37,transnewguineaorg
+glottolog:fore1266,Pur Nenets,4,datsemshift
+glottolog:fris1239,Frisian,1,ielexfinal
+glottolog:gama1253,Gamaewe,94,transnewguineaorg
+glottolog:gavi1247,Gavião,1,huntergatherer
+glottolog:gawi1240,Gawir,51,transnewguineaorg
+glottolog:gbay1279,Gbaya-Manza-Ngbaka,5,datsemshift
+glottolog:gela1265,Gelaoic,2,datsemshift
+glottolog:geli1237,Gelimi,21,tlopo
+glottolog:giba1246,Gibaio,99,transnewguineaorg
+glottolog:goro1272,Goroka,62,transnewguineaorg
+glottolog:goro1273,Gorontalic,17,acd
+glottolog:grea1284,Greater Central Philippine,23,abvd
+glottolog:gree1280,Greenlandic Inuit,9,datsemshift
+glottolog:guah1254,Guahibo-Playero,5,datsemshift
+glottolog:guia1241,Guiam,85,transnewguineaorg
+glottolog:guma1252,Kunwinjku,4,datsemshift
+glottolog:haru1243,Harua,22,tlopo
+glottolog:hibi1242,Hibito-Cholon,20,northperulex
+glottolog:high1274,Highland Bali,5,acd
+glottolog:hima1250,Himachali,1,datsemshift
+glottolog:hmon1337,Hmongic,74,abvd
+glottolog:huaa1250,Hua (Yagaria),88,transnewguineaorg
+glottolog:hual1240,Central Lisu,58,yangyi
+glottolog:huas1257,Huasteca Nahuatl,1,datsemshift
+glottolog:huav1256,Huavean,1,datsemshift
+glottolog:huhe1234,Huhehaote,11,bdpa
+glottolog:iame1239,Iamega,95,transnewguineaorg
+glottolog:ifug1247,Ifugaw,5,datsemshift
+glottolog:ihan1234,Ihanja,90,mitterhoferbena
+glottolog:inap1243,Modern Iñapari,97,walkerarawakan;walkerarawakan(via lexibank-analysed)
+glottolog:inxo1238,Inxokvari,6,datsemshift
+glottolog:itam1234,Itambo,92,mitterhoferbena;mitterhoferbena(via lexibank-analysed)
+glottolog:izer1242,Izeric,1,datsemshift
+glottolog:izoc1240,Izoceño,19,chacolanguages
+glottolog:japo1237,Japonic,98,abvd
+glottolog:jara1276,Jarawara,1,huntergatherer
+glottolog:jian1240,Jian'ou,5,bdpa
+glottolog:kain1271,Kaingangic,20,datsemshift
+glottolog:kain1273,Kainantu-Goroka,1,transnewguineaorg
+glottolog:kain1274,Kainantu,47,transnewguineaorg
+glottolog:kaku1242,Kakua-Nukak,1,datsemshift
+glottolog:kala1387,Kalauna,1,tlopo
+glottolog:kala1389,Kalamian,16,abvd;datsemshift
+glottolog:kamb1300,Kambowa,2,datsemshift
+glottolog:kamb1306,Kambaramba,98,transnewguineaorg
+glottolog:kami1255,Kamic,2,datsemshift
+glottolog:kank1244,Kankuamo,99,constenlachibchan;pachechibchan
+glottolog:kank1245,Kankanay,6,datsemshift
+glottolog:kanu1279,Kanuri-Kanembu,12,datsemshift
+glottolog:kapa1255,Kapal,99,transnewguineaorg
+glottolog:karo1306,Karo Arara,1,huntergatherer
+glottolog:katu1272,Katu,98,peirosaustroasiatic
+glottolog:kauk1240,Kaukombaran,16,transnewguineaorg
+glottolog:kaya1317,Kayah,1,datsemshift
+glottolog:keny1280,Kenyahic,56,abvd
+glottolog:kera1256,Keramin,87,bowernpny
+glottolog:kewi1240,Kewieng,57,transnewguineaorg
+glottolog:kham1299,Kham-Hor,2,datsemshift
+glottolog:khan1277,Southern Tangkhul Naga,78,lsi
+glottolog:khmu1255,Khmu',38,lsi
+glottolog:khoe1242,Khoekhoe,5,datsemshift
+glottolog:khon1246,Xonj,1,datsemshift
+glottolog:khuf1238,Khufi,1,datsemshift
+glottolog:kilb1234,Kilba-South Margi,19,gravinachadic
+glottolog:kile1242,Kilenge,54,acd;tlopo
+glottolog:kipe1235,Kipea,1,datsemshift
+glottolog:kite1237,Kitemoka,80,birchallchapacuran;huntergatherer
+glottolog:koia1261,Koiaric,84,transnewguineaorg
+glottolog:kojo1234,Kojo Rojo,99,lieberherrkhobwa
+glottolog:kola1242,Kolami-Naiki,5,datsemshift
+glottolog:konj1250,Konjo,1,tlopo
+glottolog:kope1239,Kope,98,transnewguineaorg
+glottolog:koro1318,Koro (Vanuatu),3,tlopo
+glottolog:kowa1247,Kowan,11,transnewguineaorg
+glottolog:kumi1249,Kumil,23,transnewguineaorg
+glottolog:kusa1253,Kusaghe,4,acd;tlopo
+glottolog:kwat1246,Kwatl,2,datsemshift
+glottolog:kwen1247,Kwenyii,6,tlopo
+glottolog:labu1252,Labuan,1,acd
+glottolog:lahn1241,Greater Panjabic,2,datsemshift;ielexfinal
+glottolog:lake1255,Lakes Plain,60,transnewguineaorg
+glottolog:lamo1243,Lamotrek,18,tlopo
+glottolog:lanz1234,Lanzhou Mandarin,8,bdpa
+glottolog:lari1256,Larike,2,tlopo
+glottolog:late1252,Late Latin,8,datsemshift
+glottolog:lauu1248,Lau Island,69,abvd
+glottolog:lega1253,Lega,1,datsemshift
+glottolog:leon1250,Leonese,1,datsemshift
+glottolog:lete1242,Letemboi,8,tlopo
+glottolog:leva1239,Levantine-Cypriot Arabic,3,datsemshift
+glottolog:lian1256,Lianmin Yao,69,abvd
+glottolog:loge1237,Logeya,1,tlopo
+glottolog:loke1237,Lokep,2,acd
+glottolog:lolo1262,Lolokaro,1,tlopo
+glottolog:long1396,Longana,3,tlopo
+glottolog:long1400,Long Ekang,25,acd
+glottolog:loug1237,Lougaw,1,tlopo
+glottolog:lowl1258,Lowland Bali,4,acd
+glottolog:luob1236,Luobenzhuo Bai,1,datsemshift
+glottolog:luri1252,Luric,1,datsemshift
+glottolog:luxe1243,Luxemburgish,1,ielexfinal
+glottolog:lwan1234,Lwanzali,89,mitterhoferbena;mitterhoferbena(via lexibank-analysed)
+glottolog:maba1272,Southern Burun,1,datsemshift
+glottolog:madu1247,Maduresic,4,datsemshift
+glottolog:mago1249,Magobineng,53,transnewguineaorg
+glottolog:maip1246,Maipure,95,walkerarawakan
+glottolog:maka1325,Makanjaula,37,mitterhoferbena
+glottolog:mala1488,Malai,46,tlopo
+glottolog:mala1534,Malaweg,21,acd
+glottolog:male1290,Maleu,20,tlopo
+glottolog:malu1254,Malua Bay,4,tlopo
+glottolog:mana1290,Manang,2,datsemshift
+glottolog:mana1299,Manao,76,walkerarawakan
+glottolog:mand1473,Mandobo,2,datsemshift
+glottolog:mani1303,Maninka-Mori,2,datsemshift
+glottolog:mans1260,Mansim,12,transnewguineaorg
+glottolog:mans1269,Mansic,20,datsemshift
+glottolog:mant1266,Mantharta,3,datsemshift
+glottolog:maop1237,Maopa,5,tlopo
+glottolog:mapo1247,Mapos-Mangga-Wagau,17,tlopo
+glottolog:mara1408,Marawan,45,walkerarawakan
+glottolog:mari1443,Marinahua,27,panobodyparts
+glottolog:mast1238,Mastanahua,26,panobodyparts
+glottolog:matu1260,Matupit,1,acd;tlopo
+glottolog:matu1265,Matu'aw,93,abvd
+glottolog:mauk1238,Mauke,12,abvd
+glottolog:maya1287,Mayan,7,datsemshift
+glottolog:medi1250,Medieval Latin,21,datsemshift
+glottolog:medi1251,Medieval Greek,5,datsemshift
+glottolog:ment1252,Mentasta,1,datsemshift
+glottolog:mian1255,Mianic,1,datsemshift
+glottolog:midd1352,Middle-Modern Persian,6,datsemshift
+glottolog:mien1242,Mienic,53,abvd
+glottolog:mini1252,Miniafia,1,tlopo
+glottolog:miri1269,Miri (Malaysia),83,acd
+glottolog:misi1244,Misim,9,tlopo
+glottolog:mnon1259,Mnong,1,datsemshift
+glottolog:moaa1237,Moa,26,acd
+glottolog:more1257,Morela,25,acd
+glottolog:moxo1234,Mojeño,7,datsemshift
+glottolog:muka1237,Mukah-Oya,2,datsemshift
+glottolog:mume1239,Mumeng,5,tlopo
+glottolog:mwes1235,Mwesen,12,tlopo
+glottolog:nadr1234,Nadrau,68,abvd;tlopo
+glottolog:naga1397,Naga Maoic,2,datsemshift
+glottolog:naka1266,Nakanai-Meramera,22,mcd
+glottolog:nako1239,Yankton-Yanktonai,2,datsemshift
+glottolog:nama1269,Namatota,28,transnewguineaorg
+glottolog:namn1239,Namna,27,yamfinder
+glottolog:namo1250,Namosi,1,tlopo
+glottolog:nawa1239,Nawa,29,panobodyparts
+glottolog:nduu1242,Ndu,38,transnewguineaorg
+glottolog:negr1235,Negri Besar,5,transnewguineaorg
+glottolog:ngar1293,Ngarluma-Kariyarra,1,datsemshift
+glottolog:ngke1238,||Ng!ke,1,datsemshift
+glottolog:ngor1244,Ngorek,54,abvd
+glottolog:ngub1239,Ngubi,88,grollemundbantu(via lexibank-analysed)
+glottolog:nibo1237,Nibong,1,acd
+glottolog:nico1262,Nicobaric,94,abvd
+glottolog:niga1243,Nagac,52,transnewguineaorg
+glottolog:nodu1236,Nodup,6,tlopo
+glottolog:noko1240,Nokopo,54,transnewguineaorg
+glottolog:nort2644,Northern Bashaka,2,datsemshift
+glottolog:nort2833,Central-Northern Malaita,1,tlopo
+glottolog:nort2838,North Paama,1,tlopo
+glottolog:nort2850,North Mekeo,1,tlopo
+glottolog:nort2871,Sangil-Sangir,10,datsemshift
+glottolog:nort2902,North Bunun,1,acd
+glottolog:nort2909,North Binanderean,12,transnewguineaorg
+glottolog:nort2963,Northern Yana,1,datsemshift
+glottolog:nort3153,Northern Nambiquaran,2,datsemshift
+glottolog:nort3171,North Sarawakan,53,abvd
+glottolog:nort3217,Cape Cumberland,20,acd
+glottolog:nort3233,Northern Sotho,3,datsemshift
+glottolog:nort3242,Northwestern Jewish Neo-Aramaic,19,datsemshift
+glottolog:nort3244,Northern Hua Miao,89,starostinhmongmien
+glottolog:nucl1241,Nuclear Hlaic,5,datsemshift
+glottolog:nucl1288,Nuclear Mator,1,datsemshift
+glottolog:nucl1307,Nuclear Dzongkhic,1,datsemshift
+glottolog:nucl1483,Nixumwak,11,tlopo
+glottolog:nucl1580,Eleman,64,transnewguineaorg
+glottolog:nucl1701,Oromoid,20,datsemshift
+glottolog:nucl1825,Nuclear Vanua Levu,3,tlopo
+glottolog:nyam1284,Polci-Luri,4,datsemshift
+glottolog:ojib1241,Ojibwa,27,datsemshift
+glottolog:oldr1239,Old Rapa,8,tlopo
+glottolog:oldw1240,Old West Norse,1,ielexfinal
+glottolog:oldw1241,Old Welsh,69,iecor
+glottolog:oowe1239,Ooweekeeno,1,datsemshift
+glottolog:oros1238,Oroshor,1,datsemshift
+glottolog:otom1300,Otomi,20,datsemshift
+glottolog:pakk1241,Pak (Vatrata),19,acd
+glottolog:pakk1242,Pak,22,tlopo
+glottolog:pala1336,Palaung,2,datsemshift
+glottolog:pala1340,Palanskij,1,datsemshift
+glottolog:pala1343,Pala,2,acd
+glottolog:pari1257,Paripao,96,abvd;tryonsolomon
+glottolog:pari1258,Parintintín,99,galuciotupi;huntergatherer
+glottolog:parj1243,Parji-Ollari-Gadaba,4,datsemshift
+glottolog:pasi1254,Pasismanua,1,tlopo
+glottolog:pauw1243,Pauwi,18,transnewguineaorg
+glottolog:peaw1239,Peawa,93,transnewguineaorg
+glottolog:peba1243,Peba,37,northperulex
+glottolog:phad1238,Phadang,77,lsi
+glottolog:phon1243,Phong,86,sidwellvietic;sidwellvietic(via lexibank-analysed)
+glottolog:pina1251,Pinan,2,acd
+glottolog:ping1247,Pingyao,6,bdpa
+glottolog:poda1239,Podari,91,transnewguineaorg
+glottolog:pona1248,Ponapeic,19,mcd
+glottolog:port1293,West Ambrym,20,tlopo
+glottolog:puli1237,Pulie-Rauto,9,tlopo
+glottolog:pung1239,Pungupungu,1,datsemshift
+glottolog:puro1234,Puroikic,97,gaotb(via lexibank-analysed)
+glottolog:qing1240,Qingdao Mandarin,7,bdpa
+glottolog:raja1256,Rajasthani,1,datsemshift
+glottolog:raoj1238,Raojin,96,deepadungpalaung;deepadungpalaung(via lexibank-analysed)
+glottolog:rawa1269,Rawa (Puroik),96,lieberherrkhobwa
+glottolog:rekk1238,Rek,2,datsemshift
+glottolog:ribg1235,Rib-Gurdjar,3,datsemshift
+glottolog:roro1238,Roro,41,tlopo
+glottolog:rote1234,Rote-Meto,2,tlopo
+glottolog:rush1239,Rushani,1,datsemshift
+glottolog:saba1264,Sabari,2,tlopo
+glottolog:sama1302,Sama-Bajaw,86,abvd
+glottolog:sant1425,Santo Domingo,87,utoaztecan
+glottolog:sant1426,Santa Ana,95,utoaztecan
+glottolog:sapw1237,Sapwuahfik,2,mcd
+glottolog:sard1257,Southern Romance,4,datsemshift;ielexfinal
+glottolog:sela1258,Selau,31,tlopo
+glottolog:sese1245,Sese (Gumuz),1,datsemshift
+glottolog:shan1244,Shantou,8,bdpa
+glottolog:ship1253,Shipibo-Konibo-Kapanawa,14,datsemshift
+glottolog:shiw1234,Shiwa,97,grollemundbantu(via lexibank-analysed)
+glottolog:sino1245,Sino-Tibetan,62,abvd
+glottolog:siri1279,Sirionoid,7,datsemshift
+glottolog:skir1238,Skiri,2,datsemshift
+glottolog:sonn1238,Son,80,lsi
+glottolog:sono1245,Sonora Pima Bajo,47,lionnetyotonahua
+glottolog:sope1239,Sopese,89,transnewguineaorg
+glottolog:sout1516,Nuclear South Bird's Head,54,transnewguineaorg
+glottolog:sout1554,Southern Karen,1,datsemshift
+glottolog:sout1743,Southeastern Finnish,10,datsemshift
+glottolog:sout2644,Southern Bashaka,2,datsemshift
+glottolog:sout2868,Southern Vanuatu,1,acd
+glottolog:sout2934,South Binanderean,40,transnewguineaorg
+glottolog:sree1244,Sre,96,datsemshift;peirosaustroasiatic;peirosaustroasiatic(via lexibank-analysed)
+glottolog:suit1237,Suit,1,tlopo
+glottolog:suri1271,Suri (Papua New Guinea),96,transnewguineaorg
+glottolog:tabo1240,Taboro,11,tlopo
+glottolog:tacu1234,Tacunyape,19,tuled
+glottolog:tago1247,Tagota,20,transnewguineaorg
+glottolog:taib1242,Taibei Hokkien,5,bdpa
+glottolog:taig1245,Taigi,1,datsemshift
+glottolog:taio1240,Taiof,51,tlopo
+glottolog:tala1287,Talantang,1,acd
+glottolog:tama1367,Tamangic,2,datsemshift
+glottolog:taob1239,Táobā,99,simsrma
+glottolog:taok1237,Taokas,24,acd
+glottolog:taoy1234,Taoyuan-Miaoli,3,bdpa
+glottolog:tara1321,Tarahumaran,99,pharaocoracholaztecan
+glottolog:tara1323,Tarascan,2,datsemshift
+glottolog:tari1255,Tariku,65,transnewguineaorg
+glottolog:taro1259,Tarof,6,transnewguineaorg
+glottolog:taut1234,Taut Batu,1,acd
+glottolog:tebe1252,Tebera,96,transnewguineaorg
+glottolog:teiw1236,Teiwa-Sar,3,datsemshift
+glottolog:teke1282,Tekedaya,3,acd
+glottolog:tele1257,Teleut,1,datsemshift
+glottolog:teng1273,Tengsa,5,marrisonnaga
+glottolog:tequ1245,Tequistlateco Chontal,1,datsemshift
+glottolog:tere1281,Terena,99,walkerarawakan;walkerarawakan(via lexibank-analysed)
+glottolog:tial1241,Central Santo,5,acd
+glottolog:tian1238,Tianjin Mandarin,5,bdpa
+glottolog:toho1246,Tohono O'odam,51,lionnetyotonahua
+glottolog:tokh1241,Tokharian,3,datsemshift
+glottolog:toum1239,Toum,93,sidwellvietic;sidwellvietic(via lexibank-analysed)
+glottolog:tour1244,Tourai,21,tlopo
+glottolog:trii1240,Tri,98,peirosaustroasiatic
+glottolog:tsha1247,Tshanglic,1,datsemshift
+glottolog:tsim1260,Ts'imu,94,crossandean;crossandean(via lexibank-analysed)
+glottolog:tuam1243,Tuam,69,tlopo
+glottolog:tuka1247,Tukang Besi,4,acd;datsemshift;tlopo
+glottolog:tund1255,Eastern Tundra Nenets,1,datsemshift
+glottolog:tunx1234,Tunxi,8,bdpa
+glottolog:tver1240,Tver,23,datsemshift
+glottolog:umee1243,Ume (Papua New Guinea),94,transnewguineaorg
+glottolog:uppe1440,Upper San Juan,2,datsemshift
+glottolog:uram1241,Urama,94,transnewguineaorg
+glottolog:urui1234,Uru-Iruito,85,crossandean
+glottolog:urup1245,Urupa,61,birchallchapacuran
+glottolog:usen1237,Usen,4,tlopo
+glottolog:utal1238,Utalingoro,36,mitterhoferbena
+glottolog:uten1234,Utengule,39,mitterhoferbena
+glottolog:utoa1244,Uto-Aztecan,90,pharaocoracholaztecan
+glottolog:vanu1243,Vanua Balavu,64,abvd
+glottolog:viet1250,Vietic,83,sidwellvietic
+glottolog:vohk1234,Voh-Kone,4,tlopo
+glottolog:volo1238,Volow,5,tlopo
+glottolog:waaa1245,Nuclear Waic,3,datsemshift
+glottolog:wagg1235,Ottilien,44,transnewguineaorg
+glottolog:waid1239,Waidoro,90,transnewguineaorg
+glottolog:waid1240,Waidina,73,abvd
+glottolog:waka1277,Wakasihu,22,acd
+glottolog:wamo1241,Wamora,54,transnewguineaorg
+glottolog:wana1272,Kotiria-Piratapuyo,5,datsemshift
+glottolog:wang1302,Wangama,37,mitterhoferbena
+glottolog:wapu1240,Wapu,36,transnewguineaorg
+glottolog:wati1241,Wati,6,datsemshift
+glottolog:watu1246,Watut,27,acd
+glottolog:wemo1239,Wemo,53,transnewguineaorg
+glottolog:west2514,West Vanua Levu,76,abvd
+glottolog:west2518,Western Fijian,19,tlopo
+glottolog:west2526,Western Motu,8,tlopo
+glottolog:west2528,West Mekeo,5,tlopo
+glottolog:west2573,Western Eleman,12,transnewguineaorg
+glottolog:west2582,West Tariku,61,transnewguineaorg
+glottolog:west2622,Western Shoshoni,1,datsemshift
+glottolog:west2844,Western Micronesian,90,acd;mcd
+glottolog:weta1245,Wetar,7,datsemshift
+glottolog:wikc1234,Wikchamni,2,datsemshift
+glottolog:will1243,Willaumez linkage,6,acd;mcd
+glottolog:wind1244,Windesi,17,acd
+glottolog:wipi1243,Wipim,96,transnewguineaorg
+glottolog:woni1239,Wonie,86,transnewguineaorg
+glottolog:wulu1243,Wulumuqi Mandarin,14,bdpa
+glottolog:xian1254,Xiangtan,8,bdpa
+glottolog:xini1234,Xining Mandarin,10,bdpa
+glottolog:yach1235,Yacham,5,marrisonnaga
+glottolog:yadh1237,Yadhaykenu,39,asjp
+glottolog:yaga1259,Yagawak,56,transnewguineaorg
+glottolog:yahi1243,Yahi,1,datsemshift
+glottolog:yami1255,Yaminawa Complex,6,datsemshift
+glottolog:yant1237,Yanta,1,tlopo
+glottolog:yaru1257,Yaru,81,birchallchapacuran;birchallchapacuran(via lexibank-analysed)
+glottolog:yinc1239,Yinchuan Mandarin,15,bdpa
+glottolog:yong1287,Yonghe Qiang,79,simsrma
+glottolog:yulp1239,Yulparija,67,datsemshift;huntergatherer
+glottolog:yupi1267,Yupik,5,datsemshift
+glottolog:yuta1239,Yuta,71,transnewguineaorg
+glottolog:yuwa1243,Yuwaalayaay,1,datsemshift
+glottolog:zhen1241,Zhengzhou Mandarin,13,bdpa
+glottolog:zoro1244,Zoró,96,galuciotupi;galuciotupi(via lexibank-analysed)

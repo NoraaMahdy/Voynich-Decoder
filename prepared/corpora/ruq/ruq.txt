@@ -1,0 +1,34 @@
+Rumănia (Romania) ăi ună ampirățoaľă, un crat din Evropa cu ună populație di 19 milioani di oamini. Ma marili căsăbă și capitala la țeastă ampirățoaľă, la țeastă țară ăi București.
+Ăn văcoat vea Ampirat Mihai, cari ăncă ghiaști, ma cmo ari cola prezidentu Klaus Iohannis. Nainti, ăn Rumănia ghia dacii și napcumta vini romaniľ dupu cari u lo tuț țeastă limbă.
+
+Create a new page:
+type      = create
+width     = 40
+bgcolor   = #ffffff
+preload   = Template:Standard content for new page
+editintro = Template:Instructions
+default   = Wp/ruq/
+Gustav Weigand
+Panait Cerna
+Dumitru Çotti
+Rumăni
+Cerna, Tulcea
+Rumănia
+Județu Tulça
+Kadrilater
+Ľiumnița
+Oșińi
+Țărnăreca
+Cupa
+Republika Makedonia
+Uma
+Meglenia
+
+Cerna ăi un cătun din Județu Tulcea la Rumănia. Cola ari muľț vlași megleniț cari vinit-au ua din Cadrilater anu 1940.
+Panait Cerna
+
+Oșińi ăi cătun di nostru vlășesc la Grăția. Cari ghiaști cola ăi iu numea di ușineț.
+
+Cupa ăi cătun di nostru vlășesc la Grăția. Cari ghiaști cola ăi iu numea di cupineț.
+
+Uma ăi cătun di nostru vlășesc la Grăția. Cari ghiaști cola ăi iu numea di umineț.

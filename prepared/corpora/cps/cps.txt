@@ -1,0 +1,413 @@
+Listahan sang mga Nasyon ISO 3166-1
+AD	Andora
+AE	United Arab Emirates
+AF	Apganistan
+AG	Antigua kag Barbuda
+AI	Angila
+AL	Albanya
+AM	Armenya
+AN	Antilles Nederland
+AO	Angola
+AQ	Antartiko
+AR	Arhentina
+AS	Amerikanong Samowa
+AT	Awstriya
+AU	Awstralya
+AW	Aruba
+AZ	Aserbaijan
+BA	Bosniya kag Hersegobina
+BB	Barbados
+BD	Banglades
+BE	Beljum
+BF	Burkina Paso
+BG	Bulgarya
+BH	Bareyn
+BI	Burundi
+BJ	Benin
+BM	Bermuda
+BN	Brunay
+BO	Bolibya
+BR	Brasil
+BS	Bahamas
+BT	Butan
+BV	Pulo Bobet
+BW	Botswana
+BY	Belarus
+BZ	Belis
+CA	Kanada
+CC	Kapuluan sang Kokos (Kiling)
+CF	Sentrong Republika sang Aprikano
+CG	Kongo
+CI	Aybori nga Baybay
+CK	Kapuluan sang Kuk
+CL	Tsile
+CM	Kamerun
+CN	Tsina
+CO	Kolumbya
+CR	Kosta Rika
+CU	Kuba
+CV	Kape Berde
+CX	Isla de Paskwa
+CY	Siprus
+CZ	Tsek
+DE	Alemanya
+DJ	Jiboti
+DK	Denmark
+DM	Dominika
+DO	Republika sang Dominikano
+DZ	Algeria
+EC	Ekwador
+EE	Estonya
+EG	Ehipto
+EH	Western Sahara
+ER	Eritreya
+ES	Espanya
+ET	Ethiopia
+FI	Finland
+FJ	Fiji
+FK	Falkland Islands (Malvinas)
+FM	Micronesia
+FO	Faroe Islands
+FR	Pransya
+GA	Gabon
+GB	Great Britain
+GD	Grenada
+GE	Georgia
+GF	French Guiana
+GG	Guernsey
+GH	Ghana
+GI	Gibraltar
+GL	Greenland
+GM	Gambia
+GN	Guinea
+GP	Guadeloupe
+GQ	Equatorial Guinea
+GR	Greece
+GS	South Georgia and South Sandwich Islands
+GT	Guatemala
+GU	Guam
+GW	Guinea-Bissau
+GY	Guyana
+HK	Hong Kong
+HM	Heard and McDonald Islands
+HN	Honduras
+HR	Krowasya
+HT	Haiti
+HU	Hungarya
+CH	Switserlan
+ID	Indonesya
+IE	Ireland
+IL	Israel
+IM	Isle of Man
+IN	India
+IO	British Indian Ocean Territory
+IQ	Iraq
+IR	Iran
+IS	Iceland
+IT	Italya
+JE	Jersey
+JM	Jamaica
+JO	Jordan
+JP	Hapon
+KE	Kenya
+KG	Kyrgyzstan
+KH	Cambodia
+KI	Kiribati
+KM	Comoros
+KN	Saint Kitts and Nevis
+KO	Kosobo
+KP	Aminhang Korea
+KR	Bagatnang Korea
+KW	Kuwait
+KY	Cayman Islands
+KZ	Kazakhstan
+LA	Laos
+LB	Lebanon
+LC	Saint Lucia
+LI	Liechtenstein
+LK	Sri Lanka
+LR	Liberya
+LS	Lesoto
+LT	Lituanya
+LU	Luksemborgo
+LV	Latbya
+LY	Libya
+MA	Moroko
+MC	Monako
+MD	Moldoba
+ME	Montenegro
+MG	Madagaskar
+MH	Kapuluan sang Marshall
+MK	Masedonya
+ML	Mali
+MM	Myanmar (Burma)
+MN	Mongolya
+MO	Makao
+MP	Aminhang Kapuluan sang Mariana
+MQ	Martinike
+MR	Mawritanya
+MS	Montserrato
+MT	Malta
+MU	Mawritius
+MV	Maldibes
+MW	Malawi
+MX	Mehiko
+MY	Malasya
+MZ	Mosambike
+NA	Namibya
+NC	New Kaledonya
+NE	Niger
+NF	Isla sang Norpok
+NG	Nigerya
+NI	Nikaragwa
+NL	Nederland
+NO	Norway
+NP	Nepal
+NR	Nauru
+NU	Niue
+NZ	Nyu Siland
+OM	Oman
+PA	Panama
+PE	Peru
+PF	Polynesia Pranses
+PG	Papwa New Gini
+PH	Pilipinas
+PK	Pakistan
+PL	Poland
+PM	Santo Pyer kag Mikelon
+PN	Kapuluan sang Pitkern
+PR	Puerto Riko
+PT	Portugal
+PW	Palau
+PY	Paragway
+QA	Katar
+RE	Reyunyon
+RO	Romanya
+RS	Serbya
+RU	Rusya
+RW	Rawanda
+SA	Sawdi Arabya
+SB	Kapuluan sang Solomon
+SC	Seyshels
+SD	Sudan
+SE	Suweden
+SG	Singapor
+SH	Santa Elena
+SI	Slobenya
+SJ	Isbalbard (Isbalbard kag Jan Mayen)
+SK	Slobakya
+SL	Syera Leyon
+SM	San Marino
+SN	Senegal
+SO	Somalya
+SR	Surinam
+ST	Sao Tome kag Prinsipe
+SV	Salbador
+SY	Sirya
+SZ	Swasiland
+TB	Tibet
+TC	Turks kag Kapuluan sang Kaikos
+TD	Chad
+TF	Pranses Bagatnang mga Teritoryo
+TG	Togo
+TH	Tayland
+TJ	Tajikistan
+TK	Tokelaw
+TL	Natundang Timor
+TM	Turkmenistan
+TN	Tunisya
+TO	Tonga
+TR	Turki
+TT	Trinidad kag Tobago
+TV	Tubalu
+TW	Taywan
+TZ	Tansaniya
+UA	Ukreyn
+UG	Uganda
+UM	Minor panggwa nga kapuluan sang Estados Unidos
+US	Estados Unidos
+UY	Urugway
+UZ	Usbekistan
+VA	Batikan
+VC	Santo Bisente kag ang Grenadines
+VE	Beneswela
+VG	Birheng Kapuluan sang Britanya
+VI	Birheng Kapuluan sang Amerika
+VN	Byetnam
+VU	Banwatu
+WF	Walis kag Putuna
+WS	Natundang Samoa
+YE	Yemen
+YT	Mayotte
+ZA	Bagatnang Aprika
+ZM	Sambya
+ZR	Sayre
+ZW	Simbabwe
+
+)']]
+)']]
+Si Adolf Hitler (Abril 20, 1889 – Abril 30, 1945) ang dati nga Kansilyer sang Alemanya halin 1933, kag ang "Führer" (Lider) sang Alemanya halin 1934 asta sa iya pagkapatay. Siya ang lider sang Partido sang Pangpungsod nga Sosyalistang Manug-ubra nga Aleman (Nationalsozialistische Deutsche Arbeiterpartei o NSDAP), nga mas kilala nga Partido sang Nazi.
+Naka-angkon si Hitler sang gahum sa isa ka Alemanya nga nagaatubang sa krisis matapos ang Una nga Giyera Pangkalibutan. Paagi sa paggamit sang propaganda kag maanyag nga mga binalaybay, nahimo niya nga mag-apela sa kinahanglanon sang mga imol kag pabaskugon ang mga ideya sang nasyonalismo, kontra-Semitismo, kag kontra-Komunismo. Sa pagpatindog sang maayo nga ekonomiya, ginpabaskug nga militar, kag isa ka rehimen nga totalitarian , naggamit si Hitler sang isa ka agresibo nga patakaran nga pangguwa (foreign policy) sa luyag nga mapalapad ang Lebensraum ("living space") sang mga Aleman, nga nagpasugod sang Ikaduha nga Giyera Pangkalibutan sang salakayon sang Alemanya ang Poland. Sa pinakadaku nga nasakupan sini, napaidalum ang kalabanan sang Europa sa kontrol sang Alemanya, ugaling kaupod ang iban nga Axis Powers, sa katapusan, napyerde man gihapon ini sang mga Gahum nga Mag-apinay (Allied Powers). Halin sadto, natapos ang mga patakaran nga panlahi ni Hitler sa pagpamatay sang masobra-kumulang sa 11 milyon ka tawo, kaupod man ang pagpapatay sang 6 ka milyon nga mga Hudyo, nga sa subong kilala sa tawag nga Holocaust.
+Sa mga katapusan nga adlaw sang giyera, si Hitler, kaupod ang iya nga bag-o nga asawa nga si Eva Braun, nagpakamatay sa iya nga taguan sa idalum sang duta sa Berlin pagkatapos mapalibutan sang hukbo nga Sobyet sang syudad.
+
+Ang "Matu-od nga Simbahan ni Hesu Kristo" isa ka hilway nga simbahan nga ginpatindog sa Beijing, Tsina sang 1917. Yanda, may kapin 2.5 ka milyon nga mga miyembro sa apat ka napulo kag walo ka mga pungsod kag sa anum ka mga kontinente. Ang simbahan gintag-iyahan sang Pentekostal nga grupo sang Kristyanismo nga nagbu-ad sang matimprano nga ikabaynte nga siglo. Hlin sang 1983, ang simbahan ginpatindog sa Pilipinas. Ginahandum nila ang pagwali sang ebanghelyo sa tanan nga pungsod antis ang pag-abot sang Ika-duha nga Pag-abot ni Hesus. Ang pinakapulo nga pagpati sang simbahan ang mga gasunod:
+Banal nga Ispiritu
+Baptismo
+Paghugas ka Tiil
+Banal nga Komyunyon
+Adlaw sang Pagpahuway
+Hesu Kristo: "Hesu Kristo, ang Tinaga nga nangin kaundan, namatay sa krus agud maluwas ang mga makasasala, nabanhaw sa ikatlo nga adlaw kag nagsaka sa langit. Siya lang ang isahanon nga manluluwas sang sangkatauhan, ang nagbuhat sang langit kag sang kalibutan, kag ang gaisahanon kag matuodtuod nga Ginoo".
+Ang Bibliya: "Ang Sagrado nga Bibliya, ginalakipan sang Daan kag Bag-o nga mga Testamento, nga ginpukaw sang Ginoo, naga-isahanon nga matuod nga kasulatan, kag ang basehan sang pagpangabuhi nga Kristiyano."
+Katubusan: "Ang Pagkaluwas ginahatag sang kaluoy sang Ginoo paagi sa pagpati. Ang mga nagapati kinanglan nga magsalig sa Banal nga Espirito para maipadayon ang kabanalan, sa dungog sang Ginoo, kag ang pagpalangga sang sangkatauhan".
+Ang Simbahan
+Katapusan nga Paghukom
+
+Si Etta James (ginbata nga si Jamesetta Hawkins; Enero 25, 1938 - Enero 20, 2012) isa ka manug-amba nga Amerikana nga ang istilo nagasakop sang sari-sari nga klase sang musika, kalakip ang blues, ritmo kag blues, rock and roll, soul, gospel kag jazz. Sa pag-umpisa sang iya karera sa tunga-tunga sang 1950s, nakakuha siya sang mga hit kaupod diya ang "Dance With Me, Henry" (Saot Upod sa Akon, Henry), "At Last" (Sa Katapusan), "Tell Mama" (Hambali si Mama), kag I'd Rather Go Blind" (Mas Gusto Ko Pa Mangin Bulag) kung sa diin gin-ako niya nga siya nagsulat sang mga liriko. Nakaatubang siya sang madamu nga mga personal nga problema, kaupod ang pagkaadik sa droga antes mag-ubra sang pagbalik sa musika sa malapit ulihi sang 1980s upod ang album nga The Seven Year Itch (Ang Pito ka Tuig nga Katol).
+
+Ang Iloilo isa ka probinsya sa Pilipinas nga makita sa rehiyon sang Natundan nga Bisaya. Syudad sang Iloilo ang kapital kag matultulan sa nabagatnan-sidlangan nga parte nga isla sang Panay, kag naga nadulunan sang Antique sa natundan kag Capiz sa aminhan. Makita duman ang Guimaras sa bagatnan-sidlangan nga baybay sang Iloilo kag Negros duman sa ibayo nga Golpo sang Panay kag Kipot sang Guimaras.
+Natunga ang probinsya sang Iloilo sa 42 ka mga banwa kag 2 ka mga syudad.
+Syudad sang Iloilo
+Syudad sang Passi
+Ajuy
+Alimodian
+Anilao
+Badiangan
+Balasan
+Banate
+Barotac Nuevo
+Barotac Viejo
+Batad
+Bingawan
+Cabatuan
+Calinog
+Carles
+Concepcion
+Dingle
+Dueñas
+Dumangas
+Estancia
+Guimbal
+Igbaras
+Janiuay
+Lambunao
+Leganes
+Lemery
+Leon
+Maasin
+Miagao
+Mina
+New Lucena
+Oton
+Pavia
+Pototan
+San Dionisio
+San Enrique
+San Joaquin
+San Miguel
+San Rafael
+Santa Barbara
+Sara
+Tigbauan
+Tubungan
+Zarraga
+
+Ang Bayograpo isa ka pagsaysay sang isa ka kabuhi kag sa mga tyempo, kung sa diin perme gina-imprintar sa porma sang libro ukon essay, ukon sa iban nga mga pormas, pareho sang pelikula. Ang Otobayograpo (oto ambot silingon "kaugalingon", nga paghatag "ka-ugalingon nga bayograpo") isa ka bayograpo sang kabuhi sang isa ka tawonga nakasulat ukon ginahamabal sang pareho nga tawo. Ang bayograpo maduro pa sa listahan sang pangka-ugalingon nga mga impormasyon (edukasyon, ubra, papakipagrelasyon,kag kamatayon), nagapakita man ni sang mga naagyan sang ginatukoy sang mga gakalatabo. Di pareho sang isa ka propayl ukon resume, ang bayograpo nagapresentar sang istorya sang gina-istoryahan, ginatag-isaisa ang ang nanarisari nga aspeto sang iya kabuhi, pati ang mga managmi nga detalye sang mga naagyan, kag naga-unod sang mga analysis sang personalidad sang gina-istoryahan.
+
+Ang Antique isa ka probinsya sang Pilipinas nga makita sa rehiyon sang Natundang Bisaya. San Jose ang kapital kag makita sa natundan nga parte ka isla sang Panay, dulunan ang Aklan, Capiz, kag Iloilo sa sidlangan. Naga-atubang ang Antique sa Dagat sang Sulu sa natundan.
+Ang Antique isa sa tatlo nga una nga nangin sakup (mga distrito) sang Panay bag-o mag-abot sa isla ang mga mananakop nga Kastila. Kilala sang-una ang Antique sa tawag nga Hantik, nga ginpangalan sa dalagku kag igtuman nga mga olandes nga makit-aan sa isla, nga ang tawag, hantik-hantik.
+Natunga ang Antique sa 18 ka mga kabanwahanan
+Anini-y
+Barbaza
+Belison
+Bugasong
+Caluya
+Culasi
+Hamtic
+Laua-an
+Libertad
+Pandan
+Patnongon
+San Jose de Buenavista
+San Remigio
+Sebaste
+Sibalom
+Tibiao
+Tobias Fornier (Dao)
+Valderrama
+
+Si Maria Corazón Cojuangco Aquino ang ika-11 nga Presidente sang Pilipinas kag ang pinakauna nga babayi nga makapungko sa pwesto. Siya man ang pinakauna nga pinakasikat kag pinakamakahilwayan nga ginboto nga babaye nga presidente kag ang lider sang mga estado sa Asya. Pinakamadumduman si Aquino sa pagpamuno sa 1986 EDSA People Power Revolution, nga nagpatumba sang otoritaryan nga rehimen sang mabaskug nga anay Ferdinand Marcos kag nagpabalik sang demokrasya sa Pilipinas. Si Cory, samtang nagakilala na, ginakonsidera kag ginasiling sang madamu nga Pilipino bilang simbolo sang demokrasya sang Pilipinas. Gingawaran sang Time Magasin bilang 'Santa sang Demokrasya,' kay sa iya bantog kag kilala sa pangin ispiritwal kag mabaskug nga adherensya sa indi bayolente nga pamaagi kag demokrasya.
+
+Ang Wikipedya isa ka libre, pagbululiganay, multi-lingguwaheng ensiklopedya nga pang-Internet nga ginasuportahan sang non-profit Wikimedia Foundation. Ang masobra 20 milon ka mga artikulo ( masobra 3.8 miyon sa Ingles lang guid) ginsulat sa pagbululiganay sang mga volunteer sa bilog nga kalibutan. Halos tanan nga mga artikulo sini pwede ma-edit biskan sin-o nga makasulod sa internet, kag may masobra 100,000 ka mga regular kag aktibo nga mga tagabulig.
+Sang Enero 2012, may yara na sing 283 ka edisyon sang Wikipedia. Nangin pinakadaku kag pinakakilala nga kuluhaan sa Internet, nagaranggo sa ika-anum sa tanan nga mga website siling sang Alexa kag ginabanta-banta 365 milyon nga mga manugbasa sa bilog nga kalibutan.
+
+Ang Pilipinas kilala bilang Republika sang Pilipinas, isa ka pungsod sa bagatnan-sidlangan sang Asya, sa natundan nga parte sang Dagat Pasipiko. Sa aminhan patabok sa Luzon Strait ara ang Taiwan. Sa natundan tabok ang Nabagatnang Dagat sang Tsina ara ang Vietnam. Ginaseparar ini sang dagat sang Sulu sa bagatnan-natundan sa Isla sang Borneo kag sa nabagatnan ang Dagat Celebes halin sa iban nga isla sang Indonesia. Ginadulunan ni sa nasidlangan sang Dagat sang Pilipinas. Isa ka kapulu-an nga ginatipunan sang 7,107 ka mga isla, ang Pilipinas malapad nga ginakategorya sa tatlo ka mga pangunhan nga pagtunga-tunga hiyograpikal: Luzon, Visayas, kag Mindanao. Manila ang kapital nga syudad sini.
+
+Ang President Roxas, a opisyal nga Banwa sang President Roxas, isa ka banwa sa probinsya sang Capiz, Pilipinas. Suno sa pinakaulihi nga sensus, may yara ini sang populasyon nga 32,436 ka tawo. May yara ini sang kalaparon sang duta nga 77.88 kilometro kwadrado kag kataason nga 88 metro ibabaw sa lebel sang dagat. May yara ini sang 36 nga area code sang telepono kag 5803 nga zip code.
+Kilala kato ang banwa bilang "Lutod-Lutod", nakwa sini ang yanda nga pangalan sang magseparar sa kaingod nga banwa sang Pilar katong panahon sang pagbuad sang industriya sang kalamay katong 1960.
+Ang banwa ginabug-osan sang mga masunod nga barangay:
+
+Ang Dumarao, a opisyal nga Banwa sang Dumarao, isa ka banwa sa probinsya sang Capiz, Pilipinas. Suno sa pinakaulihi nga sensus, may yara ini sang populasyon nga 51,633 ka tawo. May yara ini sang kalaparon sang duta nga 232.56 kilometro kwadrado kag kataason nga 92 metro ibabaw sa lebel sang dagat. May yara ini sang 36 nga area code sang telepono kag 5812 nga zip code. Orihinal nga ginpatindog sang anay 1580 kag opisyal nga gin-establishar ka mga Espanyol sa idalom sang adbokasiya sang Our Lady of Snows.
+Ang banwa ginabug-osan sang mga masunod nga barangay:
+
+Si Michelangelo di Lodovico Buonarroti Simoni, nga mas kilala bilang Michelangelo, isa ka Italyano-Renaissance nga pintor, iskultor, arkitekto, makata, ka inhinyero. Nangin kilala si Michelangelo sa pag-ubra sang fresco sa Kapilya sang Sistine, muni man sa Ulihi nga Paghusga sa altar sini, kag "Ang Pagkamartir ni San Pedro" kag "Ang Pangsulod nga Pagbag-o ni San Pablo" sa Cappella Paolina sa Batikano. Kaupod ang David kag ang Piyeta, amu man ang Birhen, Bacchus, Moises, Rachel, Leah, kag miyembro sang pamilya nga Medici sa ana nga mga eskultura. Gindisenyo man niya ang simboryo sang Basilika ni San Pedro.
+
+Ang Kalibo ang kapital ka probinsya sang Aklan, sa aminhan-katundan nga isla sang Panay, Pilipinas. Isa ini ka Una nga Klase sang Munisipalidad sa Rehiyon sang Natundang Bisaya nga makita sa sentro sang tanan nga baybayon nga kabanwahanan ka Probinsya sang Aklan. Ang tumandok nga Kalibonhon may kadurohon sang 80,000 nga galupok sa kapin 200,000 kung aga tungod sa pangin komersyal kag edukasyonal nga karadtu-an kag nagabaton indi lang sa mga tawo sa Aklan pati man ang mga pangayaw nga halin sa mga ka-ingod nga kaprobinsyahanan, kasyudadan kag kapungsodan.
+
+Ang Capiz isa ka probinsya sa Pilipinas nga makita sa rehiyon sang Nakantundan nga Bisaya. Syudad sang Roxas ang kapital sini kag makita sa amihan-sidlangan sang isla sang Panay, nga ginapalibutan ka Aklan kag Antique sa katundan nga parte, kag Iloilo sa bagatnan. Naga-atubang ang Capiz sa Dagat sang Sibuyan sa aminhan.
+Natunga ang probinsya sang Capiz sa 16 ka mga banwa kag 1 syudad.
+Syudad sang Roxas
+Cuartero
+Dao
+Dumalag
+Dumarao
+Ivisan
+Jamindan
+Ma-ayon
+Mambusao
+Panay
+Panitan
+Pilar
+Pontevedra
+President Roxas
+Sapi-an o Sapian
+Sigma
+Tapaz
+
+Ang Dandansoy isa ka sikat nga kanta nga Hiligaynon. Mini ang mga pulong:
+Dandansoy, bayaan ta ikaw
+Pauli ako sa payaw
+Ugaling kung ikaw hidlawon
+ang payaw imo lang lantawon.
+Dandansoy, kung imo apason
+Bisan tubig di magbalon
+Ugaling kung ikaw uhawon
+Sa dalan may bubon-bubon.
+Kumbento, diin ang cura?
+Munisipyo, diin justicia?
+Yari si dansoy may kiha
+May kiha sa pag-higugma.
+Ang panyo mo kag panyo ko
+Dal-a diri kay tambihon ko
+Ugaling kung magkasilo
+Bana ta ikaw, asawa mo ako.
+
+Ang Pang-ugali (Behaviour) nagatumod sa pangginawi kag mga hulag buhat sang mga orgnismo, mga sistema ukon artipisyal nga mga entidad nga may kaangtanan sa palibot, nga ginalakipan ang iban nga mga sistema ukon organismo nga naga palibot, amo man ang mga pisikal nga butang sa palibot.
+Balos ini sang sistema ukon organismo sa mga pila ka stimuli ukon mga input, sa sulod man ukon sa guwa, may animo man ukon wala, bukas man ukon sarado, kag  hungod man ukon indi hungod.
+
+Ang Cuartero, a opisyal nga Banwa sang Cuartero, isa ka banwa sa probinsya sang Capiz, Pilipinas. Suno sa pinakaulihi nga sensus, may yara ini sang populasyon nga 28,650 ka tawo. May yara ini sang kalaparon sang duta nga 106.58 kilometro kwadrado kag kataason nga 78 metro ibabaw sa lebel sang dagat. May yara ini sang 36 nga area code sang telepono kag 5811 nga zip code.
+Ang banwa ginabug-osan sang mga masunod nga barangay:
+
+Ang Dao, a opisyal nga Banwa sang Dao, isa ka banwa sa probinsya sang Capiz, Pilipinas. Suno sa pinakaulihi nga sensus, may yara ini sang populasyon nga 34,555 ka tawo. May yara ini sang kalaparon sang duta nga 88.64 kilometro kwadrado kag kataason nga 34 metro ibabaw sa lebel sang dagat. May yara ini sang 36 nga area code sang telepono kag 5810 nga zip code.
+Ang banwa ginabug-osan sang mga masunod nga barangay:
+
+Ang Roxas, a opisyal nga Dakbanwa sang Roxas, isa ka dakbanwa sa probinsya sang Capiz, Pilipinas. Suno sa pinakaulihi nga sensus, may yara ini sang populasyon nga 185,236 ka tawo. May yara ini sang kalaparon sang duta nga 95.07 kilometro kwadrado kag kataason nga 7 metro ibabaw sa lebel sang dagat. May yara ini sang 36 nga area code sang telepono kag 5800 nga zip code.
+Ang dakbanwa ginabug-osan sang mga masunod nga barangay:
+
+Ang Ivisan, a opisyal nga Banwa sang Ivisan, isa ka banwa sa probinsya sang Capiz, Pilipinas. Suno sa pinakaulihi nga sensus, may yara ini sang populasyon nga 32,853 ka tawo. May yara ini sang kalaparon sang duta nga 54.20 kilometro kwadrado kag kataason nga 15 metro ibabaw sa lebel sang dagat. May yara ini sang 36 nga area code sang telepono kag 5805 nga zip code.
+Ang banwa ginabug-osan sang mga masunod nga barangay:
+
+Ang Mambusao, a opisyal nga Banwa sang Mambusao, isa ka banwa sa probinsya sang Capiz, Pilipinas. Suno sa pinakaulihi nga sensus, may yara ini sang populasyon nga 41,768 ka tawo. May yara ini sang kalaparon sang duta nga 136.91 kilometro kwadrado kag kataason nga 42 metro ibabaw sa lebel sang dagat. May yara ini sang 36 nga area code sang telepono kag 5807 nga zip code.
+Ang banwa ginabug-osan sang mga masunod nga barangay:
+
+Ang Jamindan, a opisyal nga Banwa sang Jamindan, isa ka banwa sa probinsya sang Capiz, Pilipinas. Suno sa pinakaulihi nga sensus, may yara ini sang populasyon nga 40,472 ka tawo. May yara ini sang kalaparon sang duta nga 412.03 kilometro kwadrado kag kataason nga 234 metro ibabaw sa lebel sang dagat. May yara ini sang 36 nga area code sang telepono kag 5808 nga zip code.
+Ang banwa ginabug-osan sang mga masunod nga barangay:

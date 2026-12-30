@@ -1,0 +1,690 @@
+huniitóm
+quiixcui
+Hinuetzöx
+Quetzexal
+Ticpatlöx
+Jan páhina
+Hepáhinám
+Project:Cocmíiit cmaa
+Ticpatlöx jan páhina
+Delarom jan páhina
+Protectom jan páhina
+Unprotectom jan páhina
+Discripcion
+Sourcenam
+Donación
+Donacíonhuíiitl
+( botám)
+römjde syntáx
+römj ác
+functión ác
+HTML-cuat
+Janrevicion zode páhina zo me yahöx necoccebj yahöxom.
+Controlar URL zo me usadadde accesom jan páhina.
+'''MediaWiki coccebj installöx successua zo mii.'''
+Quáatlaác
+Xuniim
+Hequáatlaác coccebj xuniimöx.
+Caitom profile
+Caitom ID:
+Ticpatlöx jöxualtec ID-cort:
+Comcáacuatl:
+Comcáacuatl coccebj opcional, zo xuniim plusöxde attribucionde menaffortua.
+Quimx canj:
+Mequimx canj coccebj invalidam ö ij.
+Tonminiimálo charácto ö juaxaltezxuatl.
+Itom ö:
+Ccójbam:
+Brazzi:
+Signaturenám brazzinám (sans linkám automaticám)
+Signatura raw invalidaw; checkom HTML tagám.
+Brazzi coccebj bajlip; brazzi correctom minusde characterám.
+E-iitom:
+Adressade e-iitom coccebj opcional, zo enable diijömde caitom contactom me mecaitom jöx meczaxöde caitom sans comcáacuatl ajbul.
+Specifan adressade e-iitomde jan fucción enablenan.
+Menadressade e-iitom necoccebj authenticatöx.
+0 e-iitóm coccebj iitomöxde jömde jan funccción.
+Confirmom menadressade e-iitom
+Menadressade e-iitom coccebj authenticatöx iti.
+Pos-coccebj e-iitomde diijömde caitóm
+Iitom he copynámde e-iitom he iitomde diijömde caitóm
+E-iitom he páhina he cáminot coccebj quiih
+E-iitom he czaxö páhina he cáminot coccebj quiih
+E-iitom hede ticpatlöx bajlöxde páhinám
+Xuniim henadressade e-iitom notificacionde e-iitóm
+Zuláugaum
+Cuáxiit
+Diiquáatlaac
+Xepede server
+Xepe locale
+Zonede xepe
+Xuniimyabuatlecaún dai'browser
+Ciúchán
+Necohuatlöx contentuade páhina minöxde quiíx.
+Squóráam linkám:
+Diixepe
+Jömdexepe
+Ton ticpatlöx seccion pok clickám mii seccion titelám iti
+Ticpatlöx páhinám 2 clickám mii (JavaScript)
+Jömde ticpatlöx coccebj bajlöxamde auto
+Ixuniimticpatlöx he jan nenenterom abvuatlde ticpatlöx
+Cohuatlöx cuáxiitde 1. ticpatlöx
+Cohuatlöx cuáxiit boxde ticpatlöx 'pre
+Usadad cuáxiit live (JavaScript) (Experimentam)
+Camjöx cmaa
+Camjöx cmaa enhancöx (JavaScript)
+Camaát editicúnos pac-quimáaxat camjöx cmaa iti
+Cohuatlöx caitóm cáminotómde numberam
+Listade cáminot
+Expand listade cáminot zo cohuatlöx jömde quíix applicablix
+Cíiitám ticpatlöx nebajlipöxde listade cáminot zo
+Cíiitám botám listade cáminot zo
+Cíiitám he ticpatlöxde listade cáminot zo
+Plusöx páhinám he ticpatlöx he listade cáminot
+Plusöx páhinám he yacom he listade cáminot
+Plusöx páhinám he delatöx he listade cáminot
+Plusöx páhinám he hun he listade cáminot
+Jömc
+Yoc' polámde caitom
+Caitom ID ra:
+Ticpatlöx Polám Caitóm
+Ticpatlöx caitom ''' ''' ( | )
+Ticpatlöx polám caitóm
+Xuniim Polámde Caitom
+Ctamde:
+Ra:
+Polám:
+Autoconfirmám
+Botám
+Sysopám
+Bureaucrátám
+(jöxde man)
+Autoconfirmam
+Botam
+Sysopam
+Bureaucrátam
+ns:project :Autoconfirmam
+ns:project :Botam
+ns:project :Sysopam
+ns:project :Bureaucrátam
+Tlacintöx
+Tlagintöx
+Tlayitöx
+Tlanahöntöx
+Tl5
+Tlachicuaztöx
+Tlachiconintöx
+Tlachicunintöx
+Tlachinucanintöx
+Tlamantilactöx
+Tlamantilachintöx
+Tlamantilacuntöx
+Tl1
+Tl2
+Tl3
+Tl4
+Tl6
+Tl7
+Tl8
+Tl9
+T10
+T11
+T12
+Luncino
+Martino
+Mizxolino
+Ccuetetlino
+Virino
+Sabbatino
+Dajmino
+Lun
+Mar
+Miz
+Ccu
+Vir
+Sab
+Daj
+F Numberam
+Latitudam
+Longitudam
+Altitudam
+miitrenám
+inchám
+Cajliib|Cajliibám
+Páhinám cayliibám zo iti " "
+Subcayliibám
+Mediám cayliibám zo iti " "
+''Cayliib danjobam nihíl''
+Miixaz
+Artículo
+(dansinám precquen)
+Antajöx
+Tamläj...
+Páhina
+Czaxöde IP
+Navigacion
+ö
+Cocmíiit cmaa
+Römj
+Jumpöx .
+SITENAME iti'ab
+Helpom
+Yahöx
+Caátemöx
+Historiám páhina
+Historiám
+Par hiineditar visitua ciónsam
+Cabjöxino printino
+Link permanentöj
+Printom
+Delatom
+Nedelarom ici 1 editam| editám
+Protectom
+Proteccion quiix
+unprotectom
+Páhina quiih
+Czaxö
+Extravam
+Cui personalui
+Cohuatlöxám
+Caitómam
+Cohuatlöx ciúchan páhina
+Cohuatlöx iitom páhina
+Cohuatlöx automii páhina
+Cohuatlöx help páhina
+Cohuatlöx cayliib páhina
+Cohuatlöx czaxö
+Itóm pacehuatl iti
+(Meniitomöxde )
+Meniitomöx páhina
+Jan páhina coccebjöx ticpatlöx iti'ab , .
+1 ctam| ctám coccebj cohuatlöx jan páhina.
+Páhina protecta
+Jumpöx:
+navigacion
+SITENAME mii
+Project:Miilà
+ns:project :Copyrightám
+Hualtezxes
+Project:Hualtezxes
+Isój cacóomx
+Project:Isoj cacóomx geniiraloj
+Help ticpatlöx
+Caálixötöj
+Project:Cáyun
+Portalde ctám
+Project:Portalde ctám
+Cáyunde privacy
+Project:Cáyunde privacy
+Römjde permicción
+Menepermicion executan accion z hecocmíiit.
+Accion hecocmíiit coccebj diilimáat czo'd .
+Vercion MediaWiki pal
+Vercion MediaWiki pal húpáhinal. cho Special:Version.
+ton
+Paluatlde " "
+Mecui ( ).
+ticpatlöx
+Ticpatlöx partamöx:
+Insacualte
+cohuatlöx
+cíiitám
+Cohuatlöx jöx diidelatom ?
+Cohuatlöx ?
+1 ticpatlöx delatöx| ticpatlöx delatöx
+Typenamde subscripcion i Fiiyt invalidyt.
+Fiiytde RSS
+Fiiytde Atom
+" " Fiiytde RSS
+" " Fiiytde Atom
+Caitom páhina
+Media páhina
+Projectua páhina
+Ciúchan
+Iitom
+Automii
+Help páhina
+Cayliib
+Ne'dáár accion
+Accion apualte URLsan z coccebj nepualat wiki zo san
+Ne'dáár páhina extrava
+Meccan páhina extrava invalida.
+Meccan páhina extrava valide pac Special:SpecialPages iti.
+Römjde database
+Attencion: Páhina necoccebj updatenám cmaa.
+Database protectáme
+Enterom raede lockom zo, includom estimacionde janxepe lockom zo releasom
+Database zo coccebj locköx cmaade hunticpatlöx, posde maintenancede database, normal returnöx 'depre.
+Sysop zo locköx zo xuniim jan rae':
+Database coccebj locköx auto jan 'slave database serverám' zo ifanomde 'master' zo
+Römjde internal
+Römj internal:
+Necopynöx ciúchan " " de " ".
+Nenomöx ciúchan " " de " ".
+Nedelatomöx ciúchan " ".
+Necreatöx directoran " ".
+Neyahöx ciúchan " ".
+Value neqance: " "=" ".
+Römj: nesubmit listade fillöx
+Jan accion neperformon jan páhina iti.
+Nedelatom páhina zo jöx ciúchan zo fillöx.
+(Jömdectam coccebj delatom jan pos-poop.)
+Ahisharliit
+Zo páhina coccebj ahisharliit zo.
+Jan pos-coccebj plusöxde 1 jöx 1 characterám jan nepos-coccebj usadas titlenám iti.
+Jan data coccebj cache ö necoccebj updatenom.
+A maximum of one result is| results are available in the cache.
+Jan data coccebj cache ö coccebjöx updatenom 'de.
+Updatenámde jan páhina coccebj disablenöx cmaa.
+Jan data necanj cmaa.
+Cohuatlöx sourcenam
+Jan páhina coccebj lockom neticpatlöx pos-poop.
+Mecohuatlöx ö copynom sourcenam zode jan páhina:
+Jan páhina coccebj textuade interface software zo 'de ö coccebj lockom neticpatlöx abusenam.
+'''Warning:''' You are editing a page which is used to provide interface text for the software.
+Changes to this page will affect the appearance of the user interface for other users.
+For translations, please consider using [ translatewiki.net], the MediaWiki localisation project.
+Jan páhina coccebj protectöxde ticpatlöx, zo coccebj cascadande jan páhina|páhinám , jan coccebj protëctox cascadanöx opcion zo mii:
+Me necoccebj permiccion ticpatlöx páhinám ''' ''' ipartuatl zo iti.
+Páhinámde ns:special zo iti neticpatlöx.
+'''Me cuípo.'''
+Mecontinudad usadad SITENAME anon jïx me caápo dajcaitom ö jömcaitom.
+Páhinám pac continudad displayom dajme caápo, jánclearom mecachede browser.
+Vanquimx canj:
+Hedomino:
+Pos-römjde authenticacionde database extername jöx me necoccebj permiccionde updatan mecaitom externom.
+Caápo
+Caápo / xuatl
+Cuípo
+Necaápo
+Xuatl
+caxuatl e-iitom
+Quimx cánj zo misoj nematchöx.
+IDde caitom coccebj usadad.
+Submitom hunnom.
+Römjde caápo
+SITENAME usadad cookie caápo caitóm.
+Me necoccebj cookie.
+Enable cookie ö caápo.
+Me necoccebj IDde caitom validom caápospecified.
+Caápo tampua
+'''Me coccebj caápo SITENAME itide " ".'''
+Jan caitom necoccebj zo, ID " ".
+Cohuatlöx mecuáxiit jöx creatom huncaitom.
+Cohuatlöx mecuáxiit.
+Me coccebj IDde caitom caápo.
+Römjde quimx canj.
+Vanquimx canj.
+Quimx canj blankanj.
+Quimx canj e-iitom
+Qualtiiniide quiinx canjde SITENAME
+Jömdecomcáac (me, adressade IP mii) coccebj iitom hunquimx canjde SITENAME ( ).
+Quimx canj zode caitom " " coccebj " ".
+Me caápo ö reset' mequimx canj cmaa.
+Jömdecomcáac coccebj e-iitom zo jöx meraán mequimx canj, menignoran jan iitom ö usadad mejanquimx canj.
+Hunquimx anj coccebj iitomde adressade e-iitom registrarde " ".
+Caápo me recevoir depre.
+Menadressade IP coccebj blocköxde ticpatlöx ö necoccebj permiccion usadad quimx canj recovery funccion zode abuse preventua.
+E-iitomde confirmacion coccebj iitomde adressade e-iitom the nominatenöx.
+Depre diijömde e-iitom coccebj iitomde account zo, me coccebj Necesde instruccions e-iitom zo iti,
+confirmom account zo coccebj de'me.
+Qualtiiniide quimx canj zo coccebj iitomöx, hun horás iti.
+Abuse preventual, nejömde 1 qualtiiniide quimx canj coccebj iitomöxde horás.
+Römj iitom e-iitom:
+Sorry, me creatöx accountám.
+Zo coccebj max zo.
+Adressade e-iitom zo necoccebj acceptom, zo apparde pos-coccebj format invalidat pac.
+Enter adressa formatan correctan pac jöx zéro jan space.
+Jönneram
+Jönneram mii puo.
+Itom:
+Reset'quimx canj
+Me caápo code temp e-iitomöx mii.
+Fini caápo, me reset' hunquimx canj cmaadexepe:
+Janquimx canj:
+Hunquimx canj:
+Vanhunquimx canj:
+Vanquimx canj ö caápo
+Me quimx canj coccebj quiixde success!
+Caápo cmaa...
+Quimx cánj nereset jan wiki iti
+Abvuatl:
+Subjectua
+Jan coccebj editám z bajlöxám
+Cáminot jan páhina
+Xuniim páhina
+Cohuatlöx cuáxiit
+Cohuatlöx quiix
+'''Attencion:''' Me necaápo.
+Menadressade IP coccebj recordöx históriade jan páhina iti.
+'''Attencion:''' Me necoccebj providöx abvuatlde ticpatlöx zo.
+Clicköx 'Xuniim páhina' xuniim meticpatlöx sans abvuatlde ticpatlöx.
+Enterom commentua !-cmaa.
+'''Attencion:''' Me necoccebj providöx subjectua/corridor zode jan commentua.
+Clickom 'Xuniim páhina' xuniim meticpatlöx sans subjectua/corridor zo.
+Cuáxiitde abvuatl:
+Caitom blockámit
+'''Hexuatl jöx adressade IP cáablockom.'''
+Block zo expondal .
+Rasonna zo coccebj: '' ''.
+* Start block zo:
+* Xanzo block zo:
+* Jonzicuatl blockam zo:
+Me contactam jöx pac sysop discussom iti block zo.
+Me nenusor e-iitom päzxo hab' adressade e-iitom validom coccebj mequáatlaác ö'me neblockomde e-iitom.
+Me adressa IP coccebj ö ID block z coccebj # .
+Includam 1 jöx 2 pac querinám iti.
+Menadressade IP coccebj blocköx auto.
+Zo coccebj usadad diijömde caitom miii, jan coccebj blocköxde .
+Rasonna zo coccebj:
+Me IDde block coccebj .
+Mecoccebj ticpatlöx páhinám.
+Me confirmöx menadressade de e-iitom ticpatlöx 'depre.
+Set' ö validatenan menadressade IP hequáatlaác mii.
+Ne'dáár partam
+Me pos-xuniim ticpatlöx ne'dáár partam.
+Caápo Neces
+caápo
+Zo coccebj Neces cohuatlöx jömde páhinám.
+Iitom quimx canj.
+Quimx canj zode " " coccebj iitöxde .
+(Quiih)
+Meclickom linkamde páhina tazo necoccebj zo.
+Huants createnom jan páhina, startom type mii box !-cmaa iti
+([ páhinade helpom] zo viside plus informacion).
+Me coccebj römjasi poop, clickom meback-buttonde browser coccebj perfectua.
+----''Jan coccebj czaxö zode caitomde IDde adressade IP.
+Isój necoccebj caápo.
+Jan coccebj rae'de usadadde adressade IP numerical identificacion 'prenisój.
+Plusöxde caitom pos-coccebj jan adressade IP.
+Me pos-coccebj anonimo ö commentua irrevelantua coccebj directomde me poop, caápo-jande exitom confucion diijömde IP-caitóm mii.''
+Jan páhina necoccebj textua zo, me pos-coccebj yahöx jan páhina diijömde páhinám iti jöx [ fullurl: FULLPAGENAME |action=edit ticpatlöx jan páhina].
+'''Notificacion:''' Xuniim 'depre, me pos-coccebj bypassöx mecachede browser caitomi quiíx.
+'''Mozilla / Firefox / Safari:''' quan ti caitomde ''Shift'' zoxepe clickom ''Reload'', jöx cuápook zo ti ''Ctrl-Shift-R'' (''Cmd-Shift-R'' Apple Mac iti); '''IE:''' quan ti ''Ctrl'' zoxepe clickom ''Refresh'', jöx cuápook zo ti ''Ctrl-F5''; '''Konqueror:''': clickom buttonde ''Reload'' zo, jöx cuápook zo iti ''F5''; '''Opera''' caitóm pos-coccebj clairomde cache completementua ''Tools→Preferences'' iti.
+'''Tip:''' Usadad 'Cohuatlöx cuáxiit' testom me hun CSS xuniim 'depre.
+'''Tip:''' Usadad 'Cohuatlöx cuáxiit' testom me hun JS xuniim 'depre.
+'''He cuáxiit he CSSde caitom, zo necoccebj xuniim!'''
+'''He cuáxiit/testom he JavaScriptde caitom, zo necoccebj xuniim!'''
+'''Attencion:''' Skin " " coccebj ne'dáár.
+Regardom .css ö .js páhinám usadad titlenam lowercase zo, yanuiíxzo mii yahöxde ti ns:user :Foo/vector.css opposadadde ns:user :Foo/Vector.css.
+(varupdatenám)
+'''Jan coccebj cuáxiit zo; quiíx necoccebj xuniim!'''
+Jan cuáxiit reflectom textua zode upper textua ticpatlöx hant jan coccebj cuáxiitde zuniim páhina.
+'''Sorry!
+He necoccebj processom meticpatlöx xajvon datade seccion.
+Nexajvon.
+Jan necoccebj naxajvon poop, cuípo ö caápo.'''
+He necoccebj processom meticpatlöx xajvon datade seccion.'''
+''Jan wiki coccebj HTML raw enablenom, cuáxiit zo coccebj camaátde precaucion JavaScripts caniim.''
+'''Jan coccebj ticpatlöx legimatöx poop, reprocessom.
+Jan necoccebj processom poop, cuípo ö caápo.'''
+Ticpatlöx (seccion)
+Ticpatlöx (commentua)
+Römjde ticpatlöxde conflictua:
+Hetext
+Vercion ráimuniit
+'''ATTENCION: Me coccebj ticpatlöx revicion outdatenam zode jan páhina.
+Me xuniim zo, jömde quiíx hunde jan revicion coccebj delar poop.'''
+Quiíx
+'''RÖMJ: Textua zo mexuniim coccebj kilobytenám, jan coccebj plusöxde maxde kilobytenám.
+Zo necoccebj xuniim.'''
+'''ATTENCION: Database zo coccebj lockomde kyépöx, zo necoccebj posde xuniim meticpatlöx cmaa.
+Me coccebj considerom ''cut-n-paste'' textua zo ciúchande textua iti ö xuniimde diijömdexepe.'''
+'''ATTENCION: Jan páhina coccebj lockomde sysopám coccebj ticpatlöx zo permiccional.'''
+'''Notificacion:''' Jan páhina coccebj lockom caitom registrar coccebj ticpatlöx zo.
+'''Attencion:''' Jan páhina coccebj lockom jan coccebj ticpatlöxde caitom sysopán permiccion mii, zo coccebj includöx jan cascade-páhina|cascade-páhinám hun:
+Automií usadad jan páhina iti:
+Automií usadad jan cuáxiit iti:
+Automií usadad jan seccion iti:
+Jan site coccebj avlutuatl altede creatöx hun páhinám.
+Me pos-coccebj revertöx ö ticpatlöx janpáhinám jöx caápo.
+Me necoccebj permiccionde creatöx hunpáhinám jan wiki iti.
+Me necoccebj permiccionde zo, pre'zo rae|rae' :
+Ticpatlöx zo pos-coccebj iixponintöx.
+Controlar comparicion zo !-cmaade verifiatom jan coccebj yazuáxiim ö xuniim quiíx zo !-cmaade fini iixponintöx ticpatlöx zo.
+Ticpatlöx zo necoccebj ticpatlöxde ticpatlöxám iti-am conflictom.
+Iixponintöx revicion 'de (Czaxö)
+Cohuatlöx logámde jan páhina
+Jan páhina necoccebj históriade ticpatlöx.
+Revicion currentuanon
+Revicionde
+Revicionde 'de
+←Janrevicion
+Hunrevicion→
+curt
+hunn
+hunl
+jann
+janl
+Seleccionde quiíx: xuniim cui radio zode vercion zode comparar ö click 'enter' jöx click bazoniiniitöxamde vyu !-cmaa uisan.
+Informacion: (curt) = quiíxde vercion currentua,
+(hunl) = quiíxde vercion precedatöxuam, b = ticpatlöx bajlöxam.
+Xepe
+Cmaa
+( bytenám)
+döjmet
+Históriade revicion
+Históriade revicion jande páhina wiki zo iti
+öl mii
+(delatom commentua)
+(delatom nomde caitom)
+(delatom itinam)
+cohuatlöx/cíiitám
+Delatom/diidelatom revición
+Necoccebj aimde revicion
+Xuniim restricción
+Camaát textuade revicion
+Cohuatlöx contentua ciúchan
+Camaát accion öjaim
+Camaát commentuade ticpatlöx
+Camaát IDde caitom/IDde IP
+Históriade revicionde " "
+Pozxáat :
+Comparenom verción selectón
+iixponintöx
+Resuluámde yahöx
+jan
+hun
+Cohuatlöx ( ) ( )
+Hequáatlaác
+auto
+E-iitom
+quiix|quíix
+Caitom camjöx cmaa quiíx zode Wiki zo jan páhina iti.
+Caitom camjöx cmaa quiíx zode Wiki zo jan fiiyt iti.
+!-cmaa coccebj quiíx zode ''' ''' (plusöxiti ''' ''' visi).
+Cohuatlöx hunquiix startom 'de
+editám bajlöxám
+cibotám
+caitom caápo
+caitóm anoniimóm
+ticpatlöx patrollöx
+hániideditám
+Cohuatlöx hunquiix zo ixáap zo iti
+quiix
+histó
+Cíiitám
+Cohuatlöx
+b
+H
+R
+/* */ hunseccion
+Quiix hámíigonix
+Quiix hámíigonixde " "
+Ciúchan uploadan
+Zo coccebj Neces caápo (re-)uploadande ciúchán.
+Römjde uploadan
+Logde uploadan
+IDde ciúchan
+Abvuatl
+Sourcenam:
+Ciúchan zo necoccebj extencion (pac' ".jpg").
+Attencionde uploadan
+Xuniim ciúchan
+Jan ciúchan coccebj virusde PC zo!
+Detailám:
+Sourcenam IDde ciúchan:
+Destinacion IDde ciúchan:
+Protocolam incorrectam
+Römjde uploadan ác
+Time-outde uploadan
+Licenciónom:
+Licenciónom
+Seleccion coccebj hun
+(Necuáxiit)
+ciúchan
+Listade ciúchán
+Datum
+Nom
+Caitom
+Bajlip
+Historiade ciúchan
+delatom jömde man
+delatom
+quániit
+Datum/Xepe
+Dimención
+Commentua
+Linkám
+Uploadan hunvercion zode jan ciúchan
+Iixponintöx
+Iixponintöx ciúchan
+Iixponintöxde vercion , 'de ( )
+Ciúchan delatan
+''' ''' coccebj delatomöx.
+Yahöx MIME
+typenamde MIME:
+downloadan
+Listade meniitomöx
+diijömde linkám
+Páhina cáulituniit
+Zo necoccebj páhinám jan ipartuatl iti.
+Meniitomöx cáulituniit
+Zo necoccebj meniitomöx jan ipartuatl iti.
+Statisticám
+Caitom statisticám
+Meniitomöx daj ti zon
+Meniitomöx linkám nedireccion
+Jan meniitomöx linkomde neday ti camiintivuatl páhinám:
+byte|bytenám
+cayliib|cayliíb
+link|linkám
+diipolam|diipolám
+revicion|revición
+Indexde prefix
+Páhinám diibajlipám
+Páhinám bajlipám
+Páhinám huiquiix
+Jan páhinám huiquiix linkámde jömdeman páhinám jan wiki iti.
+Páhinám protectöx
+0 páhinám currentua coccebj protectöx jan parameterám mii.
+Listade caitóm
+Jan páhinám
+Xeperesistant páhinám
+Yacom
+Yacom jan páhina
+Caitom:
+Titlenam:
+Logám
+Jömde logám
+Jöxde artículóm
+Hunpáhina ( )
+Janpáhina ( )
+Xuniim páhinám startomde:
+Jömde páhinám ( ipartuatl)
+Xuniim páhinám jan prefix mii:
+SITENAME necoccebj ipartuatl " ".
+Cayliibám
+Xuniim caitóm startomde:
+Necoccebj caitóm.
+Nenadressade iitom
+Zo coccebj Neces caápo
+ö coccebjöx adressade e-iitom validom mequáatlaác
+iitom e-iitomde diijömde caitóm.
+E-iitom jan caitom
+SITENAME e-iitom
+Nejömde adressade e-iitom
+Iitomde
+Iitomé
+E-iitomöx
+Hene-iitom coccebj e-iitomöx.
+He listade cáminot
+Hecoccebj 0 itémii helistade cáminot iti.
+Páhina zo ": " coccebj delataj me listade cáminot.
+Cáminot
+Diicáminot
+Diicáminot jan páhina
+Cáminot...
+Necáminot...
+SITENAME caitom
+caitom anoniimom
+Delatar páhina
+yacomöxde
+(bytenám)
+Yahöx páhinám delatám
+Hualtepacua
+Contribuciónde caitom
+Hecontribución
+Yahöx contribución mii
+Addressade IP jöx caitom ID:
+incluciónaj
+← linkám
+Block caitom
+Block jan caitom
+Pac'de xepe:
+Addressade IP invalida
+Blockde ticpatlöx rá
+Diiblockom
+Diiblockom caitom ID zo jöx adressade iP zo
+Diiblockom caitom
+Diiblockom jan adressa
+Yahöx caimát blockát pac
+Anonytiit
+blocköx e-iitom
+blockom
+diiblockom
+contribución
+Lockom database
+Diilockom database
+Lockom database zo coccebj heopcion.
+Diilockom database zo coccebj heopcion
+Database zo necoccebj lockomöx.
+Yacom páhina
+Yacom czaxö páhina yodina ipríi
+Exportom páhinám
+Exportom
+Iitóm systémóm
+Textam-cmaanam
+Importóm páhinóm
+Importom
+Commentua:
+Importom páhinám...
+Römjde import:
+He caitom páhina
+He czaxö páhina
+Listada hecontribución
+Delatom jan páhina
+Yahöx SITENAME
+Yahöx caálixötöj zo
+Áahuiitl hant zo iti.
+Lista jömde páhinám extravám
+Cohuatlöx contentua páhina zo
+Cohuatlöx caitom páhina zo
+Cohuatlöx media páhina zo
+Cohuatlöx projectua páhina zo
+Cohuatlöx iitom systemom z
+Cohuatlöx help páhina zo
+Cohuatlöx cayliib páhina zo
+Startom uploadan
+Pacdan mii.
+pac'detazo
+SITENAME cait(o/ó)m
+MediaWiki nespam
+× , páhinám
+de datum
+jöxdem
+Caátemöx!
+Hunpáhina:
+Vercion
+Páhinám extravám
+(zéro)

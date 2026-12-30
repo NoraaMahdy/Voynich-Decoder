@@ -1,0 +1,19 @@
+Cette série d'articles est un "test-wikipedia" en Kitéké.
+Toute aide sera vivement appréciée.
+Cette requête de création d'un Wikipédia Kitéké sera approuvée quand il y aura un contenu suffisant.
+Quand elle sera approuvée, tout le contenu sera déplacé dans le vrai Wikipédia.
+Comme c'est un "test-wikipedia", tous les articles devront être dans le format Le nom de l'article. Par exemple, un article sur la Kitéké devra être intitulé Wp/tek/Kitéké. (Bien sûr dans le vrai wikipédia, l'article serait nommé Kitéké).
+Badi banyisha bikole diambuluisha dionso.
+Dilomba edi dia kuenza Wikipediya wa Kitéké neditabibue padiku malu makumbane.
+Padibu bajadika, malu onso adi mu mukanda eu neaya mu Wikipédia mulelela.
+Bu mudiyi "diteta-wikipedia", biena-bualu bionso bidi ne bua kuikala mu mushindu wa Dîna dia tshiena-bualu. Tshilejilu, tshiena-bualu tshia Kitéké tshidi ne bua kuikala ne tshiena-bualu tshia Wp/tek/Kitéké. (Bulelela, mu Wikipedia mulelela, tshiena-bualu etshi tshivua ne bua kuikala ne dîna dia Kitéké).
+Tous ceux qui savent lire et écrire le Kitéké sont encouragés à créer autant d'articles de haute qualité que possible et d'améliorer les articles existants.
+Il y a actuellement  articles.
+----
+type      = create
+width     = 90
+bgcolor   = #ffffff
+preload   = Template:Standard content for new page
+editintro = Template:Instructions
+default   = Wp/tek/
+buttonlabel = Créer un article

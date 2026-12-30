@@ -1,0 +1,22 @@
+]]
+Eh eh tu Gayiniiz/Creolese Wikipedia!
+peej.
+]]
+]]
+Gayiniiz Pepperpot
+GYN: Ef yu no ow tu chatt dis langwij, den we need yuh aid!
+EN: If you know this language, then we need your help!
+NL: Als je deze taal beheerst, hebben we je hulp nodig!
+FR: Si vous savez parler cette langue, alors nous avons besoin de votre aide !
+type=create
+width=90
+bgcolor=#ffffff
+preload=Template:Standard content for new page
+editintro=Template:Instructions
+default=Wp/gyn/
+buttonlabel = Mek peej dem
+
+Fla ah Gayana, noó az da Goldeen Aro Ed, waz adap in 1966.
+Da Goldeen Aro Ed, mek 1966
+
+test dont use this page for anything I will move it to another page and rename

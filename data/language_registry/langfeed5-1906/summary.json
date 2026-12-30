@@ -1,0 +1,23 @@
+{
+ "before": {
+  "coverage": 28849,
+  "indexed": 2472,
+  "index_rows": 2540
+ },
+ "after": {
+  "coverage": 28849,
+  "indexed": 3655,
+  "index_rows": 3722
+ },
+ "new_files": 1182,
+ "new_iso": 217,
+ "opus_new_beyond_wiki": 11,
+ "dialect_family_no_iso": 965,
+ "coverage_flipped": 1183,
+ "total_words": 1026369,
+ "hash_mismatches": [],
+ "remaining": 25194,
+ "remaining_with_iso_records": 6004,
+ "remaining_distinct_iso": 5648,
+ "remaining_no_iso": 19190
+}

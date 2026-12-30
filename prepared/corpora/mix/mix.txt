@@ -1,0 +1,2215 @@
+%1$.02f / 5
+1 complemento
+complementos
+tsiki sivi tsi tu un se e.
+Ndaka tu in: “ ”
+Aceptar y editar sugerencia
+Chika
+¿Chika ?
+Komplementos
+Add-ons
+Ntyityí
+Va’a
+Kana
+Kunchatu
+Stòo
+Ku^un
+Kasi
+Ndatava link
+Snuù
+Snuù ( )
+Korreo
+Kuna
+Vaá
+Kòo tutu ndukuku
+Tu^un nchichi
+Va^a dirección
+Se necesita permiso para:
+Sachuin
+Yoo u un
+Katsi
+Koo ña ndatava nu kaa ndusu ku
+(Koo sivi)
+Kuna tsi…
+¿Kuna nu aplicación? ntyina ni ku kuntye^e ña sau.
+Tu un seè
+Tu^un se^e
+Ndatava QR
+Calificación
+Kitsa tuku
+Xitaá
+Chika vaá
+Mani^ku tyiitai^ña
+Stucha
+Tu^tu sitio yo^o
+Ma ku kunu ña ku reproducción automática
+Sama xikua
+Página nu katyi:
+Chika va^a ña sau
+Chika va^a ña sau nu pagina yo^o
+Ki’tsàa tuku
+Ndatava URL
+Versión
+Sitio Web
+%1$S: %2$S
+%1$S \u2014 %2$S
+23em
+24 hora
+26em
+28em
+32-bit
+360 Secure Browser
+64-bit
+a
+A
+Tsaa ña { -brand-full-name }
+about:compat
+about:config
+Tu'un tsaa chu'un yoo
+Ndatu'un
+Chikaa
+¿Chika “%1$S” tana iin aplicación nu enlaces tsi %2$S?
+Chika aplicación
+Chika´a marca nuu tutu tatu kunuu ku'n cheuña nu herramientas de marcadores
+Chika iin contenedor tsaa
+Chika Vichi
+Dirección
+Dirección:
+Dirección sitio web
+¿A kunu %S?
+Chika'a ñaa nduku
+Chika motor de búsqueda
+Chika nu chau
+Chika sitio popular
+Inkana nikitsaa nu Sync nu komputadora yoo.
+Tatu ku nkitsau ku nkita'an marcador, tu'un see tsi nchi ña sau tsi %S
+Nchichi
+Afganistán
+Albania
+tu'un
+Argelia
+A Va’a
+A vaa
+A kunu kitsai mituin
+Ntii ña tu'u
+Alt+CmdOrCtrl+F
+Texto alternativo
+Ntikiì
+Sa'ansa ndakatu'un
+Ndaka tu'un ntikii
+Samoa americana
+Andorra
+… A tsinu ntyi sau.
+Maku kitsa hoja de estilo XSLT:
+Iin extensión, { $name }, tsikunkai tana ña ndukuku.
+Iin extensión, { $name }, Tsasia nu samu nixi sachuin.
+Iin extensión, { $name }, tsasia ña nduku.
+In extensión, { $name }, Chachuin página nu kitsau.
+In extensión, { $name }, chichuin página xikua tsaà .
+Iin extensión, { $name }, tsiniñui xikua.
+Angola
+Anquilla
+¡Katu'un nu, saa ña mani!
+Antártida
+Antigua y Barbuda
+Ni kani iin función de extensión XPath kue tsinia.
+Nchatui iin tu'un XPath takua nchiko NodeSet.
+Nikani iin función XPath tsi iin número vaá.
+Inn hoja de estilo XSLT kitsai ra tinu mituin.
+Una hoja de estilo XSLT koo MIME XML:
+Tu'un aplicación
+Aplicaciones
+Chikai actualización…
+Arabic
+Árabe
+Chika va'a nu { -pocket-brand-name }
+¿A yee nda?
+¿A kunu kitsau nu Sync?
+Argentina
+Armenia
+Armenio
+{ $arrow }
+Aruba
+Texto asociado:
+Maku chau nu XSLT 1.0.
+Ndusu
+Australia
+Austria
+Tu'un inka
+Azerbayán
+b
+B
+Satàa
+Sata
+Nta nchiko
+Chika vaá tu'un se'e ku
+Bahamas, Las
+Bahrein
+Báltico
+Bangladesh
+Barbados
+Básico
+Belarús
+Bélgica
+Belice
+Bengalí
+Benin
+Bermudas
+Bhután
+Página yaa
+Kasi ndusu
+Kasi ndusu tsi video
+Kasi imágenes ña { $website }
+Kasi Lista
+Kasi ventanas ndatu
+Nchaa
+Bolivia
+Bonaire, San Eustaquio y Saba
+Marka
+Chika xikua nuna...
+marcadores
+Marcadores
+Kaii
+Markadores
+Tutu ña barra de marcadores
+Uvi kua
+Borde
+Bosnia-Herzegovina
+Botswana
+Isla Bouvet
+{ -brand-full-name }
+{ -brand-shorter-name } Chinchee
+Chinchee
+{ -brand-shorter-name } Kunchee
+Nu kitasu
+{ -brand-short-name }ndu tsai inka tsio
+{ -brand-short-name } ña saá { -vendor-short-name } in ñani ña yivii sachu'un ntio taba na koo in web nuna, ña ntio cha nu nti'ina na kuu kuachui.
+{ -brand-short-name } ña prueba kui cha ku sa ntasia.
+{ -brand-short-name } a tsa kuu kitsau.
+{ -brand-short-name } tsa ntu'tsai
+{ -brand-short-name } Sama Tu'un
+{ -brand-short-name } tsiniñu'u ndakitsau takua ku ndav.
+{ -brand-short-name } tsinuñu'u ndakitsau.
+Modo seguro de { -brand-short-name }
+{ -brand-short-name } nchika vai ña:
+{ -brand-short-name }Soporte
+{ -brand-short-name } ña tsaá
+{ -brand-short-name } A Kuú
+Brasil
+Sitio web vaá
+Leka
+Territorio británico en el Océano Índico
+Nduku…
+Sucha
+Nduku ña ntsinu
+Nda nduku ña niya'a
+Nda nduku ña niya'a tsi marcadores
+Brunei
+Bulgaria
+Viñeta
+Burkina Faso
+Burma
+Burundi
+ña { $name }
+c
+C
+Cabo Verde
+Kaché
+Camboya
+Kamara
+Camerún
+Canadá
+Islas Caimán
+celda
+República Centroafricana
+Centroeuropeo, ISO
+Centroeuropeo, Microsoft
+Tu'un certificado
+Sama nixi ndukuku
+Nda nduku ña tsaá
+Nduki tu'un tsaá
+Chile
+Kui’í
+China
+Chino Simplificado
+Chino Tradicional
+Katsi…
+Katsi { crashed-restore-tab-button } Takua ndakitsa página.
+Katsi karpeta nu chikau ña Snuú:
+Isla de Navidad
+Chrome
+Chrome Canary
+Chromium
+Stòo tutù
+Stoó tutu
+Stoo ña ntsinu
+Ndasavii michumi
+Stoó ña ntsinu sa nuu…
+Isla Clipperton
+ndakasi
+¿A kunu kasu ntii xikua?
+Kasi botón
+Kasi barra nu ndukuku
+Kasi xikua
+Kasi tu'un yo
+Kasi ventana
+CmdOrCtrl+=
+CmdOrCtrl+-
+CmdOrCtrl+;
+CmdOrCtrl+/
+CmdOrCtrl+[
+CmdOrCtrl+]
+CmdOrCtrl+0
+CmdOrCtrl+Alt+I
+CmdOrCtrl+B
+CmdOrCtrl+E
+CmdOrCtrl+F
+CmdOrCtrl+F5
+CmdOrCtrl+G
+CmdOrCtrl+O
+CmdOrCtrl+P
+CmdOrCtrl+Plus
+CmdOrCtrl+R
+CmdOrCtrl+Shift+B
+CmdOrCtrl+Shift+C
+CmdOrCtrl+Shift+D
+CmdOrCtrl+Shift+E
+CmdOrCtrl+Shift+F
+CmdOrCtrl+Shift+G
+CmdOrCtrl+Shift+I
+CmdOrCtrl+Shift+O
+CmdOrCtrl+Shift+R
+CmdOrCtrl+Shift+Y
+CmdOrCtrl+W
+Islas Cocos (Keeling)
+Sección de colapso
+Saa luu sección
+Colombia
+Color
+Colores
+Kolor
+columna
+columna xìnii
+Tu'un tsa navegación privada
+Comoras
+Compacta
+Sama nixi sachu'un n proxy.
+República del Congo
+Congo (Kinshasa)
+Chita'an inka kaa ndusu
+Sama conexión
+Kontenido
+Kasi kontenido
+Inka
+cookies
+Cookies
+kookies
+Islas Cook
+¡Ndataviña!
+¡Va’a ndataviña!
+Ndatava tutu
+Ndatava
+Ndatava enlace nu snuu
+Ndatava Enlace
+Ndatava (%S)
+Costa Rica
+Costa de Marfil
+Kuenta
+{ $count } Kitsaa
+Katu'in ña makuu
+Creado: { DATETIME($timeCreated, day: "numeric", month: "long", year: "numeric") }
+Saa nixi kitsau
+Croacia
+Ctrl
+Ctrl+G
+Ctrl+L
+Ctrl+Shift+L
+Cuba
+Curazao
+Cursor
+Nixi kunu
+Personalizado…
+Ntasai nixi kunu…
+Ndasama Firefox
+Sama barra táctil...
+Sa'a nixi kunu koo pagina kitsau
+Kua kunu...
+Nixi kunu URLs…
+Kancha
+Kancha (%S)
+Chipre
+Cirílico
+República Checa
+d
+D
+Tutù
+Tsa sa'an yee
+Tana ntsikai ({ $name })
+Stoo
+Stoò
+Stoò…
+Stoò ntii ña niya'a
+Stoò ntii ña ntsinu
+Stoo ña inka nu{ -pocket-brand-name }
+Stoò “%S”
+¿A Stuù sivi yo'o?
+Dinamarca
+Densidad
+Escritorio
+Detalles
+Devanagari
+nda tu'un
+Diego García
+Kuaa:
+{ $dimx }px × { $dimy }px
+{ $dimx }px × { $dimy }px (escalado a { $scaledx }px × { $scaledy }px)
+Nta xitaá
+Descartar
+Keè
+Nta tu'un nitii tsikua nu IRC
+Djibouti
+tutù
+Tutu
+Tu'un chaa dolar
+Dominica
+República Dominicana
+Ntsinu
+Va'a
+Ma kitsai mituin
+Punto
+Flecha chi ninu
+Snuu
+Snui
+Snuì
+Snuì…
+Snuì %S
+Snuu navegador móvil
+Snuu nu App Store
+snuù
+e
+E
+Ecuador
+Sama
+Sama sitio yo
+Sama sitio popular
+Egipto
+korreo
+Tachu'un enlace…
+Proyecto NAVE (
+Ndatuun
+kitsa DNS tsi HTTPS
+Tutu tsa usuario
+Tu'un savi (MIX)
+Chaa título
+Chaa Korreoku
+Kitsa Pantalla Kanu
+Políticas Empresariales
+Chaa korreoku
+Chaa korreo electrónico
+Chaa sivu takua kitsau
+mix
+mix,es-MX,es,en-US,en
+Guinea Ecuatorial
+Eritrea
+Vaá XSLT: %S
+Keta
+Estonia
+Etiopía
+Etíope
+Ntii
+Tana: .mozilla.org, .net.nz, 192.168.1.0/24
+Kaxi tutu ndatavana
+Excepciones…
+Kee
+Kee Pantalla Kanu
+Sa kanu sección
+Saa kanu ña nikatsiku
+Stucha…
+Extensión
+f
+F
+N
+F1
+F10
+F11
+F12
+F13
+F14
+F15
+F16
+F17
+F18
+F19
+F2
+F20
+F3
+F4
+F5
+F6
+F7
+F8
+F9
+Facebook Container
+Islas Malvinas
+Chika see tutu nchicavau
+Islas Faroe
+Vichi (1.25×)
+Tsaa (1.25×)
+Favicon para { $title }
+Favorito
+Fiji
+Nduku
+Ndasaa nduku
+Nduku nu página yo…
+Xini nta’ú
+Finlandia
+Firefox
+Cuenta Firefox
+Kuenta Firefox
+Firefox tsi logotipo Firefox kui marca registrada ña Fundación Mozilla.
+Kitsa Firefox (Tana xina)
+Firefox Lockwise
+Firefox Monitor
+Blog tsikua ña Firefox
+Tutu tsikua ña Firefox
+Firefox Profiler
+Firefox Screenshots
+Firefox Send
+Firefox Start, iin pagina tsi ña nda ntuku ña kunu.
+Firefox Sync
+Flexbox
+[Sivi Tutu]
+Letra
+Letra tsi kolor
+Letra tava
+Nchai
+Tu'un tsa marko - { $website }
+Francia
+Guayana Francesa
+Frecuente
+Ña %S
+Ña { $source }
+Ña ntsinu
+kui’í
+Proxy FTP
+Pantalla kanu
+g
+G
+Gabón
+Uy.
+Vaá xikkua.
+Gambia
+Ntií
+General
+Georgia
+Georgiano
+Alemania
+Nduku { -brand-product-name } kaa ndusuku
+Ña chinche yo
+Chinchee!
+Ndanii nu Google Play
+Nduku temas
+Nduku { -pocket-brand-name }
+Kitsaà
+Snuú aplicación
+Nduku aplicación
+Ki'tsaà tsi Firefox
+Nduku contraseñaku takua kuachu'un inka dispositivo
+Ghana
+Ghostery
+Gibraltar
+Regalo
+Kunchee { -brand-short-name }
+Google Chrome
+Safari
+Gort!
+Klaatu barada nikto!
+Kua'an nu página snuu
+Kua'an { $hostname }
+GPU
+Grecia
+Griego
+Kuii
+Groenlandia
+Granada
+Guadalupe
+Guam
+Guatemala
+Guernsey
+Guinea
+Guinea-Bissau
+Gujarati
+Gurmukhi
+Guyana
+h
+H
+Haití
+Islas Heard e Islas McDonald
+Hebreo
+Chincheyu
+Ayuda tsi tutu
+¡Kunchee ña yee!
+XIkua se'e
+Chika seé tu'un seé
+Chika seé xikua ntsinu
+Ndakai ntii
+Destacados
+Ña niya'a
+Hmm.
+Dirección va'á
+Kitsàa
+Kunchee pagina nu ki'stau
+Honduras
+Hong Kong
+{ $hostname } ni´inu iin tutu ntu íyo vaa.
+Nixi kuachu'un ña
+Nixi Kuachu'un ña
+HTTP Proxy
+Hungría
+i
+I
+Vaa
+Islandia
+Ícono
+Tutu ndatava
+Snuì ña tsaá—
+Tu'un
+N'tsinu n'dakian
+Nduku tu'un see
+N'dakiìn página nu niki'tsau ña %S
+India
+Indonesia
+Entrada
+Yoo nchikauña
+inkai nu: { $date }
+Internet Explorer
+Opciones de Internet
+Intervenciones
+Vaá XSLT/XPath.
+Irán
+Irak
+Irlanda
+Isla de Man
+Israel
+Italia
+j
+J
+Jamaica
+Japón
+Japonés
+Japones
+Jersey
+Ndututu tsi { -brand-product-name }
+Jordania
+JSON
+JSONP → callback %S()
+k
+K
+Kannada
+Kazajstán
+{ $kb } KB ({ $bytes } bytes)
+Kenia
+Tu'un xina
+Camboyano
+Kiribati
+Koreano
+Coreano
+Corea del Norte
+Corea del Sur
+Kuwait
+Kirguistán
+l
+L
+{ -vendor-short-name } kui inn ñaa ñani ña yivii sachu'un ntio taba na koo in web nuna, ña ntio cha nu nti'ina na kuu kuachui.
+Ntuu
+{ languages-code-format.label }
+Laos
+Tutu kanu
+Ña samu sa ntii
+Ña samu santii: { DATETIME($timeChanged, day: "numeric", month: "long", year: "numeric") }
+Chachu'un sa nti'i
+Ntsuana sa ntii: { DATETIME($timeUsed, day: "numeric", month: "long", year: "numeric") }
+Latín
+Letonia
+Lanzamiento
+Nda saa diseño
+Skua'a kuakaa
+Kavi
+Skua'a kuakaa…
+Skua'a kuaka
+Kavi tsa Navegación privada .
+Líbano
+Flecha tsio sachi
+Lesotho
+Kitsa
+Liberia
+Libia
+Tu'un ña licencia
+Liechtenstein
+enlace
+Kolor enlace
+lista
+{ $listName }{ $description }
+Lituania
+{ $locale } [{ $code }]
+Archivo local
+Lockwise
+{ -lockwise-brand-short-name } Kuachu'un tsi Android
+{ -lockwise-brand-short-name } Cuachu'un tsi iPhone cha iPad
+Kivii
+Kitsa tsi cha sivu
+Kitsa nu red
+ltr
+Vichi nchua (2×)
+Luxemburgo
+m
+M
+Macao
+Macedonia
+Madagascar
+{ main-context-menu-back-2.aria-label }
+{ main-context-menu-back-2.tooltiptext }
+{ main-context-menu-back.aria-label }
+{ main-context-menu-back.tooltiptext }
+{ main-context-menu-forward-2.aria-label }
+{ main-context-menu-forward-2.tooltiptext }
+{ main-context-menu-forward.aria-label }
+{ main-context-menu-forward.tooltiptext }
+{ main-context-menu-page-save.label }
+{ main-context-menu-reload.aria-label }
+{ main-context-menu-stop.aria-label }
+Malawi
+Malayalam
+Malasia
+Maldivas
+Malí
+Malta
+Administrar
+Administrar Kuenta
+Katsi tutu…
+Gestionar extensión
+Administrar sección
+Islas Marshall
+Martinica
+Sensible a mayúsculas
+Matemáticas
+Mauritania
+Mauricio
+Multimedia
+{ menu-quit.label }
+Advertencia de Fusión
+Meta ({ $tags } etiquetas)
+México
+Estados Federados de la Micronesia
+Micrófono
+Microsoft Edge
+Microsoft Internet Explorer
+Ndasa luu
+Kua luu koo letra
+min-width: 23em
+min-width: 4rem
+Markador kaa ndusu
+Moldavia
+Mónaco
+Mongolia
+Monitor
+Monospace
+Montenegro
+Montserrat
+Kua'à…
+Más información: error { $bug }
+Marruecos
+Kanta ninu
+Skanta ninu
+Kanta kuchi
+Skanta kuchi
+Mozilla
+Ña ndadunku kue ña vaa yee
+Kuena ndasama Mozilla
+Mozilla Firefox
+Mozilla.org
+Mozilla VPN
+Taxi'in
+Mis temas
+n
+Sivìi
+Sivi (A-Z)
+{ $name } ({ $buildID })
+{ $name } Nixi kunu kontenedor
+sivi@example.com
+Sivi (Z-A)
+Mikíi
+Miki
+Miki samu%S
+Xikua tsàa
+Ktisaa Tsa'a
+Ntu tsàa xikua
+Xikua tsa'a
+Sitio ña ta'an inu
+Ventana tsaá
+Herramientas ña prueba stikua
+No
+No se están utilizando intervenciones
+ni in'an
+Koo proxy
+Koo proxy tava
+Normal
+Islas Marianas del Norte
+Koo ñaá
+VIchi nkuu
+No especificado
+Ma sama UA
+Koo actualizaciones tsaa
+(koo sivi kitsau)
+(Koo sivi kitsau)
+Ña kavi
+{ $num } fila
+o
+O
+Objeto
+Oriya
+tsi
+Ndava
+Vaá, Ntsitu niniyu
+Oops.
+kuna
+Kuna ntia nu inka xikua
+Kunàa iin xikua tsaa.
+Kuna iin ventana tsaa
+Kuna iin ventana tsaa nu ku nduku seu.
+Kuna iin ventana
+Kuna karpeta nu inkai
+Kuna tutu
+Kuna tutu…
+OpenGL
+Kunàa see inka nu sachuun tsàa
+Kunàa nu xikua tsàa
+Kunàa nu inka nu sachuun tsàa
+Kuna enlace
+Kuna dirección…
+Kuna menú
+Kuna menu
+Kuna preferencias ña { -sync-brand-short-name }
+Kuna xikua
+Opción
+Ndi ya'a
+Inka markador
+Inka tutù
+Inka(incl. europeano occidental)
+Nixi Chaá inkana
+Menú de desbordamiento
+p
+P
+Página:
+pagina sata
+Tu'un tsa página yo
+Tu'un tsa página - { $website }
+Ndasama página…
+Sama página…
+Código fuente de esta página
+Estilo de página
+pagina nuu
+panel
+{ pane-general-title }
+{ pane-home-title }
+{ pane-privacy-title }
+{ pane-search-title }
+{ pane-sync-title }
+{ pane-sync-title2 }
+Vaá procesamiento de una expresión XPath.
+Maku sami hoja de estilo XSLT.
+Tu'un seè
+Chistìin
+Chistiín iin URL...
+Chistìin (%S)
+{ $percent }%
+Kitíi
+Chita'an
+Ndi nduku
+Chika xikua yo
+Ñuu Mozilla
+Kitsa'a
+Kitsa vichi
+Saa ña mani, seleccionarku pagina ña kunu kuachu'un:
+Pocket
+Errores de la política
+Sivi política
+Valor de la política
+Temas populares:
+Puerto
+Preferencias
+Preferences
+Ndatava…
+{ printpreview-simplify-page-checkbox.label }
+Aviso de privacidad
+Nixi inka vaa tutu'ku
+Ña i'í tsi ña kunka vaa
+(Nduku seé)
+Nduku seé
+Navegación Privada no te vuelve anónimo en Internet.
+Tu jefe o tu proveedor de Internet aún pueden saber las páginas que visitas.
+Tutu vaá
+Proporcional
+Morado
+Q
+Modo de compatibilidad
+Xita
+Kee { -brand-shorter-name }
+r
+R
+Lista kavii (Ña Safari)
+Tsaa
+Recomendación
+Extensión ña ku kuncheu
+Ndachita'a tsi { -brand-product-name }
+Ntachita'an tsi { -sync-brand-short-name }…
+Ntachita'an tsi &syncBrand.shortName.label;…
+Kua'a
+Ndasa'a
+Dirección de referencia:
+Restablecer { -brand-short-name }
+Ndakitsa { -brand-short-name }
+Ndakitsa { -brand-short-name }…
+XUL remoto
+Stoó Kuenta
+Stòo ntia
+Stoó ntii sitio
+Stoo markador
+Stoo ña nikatsiku
+Stoó ña ni katsu
+Stoó sitio
+Stoo pagina web
+Stoò Komplemento tsi personalizaciones
+Modo de renderizado:
+Vaa xikua yo
+Ndakitsaà
+Ntaki tsaà
+Ndaki tsaà
+Ndakitsa{ -brand-short-name }
+Ndakitsa{ -brand-short-name }michumi
+Ntaki tsai…
+Ndakitsa nunu ka
+Tsiniñu'u Ndakitsau
+Ndakitsa tava na ntutsai{ -brand-shorter-name }
+Ndakitsa takua ndutsai { -brand-shorter-name }.
+Nta kitsa'a
+Ndakuna ntii xikua
+Kuna ntii ventana & xikua
+Nchiko tana ntsikai
+Ndutsaa ta ni kitsai
+Kuna ña kunu
+Nchiko sesión yata
+Ndakitsa sesión
+Ndakuna xikua yo'o
+Ndakitsa navegador tana ntsikai ta xina
+Enter
+Nchiko sata
+Flecha tsio kua
+fila
+fila xìnii
+s
+S
+%S…
+San Bartolomé
+Saint Kitts y Nevis
+Santa Lucía
+San Martín
+Sans-serif
+Sans Serif
+Chika vaà
+Chika vaá Tana...
+Chika vaà ña ndasamu
+Chika va'a ña sau
+Chica vaa ña samu
+Chika vaà formulario ña niya'a
+Contraseña inka va'a
+Inka vai ni { -pocket-brand-name }
+Chika va'a tutu nu
+Chika va'a tutu nu { $service-name }
+Chika vaá tana…
+Escala:
+Nta'tava
+nduku
+Ntuku
+Nda tuku
+Nduku:
+Barra de búsqueda
+Nduku HTML
+Nduku nixi kitsana
+Nduku resultados
+Nduku nu Web
+Nduku nu web
+Nduku Sitio Web
+Ntuku tsi:
+Kunche'e nixi sachuin
+Kunche'e nchii yee.
+Kaxi tu'un kunu...
+Katsi iin tu'un ña chikau…
+Kasti nti'a
+Seleccionar perfil
+Send
+Tachu'un tu'un
+Chichu'un nu nti’i kaa ntusu
+separador
+Serif
+Chika página nu kitsau
+Nda sama
+Sama...
+Nda sama...
+Ndasama...
+Shift+CmdOrCtrl+F
+Shift+CmdOrCtrl+G
+Shift-Ctrl-Space
+Chika ña kunu natakuáun
+Snaa ntia
+Sna'a ntii markador
+Sna'a ntii ña tsinu
+Kuna ntii xikua
+Snaà tu'un seè
+Sams página
+Barra lateral
+Kitsaa
+Kitsa nu { -sync-brand-short-name }
+Kitsa tsi { -sync-brand-short-name }
+Kitsa nu { -sync-brand-short-name }…
+Kitsa tsi { -sync-brand-short-name }…
+Kitsa tsi &syncBrand.shortName.label;
+Kitsa tsi &syncBrand.shortName.label;…
+Chino simplificado
+Simplificar página
+Sinhala
+Sitio
+{ site-data-removing-header }
+{ site-usage-pattern } (Persistente)
+Kua
+{ $size } KB
+Kue (0.5 ×)
+Servidor SOCKS
+SOCKS v4
+SOCKS v5
+Ku kanu inu. tsini ñuu ndava'a iin ña'a takua kitsai.
+Ntachi yuku
+Islas Georgias del Sur y Sandwich del Sur
+Space
+España
+Sri Lanka
+%S %S
+%S Nduku
+Proxy SSL
+Kitsaà Ntuku
+Kitsa tuku takua na ntutsa ntia.
+Kitsa Modo seguro
+Kitsa sesión tsaá
+Xina
+Estado
+Nixi kaa
+Nixi kai: { $status }
+Tsi kui'n
+Kadena
+Vaa na koo
+Sama nixi ko texto
+Suiza
+Sync
+{ -sync-brand-short-name }
+Xikua ndakita'an
+Pestañas sincronizadas
+Chita'an vichi
+t
+T
+Tab
+Katu'in ña ta kue vaá sachu'un xikua
+tabla
+Kitsaa Modo tableta
+Xikua
+Kuan tsi { -brand-product-name } meu
+Kuná tu'un see nchi tsiku
+Tamil
+Telugu
+Tu'tu
+Codificación de texto
+Codificación del texto:
+Thaí
+Tailandés
+El servicio de políticas empresariales está activo pero no hay políticas habilitadas.
+El servicio de políticas empresariales no está activo.
+Actualizaciòn inka nu lista
+Temas
+Ma kuu sau chu'un yo
+Ma kùu kivu nu dirección yòo
+Esta funcionalidad ha sido desactivada en about:config
+Nduku tsi:
+Ñañoo:
+Ña ku sau ku stoi tutuku cha maku nchikoku.
+Tibetano
+Título
+Título:
+Barra de título
+{ $title } - { -brand-full-name }
+{ $title } - { -brand-full-name } (Nduku seé)
+Vichi
+Token: %1$S
+herramienta
+Herramienta
+Barra de herramientas
+Herramientas
+Sitios favoritos
+{ $total } Kimi
+{ $total } usuarios
+Chino tradicional (Hong Kong)
+Chino tradicional (Taiwán)
+Tu yutu
+Tu'un kanu
+true
+Ki'tsàa tuku
+Ki'tsàa tuku.
+kitsà tuku
+Kitsaa tuku
+Kunche vichi
+Kunchee { -pocket-brand-name }
+Kuachu'un { -send-brand-name }
+Kunchee { -send-brand-name }
+Saa ña ño'o: sti'in xikua
+Turco
+Ndatu'un { -sync-brand-short-name }
+Turquesa
+Tipo
+Tipo:
+Imagen { $type }
+{ $type } Imagen (animada, { $frames } marcos)
+Chaa a chisti'in iin URL
+u
+U
+\u21e7
+\u2303
+\u2318
+\u2325
+Separación silábica unificada canadiense
+Emiratos Árabes Unidos
+Reino Unido
+Desconocido
+Kuchaa soo n'dusu
+Sia'a
+Koo sivi página:
+Enlace nchaa kuncheu
+Flecha chi kuchi
+Mani kuu ntu tsai Snuù version saa ntii
+Lista actualizaciòn
+Sivi actualización
+Ña saa ntii inkai nu
+Ntasia ña ndutsaa administrador ña sistema
+URL
+Kuachu'un markador…
+Kuachuin tana ntsikai xina
+Sama usuario
+Sivi siki
+v
+V
+Vacaciones
+{ $value } (personalizado)
+{ $value } (predeterminado)
+{ $value }{ $unit }
+{ $version } ({ $bits }-bit)
+{ $version } ({ $isodate }) ({ $bits }-bit)
+Versión { $version } Nchi yee
+Vídeo
+Vietnamita
+Kuncheè
+Kunchee ña ndatavana
+Kunchee tu'un tsa tutu ndatavana
+kuncheé xikua ntsinu
+Ku ncheé tutu
+Kunchee video
+ntsinu
+Enlace tsa ntsinu
+página ntsinu
+Páginas ntsinu
+Kunchee ña inka vaá { -sync-brand-short-name }
+VK_F1
+VK_F12
+VK_F3
+VK_F4
+VK_F5
+VK_F7
+VK_F8
+VK_F9
+w
+W
+¿Kuniyu chinchee? Saa in donacion ña chinchee!
+Tutu web
+Kue ña sa'à
+Sama tu'un página web
+Sitio web:
+Dirección web
+¡A ku chinchee yoo!
+¡Taku nivi!
+Kukueni { -brand-short-name }
+Sáhara Occidental
+¿Nchi ña sama?
+Nchi yee ña tsaa
+Ta kuachu'un Política Grupo, política ku kuncheuña nu computadora.
+Ta ncheu iin ventana privada, { -brand-short-name } kue chika vai :
+Palabras completas
+¿Chanu ncheu tu'un yo?
+width: 15.4em
+width: 18.5em
+width: 490px
+width: 610px; min-height: 550px;
+width: 70ch
+¿A chincheu?
+Yee lu
+Ventana tsi pestañas
+Ventanas tsi xikua
+Window { $windowNumber }
+Sachu'un ta koo conexión
+x
+X
+XPath
+Vaá análisis XPath: nchatui ')':
+Vaá XPath: eje inválido:
+La hoja de estilo XSLT (posiblemente) contiene una recursión.
+Maku sami XSLT.
+Ntsinu XSLT sami .
+x-western
+y
+Y
+Kua'an
+va'a
+&Va'a
+Vaá, cookies
+Vaa, { $value } { $unit } tu'un sitio
+Sí, { $visits } veces
+Su ventana seé kui.
+Kuachu'un canal de actualizaciones .
+Maku ntu tsaa sistema. Kavi
+inkau nu ventana seé
+Z
+Saa kanu
+Ndasa kanu
+Saa luu
+Sama texto
+Ko'ó Kuenta inka.
+¿A kunu iin ña tsa'a?
+Tutú ndatavana snau nu kuenta
+Chikaa…
+Sama…
+Ita'an
+Sivi kunu snau
+Sivi korreo
+Firefox Sync kunchatu tsa ku nkitsai
+Kuna Gmail
+Kuna Hotmail
+Kuna Outlook
+Kuna Restmail
+Kuna Yahoo
+Ndu tsa'a tu'un see
+%(permissionName)s (tsini ñu)
+Sa'a ña mani, Katsi iin
+Korreo va'a
+Inca korreo
+%(translatedTimeAgo)s
+%(translatedTimeAgo)s nu %(translatedCountry)s
+%(translatedTimeAgo)s tsa ña %(translatedCity)s, %(translatedState)s, %(translatedCountry)s
+Sivi va'á. Registro
+Sesión web
+Sesión Web, %(userAgent)s
+A nikitsau
+Ndu tsa'a tu'un se'e
+#1 ma ku chikaiña ri kue ini kai tsi #3 #4.
+1 xikua
+Tsa’á
+Kasia seguimiento, koo ña kuñu inuù.
+Chaa iin tu'un (ntii'na ku kunchi'i)
+Chika´a iin kaa ndusu
+Chika sitio
+Chikai xikua tsaá nu cola…
+Chikaa ña nduku
+Chika, chikaa ña sa'an koo, sna'a sugerencias
+Chika nu
+Stoi sivi'ku
+A kunu katu'una tsa tutu yoo
+A kunu koo nu ka'un nu barra ña dirección
+Tsa inkai nu markador
+Kuu chikau xikua tsaa
+Kitsa tana kai
+Ntutsaa aplicación
+Saá mitu'in
+Nchiko sata nu ndukuku
+Kasi ña kitsa mituin
+Ndakasi
+Ntsasia komplemento
+Stoo marka
+Chika marca
+Nda duku markadores
+Marcador nchikavau ndtui yoo.
+Inkàa va'a markador
+avá
+Tu'un ña va'a
+Informe ña va'a
+Ntsio ña vaa cha ntsasia.
+Pestaña ku tsini ñuu kunkai nu Página nikitsau Ta ku nkitsau.
+Tu'un ña nixi kaá
+Kitsaá
+Kuncheé extensione Firefox
+Ndunku
+Ndaduku ña niya'a
+Makuu chika vai ña ndasamu
+Sama tu'un navegador
+Codif.
+Karacteres
+Nduku ña tsaá»
+Katsi tutu
+Katsi a chika vàa ntusu
+Katsi a ntatavàa video
+Katsi a ntatavàa
+Katsi tu'tu kunu kuncheé na
+Katsi ña kunu stuchaku
+Ndakasi ntìi xikua
+Ndakasi xikua meu
+Ndutsaá kontenido
+Cookies tsi ñu nikitasu
+Ndatava dirección
+A ndatavu tu'un seè ña ?
+Ndatava siviku
+Maku chikaiña '%S' tana ña nduku ña'a
+Saà tu'un seè xina
+Ki'in tutù
+Stoó ndia
+¿A stuu nixi nikitsau?\n\nÑa ñoo ku stoi ña xina.
+Markadore nu sachuun
+Nu sama tutu
+Sivìi kaa ndusu
+Kaa ndusu
+Nda xitaá
+Xita ña ncha'yo
+Ma stuchaku
+Ña'a snuù
+Snúu
+Kitsa snui
+Ndasama markador
+Nikitsaa
+Niki tsaa
+Kitsa tana modo nta sa vaà
+Chàa dirección a ñaá kunu ndukuku
+Chaa in tu'un ña kunu ndukuku
+Yachi, se'é.
+Ndaduku yoo
+Kuenta Firefox Ntsinu.
+Firefox tsi logotipo ña Firefox kui marka registrada ña Fundación Mozilla.
+Firefox ke vaa sachin cha ma ku nduvai.
+Ndutsaa tutu
+Ndasama nixi chau takua na ku kuncheu nti'i página
+kaa ndusu inka seé
+xikua
+Formulario ña niya'a
+Chita'an, kitsaà
+A ku'un nu Ndasamana ntii
+Kaa ndusu inka seé
+Chikasèe
+Kitsa, tu'un, sata xikua
+Pagina nu kitsau
+Ma sa kuentaku
+Ma sakuentaku tu'un yo'o
+Ndakiin
+Ndakiin markadores tsi ña niya'a nu navegador nativo
+Ntakiin makador tsi ña ni ya'a nu Android
+Ndakian makador nu Android
+Ndakian ña ni ya'a inka nu Android
+A kunu ndachikù paguina nu nkitsau
+Nduku inkaa
+Ndachikàa ña kuachu'un
+Nchana tava
+Chikaa vaá nixi nikitsau
+Kavi derechos
+Ta kitsau tsi sivu ku ntui yo'o.
+Nduki ña tsaá…
+Sa'a ña'a meu
+Saa navegador xinaa
+Chika vaa kuentaku
+Sama nixi katu'in
+Kunchee multimedia
+Ndaduku
+Menu
+Markador telefono
+Vaà protocolo ña red
+Ndutsàa xikua meu
+Xikua tsa'a nuna
+Ntutsa'a xikua nuna
+Núu
+Koo Kuenta Firefox inka nu kaa nsudu
+(koo sivia)
+Vàa
+Iin a kua komplemento inka ma kúú ntani’íña.
+Kuna nu
+Kunàa nu xikua Ña meu
+Tutu chau tu'un see
+Chistìin & Kitsàa
+Kunchatu ña kucheu
+Kòo tutu ni ntanèe
+Sàa ñamani kunchatu…
+&pref_category_privacy_short; > &pref_category_datareporting; > &datareporting_fhr_title;
+Satáa
+Ndatavaa
+Ndatavi ña…
+Nduku ña kuu kunche meu
+Ña ndukuku tsasia rastreadores ya ncheu tutú.
+Stoi tutù ña meu
+Aplicacion web kanu
+Página kunu kuncheu, kue ku ndatui ri yee ña'a kue vaá protocolo de red. Sa'a ña mani, katu'un nu sto'ó sitio web.
+Saa nuu ntsasu
+Tu'un ña nchana
+Ndasa vaà tsi USB
+Ndasa vaà tsi Wi-Fi
+Stoo tu'un seè xina
+Nda kitsa'a
+Ndutsaa
+Nchiko ntii
+Ndutsaa ña nduku
+Kunchee xikua, kuachu'un luxo'o datos, nu ndasaú
+Kitsa kucheu
+Inka vaa pantalla ntatavu nu markadores
+Ndantuku ña niya'a
+Nduku nu web tsi
+Maku Chitai'ña
+Katsi iin kaa ndusu
+Chichuùn nu kaa ndusuku
+Ndachu'in inka nuu kaa ndusu
+Ndachu'in inka kaa ndusu
+Chàa página nu kitsau
+Chikai xina
+Chàa página nu kunu kitsau
+Sama nti'i
+Kuni ñuù
+Stucha tsi
+Snaá ña tutu ntatavana
+Sna'i versión cha koo conexiòn
+Kitsa nu
+Kitsaa tava na kuu chitaun xikua, markadores, tu'un see tsi inka kue ñaa.
+Kitsa sesión tsi kuentaku
+Tu'un sitio
+Kuu kivu sitio yoo
+Ndasama sitio
+Ndusu tsi ña ndatavana
+Kitsaà Nduku
+Saa kivia…
+Samà seguridad ni control tsi versión yoò .
+Tsikuin
+Xikua nuna
+Kuna nu inka panel tsaa.
+Katavi cha katsi
+Katavi yoo tava ku kuncheu nu samu sincronización
+Katavi takua keu
+Katavi takua katu'un nu
+Katu'un nu takua na ntuvai'i
+Maku chikai complemento yoo vari kue va'i.
+Ma ku chikai complemento ri kue inuu kai tsi complento #3.
+TU'UN: Chika nchi ña niku nu lista kunu ndukuku cha katavi ikono.
+(Tatu kunu kuachu'un ña, &pref_feature_tips_notification_enabling_path; tsiniñu ndatu'un.)
+Takua vaà na koo, chichuùn tu'un nu .
+Kunchee, kitsaa, nixi koo datos
+Chikavaa ña sau
+Kitsàa tuku
+Ndatun
+Ndatun Sync
+Maku stuchaku tutu ndatavana yoo
+Snaa kaa ndusu ña ni katsiku
+Página váa
+Xita sitio
+Koo komplemento
+Ndutsaá
+Ntutsaá
+Kuachu'un vista lector takua va'a na kuu kavu \u2014 tatu koo conexiòn.
+Kuachu'un Sync takua ntaneu marcador, tu'un seé cha ntoo ña nchikavau nu nu ntii kaa ndusu'ku.
+Kuachu'un ña kavi QR takua ndukuku a chau iin dirección
+Nduku nchi inkau
+Sachu'un ña nduku nchi inkau
+Tu'un ña
+Kuncheè Mozilla Support
+Nu kivii ndusu
+Nchachu'un kue xikua nu inka kaa ndusu nu ku kivu ta tsunaku in xikua tsaa.
+Kukueni
+¡Kukueni yoo ku nkitsau!
+Yoo ku nchikoku ta tsunaku iin shikua tsaà.
+¿Nchii inka xikua?
+Ndasa vaà tsi Wi-Fi tsini ñuù koo ña kavi QR.
+Ni kivu tana
+Maku samu Kuenta Firefox.
+Kaa ndusu meu
+Tsa ña { -product-name }
+Tsa ña'a { -product-name }
+Chaa sivi tsa'a korreoku
+Chaa kue sivi nu tutu direccion
+Lista kuia
+Kuia
+Ntii filtracion nu { -product-name }
+Ntsi ian.
+¡Va'a chu'un!
+Aplicaciones instaladas en dispositivos
+Signos astrológicos
+Grabaciones de audio
+Tokens de autenticación
+Avatares
+Nchau sivu tsi tu'un seé
+Números de cuentas de banco
+Puntajes de belleza
+Datos biométricos
+Bios
+{ -brand-fxa }
+{ -brand-fxa } korreo - principal
+{ -brand-lockwise }
+Aplicaciones y servicios de { -brand-name }
+Navegador para escritorio { -brand-name }
+Navegador Kaa ndusu { -brand-name }
+{ -brand-name } es tecnología que lucha por tu privacidad en línea.
+{ -brand-pocket }
+{ -brand-send }
+Filtración añadida:
+Notificaciones sobre filtraciones
+{ $breachCount } FILTRACIÓN TSAA
+Filtración de datos proporcionada por { $hibp-link }
+Fecha de violación:
+Infracciones
+Tutu filtración
+Tutu filtración { $userEmail }
+Kuná { -brand-name } nu celular tsi tablet
+Tu'un ña sachu'un navegador
+Lista página ntsinu
+Preferencias de compra
+Niveles de profesión
+Estados de propiedad del coche
+Sivi ndusu
+Sama tu'un see ña sitio
+Sama tu'un se'e sitio yo
+¡Inka vai!
+Sama tu'un se'e
+Sama tu'un see
+Donaciones para caridad
+Tutu chat
+Nduku filtracion
+Comprueba tus extractos bancarios en busca de actividad sospechosa o cargos inusuales.
+Notifica a tu banco si encuentras algo que no reconoces
+Kasi menu
+Cuentas comprometidas:
+Datos comprometidos:
+A kunu ndukuku ña'a
+Ma ku chikai korreo nu inka kue tutu.
+Ma ku snai tutu.
+Sá´á iin kuenta
+CVV tarjetas de crédito
+Tarjetas de crédito
+Tu'un tarjeta crédito
+Hashes de billeteras de criptomomedas
+Nixi kachi nivi
+Kunche'e ña kachina
+Filtración de recopilador de datos
+Filtraciones de recopiladores de datos
+Ki'i ni kaku
+Ki'i ntsina
+Tu'un ka'a ndusu
+Datos de rastreo del uso del dispositivo
+Snuu { -brand-name }
+Ntyi tsiu
+Hábitos del consumo de drogas
+Ntyi tsatsu
+Ntyi skua'u
+Direcciones de correo monitoreadas
+Tutu nu inka kue korreo
+Lista korreo
+Tu'un inka nu korreo
+Ndachuin korreo!
+¡Korreo va'a!
+Empleados
+Ntyi sachu'un
+Claves cifradas
+Chaa sivi korreo
+Ma ku ndachitain tsi { -brand-HIBP }.
+Etnia
+Sivi ta'un
+Ntyi saá na
+Ni saá na ku
+Kunche'e vityi, se'e nchi inkau.
+Nduku { -brand-name } nu Google Play tsi App Store.
+Katsi categoría:
+Inversiones financieras
+Transacciones financieras
+Nduku ntyi ña va'a
+Firefox Account
+Firefox Private Network
+Niveles de condición física
+Preguntas frecuentes
+Géneros
+Ntyi yeú
+Kunche'e kanu ña
+Kunche'e { -brand-fpn }
+Tsiniñu'u { -brand-lockwise }
+Kunche'e { -brand-lockwise }
+Nduku { -brand-name } nu Android tsi iOS
+Kunchee tsi { -brand-fxa }.
+GitHub
+Kunche'e panel de control
+CUPR a kredencial
+¿A tsa kumu kuenta?
+Have I Been Pwned
+¿Kuenta ku yee ña va'a?
+Ntyi ku tatu
+Chika see ña ye va'a
+Sivi se'e
+URLs ntyi nikitsau
+Nixi sachuin { -product-name }
+Nixi stoo sivú nu { -product-name }
+Números IMEI
+Números IMSI
+Nisaa tyavina yo'o
+Vaà korreo
+Ma ku kitsau
+Direcciones IP
+Kaka nu sachu'un
+Nchi ku sachu'un
+Na tachuin korreo
+Filtraciones de datos conocidas han expuesto tu información
+ÚLTIMA FILTRACIÓN AÑADIDA
+Skua'a kuakaa.
+Tu´un nichi
+nchi ku'ú
+Revisa en busca de cargos extraños en tu tarjeta de crédito.
+Puede que quieras solicitar una nueva tarjeta con un nuevo número de parte de tu emisor de la tarjeta.
+Direcciones MAC
+Nsa´a { -brand-Mozilla }
+Haz esta contraseña única y diferente de cualquier otra que uses.
+Una buena estrategia es combinar dos o más palabras sin relación entre ellas para crear una frase.
+Sama { -brand-fxa }
+Muchos sitios web ofrecen 2FA como medida de seguridad adicional.
+Esto requiere de otra información para conectarte a tu cuenta, como un código de un solo uso que recibes como mensaje de texto.
+Estados civiles
+Katavi ña va'a ye
+Tsa ye vai
+Tsa ye vai:
+Frases mnemotécnicas
+Kunche'e kua korreo
+Monitorea tus estados de cuenta bancaria
+Monitoriza los extractos de tu tarjeta de crédito
+La mayoría de las personas tienen alrededor de 100 cuentas en línea.
+¿Alguno de los tuyos fue expuesta a una violación de datos?
+Averigua.
+sivi
+Va'a sivi korreo yo
+Vaa sivi Korreo nchau.
+Tu'un tsa tu'un see
+ña yivi
+Ni saa chavina yo
+Tsa'a
+¡Perfecto!
+Acabas de resolver tu primera filtración.
+{ $numResolvedBreaches } ntsinu
+Chu'un ku
+Kuna nu nduku { -brand-fxa }
+Otros correos monitoreados
+Kunche'e ntia
+Koo Página ndani'i
+Planificación familiar
+Datos parciales de la tarjeta de crédito
+Números de pasaporte
+Tu'un se'é
+Contraseñas expuestas en todas las filtraciones
+Historiales de pago
+Métodos de pago
+{ $percentComplete }% ntsinu
+Descripciones personales
+Nchi ña ta'an inu
+Números de teléfono
+Tutu nadavana
+Direcciones físicas
+Atributos físicos
+PINs
+Nchi ni kakukú
+Donaciones políticas
+Puntos de vista políticos
+Mensajes privados
+{ -product-name }
+Tutu ña { -product-name }
+{ -product-name } : Tutu nduki
+{ -product-name }: Stoo sivi
+Preferencias de { -product-short-name }
+Habilidades profesionales
+Fotos de perfil
+Proteger tu privacidad en línea
+Nda kuan
+Hábitos de compra
+Nivi
+Kavi nixi kunchau meu
+Tutu nu inka korreo
+Estados de relación
+Religiones
+Xita { -product-name }
+Kii tutu:
+Kaka tutu kuenta ku
+Ndasa vaa filtración
+Tutu : { $userEmail }
+Reutilizar contraseñas transforma una filtración de datos puntual en muchas.
+Ahora que esa contraseña está dando vueltas por ahí, los hackers pueden usarla para entrar a otras cuentas.
+kunche'e tutu kuenta ku
+Saldos de programas de recompensas
+Saludos
+Nchi skuau (niveles de clase)
+Nduku filtración
+Nduku korreo ku
+Preguntas y respuestas de seguridad
+Ver filtraciones adicionales
+Kunche'e filtración
+Kunche'e nti'i producto
+Kunche'e sitio 2FA
+Katavi botón sata ña navegador ku, nta sa tsa'a página cha kitsa tuku.
+Tachu'un lista filtracion ña korreo va'a
+Filtraciones sensibles
+Filtración de datos sensible del sitio web
+¡Tachuin¡
+Establecer verificación en dos pasos
+Fetiches sexuales
+Orientaciones sexuales
+Sna'a:
+Kitsa tana { $userEmail }
+Chaa sivu
+Chaa sivu takua na chihcuin tu'un
+Ntachaa takua kuncheu ana nche'e korreoku
+Hábitos de fumar
+Tu'un SMS
+Conexiones sociales
+Perfiles de redes sociales
+Números de seguridad social
+Lista va'á
+Listas de filtraciones no deseadas
+Tu'un kau'un
+Sivi ña'un
+Nixi ndu va'a filtración
+Tu'un see kanu = Ña va'a kui
+Peticiones de apoyo
+Resultados de encuestas
+Actúa para proteger tus cuentas
+¡kunche, hackers!
+Términos y Privacidad
+Koó korreo nu tutu { -product-name }.
+Tsa inka korreo ku nu { -product-name }.
+Enlace yo ku ntoi titsi 24 horas
+Ku stoi korreo nu { -product-name-nowrap } cha koo tutu ku snai nukú.
+Zonas horarias
+Takua na ku luncheu dirección yo { -product-name }, tsini ñu'u kivu tsi korreo meu.
+kua conexion nu { -brand-HIBP }.
+Hábitos de viaje
+Kunche'e { -brand-mozilla-vpn }
+Kue tsiniñu samu tu'un seé.
+Stoó sivu
+Stoo sivu ña { -product-name-nowrap }
+Eliminar suscripción quiere un token.
+Eliminar suscripción requiere un token y con correo electrónico.
+Filtración va'á
+Filtraciones sin verificar
+Sa tsa'a nixi kitsau tsi tu'un se'e
+Sama kue software tsi aplicacion
+Chika va'a tu'un se'e takua ku kuncheuña ntyi niku
+Usa un servicio que oculte tu IP
+Kuachu'un { -brand-lockwise } takua ko'o va'a tu'un seu cha ku kuncheuña nu kaa ndusu a tablet.
+Usa { -brand-lockwise } para acceder de forma segura a las contraseñas que guardaste en { -brand-name } desde cualquier lugar — incluso fuera del navegador.
+Sivi kivu
+URLs del sitio web del usuario
+Facturas por servicios
+Detalles del vehículo
+tsiniñu'un token.
+Kunchee Korreo
+Kunche'e enlace tachu'un nu { $userEmail } takua chau ña nu { -product-name }.
+Kunchee suscripción nu { -product-name }.
+Kunche'e nixi nikitsau nu { -brand-name }
+Kunche'e nchi nikitasu nu{ -brand-name }
+Kunche'e { $preferencesLink } takua kunu nixi ka { $userEmail }.
+¿A kunu chau inka korreo?
+Actividad del sitio web
+Va'a sitio web
+Filtraciones de sitios web
+Qué datos fueron comprometidos:
+¿Ntyi ku agregador de datos?
+Ntyi sau tatu skuinana página web
+Ntyi sau tsi filtración
+Hábitos de trabajo
+kuia ni kaku
+Kuia sachu'un
+Nduki kue tutu ña korreo.
+Recibes tres estados de cuenta de créditos al año por ley.
+Solicitarlos y revisarlos no afecta tus créditos.
+Revisa por cuentas, préstamos o tarjetas de crédito que no reconozcas.
+tsini ñu'u kitsau tsi { -brand-fxa }
+Tu derecho a estar segura/o de los hackers inicia aquí.
+Ni kunu ndatavu kua tutu nu inka kue korreo xoo kii. takua koo ña ku, ntsasikue ña nudukuku. ku kunaku tsini.
+Kunche'e página nu ku nkitsau.
+kuu kuachu'un listas ña tsasi DIsconnect, Inc. tana inka chu'un tsi Licencia Pública General de GNU v3 , cha ku ntaneu ña yo'o .
+software kuachu'un ntiina ni kuu vaa saa Mozilla tsi nivi sachu'un chi'an.
+kuu kuachu'uña tsi Licencia pública Mozilla tsi inka licencias ña código abierto.
+ma kuncheu anuncios
+ku chachuin nchi ña ku nchau nu barra de direcciones tsi ña ku ndukuku
+Katavi cha ma siau nduku motor de busqueda.
+Katavi nduku motor de busqueda.
+Katavi
+Katavi ícono ña sa'a kanu nu teclado tava chikau motor de búsqueda.
+Tatu kue tuù , ku chika meu nixi ndukuku.
+Tatu kue tuù, ku chika meu nixi ndukuku.
+Tsaa ña
+Tsaa ña'a
+Tu'un tsa , ña chinhe'e yo
+Kasi anuncio
+Chaa a sama URLs tana kuni meu.
++ Chika´a inka motor nduku
+Chika´a inka motor nduku
++ Chaa URL
+Chaa URL
+Inka licencia ña código abierto tsi gratuitassani inka código fuente kuachu'un tsi .
+Chika enlace takua na tsinu mitu’ìn
+Chikaa tsi ña ndukuku
+Chika´a ñaa nda nduku
+Chikaa nixi kitsau nu pantalla xinaa
+Chika'a nu pantalla xina
+Ntachika'a nu pantalla xina
+Tsa inka'a iin ña nduku tsi sivi yoo.
+Ña Ntukú sèè, kue nchikavai ña ntsinu tsi xikua ntsinu sata.
+Ña Ntukú sèè, kue chikavai ña ntsinu sata.
+Tsiniñu'u kunchi'i a vai
+Chaa
+Ntasa URLs ña sitio ña kuaka chichu'un Katavi URL niku nu barra ña direcciones
+Ndukù Sèè.
+Kunchee.
+Sto'o.
+Ntakua.
+Kasi cookies ña inkana
+Kasi anuncios tsi ña va'a
+Kasi ña ndukuyo
+Kasi ntii kookies(ma kuna vai kue página web)
+Kasi ntii kookies (ma kuna vai kue página web)
+Kasi cookies
+Kasi tutu ndatavana
+Kasi JavaScript
+Kasi ña ndukuyo inka tsio
+Kasi sitio ña stavi tsi ña va'a
+Kasi sitio va'a, sitios ña malware tsi sitio nu inka software ña kue kunu.
+Tsasi kue rastreadores ña nchee'e nchi ña katavu
+Tsasia ña sau, cha ku sai na ma sachu'un vaá kue sitio tsi páginas
+Makuau kuni siin ña'a
+Kuche'e ña kunu ta tsasia anuncio tsi código inka nu.
+Ckunche'e a vaà nchau ña ku ndukuku
+Revisa la cadena de búsqueda y vuelve a intentarlo
+Stoo nu nikivu
+Ña tsasi kue sachu'in
+Cookies tsi tutu sitio
+Ntatava direcciòn nu inka tutu ntatavana
+Ntatava direcciòn
+Tana kunu URL
+Nixi Kunu URLs
+Tana kunu URLs
+Katsi tutù
+Satutu kue tutu cha nchi vai
+Navegador, xikua, tu'un
+Ntuku ta xi’na
+URLs ña tsa sa'an inka
+Nu ndasamu
+Chika seé
+Nkucha'a su'u
+Kasi nu ndukuku
+Chaa va'a URL.
+Snuú
+Tutu snuù ma ntoi ta kuu stuu ña'a ntsinu nuu .
+Snuu Tutu
+Snuu Firefox
+Ntachiiaña nu ke sitiotava ntanii ña ntsinu cha snai boton tana kua'á
+Kuachi'in tava na skuti 450 URLs ña kuaka che'e na nu direcciòn.
+Ndatu'un takua chikavau sitio.
+Tatu na Kuachu'un ña ku kueva'a nuna pàguina
+Chaa sivi ña kunu nduku
+Chaa tu'un kunu ndukuku
+Stoo cha Kuna
+Stoo tsi kuna
+Stòo ña ntukuku sata
+Stòo ña ndukuku sata
+Stoo ra kuna
+Kua: sivi.com
+Sa'an chau'ña: example.com/search/?q=
+Tana: mozilla.org
+Excepciones
+A keu nu nduku seu ñaa?
+Nduku inka nu kuu kuncheu ña kunu
+Nduku nu página
+Ndaduku yo'o
+Nduku tu'un nu'u
+Nduku tu'un sata
+Vichi nchua ni kanta ndau.
+Kitsa tuku.
+Huellas digitales
+Kue ndakuinia huella digital.
+Sitio chikau
+Sitio kua ncheu
+A Kuncheu nixi ndukuku
+KI'TSA
+Chika sèè pagina ta ku ndasamu aplicaciòn
+Chika sèè pagina ta ku samu aplicaciòn cha casi ña ndatava.
+Ma kuu Chitai'ña
+Ndu tsaa ña nda nduku
+Saa ki tsai
+Chikaa xina tava ndukuku ña'a
+Ka'un ña see
+Kunche sitio
+Chikai meu'ña
+A kuu ña makuu kuncheu ña ndatavana tsi páginas web
+Kuu kuncheu ika ña'a icono a tutu ndatavana ña tsa koo
+Kunchee nu ndasamu kue ñaa
+Botón kuá’á
+Mozilla ndaki'an ña vaa tava na koo vaa ntio.
+Nduku sata
+Nduku chinuu
+Ntutsaa URL nchau.
+¡Ña tsa'a!
+Ntu tsa'a tsi ña ndukuku.
+Ndutsa xikua nuna
+Nuu
+No(ma kunu ntii kookies)
+Ni iin nu sachuun kúú kunaku tsi enlace yó’o.
+Kuu ketu tatu kunu ndukukuv inka nu kuu sachuun.
+Tu'un kuu stoi nu nikitsau ta katavu. ke tsiniñu'u kunakuña ni kuncheu ta sachuùn navegador.
+Kavi nisa rastreador ndasia
+Va'a, tsa ntakii ña!
+Kukanu inu
+Kuna enlace nu xikua tsaá Katavi nchi enlace niku nu página
+Kuna iin enlace tsi Chikay tana navegador xina
+Kuna tsi
+Kuna nu ndukuku inka tsio
+Kuna enlace tsi sesión tsaa.
+Kuna ña kunu kuncheu nu inka xikua
+Kuna enlace nu xikua kunu
+Kuna tsi app
+Kuu kuachu'unña. Kuu nduku seu ña'a: Nduku ña kunu nu kaa ndusu'ku Kasi ña kuni kunche'e ña sau) Stoo cookies tsi ña ndukuku sata Mozilla sai.
+Kunikue iin Internet nuna ña kuu kuchu'un ntina yivi. kavi cha kutua
+Ku yàchika kitsa kue página, ti ku ma nuna va’i
+Stiin cha kua'an
+Sti'in a cha'a ña kunu nuduku.
+A sama ña kunu ndukuku tsi .
+Chistiin a chaa URL
+Nixi sachu'in
+Nikuvai tsi
+Saa kanu ña sèè
+Sèè
+Ña i'í tsi Ña kunka vai
+Nikitsa seu
+Makuu kuncheu pagina yoo
+¿A kunu kuncheu sitio nu escritorio? Menú > Kaka sitio de escritorio
+¿A kunu kuncheu sitio nu escritorio?
+Menú > Kaka sitio de escritorio
+Ntu tsaa pagina web
+Nta sa vaà tsi USBWi-Fi
+Atoo ntii pagina web
+Stòo URLs nchau
+Stoó anuncios vaá ta ncheu kue sitio
+Sto'o ña ntuku
+Ka tu'un ña kue va'a yee sitio'yo
+Kaka sitio nu escritorio
+Ndakitsa
+Ndu tsaa ña nda ntuku
+Nchiko nu inka pagina katavi.
+Nu xikua " Chikaa nu pantalla xinaa ".
+Kitsaà Ntukú
+Tutu ndatavana ña nchikavau tsi ña ndakuaku ma ntoi ta kuu stuu ña'a ntsinu sata .
+Chika va'a tutu ntatavana
+Ña nduku
+SIvi ña nduku
+Ndukù
+¿Nudukuku si'in ña'a? katsi inka tsiña ndukuku inka nu sama ntii ñaa yo.
+Ntukú a chaa ña kunu kuncheu
+Nduku Sèè
+Nduku tu'un kunu kuachu'un
+Kuu kivu
+Mani'ku Chitai'ña
+Mani'ku chitai'ña
+Chachu'un tutu sèè
+Tachu'un tu'un ña vai nu Mozilla
+Chachu'un tu'un nchachu'un
+Kòo servidor ni ntanèe
+Chikaa nu ndukuku xina cha kunchee nixi nduku seu ta tsunaku pagina web inka tsio.
+Chikai tana xina, cha ntacha'a mií ña
+Nu samu
+Stucha tutu ntatavana
+Kua’á direcciòn
+Kua’a nu'u
+Nu ku nkivu ku nuni cha ku nkuu kunchena yo
+Snaa tu'un tava kitsau
+¿Kue va'a sahu'un sitio?
+Kunchee desactivar Protección de Rastreo
+Vaa sitio yoo
+Kanta
+Yee tu'un nduku ña tsinu, vasu ma katavu ña
+Yee kue motor de búsqueda kue ku snai ña ku kuncheu.
+Kunchatu. ye ña vaá.
+Ku kanu inu. kue vaà xikua yo.
+Ma ntu tsaa pagina web
+Kasi anuncios tsi tu'un vaa nu lista ña bloqueo Easylist, EasyPrivacy, Fanboy's Annoyance y 777Guard Mobile Ad Filter
+Tsasia kue rastreadores ña nche'e kue redes sociales inka nu sitios web, tana boton ña stucha nu redes sociales
+Sama kue aplicacion
+Sama iin enlace nu xikua tsaa
+Nkoi ta xi’na
+Vaa Xikua
+Stoi ña ntsinu ña ntsika nu xikua.
+Xikua nuna:
+Nduku sèè ña kunu.
+Kasi tu'un va'a tsi siin ñaa va'a sa'a kue pagina.
+Va'a ni chau pagina
+Ma ni tsituninia direcciòn
+Ntsinu conexión
+Página yoo kueku nuna vai
+Tava kuncheu nchi ku ndukuku, tsiniñuú chachun ña ku nchau nu barra de direcciones tsi ña ni katsiku tava ndukuku. .
+Katavi sensor ña huella digital tava kitasu.
+Ntasi nu kuu snuu kue ña'a
+Lista ña rastreo, cookies tsi tutu
+Protección de rastreo
+¿Sitio va'á?
+Allowlist stasia protección ña sitio kue tsinu.
+Ndavi tatu kue ku nduva sitio yo
+Ndava tu'un kana nu pantalla tu kitsau
+Ndavi takua ku nduvaa sitio yoo
+Kunchee a va'a nchau ww .example.com a www .example.com Tatu kueku kuncheu ni iin pagina, kunchee a va'a yee conexión a Wi-Fi ña kaa ndusuku.
+Makuu kuncheu ña inka nu pagina yoo .
+Kunchatu loxo cha kitsa tuku. tatu kueku kunu ni iin página, Kuncheè a kuu kuachu'un datos ña kaa ndusu a conexión Wi-Fi.
+Yee ña Vá’à nu inka pagina a inkana kuni sakue'ena . Tatu va'a nikitsau ta sata , chaa ntu'u ña Vá’à yo kunchatu xoo cha kitsa tuku.
+Ña ñoo yaa ta stoo a kue kunu cookies.
+Ta kunu chau iin pagina web tsiniñu'u chauña sa'an Kunchee an'chau uvi raya (tana ño'o / ).
+Tsini'ñuu chikàu inka programa tatu kunu kunú dirección yòo.
+Kue kuu kitsai
+Tsa inka URL
+Kuachu'un ña tava satutuku tsi chikuau ña sau tana katavu tsi samu
+Kuchun huella digital tava kunu aplicación
+Verificado por:
+Kunchatu saa ku ki'tsai
+Ma ku kuncheu pagina yoo
+Ña tsa'a
+¿A kunu kuncheu ña kuu ndadunkuku?
+Koo licencia kuachu'na marca Fundación Mozilla ni Firefox a inkana, tsi logotipo a sivi Mozilla, Firefox a ku ndukuku tu'un yo'o .
+Kuu siau cha kuu kunu nu ndukuku yoo .
+Ndavu bloqueo ña contenido nu sitio.
+Sto'i ña ntsinu.
+Tsi huella digital ku kunu tatu nuna iin URL nu aplicación.
+Ku nchikasii ña ncheu.
+Yee yu'u
+Nduku ña kunu, nixi kunu
+Chaa iin script cha kumanika luxo ra tsinu sau
+¿A ku iin desarrollador cha kunu sachuun tsi Pontoon?
+Ku sachuun tatu kunu.
+Tatu vaa yee ña nchau, ku chikavauña katavu Enter a katavi clic nu botón chika vaanu barra de herramientas. tatu kunu keu cha ma chikavau niñaa, katavi Esc a ícono cancelar nu barra de herramientas.
+iin tu'un
+Nu rectángulo ku ntuu iin barra nu ku samu, cha ku katsiku tu'un kunu samu. tsiniñuu, katavu botón Editar, a katavu uvi kua botón nu inka raya.
+Kunchee nisaa espacio kumu tava samu tu'un , ñaka ku ña vaa nu apps.
+Ta samá ña inka nu página web nu míi, ma ntakaniniku tsa tu'un chau.
+Ña nchina ku ñanu
+Ni kuvai tsaa Mozilla
+Ni kuvai tsi Firefox
+Chai nu sitio ku
+Staka tu'un ña samu, tsi tu'un ña inuu kai
+Kunchee nu vista previa
+Sachuun tsikue
+Sami tsi GitHub
+Ya’a nuu
+Nixi
+¿Nixi kuachuun ña?
+Tu'unku.
+Kui ña chi'an tsi código abierto
+Kita'an tsikue
+Saa web.
+Kua'à
+Skanta cursor kuchi, enlaces, párrafos nu página.
+Ku nkutu iin rectángulo tsi raya tu'un ña ku samu nu me'e página.
+tsi contenido web
+Soporte de plurales
+Tsi Pontoon kuu ntachau tu'un inka nu sitio web, cha ku kuncheu nixi sami ta chau.
+Pontoon ña Mozilla
+Kitsaa tsi Pontoon
+Pontoon kui in kaa ku kucachuun tatu kue stinu keu ña tu, tatu samu nchi tu'un ku sauña.
+Ña Samu tu'un tsi Pontoon ku ña vaa, cha vai su ka inka ñaa.
+Kunchee a vaii
+Kunche'e nu tsinu nuna
+Katsi tu'un
+Tu'un plural ku samu ntia nu tu'un ku
+Kua'ka tu'un
+Nchii kui
+Ta chachuun tu'un samu, samu tu'un ntsika nu página web, cha ntuu xina corrector tsi revisor.
+Ntasia tu'un
+A Chincheu na sama tu'un
+Tu'un chau ku kuncheuña, sana chikavauña
+Nixi kai
+Nchii ña'a
+¿Nchi ka ku saa?
+¿Nchii ku Pontoon?
+Ta kitsau samu, ntìi tu'un ku katsuña.
+Ku kitsau chau ña ku samu cha ku kuncheuña cha ncheu nisa'a kumanika tava tsinu sau.
+ña ntasamu
+komplemento
+All Hands
+Sivi uvi
+sna'a
+nu'ú
+ataque
+atacante
+Sitio va'á
+chinche'e
+autenticar
+autenticado
+nchiko
+caja nchai
+kitsa
+punto de quiebre
+Tu'un va'á
+autoridad certificadora
+Kanal
+cifrar
+en sentido de las agujas del reloj
+luu
+Sa luu - se recomienda no priorizar
+contexto
+Chinche'e
+corrupto
+criptominero
+criptominería
+Sa tsa'a
+sitio va'á
+decodificar
+decifrado
+tu'un va'á
+desconfianza
+nduku se'e
+codificar
+cifrado
+usuario sa nti'i
+Protección de rastreo aumentada
+archivo ejecutable
+extensión
+externo
+Ñani
+burbuja de filtro
+ña ndatava ndau
+engranaje
+básico
+página xina
+ndava
+xita
+ña tsa'a
+ña va'á
+instalación
+kana
+L10n
+extensión heredada
+MDN
+nativo
+código abierto
+kasi
+Parche
+nana
+preferencia
+Skana
+ka tu'un
+llaves de seguridad
+sensible
+barra lateral
+ña cha'a sivi
+skua
+ña nduku
+ña ntani'í
+Modo Turbo
+no cifrado
+kue kunia ndatuin
+Kue Vaá
+validar
+validez
+versión
+Autenticación web
+Kunka tsi navegador yo
+¡Tsa ndatavi ña!
+Ndatava enlace
+Ndatava enlace takua kunu tsí inka navegador
+Ndatava enlace takua stuchaku tutú.
+Saa iin kuenta ña { -firefox } a kitsa
+{ $days }d { $hours }h { $minutes }m
+Nchiko tu'un…
+Ntsinu snui
+Snuú tutu
+Snuú { -firefox }
+Snuu «{ $name }» tsi { -send-brand }: kue nchichi
+Xita cha sia kue tutu
+Ndasami tu'un…
+Chaa korreo ku
+Ku kunkai mancha { $downloadCount } a { $timespan }
+Tu'un meu
+Firefox Send tsiniñui JavaScript
+GB
+Chinche kue yu na kunikue ña yee.
+¿A va'á kue tutu yo?
+{ $hours }h { $minutes }m
+Ndakiin…
+Kue vaa ni chau sivi siki.
+Chai tuku.
+Va'a nivi ntachu'un tutu yo
+KB
+Ku kunka tutu ku mancha { $count } kii
+Kavi tutú tsa { -mozilla }
+Aviso legal
+Ntoo enlace
+A tsinu nivo tachu'un tutu yo takua ma stivia kàa ndusu ku.
+Kunche'e a va'a nu ku ntachuún ña.
+Stucha tutu tsí nchi kaa ndusu niku
+Kua tu'un see: { $length }
+MB
+{ $minutes }m
+{ $num } kii
+{ $num } snuú
+{ $num } tutu
+{ $num } horas
+{ $num } minutos
+{ $num }{ $units }
+{ $num } semanas
+Una cosa más
+Mitu'un { $count } tutu ni ku.
+Mitu'un { $count }tutu ku skau.
+katavi takua stuchaku ña mancha { $size }
+({ $partialSize } ña { $totalSize })
+Saá ña mani katsi JavaScript chá kitsa tuku.
+Sa'a ña mani kuncheu, url ña enlace ña va'á cha katavi “{ reportFile }”.
+Ña meu
+Inka vai tsi tu'un seé
+Ka tu'un
+Katu'un ña va'á kue tutu yo
+Katsi tutu ku skau
+{ -send-brand } ku stuchaku tutu seé tsi inkana tsi iin enlace ña ntóo mituin.
+Sa'an ku kunka va'a ña stuchaku cha ma ku kunchee na kue tutu ku.
+{ -send-brand } ma ku Kuachu'un navegador yo. { -send-short-brand } Sachu'in va'a la versión da ntii { -firefox }, sachu'un tsi versión tsa'a su inka kue navegador.
+{ -send-short-brand } snai ña tsaa { -firefox }.
+Tu'un privacidad { -send-short-brand }
+Stucha tutu mancha { $size }
+Stucha tutu tsi kuaka nivi
+Stucha Enlace
+Stucha enlace tutu ku:
+kitsa takua kuachu'una mancha { $size }
+Stucha kue tutu ku
+¡Yee ña va'a!
+Ti tsavu. tsa kumikue tu'un tsa'a tutuku.
+Kanu tutu yo.
+Tsini ñu'u koi tana { $size }.
+Ku china vau ña chau.
+Kita'an tsi Firefox.
+Yee ña va'á nu kue tutu yo.
+Inka ña va'á nu kue tutu yo.
+Inka kue tu'un me nu kue tutu yo.
+Ku ña navegador yo ma ku mini iin tutú kanu.
+Tutu yo stuchaku ña tsi { -send-brand } inka si'i chá ku nto'o mituin.
+Va'á enlace yo.
+Koo enlace inka
+Ma ku ntanii tu'un see
+Tatu ye ña va'á nu derechos de autor a marca registrada, kavi tutu yo esta página .
+Kua: { $size }
+Kuachu'un Firefox Send
+Kuachu'un navegador ña va'a nu ntia
+Kuachu'un { -send-brand } takua stuchaku nchi tutu niku
+Firefox kue ku kuni página web takua kuachu'un Firefox Send. tsiniñu'u ndu tsa'a navegador.
+Ndu tsa'a Firefox
+Skaa
+Versión 1.0 del 12 de marzo de 2019
+¿Chanu Firefox Send tsiniñui JavaScript?
+¿Chanu kue ku kuncheuña?
+Kue ku kuni página.
+Tsa inka va'a tutu ku tsa ku stuchaku ña

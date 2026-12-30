@@ -1,0 +1,764 @@
+Chat
+Telepathy Indikator Dienschta
+welti gäre gse went dü online bisch
+Abonnemäntafrag
+_Ferweigere
+_Akzeptiere
+Verfiegbar
+Ewäg
+Em chrampfe
+Unsichtbar
+Offline
+Lesche
+Nachrichtä
+%I:%M:%S %p%l:%M %p" --> "1:00 PM
+%H:%M:%S%H:%M" --> "13:00
+%a %b %e %Y" --> "Sat Oct 31 2020%a %e %b %Y" --> "Sat 31 Oct 2020%Y年%m月 日 周%a" --> "2020年10月31日 周六
+%a %b %e" --> "Sat Oct 31%a %e %b" --> "Sat 31 Oct%m月 日 周%a" --> "03月27日 周六
+%a, . %b周%a" --> "周六
+%a%b %e %Y" --> "Oct 31 2020%e %b %Y" --> "31 Oct 2020%Y年%m月 日" --> "2020年10月31日
+%b %e" --> "Mar 27%e %b" --> "27 Mar%m月 日" --> "03月27日
+%e.%m.
+%A, %B %e %Y" --> Saturday, October 31 2020%A, %e %B %Y" --> Saturday, 31 October 2020
+%a %b " --> "Sat Oct 31%a %b" --> "Sat 31 Oct%m月 日 周%a" --> "10月31日 周六
+Tomorrow\u2003%l:%M %p" --> "Tomorrow 1:00 PM
+Tomorrow\u2003%l:%M %p" --> "Fri 1:00 PM
+%a %b\u2003%l:%M %p" --> "Fri Oct 31 1:00 PM%a %b \u2003%l:%M %p" --> "Fri 31 Oct 1:00 PM
+Tomorrow\u2003%l:%M %p" --> "Tomorrow 13:00
+%a\u2003%H:%M" --> "Fri 13:00
+%a %b\u2003%H:%M" --> "Fri Oct 31 13:00%a %b \u2003%H:%M" --> "Fri 31 Oct 13:00
+D'wersio azeige
+Schtandartbildširm
+De schtandart GDK bildširm
+Bildširm
+De Gdk bildširm fer de renderer
+Schriftištelligä
+Di schtandartšriftištelligä fer de bildširm
+Schriftüflésig
+D'šriftüflésig üfem bildširm
+Cursor
+Programname
+De programname. We der nit gsetzt iš, nimmi de wärt fa g_get_application_name()
+Programversio
+D'programversio
+Urhäbberrächt zečečetti
+Urhäbberräčtinformationä zum program
+Kommentarzeičečetti
+Programkommentar
+Websiteadräss
+D'adräss fa de websita zum program
+Websitetitel
+D'bešriftig fam link zu de websita zum program. We das nit gsetzt iš, nimmi de wärt fane adräss
+Autore
+Programautore
+Dokumentiert fa
+Autore fa de dokumentatio
+Grafikä fa
+Lit wa di grafike zum program heint erstellt
+Ubersetzt fa
+Ubuntu-standardthema
+Human-Clearlooks
+DarkRoom
+Züegriff verweigert
+De gnome-keyring-daemon läuft nit.
+Fähler bim züegriff üf de gnome-keyring-daemon
+En schlusselbund mit dem name exischtiert scho
+Programierfähler: Z'programm sendet ungültigi date.
+Kei uberischtimmig gfunne
+En schlusselbund mit dem name exischtiert nit
+De schlusselbund isch scho offe
+Default
+OK
+Abbräče
+Niwštarte
+Witer
+Bootoptionä
+Gšliese...
+Demit verlaš z'grafiš bootmenü und štarteš d'tegštbasiert oberfläči.
+Hilf
+Boot loader
+I/O fãler
+D'štartdisk wägsle
+D'bootdisk %u ilegge.
+Diz iš d'bootdisk %u. Brüče aber bootdisk %u.
+D'igleiti bootdisk iš nit d'ričtiga. Bitte d'bootdisk %u ilegge.
+Passwórd
+Z'passwórd iggä:
+DVD fãler
+D'igleiti DVD iš en zweisitigi. Dü heš probiert fa de zweitesš sita z'boote. D'DVD umdräie und de witerfahre.
+Abštelle
+Z'süštem jetzt abštelle?
+Andri optionä
+Schprač
+Taštatürbelegig
+Optionä
+Normal
+Expertemodus
+Barierefríheit
+Keini
+Schtarčä kontrašt
+Bildširmlúpa
+Bildširmläser
+Braille konsola
+Taštatürmodifikatore
+Bildširmtaštatür
+Motoriši Problem - Grät wägsle
+Alli
+Ubun^tu üsbrobiere ohni z'inštalliere
+Kubun^tu üsbrobiere ohni z'inštalliere
+Edubun^tu üsbrobiere ohni z'inštalliere
+Xubun^tu üsbrobiere ohni z'inštalliere
+Ubun^tu MID üsbrobiere ohni z'inštalliere
+Ubun^tu Netbook üsbrobiere ohni z'inštalliere
+Kubun^tu Netbook üsbrobiere ohni z'inštalliere
+^Lubuntu oni inschtallatio probiere
+^Kubuntu štarte
+En CD/DVD mit triberaktualisiereigä dezüezie
+Ubuntu em tegštmodus ^inštalliere
+Kubuntu em tegštmodus ^inštalliere
+Edubuntu em tegštmodus ^inštalliere
+Xubuntu em tegštmodus ^inštalliere
+Ubuntu ^inštalliere
+Kubuntu ^inštalliere
+Edubuntu ^inštalliere
+Xubuntu ^inštalliere
+Ubuntu Server ^inštalliere
+^Meereri server mit MAAS glichzittig inschtalliere
+Ubuntu Studio ^inštalliere
+Ubuntu MID ^inštalliere
+Ubuntu Netbook ^inštalliere
+Kubuntu Netbook ^inštalliere
+^Lubuntu inschtalliere
+En Worksation ^inštalliere
+En Server ^inštalliere
+OEM inštallatio (fer häršteller)
+En LAMP server inštalliere
+En LTSP server inštalliere
+En feštplattelosä Image server inštalliere
+Es komandozílesüštem inštalliere
+Es minimals süštem inštalliere
+En minimali virtuelli mašina inštalliere
+D'CD/DVD üf fãler uber^priefe
+Es bšädigs süštem ^flicke
+De arbeit^sšpičer uberpriefe
+Fa de eršt feštplatta štarte
+Numme friji software
+^Dell: Automatiš niw inštalliere
+Mythbuntu ^inštalliere
+Mythbun^tu üsbrobiere ohni z'inštalliere
+Stumm
+D playlischta üswääle
+Ubuntu Software Center
+Software Center
+Empfähligä
+Niws
+Accessoires
+Barierefriiheit
+Entwikligswärčzig
+Debugging
+Grafischi Benutzeroberflächenä
+Haskell
+IDEs
+Java
+Bibliotheke
+Lisp
+Ubersetzig
+Mono/CLI
+OCaml
+Perl
+Profiling
+Python
+Ruby
+Versionsverwaltig
+Webentwicklig
+Bildig
+Wisseschaft
+Aschtronomi
+Biologi
+Chemi
+Computerwisseschafte & Robotik
+Elektronik
+Ingenieurwisseschafte
+Geografi
+Geologi
+Mathematik
+Physik
+Schrifte
+Schpilli
+Arcade
+Brättspill
+Chartespill
+Puzzles
+Rollespilli
+Simulatio
+Sport
+Grafik & Bildbearbeitig
+Zeichne
+Maale & Bildbearbeitig
+Ggunterfeet
+Publishing
+Scanne & OCR
+Betrachter
+Internet
+File Sharing
+Mail
+Webbrowser
+Multimedia
+Büro
+Themas & Optimierigä
+Süštem
+Canonical PartnerUnknown
+Unbekannt
+Zum chöif
+frieneri icheif
+Unabhängig
+Anders
+Fähler
+Repariere
+Gratis
+Version oder heejier isch nit verfiegbar
+Verfiegbar inner paketquella " ".
+Verfiegbar va de folgend palketquella:
+grey-listed" words separated with ";
+awendig;app;applikatio;paket;package;program;programm;programmi;programi;suite;tool;wärchzig
+Va Debian bereitgstellt
+Um z'paket z'entfärne miessend di folgende paket äbefalls deinschtalliert wärde:
+Alli empfärne
+Glich empfärne
+isch es basis program in Debian. En deinstallation chenti zu schpätere aktualisierigsproblem fiere. Z'paket wirklich empfärne?
+Open source
+Va Ubuntu bereitgschtellt
+Proprietär
+Canonical stellt ktitischi updates fer zur verfiegig.
+Canonical stellt kritischi updates fa de entwickler fa zur verfiegig.
+Canonical liefert kei updates fer . Eventuell gits aber aktualisierigä fa de Ubuntu gmeinschaft.
+special
+foo, bar and baz
+_Zrugg
+_Virschi
+Launchpad Contributions: bortis
+_Dati
+_Installiere
+B_earbeite
+_Weblink kopiere
+Süeche...
+_Softwarequelle...
+_Asicht
+_Alli software
+Fa _Canonical pflegti software
+_Hilf
+Abbräche
+Entfärne
+Sorry, latschi momentan nit la installiere. Versüechses doch me tag oder zwei numal.
+Details
+Internä Fähler
+Di dati nur installiere wentem urschprung vertrüwsch.
+Bitte z'paket " " üs de normale paketquelle installiere. Dischi dati nur installiere wentem urschprung vertrüwsch.
+En elteri versio vam paket " " isch i de normale paketquelle vorhanne. Dischi dati nur installiere wentem urschprung vertrüwsch.
+Sorry, cha di softwaredatebank nit effne
+Bitte z'softwarepaket numal inschtalliere
+all
+Ichöüf inschtalliere...
+Inschtalliert
+Reinschtalliere
+Chöüfe...
+Inschtallatio
+Aktualisierig verfiegbar
+Aktualisiere
+Packages
+Jetzt aktualisiere
+hardware-supported,
+Jane Smith (that's you), 2011-02-11
+Dätijä
+Üf datijä züegriffe und organisiere
+Es niws fänschter effne
+Gschpicherti süech
+Persönlichä ordner
+De persönlich ordner effne
+X
+Y
+Tegscht
+De beschriftigstegscht
+Üsrichtig
+Zileumbruch
+Selli di zielä bi z lengem tegscht umbräche?
+Cursorpositio
+D aktuell cursorpositio i de zeiche.
+Markierigsgrenzä
+D positio fa de gägenüberliggende markierig relativ zem cursor i de zeiche.
+Alles markiere
+Witeri _details azeige
+Mit dem abbräche knopf, chasch die aktio stoppe.
+(ungültiger Unicode)
+De markiert tegscht üsschniide und i d zwischeablag kopiere
+De makiert tegscht i d zwischeablag kopiere
+De tegscht üs de zwischeablag ifiege
+_Alles üswääle
+hostname (uri-scheme)
+%aAbBcdHIjmMpSUwWxXyYZ-%_
+Me
+folder", "plain textlink to folder
+st
+(copy %'d)
+th copy)
+2 minutes
+2 bytes" or "3 MB", so something like "4 kb of 4 MB
+2 bytes" or "3 MB2 minutes". So the whole thing will be something like "2 kb of 4 MB -- 2 hours left (4kb/sec)
+smb://foo.example.com
+Desktop
+MIME type description (MIME type)
+Contents:
+used
+free
+no readno access
+Empty
+Reset to DefaultsShow hidden files
+foo/
+Fähler bim verarbeite fa der optio -gdk-debug
+Fähler bim verarbeite fa der optio -gdk-no-debug
+Programklass, wa fam fänštermanager brücht wird
+KLASS
+Programname, wa fam fänschtermanager brücht wird
+NAME
+D'X-azeig wa sell brücht wärde
+AZEIG
+De X-bildširm wa sell brücht wärde
+BILDSCHIRM
+Z'setzendi GDK fählerdiagnoseoptionä
+OPTIONÄ
+Nit z'senzendi GDK fählerdiagnoseoptionäkeyboard label
+Lešekeyboard label
+Tabkeyboard label
+Igábkeyboard label
+Pausekeyboard label
+Scroll_Lockkeyboard label
+Sys_Reqkeyboard label
+Esckeyboard label
+Multifunktiotaštakeyboard label
+Homekeyboard label
+Lingskeyboard label
+Obšikeyboard label
+Rächtskeyboard label
+Nitšikeyboard label
+Page_Upkeyboard label
+Page_Downkeyboard label
+Endkeyboard label
+Beginkeyboard label
+Ifiegekeyboard label
+Num_Lockkeyboard label
+KP_Läärtaštakeyboard label
+KP_Tabkeyboard label
+KP_Enterkeyboard label
+KP_Homekeyboard label
+KP_Lingskeyboard label
+KP_Obšikeyboard label
+KP_Rächtskeyboard label
+KP_Nitšikeyboard label
+KP_Page_Upkeyboard label
+KP_Zruggkeyboard label
+KP_Page_Downkeyboard label
+KP_Forkeyboard label
+KP_Endkeyboard label
+KP_Beginkeyboard label
+KP_Insertkeyboard label
+KP_Deletekeyboard label
+Entf
+GDI afrage nit stapelwís verarbeite
+Wintab API nit fer di tabletunerštützig brüče
+Entšpričt --no-wintab
+Wintap-API brüche [standart]
+Gressi fa de üswál em 8 bit modus
+FARBÄ
+X üfrief synčron verarbeite
+starte
+efne
+Hä de link nit čene azeige
+Lizäns
+D'programlizäns
+Mitwi_rkendi
+_Lizäns
+Uber
+Mitwirkendi
+Gšribe fa
+Grafike fakeyboard label
+Shiftkeyboard label
+Ctrlkeyboard label
+Altkeyboard label
+Superkeyboard label
+Hyperkeyboard label
+Metakeyboard label
+Läärtaštakeyboard label
+Backslash
+Ungültigi typefunktio i de zíla : ' '
+Doppelti objekt ID ' ' inner linia (vorer inner linia)
+Ungültigs root elemänt: ' '
+Unverwalteter tag: ' 'calendar:YM
+calendar:YM
+calendar:week_start:12000year measurement template
+2000%Id calendar:day:digits
+%YAccelerator
+Deaktiviert
+Ungültig
+Niwi taštekombinatio...progress bar label
+paper size
+En farb üswääle
+Ungültigi farbdate empfange
+En farb üsem üssering üswääle. D'heličkeit čanš mit dem innere dríeg üswääle.
+Üf d'pipetta klicke und de en farb irgenwa üfem bilširm aklicke um d'farb üszwähle.
+_Hue:
+D'positio üfem farbrad
+_Sättigung:
+D'"farbtiefi".
+_Wärt:
+D'farbhelligkeit.
+_Rot:
+De rotateil fa de farb.
+_Grie:
+De grieateil fa de farb.
+_Blau:
+De blauateil fa de farb.
+Dekčr_aft:
+Farbtransparäns.
+Farb_name:
+En dišem fäld chanš eintäder em HTML štiel en hexwärt igä oder eifach en farbname üf engliš wie 'orange'.
+_Paletta:
+Farbrad
+D'forder farb em verglič mit dr jetziga. Dü čanš d'farb inne paletteitrag oder ši als aktuelli farb üswääle und ši in farbfläk denäbe zie.
+D'farb want heš üsgwäält. Dü čanš ši inne paletteitrag zie umši fer d'züekunft d'špičere.
+D'forder farb em ferglič mit dr jetz üsgwäälta.
+D'farb want heš üsgwäält.
+D'farb hie _schpičere
+Farbwahlpredefinito:mm
+default:mm
+Benutzerdefinierti gressinä verwalte
+zoll
+mm
+D'drukränder...
+Benutzerdefinierti gressi
+_Breiti:
+_Heiji:
+Papirgressi
+_Obena:
+_Unena:
+_Lings:
+_Räčts:
+Papirränder
+Igabe_methoda
+Es Unicode stírzeiče _ifiege
+D'feštelltašta iš aktiwiert
+(Keini)
+Anderi...
+Neuä ordnername igä
+Cha di datiinformationä nit azeige
+Cha z'läsezeiče nit dezüetüe
+Cha z'läsezeiče nit ewägnä
+Cha de ordner nit allege
+Cha de ordner nit allege, wil en dati mit dem gliče name šo egsištiert. En annerä name wääle oder d'dati zeršt umbenenne.
+Ungültigä datiname
+Cha de ordnerihalt nit azeige
+üfem
+Süeče
+Zlegšt brüüčt
+D'azeigende datetype üswääle
+De ordner ' ' zu de läsezeiče dezüetüe
+De jetzig ordner zu de läsezeiče dezüetüe
+De üsgwäält ordner zu de läsezeiče dezüetüe
+Z'läsezeiče ' ' ewägnä
+Cha z'läsezeiče ' ' nit ewägnä
+Z'üsgählt läsezeiche entfärne
+Umbenenne...
+Érter
+_Érter
+Dišä ordner zu de läsezeiche dezüetüe
+Cha d'dati nit üswähle
+Zu de läsezeiče _dezüetüe
+D'ferštekte datijä azeige
+D'špaltegressi azeige
+Name
+Gressi
+Letšti ändrig
+_Name:
+De datiname igä
+Ordner ale_gge
+Süeč:
+_Ort:
+I ne _ordner špičere:
+Im _ordner alegge:
+Cha de ihalt fa nit läse
+Cha de ordnerihalt nit läse
+%H:%M
+Gešter em %H:%M
+Cha nit zum agänne ordner wägsle, will dr nit lokal iš.
+Es läsezeiche exištiert šo
+Z'läsezeiche exištiert nit
+En dati mit dem name " " exištiert šo. Wild di dati ersetze?
+D'dati egsištiert sho i " ". Durč ersetze uberšribš d'dati.
+_Ersetze
+Cha di süeč nit štarte
+Z'program cha mit dem indexdienšt kei verbindig üfnä. Bitte kontrollier daser läuft.
+Cha di süečafrag nit absetze
+Cha nit iheiče
+Ungültigä pfad
+Kei träffer
+Einzellabšluss
+Komplett aber nit eiditig
+Fertig mače...sftp://blahblah
+Mu cha nur lokali datijä üswäälesftp://blahblah[Tab]
+Unvolständigä rächnername; abšliesse mit '/'
+De pfad egsištiert nit
+Fähler bim alegge fam ordner ' ':
+Ordnera
+Or_dnera
+_Datijä
+Ordner nit läsbar:
+_Niwä ordner
+Dati _leše
+Dati _umbenenne
+De ordnername " " enthaltet symboli, wa nit erläubt sind
+Niwä ordner
+_Ordnername:
+_Alegge
+De datiname " " enthaltet symboli, wa nit erläubt sind
+Fähler bim leše fa ' ':
+Dati " " wirkli leše?
+Dati leše
+Fähler bim umbenne fa de dati zu " ":
+Fähler bim umbenne fa de dati " ":
+Fähler bim umbenne fa der dati " " zu " ":
+Dati umbenenne
+Dati " " umbenne zu:
+_Umbenenne
+Ü_swál:
+Cha de datiname " " nit in UTF-8 umwandle. (Probier d'variabla G_FILNAME_ENCODING z'setze):
+Ungültigs UTF-8
+De name is z'leng
+Cha de datiname nit umwandleFile System
+Datisyštem
+En šrift üswääle
+Sans 12
+Schrift
+abcdefghijk ABCDEFGHIJK
+_Famili:
+_Stíl:
+_Gressi:
+_Voršau:
+Schriftwál
+Gamma
+_Gammawärt
+Fähler bim lade fam symbol:
+Cha z'icon ' ' nit finne. Cha aber eü z'thema nit finne. Verlič müešes z'eršt inštalliere. Dü čanš dr en kopie nitšilade unner: \t
+Z'icon ' ' iš nit em thema enthalte
+Cha z'icon nit lade
+Eifachinput method menu
+Syšteminput method menu
+Syštem ( )
+Igab
+Keis erwitterts igabegrät
+_Grät:
+Fänšter
+_Modus:
+Axe
+Tašte
+_X:
+_Y:
+_Druck:
+X _neigig:
+Y ne_igig:
+_Rad:
+keini
+(üsgšaltet)
+(unbekannt)
+_léše
+Link ü_ftüe
+D'linkadräss _kopiere
+D'adräss kopiere
+Ungültigi adräss
+Züesätzliči GTK+ modul lade
+MODUL
+Alli warnigä als fatal alüege
+Zu aktivierendi GTK+ fählerdiagnoseoptione
+Zu deaktivierendi GTK+ fählerdiagnoseoptionepredefinito:LTR
+default:LTR
+Cha d'azeig nit üftüe:
+GTK+ Optione
+GTK+ Optione azeige
+_Verbinne
+_Anonym verbinne
+Als _benutzer verbinne:
+_Benutzername:
+_Domain:
+_Password:
+Z'password sofort _fergässe
+Z'password erš bim ab_mälde fergässe
+_Nie fergässe
+Unbekannti awendig (PID )
+Cha de prozäss nit beende
+Prozäss b_eende
+Cha de prozäss mit dem PID nit beende. Forgang iš nit implementiert.
+Terminal Pager
+Top befäll
+Bourne Again Shell
+Bourne Shell
+Z Shell
+Cha de prozäss mit dem PID nit beende:
+Sita %u
+Kei gültigi siteištelligsdati
+Beliebigä drucker
+print operation status
+Stock label
+Binding and finishing
+recent menu label
+throbbing progress animation widget
+go to the bottom of the pageStock label, navigation
+go to the first pageStock label, navigation
+go to the last pageStock label, navigation
+go to the top of the pageStock label, navigation
+go backStock label, navigation
+go downStock label, navigation
+go forwardStock label, navigation
+next songStock label, media
+centered textStock label
+left-justified textStock label
+right-justified textStock label
+fast forwardStock label, media
+pause musicStock label, media
+play musicStock label, media
+previous songStock label, media
+Stock label, media
+49 % " to "%Id " to " volume percentage
+Developer
+marker
+Two Sided
+Paper Source
+Paper SourceResolution
+GhostScript
+Miscellaneous
+Streng keím
+Unklassifiziert
+Vor
+Dená
+Drucke em
+Drucke zur zitCustom 230.4x142.9
+Benutzerdefiniert ×
+Üsgab.
+Ini dati drucke
+PDF
+Postscript
+SVG
+Sitä pro _blatt:
+Dati
+Üsgabef_ormat
+Uber de LPR drucke
+Sitä pro blatt
+Komandozíla
+drucker offline
+gräch zem drucke
+em kirme
+Teštüsgab.
+Zum teštdrucker sende
+Cha d'informationä zer dati ' ' nit hole:
+Cha d'dati ' ' nit üftüe:
+Cha z'bild nit lade: De grund iš wáršinli en defekti bilddati
+keyboard label
+Multifunktionstaštakeyboard label
+Räčtskeyboard label
+KP_Lãrtaštakeyboard label
+KP_Räčtskeyboard label
+Entfkeyboard label
+Action name
+Action description
+About Cprogram-name", "ExampleCodelogotitle" _("About ExampleCode
+2000year measurement template
+%Id calendar:day:digits
+Accelerator
+progress bar label
+Color name
+Color channel
+Color Channel
+predefinito:mm
+Select a file/etc
+File System
+input method menu
+predefinito:LTR
+Number format
+onswitch
+offswitch
+Custom 230.4x142.9
+Aḷi
+Kategoriä
+Bewãrtig
+Weniger resultát azeige
+" is used in the dash preview to display the " :
+Beende
+D'desktop azeige
+Wãrčšrótawägsler
+Tošt
+Üftüe
+Z'müeṭer löifwärč üsheiče
+Üsheiče
+Sicher z’müeṭerläufwärč enfärne
+Sičer entfärne
+Alpha
+Ubergangszit
+Launcher
+Automátiš ferberge
+D'hiṇergrundbelöičtig iš iṃer agšteḷt
+D'hiṇergrundbelöičtig šaltet a und aḅ
+D'hiṇergrundbelöičtig iš iṃer abgšteḷt
+Währčšrótä
+D’resultát filtere
+Z password fer igä
+Password:
+Username
+Falšes password, negštä versüeč
+Authentifizierig fãlgšlage
+Loginbildširm
+Bildschirmtaschtatür
+Session Optionä
+D desktopumgäbig üsläse
+(Default)
+Im tešt modus üsfiere
+- Unity Greeter
+' --help' üsfiere, um e lišta mit alle komandos und optionä la azeige.
+Gascht login
+Bitte en kompletti e-mail adräs igä
+Falschi e-mail adräss oder password
+Wennt es login fer en RDP oder Citrix server hesch, chansch di mit Remote Login üf dem server ilogge.
+Wennt es login fer en RDP server hesch, chansch di mit Remote Login üf dem server ilogge.
+Ischtelle
+Dü brüchsch en Ubuntu Remote Login benutzer um dischä service z brüche. Willt jetzt en account erstelle?
+Dü brüchsch en Ubuntu Remote Login benutzer um dischä service z brüche. Gang derfir üf uccs.canonical.com.
+Server typ isch nit unerstitzt.
+Domain:
+E-mail adräss:
+Iloġe
+Iloġe als
+Numal probiere
+Numal probiere als
+Bischbil
+D'Ubuntu bischbildatijä
+Apassigsmeglichkeitä
+Z üsgsee
+Unterschtützigstechnologiä
+Sprachunterstützig
+Enthalteni software
+Firefox Webbrowser
+Unerschtitzti software
+Flash
+Chromium
+Nu frage?
+Sprich Ubuntu
+Ich inschtallieri #Ubuntu!
+Nimm dini müssig mit
+Rhythmbox müsig player
+LibreOffice Writer
+LibreOffice Calc
+LibreOffice Impress
+Häb gschpass a dine gunterfei
+Shotwell gunterfei menetscher
+GIMP - Bildbearbeitig
+Pitivi - Videobearbeitig
+Nu mee software gfinne
+CAPABILITIESWIFI-PROPERTIES
+WIRED-PROPERTIES
+HIWÍS: Dr libc resolver unerstizt eventuell nit mé als 3 nameserver.
