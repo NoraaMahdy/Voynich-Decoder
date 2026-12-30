@@ -1,0 +1,57 @@
+MediaWiki:Anontalkpagetext/ses
+Kakaw moɲoo woo goo goykaw kaŋ maaɲoo ši bangay se, boro kaɲ mana kontu tee jina, wal'a ši a ka goy. Adiši kal'ir ma goy nda hinna IP aderesu ka boraa alhaaloo tabatandi. IP aderesu dumoo woo ga hin ka žemnandi goykaw booboyaŋ game. Nda war ti goykaw kaŋ maaɲoo ši bangay nda war ga tammahã kaŋ war ši kula nda šenney wey, kontu tee wala huru ka ganji hiino war nda goykaw taney kaŋ šii nda maa ma birji cere ra. \
+
+MediaWiki:Acct creation throttle hit/ses
+From translatewiki.net
+Boro kaŋ ga ciya nda war IP aderesoo na kontu $1 jirbi koraa ra, woo ti alkadaroo beero kaŋ ga hin ka tee waatoo woo ra. Woo sabboo se, borey kaŋ ga goy nda IP aderesoo woo ši hin ka kontu kul tee koyne sohõda.
+
+Interneti nungoo woo mana sinji kala soŋay senni se, cere-cere nga kalimabayray se, kaŋ sintin jiiri zanguboŋ 19ntoo waate. Goyey din ra, kalimacitaabu nda cawtiira booboyaŋ wallafi soŋay koyra ciiney bayray fondo ra. Anniyaa ti :
+Batumaa woo ma tee i se, bayrayhay hugu, ka tonton i ga.
+Ka senni-hinka kamusu cin, kaŋ ga kaa ka huru Kamusi GOLD ra.
+Porogaramu berandiyan soŋay senni ra, nda goyjinay, hantum nda kalimabayray ra.
+
+Ay armey nda ay woymey (Maali-izey kul g'ay goo).
+Ay ga tiiraa woo hantum war se ka war bayrandi kaŋ ir huru zaman ra kaŋ boro kul si bay cee kaŋ ga a ga kay. Zamanoo laala, gandaa kankam ir ga ; duu dandi, saariya danga. Woo se ir kaŋ cindi ga hima ka cere dii ka ir gandaa cin. Nda taka foo ? ir ma waafaku, ir manniya zaa, ir ma caw ir šenney ra. Zaman bay ka bisa kaŋ annasaarey sennoo n'i ga cawand'ir se. Alwaatoo din bisa, zama fondo taaga bangay ir se :
+Boŋfeeray
+Ay armey nd'ay woymey, ir ga hima k'ir boŋ bay jina, ir ma caw ka duu boŋfeeray aduɲɲaa misey ga.
+Nd'ir na anniya ka caw, sikka sii kala ir ma koyjine ir assanaawey fondawey ra.
+Cawoo nafaa, ir sintin ka dii a, zama hõo zaaroo boro booboo ga bara kaŋ mana huru lokkol amma i ga caw, i ga hantum, i ga kabu ngi senney ra. Bayraa kaŋ i duu a mo si dere abada. Ir mana tar ka tun, amma kayna-kayna nda ciraw ga nga fitoo cin.
+Ay armey nd'ay woymey, boro mma dibi kaaru ga hala a ga duu bundu, saadin ir ma kay ir cewey ga za hõo kaŋ ir goo nda faabakaw hala ir ga kaa ka hin ka ir boŋ faaba, zama faaba kul si bisa woo kaŋ boro n'a tee nga boŋ se.
+Ba kaŋ se haray hẽeni si jirbi kaa moo ra kaŋ doon'a, ay ga baa senney wey ma tee ir kul se furkanja hal'ir ma duu ka hun kubaa ra kaŋ ra ir goo.
+Ay ga bayrandi war se kaŋ citaabey nee : "ilmun rajuulun waladahu almuhalladu…" maanaa ti : bayray, aru no, izoo ti boro ma duumi a ga. Waatoo kaŋ ir kul boroyaŋ ti iri, saadin ir ma duumi bayraa din ga hala ir ma duu ka ir muraadey hanse.
+Ay armey nd'ay woyney, filla ga faabu, amma tarkunday faabuyan ganji maabuunay no…
+Ay ga war foo, ay ga war foo nda goy.
+War ma maa, war ma yadda.
+War armaa:
+Idiriisa M. Mayga
+Indaaki/Goši.
+
+MediaWiki:Nonunicodebrowser/ses
+Yaamar: War ceecikaw ši Unicode kanbe. A workaround is in place to allow you to safely edit pages: Non-ASCII characters will appear in the edit box as hexadecimal codes.War ga hin ka šendaa woo koli nungu foo ra kaŋ naŋ war moɲey ma fasal nda saajaw. Harfey kaŋ manti ASCII ga bangay fasal bataa ra sanda ferši-iddu ašariyayaŋ.
+
+#IAmAMozillian
+Mozilla-izey kubay adduɲɲaa kul ra. Bay porožewey ga kaŋ war goy i ga nda ka dii woo kaŋ war goo ma faaba nd'a.
+Foofoo, Ay ti Rubén, Mozilla-ize Spain ra
+Za 2004 ay ga goy nda Mozilla jamaa ka interneti nungoo berandi, ka hãayan fillantey zaabi, ka goykey faaba nda ka fee jamaa se. Ay gaa da ka batuyaŋ gorandi Esipaaɲi ra nda ka interneti dabari nda waanay goyyaŋ tee Mozilla esipaɲi-šelaŋkaw jamaa se.
+Ay goo ma faaba nda woo sohõda:
+- Mozilla.org šenni berandiyan
+- Mozilla esipaaɲi šelaŋkaw moobiiri porogaram
+- Jama batey
+
+War ka hin ka war doo-šilbawey, šennikufaley, kanji feerantey nda haya taney kul marga nda Firefox kontu — nungu kul kaŋ ra war ga goy nda Firefox.
+- Maa hantum Firefox kontu se
+- Huru nungu kul ra ka goy nda Firefox
+- Haya kaŋ war ga baa hangandi cere
+War huru nda soolu ka šintin ka goy nda Sync.
+Firefox zumandi ka šintin ka goy nda Sync.
+Firefox koraa zaa ka šintin ka goy nda Sync.
+
+Huru hooray-barmaykey ra kaŋ ti adduɲɲaa jamaa.
+Wa faaba nda takaa kaŋ war ga baa. Wala war ikaynaa tee.
+Woo kaŋ war baa.
+War waanaa žemna nda duu
+itaagayaŋ woo fondaa ra.
+Ka tee faabakaw Mozilla… do
+ti gaakaw kanbe nooyan. Misoo ti cawyan, ceregaayan nda war waana žemna nda Mozilla adduɲɲaa jamaa — ašariya hantumkey, margakey, jama-tunandikey nda taney — kaŋ ga gaa k'interneti fasal zaari kul.
+
+Ɲeli. Honnay. Mozilla ga bara ka feeriyan, tejandiyan nda nafaw zanzan interneti ra. Ir guna ka boori, may t'iri nda hayey kaŋ ti ir goy sahãntey nda teera han beerey. Banda Jine 01 Mozilla porožewoo šintin Netscape do marsi 31 hane, 1998 ra, ka goykey noo suubayan dalil nda k'interneti tejandiyanoo cendi. 02 Bila nda arriba goy kaŋ nd'ir ga ɲaali, Mozilla ga jinayyaŋ tee sanda Firefox kaŋ ga anniyaa dii, hala intereneti sahã ma cindi goykey kanbey ra nungu kul ra. 03 A ga bisa boro 10 000 kaŋ na ngi gaakašinaa kayandi ir anniyaa se, i bana feeyan tiira moo timmante se The New York Times ra hanoo kaŋ ir na Firefox 1.0 kaataray 2004 ra. 04 Hõ Mozilla kanbuzaakey goo adduɲɲaa kawey kul ga, sanda Antarkitika (kaŋ ra boro 80% ga goy nda Firefox). 05 Firefox tontoney ga naŋ war ma war interneti goy dogoo hanse war boŋ se nda k'a juwal. Wey ra, a man ize miliyar 4 kaŋ goykey n'i zumandi waati din ka too sohõ. 06 Mozilla goo jine ka ceecikey tejandi ka interneti sutura kayandi nda Ma ši ay gana nda Lightbeam kaŋ ga goykey noo faaba ka ngi boŋ bayhayey juwal ka tonton. 07 Ir adduɲɲaa-jamaa n'ir gaa ka Firefox berandi šenni 70 wala bešere ra, ka too ceecikaa ma bara adduɲɲa kul borey 90% cine se. 08 2008 ra, boro 8 002 530 na Firefox suuba zaari folloku ra, ka Guinness World Record šifa tee "Goyjinay zumandiyan kul iboobaa kaŋ tee guuru 24 ra" se. 09 Mozilla margaa t'ir jiiroo batey kul ibeeroo, kaŋ ga too lakkal karga ženberyaŋ ma kaa nungu foo ra ka interneti sahã nda nafaw fellantaa kayandi. 10 Mozilla Webmaker ga goy ka interneti bayraa tonton adduɲɲaa ra, ka goyjinayyaŋ nda porožeyaŋ kayandi ka borey gaa ka ngi boŋ hunarey juwal ka tonton. 11 Firefox Android se ga Firefox ceeciyanoo goysahãa kate talfoney nda walhawey ga. A ga bara Google Play ra, a ga bisa cee miliyoŋ 80 kaŋ borey n'a zumandi. 12 Mozilla cinakey konda ti jama gaakašinay konday kaŋ ga interneti dalil tee ka fahamandi tiira šinfante, cawandi tiirayaŋ nda goyjinayyaŋ noo boro miliyoŋ 2 wala bešere se handu foo kul. 13 Mozilla goy ka interneti gaabu, a ma cindi ka tee baytal dalil žemnante kaŋ ga borey kul nafaw. 14 Jiiri 2013 ra, Mozilla na Firefox OS tunandi k'interneti sahã fellaa kaataray talfon carmey ga nda cee foo koyne a huzun ka zaman taaga jama kate interneti do nda juwal nda suubayan dabari. 15 Goyoo kaŋ Mozilla g'a tee ga duu kanbuzaakaw ženber woyyaŋ gaakašinaa, wey ga tammahã kaŋ interneti ga hima ka feera nda ka duwandi borey kul se.

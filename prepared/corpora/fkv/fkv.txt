@@ -1,0 +1,111 @@
+Kirjakielialternatiiviita
+Eira Söderholm
+Kainun kieliraati oon laittanu muutamppii esimerkkitekstii Kainun kielitingan työtä varten. Meininkinä oon, ette nämät tekstit autettais Kielitingan jäsenii, ko het päätethään kainun kielen normipohjasta tingan ensimäisessä kokkouksessa. Normipohjalla mie tässä meinaan sitä, ette minkälaiselle prinsiippipohjale haluthaan, ette kainun kieltä tästä etheenpäin rakenethaan. Kieliraati oon valinu työn pohjaksi kolme tekstii, mitä se sitte oon muuttanu viiđen eri prinsiipin jälkhiin. Alkupöräset tekstit oon:
+- Transkripeerattu dialektiteksti Etelä-Varengista. Sen nimeksi met olema panheet "Sinne mie jäin/Jeg ble igjen der." Sinne mie jäin
+- Transkripeerattu dialektiteksti Raisista. Sen nimenä oon "Heikun Anna Uslussa/Heikkus Anna i Oslo." Heikun Anna Uslussa
+- Teksti "Muistelus Lannan Nillasta/Fortelling om Lannan Nilla" kainunkielen nettioppikirjasta "Aikamatka/Tidsreisa" Muistelus Lannan Nillasta
+Kaikki nämät tekstit oon sitte kirjoitettu uuđesti viiđelä eri prinsiipillä:
+- Aikamatkan kieli: Kunka teksti olis Aikamatkan kielelä. Aikamatkan kieli oon se varieteetti, mitä oon opetettu Tromssan universiteetin kainun kielen oppiijoille. Tämä varieteetti oon likelä Porsangissa käytettyy kieltä.
+- Meänkieli: Kunka teksti olis, jos se kirjoitettais niin liki meänkielen kirjoitustappaa ko kainun dialektiitten pohjalta oon mahđolinen.
+- Likimpänä suomen kirjakieltä: Kunka teksti olis, jos se kirjoitettais niin liki suomen kirjakieltä, ko kainun dialektiitten pohjalta oon mahđolinen.
+- Kauvimpana suomen kirjakielestä: Kunka teksti olis, jos aina valittais semmoinen haamu, mikä löyttyy kainun kielestä mutta ei suomen kirjakielestä.
+- Kompromissi dialektiitten välilä: Teksthiin oon otettu haamui vähän mistäki kainun dialektiista, kuitenki niin, ette kielessä oon vissit reekelit.
+Kaikissa tekstiissä oon prinsiippinä ollu sen, ette niihiin ei ole otettu myötä semmoissii haamui, mitä ei löyđy kainun kielen dialektiista.
+Eira Söderholm er førsteamanuensis i finsk, Universitetet i Tromsø
+
+- Tietoja
+- Kategoria: Yleistä tietoa
+Euruupan kielimaisema oon kokonhansa muuttumassa. Kielipulitiikin ja koulaamissysteemiitten muuttuminen, ihmisten siirtyminen maasta toisheen jms. muutethaan kans niitä rollii ja tehtäviitä, missä kielii käytethään staattiin, našuuniitten ja etnisten joukkoin välissä ja niitten sisässä.
+ELDIA (European Language Diversity for All) oon multitietheelinen tutkimaprojekti, missä meininkinä oon ette se paranttaa, hunteeraa uuđesti ja ymmärttää uutheen laihiin semmossii assiita ko ette ihmiset ja ihmistokat puhuthaan enämpi ko yhtä kieltä. Praktilisen lingvistiikin ja sosiolingvistiikin ja oikheus-, yhtheiskunta- ja statistiikkitietheitten spesialistit freistathaan yhđessä tehđä, ette met sitte paremin ymmärtäisimä, kunka nyky-Euruupassa paikkalaiset kielet, našunaalikielet ja "internašunaaliset" välittääjäkielet (engelskaksi vehicular languages) toimithaan rinnakkain ja keskenänsä. Tutkimatyö fokuseeraa tyhä muutamphiin valitthuin monikielishiin ihmistokkhiin, mutta myötä oon kuitenki niin paljon esimerkkii, ette representaarattuna oon kohta kaikki semmoiset olosijat, missä Euruupan kieliminoriteetit elethään (sitä oon olemassa pienemppii ja suuremppii ihmistokkii, oon vanhoita minoriteettiita ja uussii siirttyyjiitä, sitä oon pärjääviitä ja pärjäämättömiitä kielii ja semmossii kielii, mistä perustethaan ja mitä autethaan, ja semmoissii kielii, mistä ei perusteta ja mitä ei auteta). Kaikki nämät minoriteettikielet oon suomalais-ugrilaissii kielii, ja tähään asti tätä kielijoukkoo oon tutkittu aivan liian vähäsen, ko kattoma sitä tutkimusalaa, mikä tunnethaan mailmala. Tutkimuksen resultaatit oon kuitenki ylheiset: niitten avula saatethaan eđesauttaat monikielisyyđen tutkimista ja niistä oon kans kielipuliittista appuu, ko freistathaan säilyttäät ihmistokkiin monikielisyyttä eri paikoissa, sekä Euruupassa ette muuvala.
+|Kv(N): kainunkieli (kvääni) Ruijassa
+
+
+NS (N): pohjaissaame Ruijassa
+Me(S): meänkieli Ruottissa
+SF(S): ruottinsuomi
+Ka(F): karjala Suomessa
+Ka(R): karjala Venäjällä
+Es(F): eesti Suomessa
+Ve(R): vepsä Venäjällä
+Võ(E): võro Eestissä
+Se(E): seto (setukainen) Eestissä
+Se(R): seto Venäjällä
+Es(G): eesti Tyskässä
+Hu(A): unkari Öystäriikissä
+Hu(S): unkari Sloveniassa
+Projektin päämäärä oon ette ylösrakenttaat systemaatilinen ja ylheinen metodi, minkä avula saatethaan kuvata, mitata ja vyrdeerata muutoksii Euruupan kielibalansissa ja kunka net vaikutethaan. Se meinaa ette rakenethaan "Euruupan kieliin pärjäämisbaromeetteri" (engelskaksi European Language Vitality Barometer (EuLaViBar)). Tämän työkalun avula saattaa sitte analyseerata tilloi, mihiin kuuluu a. kielelinen monihaamuisuus, b. kunka erilaissii välittääjäkielii käytethään eri tiloissa, c. kysymykset kieliin pärjäämiskyvystä, säilymisestä ja uhanalaisuuđesta. Projekti freistaa kans rakenttaat ylös ylheisen mallin, mikä kuvvaa sitä kunka Euruupassa käytethään välittääjäkielii eri kanssoin välissä ja kunka niitä käytethään eri našuunit ja kans pienemppiin alloin ihmiset. Se malli häyttyy sitte olla semmonen, ette sitä saattaa testata ette näkkee kunka se toimii.
+Projektin tapa tutkiit assiita on kuitenki kolmheen laihiin uusi:
+1) Uusi ymmärys Euruupan monikielisyyđestä. Meininkinä ei ole tutkiit, kunka ihmiset käytethään niitä kielii, mikkä het opithaan koulaamisen läpi, niin ko engelskaa ja franskaa, mitä majoriteettikieliset ihmiset opithaan našunaalisissa kouluissa. Ei, meininkinä oon ymmärttäät, minkälainen osa monikielisyys oon Euruupan kulttuuriarppaa: Näjet ette siinä oon myötä sekä našunaalissii kielii ette pienemppiin alloin kielii ja minoriteettikielii, mitä kans käytethään rinnakkain enämpi internašunaaliitten välittääjäkieliin kans.
+2) Kuvvaamisen pohjana oon interaktiivisuus ja konstruktivismi: Meininkinä ei ole, ette lähđettäis misthään konfliktimallista (niin ko ette kielet kilppailhaan keskenänsä tahi ette monikielisyys olis indiviidile tahi yhtheiskunnale joku psykoloogilinen tahi ekonoomilinen takka), mutta semmosista malliista, mikkä fokuseerathaan yhtheiskunnan interaktiivisuutta ja sitä ette ihmiset toimithaan yhđessä. Met emmä meinaa tutkiit kieltä abstaktisena systeeminä (eli sitte "kieleyttä", engelskaksi languageness), mutta sitä kunka ja missä ja miksi kieltä käytethään (eli "kielihommaa", engelskaksi languaging).
+3) Monipuolisempi kuva minoriteettikielistä: Se ei ole meininkinä tyhä ette selvittäät semmossii yksinkertaissii assiita niin ko jos joku puhhuu eli ymmärttää kieltä eli ei, mutta koko sen monimukkaisen tehtävän, mikä kielelä oon, niin ko ette kuljettaat myötä erilaissii symboolissii merkityksii ja kulttuuriarvoi. Pohjana meilä sitte oon koko se lamu spektrumi kunka kieltä kulttuurissa käytethään.
+Projektin resultaattiita tulhaan antamhaan ulos tietheelisissä foorumiissa (aikakirjoissa, konferenssiissa) ja kans projektin nettilaiđoila (net tulhaan heti) ja usheissa lamumalle publikumile meinatuissa kokkouksissa ja laittamiissa. Eriliikaisesti met freistaama saađa kiini väenorganisašuuniita ja semmossii paikkalaissii ihmissii, jokka työtelhään paikan kielen kans, ja sitte kans muita ihmisroikkii, joile paikan kieli oon tähđelinen.
+Projektin pittuus oon kolme vuotta ja se alkkaa niin ko nyt oon tehty plaanat vuođen 2010 alusta.
+Osanottaajat
+|osanottaja n:o
+||lyhenemä||institušuuni
+||staatti
+
+
+1 (kordinaattori)
+Prof. Anneli Sarhimaa
+|UMZ||Johannes-Gutenberg-Universität Mainz
+||Tyskä
+
+
+|2 Prof. Riho Grünthal
+||UH
+||Helsingin yliopisto
+||Suomi
+
+
+|3 Prof. Johanna Laakso
+||UNIVIE
+||Universität Wien
+||Öystäriikki
+
+
+|4 Prof. Jarmo Lainio
+||SU
+||Stockholms Universitet (- 04.2011)||Ruotti
+
+
+|5 Prof. Karl Pajusalu, Prof. Helle Metslang
+||UT
+||Tartu Ülikool
+||Eesti
+
+
+|6 Prof. Sia Spiliopoulou Åkermark
+||AIPI
+||Ålands fredsinstitut
+||Oolanti, Suomi
+
+
+|7 Prof. Helena Sulkala
+||UO
+||Oulun yliopisto
+||Suomi
+
+
+|8 Prof. Anna Kolláth
+||UM
+||Univerza v Mariboru
+||Slovenia|
+
+- Hjem
+- Kvener
+- Historie
+- Språk
+- Kultur
+- Eget språkarbeid
+- Virksomhet
+- Kontakt oss
+Nyt saatat ostaat uussii tavaroita institutin Meän krampuohista. Met olema myynheet kvääniaiheissii tavaroita jo vuođesta 2008 alkkain! Kaikkii tavaroita saatat tilata täältä: post(a)kvenskinstitutt.no….Les mer
+Kielitinka kokkoonttuu Tromssassa 6.-7.6. Tämä oon viiminen kokkous yhđessä Eira Söderholmin kans, jossa käsitelhään kväänin kielen grammatiikkii.Les mer
+Katto kuvvii palkinon jakamisesta, mikä oli 29. maikuuta: http://www.flickr.com/photos/kvensk/sets/72157633824276811/Les mer
+Institutti kiittää Arvid Pettersonii ja Riinakaisa Laitilaa tämän kevhään viimisen museumikafean eđestä. Kiitämä kans kaikkii ihmissii jokka oon avittanheet meitä kuvitten…Les mer
+Vuosi 2013 oon kansalinen kielivuosi. Tämän vuođen aikana oon hallitus päättäny anttaat 250 000 kruunuu lisäkuurttoo kväänin kieli- ja kulttuurityöhön. Anomusfristi…Les mer
+Tiettoo tervheys- ja elämäntapatutkimuksesta saatat lukkeet kans kväänin kielelä. Tromssan universiteetin tutkimusprošekti oon nyt Porsangissa. http://site.uit.no/helseoglivsstil/informasjonsmateriell-2/Les mer
+Facebook-laiđan "Dagens kvenske ord" avula haluthaan nostaat esile kväänin kieltä ja innostaat ihmissii oppimhaan kieltä. Tämä oon yhtheistyö Haltiin Kväänikulttuurisentterin, Kainun institutin,…Les mer
+Digitaalinen Norja-kvääni-norja -sanakirja oon saanu uuđen nettiadressin. Sanakirjan löyđät nyt täältä: http://oahpa.uit.no/webdict/index_fkv-nob.html Nettisanakirjan uuđistethaan heti meiđän kieliteknologia-prošektin yhtheyđessä.Les mer
+Kväänin eli kainun kielen tunnustethiin omaksi kieleksi Norjassa, tasala II, 26.4.2005. Kainun institutin aukastiin viralisesti kaksi vuotta siitä jälkhiin.Les mer
