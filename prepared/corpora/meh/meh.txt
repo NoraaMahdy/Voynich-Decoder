@@ -1,0 +1,2744 @@
+#1 (ji #2 da inka sukua)
+#1 Nasɨ
+#1c
+de
+De kuni sá´ánu, chu´un Firefox nuu ka̱a̱ móvil
+#1 elementos
+1 de 3
+#1 nuu ya´a ntu nkuni sínenu #2 ventanas nava.
+#1r
+%1$S *
+(%1$S, %2$S)
+%1$S - %2$S
+%1$S (%2$S)
+%1$S %2$S
+%1$S: %2$S
+%1$S.%2$S
+%1$S%2$S
+%1$S (%2$S %3$S)
+%1$S %2$S %3$S nightly
+kino %1$S %2$S
+%1$S: %2$Sms
+%1$S %2$S de %3$S %4$S
+%1$S ntee %2$S
+%1$S nchiso nu %2$S.
+kino %1$S
+%1$S de %2$S
+%1$S de %2$S %3$S
+%1$S en %2$S
+%2$S de %1$S en %3$S
+%1$S \u2014 %2$S
+23em
+24 horas
+26em
+28em
+Síne Firefox nu ka̱a̱ celular.
+%2$S — %1$S
+Kajie´e sesión nuu { -sync-brand-short-name }, a xiin sá´á escanear código conexión nuu ke´i { -sync-brand-short-name }.
+32-bits
+32-bit
+360 Secure Browser
+Síne menu ( a xíín ), tap Ke'i je kaji Jikotiyu a xíín sa'a sincronizar
+%3$S — %1$S (%2$S)
+%4$S — %1$S (%2$S %3$S/s)
+560px
+64-bit
+a
+A
+e
+J
+P
+C
+t
+G
+S
+Aa
+Abjasia
+Jiee ya’a { -brand-full-name }
+Jie'e { -brand-shorter-name }
+Jie'e
+about:config
+{ about-debugging-this-firefox-runtime-name }
+Jiee ka̱a̱ ñɨvɨ sa'a software
+Nka´ada document.write() nee iin script chike´i asincrónicamente je ntu kuvi sine.
+Kuvi kino cookies ji datos nuu ya´a
+Kuka´nu inini jiee riesgo je kaka
+Kivu nuu satiñu ka̱a̱ nánuku saa nánukunu
+Kivu nuu pestañas ka̱a̱ nánuku
+Kivu nuu historial da nsa´anu
+Kivu nuu sɨ´ɨ nsa´anu
+Logo de accesibilidad
+Yutun accesibilidad
+Kivu nuu pestañas skuata nnakasɨ nuu ka̱a̱ nánuku
+Ntu kuvi síne archivo ya´a
+Ntu kuvi síne archivo
+Kivu nuu datos noo´o nuu kuaiyo daa nuu web
+Kivu nuu datos noo´o sa %S
+Kivu nuu datos noo´o nu daa inka sitios dominios %S
+Kivɨ nuu datos noo´o #1 nuu #1 inka dominio
+Kivɨ nuu datos noo´o nuu #1 inka sitio
+Kivɨ nuu da pestañas yu'u noo'o
+Kutuvi nu iñɨ noo´o
+Cuenta
+Ntu íyo verificado cuenta
+Da nu ke'i cuenta
+Acholi
+act
+Acción
+Activar
+activado
+Activar ka̱a̱ chunta´an ya´a
+Tee botón barra da ka̱a̱
+Activas
+Conexiones teku ntañu'u
+Naja ka´nu ntañu´u
+actuarial
+Tee
+Chiso
+Tee…
+Tee iin tu´un clave nuu nánuku ya´a...
+Tee a ta´a ini noo´o
+Tee menú ta'an ini noo'o nu barra ka̱a̱
+Chisó iin ka̱a̱ nánuku kuvi noo'o ni'i
+Tee diccionarios…
+Chisó ka̱a̱ nánuku
+Tee, sama je xita caché, cookies, bases de datos ji datos sesión. { features-learn-more }
+Tee kue'eka elementos…
+Tee jíía nuu
+Tee iin jíía contenedor
+Tee iin contenedor jíía
+Tee ntañu´u
+Ka̱a̱ chunta´an
+Iin a nachisó-kúmani
+Nuu
+Nuu:
+Barra da nuu
+Da nuu
+Ntu nnani´i nuu
+Da nuu Web
+Tee “%S”
+Tee %S?
+Tee barra nánuku nuu barra da ka̱a̱
+Tee extensión
+Tee ya´a nuu barra da nuu
+Tee nu menú desbordamiento
+Tee sitio vii
+Tee nu barra da ka̱a̱
+A biji…
+Ke'i avanzados
+Preferencias avanzadas
+Tu'un advertencia taji { $advisoryname } .
+Afar
+Kino mati´i segundos
+Afganistán
+Africano
+Saa nakajie´e ñama { -brand-shorter-name } natee kuaiyo da pestañas ji ventanas nune ntu íyo nánuku yu´u.
+Iin tutu nuu vaji tunin kuaíyo da ka̱a̱ nita noo´o, nstasava nakuvi da ka̱a̱ ya´a, da nnasɨ semana nña´a.
+Akan
+A íyo iin clave ji inu apodo.
+Acrotiri
+Albania
+Albanés
+nkuyu´vinu
+diálogo nkuyu´vinu
+Alertas
+Argelia
+Alias
+kuaiyo
+Kuaiyo
+Kuaiyo da cookies
+Kuaiyo Cookies
+Kuaìyo da cookies nnakasɨ
+Kuaiyo da cookies (kuvi tava errores nuu da web)
+Náan kuaiyo a nnánukunu.
+Kuaiyo da tixin
+Kuvi ji'a
+Kuvi
+Kuvi jia´a
+Kuvi koo nasun ji tutu kana
+Kua´a { -brand-short-name } jíí Firefox kunu ínu
+Kuvini a { -brand-short-name }
+Kuvi xinuun
+Sitio web íyo permitidos - Chu'un complementos
+Da nuu web permitidos - Ventanas emergentes
+Kuvi nuu sesión ya´a
+Kua´a da página kaji letra, je nkaji da a nee íchi sikɨ
+Kuvi kene da ventanas nava %S
+¿Kachi de kuvi %S chu'un iin ka̱a̱ chunta'an?
+Kua´a kuvi satiñu extensión nuu pestaña yu´u
+Náa kuaiyo da nkajinu.
+Kuaiyo Cookies da inka
+Kuaiyo da cookies inka nuu (kuvi tava tixin nuu da web)
+Kuaiyo da nsama je ntu nchuva´a naa.
+Kuaiyo da ventanas tuvi nu pantalla noo'o kuvi kua'a.
+¡Sani nɨ'ɨo!
+Kaka sukuan.
+¿Kuminu iin cuenta?
+Ni'i proxy nuu FTP ji HTTPS
+Alt
+Alt+CmdOrCtrl+F
+Alt+Down
+{ -brand-short-name } nñasɨ yaku tu´un, íyo tu´un nuu página ntu íyo va´a (kua tutu natava). Kuni jiee ya´a
+Ntaka ichi
+Ntaka ichi katu´un
+Ntaka ichi katu´un nuu´u nenu chuva´aní da archivos
+Síne ntaka íchi nu visor sistema
+Ntaka íchi naku'uinini a nkajini
+Ntaka íchi chu´un íchi
+Kutuvi ntaka íchi
+Ntaka ichí ni'i nánuku yu'u
+Ni'in ntaka ichí teclas cursor sa nánuku ini da paáginas
+Samoa americana
+Amárico
+AM/PM
+Da enlaces ini
+y #1 filas
+Andorra
+… je kuvidaja sá´áda iin a kuvi.
+A íyo iin ka̱a̱ nánuku ji sivɨ a tajinu
+A íyo iin nkivɨ nuu { $loginTitle } ji sivɨ ñivɨ. ¿Kuvinu kɨ ´ɨnɨ yukuan?
+Nkene iin error ji conexión { $hostname }. { $errorMessage }
+Nkene iin tixi sa nátava.
+Nkene iin error saa kuvinu chuva´anu contraseña ya´a.
+Iyo iin a jíía nachu´un { -brand-shorter-name }.
+Iin na'a ka̱a̱, { $name }, nkino kua ka̱a̱ nánuku xinañu'u
+Iin na'a ka̱a̱, { $name }, ni'i naja { -brand-short-name } síne Internet.
+Iin ka̱a̱, { $name }, ke'i configuración noo´o.
+Iin na´á ka̱a̱, { $name }, tetiñu configuración noo´o.
+Iin ka̱a̱, { $name }, ni'i página inicio noo'o.
+Iin na'a ka̱a̱, { $name }, ni'i página sukua jíía.
+Iin na´á ka̱a̱, { $name }, jiniñu'u iin contenedor pestañas.
+Angola
+Anquilla
+animación
+a sɨɨ
+¡Katu´un tuku íchika!
+Anonimizar de todas formas
+Antártida
+Antigua y Barbuda
+Iin yutun iyo desequilibrado ntedamaja ji document.write() je sa´a a da datos red kuvi saa reparsear.
+Jiee ya´a
+Nkene iin error ntu netudani.
+Ntaka extensión jíía teenu nuu { -brand-shorter-name } nsatiñu vii nuu ventana yu´u nejika ke´inuma saa kuvi satiñu.
+Ka̱a̱
+Detalles ka̱a̱
+Detalles ka̱a̱...
+Da ka̱a̱
+{ applications-action-save.label }
+{ applications-always-ask.label }
+{ applications-file-ending } ({ $type })
+{ applications-open-inapp.label }
+{ applications-preview-inapp.label }
+estado ka̱a̱
+{ applications-type-pdf } ({ $type })
+{ applications-use-app-default.label }
+{ applications-use-app.label }
+{ applications-use-os-default.label }
+{ applications-use-other.label }
+{ applications-use-plugin-in.label }
+Tee je nakajie´e
+Naxi´ñá
+Naxi´ñá...
+A íyo iin perfil ji sivɨ yukuan.
+Kaji inka.
+Árabe
+Arabic
+Árabe (ISO)
+Árabe (Windows)
+Aragonés
+Chuva´a nuu { -pocket-brand-name }
+Área
+¿A kuvi sa´a ya´a?
+¿A mana kuvinu xinuun ya´a?
+¿A mana kuvinu xino da nchu'un nuu página ya'a?
+¿A mana kuvinu sinenu archivo ya´a?
+Argentina
+Armenia
+Armenio
+artículo
+Aruba
+Nsiankuiñɨ script ya´a nuu página jiee naa kino kue´e memoria.
+Script página ya´a kuteñu, a xiin ntu satiñu.
+Kuvi siankuiñi-numa ntañu´u, sine ya´a nuu depurador, a xiin kunetu nee kuvi satiñu tuku.
+Kuvi siankuiñi-numa ntañu´u, a xiin kunetu nee kuvi satiñu tuku.
+Kue'e nuu web nchuva'anu jee nkivɨnɨ
+Islas Ashmore y Cartier
+Katu´un de chuva´a nuu kajie´e sesión ji contraseñas nuu da web
+Kakama ntaka ichí
+Asamés
+Asturiano
+Un tema con una paleta teku tun.
+Un tema con una paleta teku niji.
+Kuvi satiñu iin javascript: URL iin host \nnuu iin contenido ventana nuu tuvi nuu inka host \nnchiyu´u tee ne´ya da seguridad.
+Nasun
+Australia
+Austria
+Auto
+Autodetectar
+Chu'un nuu kajie'e sesión ji contraseñas
+Automático
+Nne´ya automáticamente vitan
+URL de configuración automática de proxy
+Tu´un íyo
+Ávaro
+Iin enlace verificación nchu'un ichí %S.
+Avéstico
+avg
+Aimara
+Azerbayán
+Azerí
+Naka̱ji A > Z
+b
+B
+k
+E
+M
+c
+Niko yata
+< Niko yata
+< &Niko yata
+Fondo
+Niko nuu preferencias
+Chuva´a contraseñas noo´o
+Bahamas, Las
+Bahrein
+Isla Baker
+Baltic
+Báltico (ISO)
+Báltico (Windows)
+Bambara
+Bangladesh
+Ve'i xu´un
+banner
+Barbados
+nee jie´e
+Bashkir
+Básico
+Vasco
+Bassas da India
+{ $count } ka̱a̱ nita noo´o nnasɨ nee { DATETIME($earliestDate, day: "numeric", month: "long", year: "numeric") }
+Kajie'e chu'un ichí FTP…
+Belarús
+Bielorruso
+Bélgica
+Belice
+Bengalí
+Benin
+Bermudas
+Prácticas idóneas
+Nánuku vii jíí PDF
+Bhután
+Bihari
+Bislama
+--nada--
+Página kuijin
+Kasɨ
+Kasɨ Nkivu
+Kasɨ nkivɨ da ka̱a̱ desarrolador.
+Kasɨ audio
+Kasɨ audio ji video
+Kasɨ da cookies ji datos nuu ya'a
+Nakasɨ tu'un ntu vii je tuvi ntu va'a
+Kasɨ nxinuu ntu vatu
+Yɨ´ɨ yu´u
+Nasɨ
+Yɨ´ɨ yu´u jiee Política de Seguridad de Contenido
+Yɨ´ɨ yu´u jiee política X-Frame-Options
+Página nasɨ
+Página Nasɨ
+Kasɨ tutu nátava { $website }
+Nakasɨ
+Lista da yɨ´ɨ yu´u
+Kasɨ solicitudes jíía jikatu´un kivɨ nuu ka̱a̱ nátava
+Kasɨ solicitudes jíía jikatu´un nuu iñɨ noo´o
+Kasɨ solicitudes jíía kuvi kivɨ nuu ka̱a̱ micrófono
+Kasɨ solicitudes jíía katu´un kuvi kutuvi notificaciones
+Kasɨ nkene da ventanas nava %S
+Nakasɨ da ventanas nava
+Teku lee
+Bolivia
+Bonaire, San Eustaquio y Saba
+A ta´a ini noo´o
+Tee da pestañas nune...
+Nte nuu ta´a ini noo´o
+Da ka̱a̱ ta'a ini noo'o
+Iin a ta´a ini noo´o nxita
+Marcadores
+A ta´a ini noo´o Menu
+A ta´a ini noo´o ({ $restrict })
+Bookmarks Toolbar Folder
+Nantiñu da barra marcadores
+Tee sukua nuu marcadores...
+Tee da sukua nuu marcadores...
+Tee marco ya´a nuu marcadores
+Tee marco ya´a nuu a ta´an ini noo´o
+Tee enlace ya´a nuu a ta´an ini noo´o
+Tee enlace ya´a nuu marcadores
+Tee página ya´a nuu a ta´an ini noo´o
+Tee página ya´a nuu marcadores
+Tee página ya´a nuu a ta´an ini noo´o ({ $shortcut })
+Tee página ya´a nuu a ta´an ini noo´o...
+booleano
+Booleano
+Bosnia-Herzegovina
+Bosnio
+bot
+Botswana
+chuve
+Isla Bouvet
+yatun
+Modelo de caja
+{ -brand-full-name }
+Ka̱a̱ nánuku { -brand-product-name } nu Android y iOS
+{ -brand-product-name } Chinei
+Servicios de
+{ -brand-product-name } kumi datos noo'o je nake'en mati'i, chuva'a je kachi naja ni'idani da ya'a.
+{ -brand-shorter-name } ntu kuvi chu´un a jíía nuu nɨ´ɨ.
+Health Report
+{ -brand-shorter-name } Chinei
+Chineii
+{ -brand-shorter-name } ntu nkuvi chu´un a jíía.
+{ -brand-shorter-name } vita chiyu'u da nuu sa nkatu'un chu'un íchi mensajes emergentes:
+{ -brand-shorter-name } Tour
+Tour
+{ -brand-short-name } nnakasɨ iin criptomonero nuu página ya´a
+{ -brand-short-name } nnakasɨ iin detector de huellas digitales nu página ya´a
+{ -brand-short-name } nnasɨ { $count } ka̱a̱ nita noo´o semana nña´a
+¡{ -brand-short-name } nnakasɨ kue´e { $blockedCount } rastreadores vaji { $date }!
+{ -brand-short-name } chiyu'u kue'e da ka̱a̱ sociales nita noo'o ji da nuu nita noo'o je nitada noo'o a sa'anu sa nánukunu.
+{ -brand-short-name } Ntu nsíne página ya'a
+{ -brand-short-name } ntu nkuvi xinuun da tu´un ntañu´u.
+Kune´ya íyo internet a xíín nachu´un tuku.
+{ -brand-short-name } xita a nnánukunu a nsá´ánu saa kenenu nuu ka̱a̱ a xiin nakasɨnu kuaiyo da pestaña jíí ventana nánuku yu´u .
+Ya´a ntu taji a noo´o nánuku yu´u nuu Web ji nuu ñɨvu tatu Internet, ya´a sá´á kumi a nánukunu nuu inka ñɨvu ni´i ka̱a̱ tee nɨnuu ya´a.
+Experimentos de { -brand-short-name }
+Experimentos de { -brand-short-name }: kaka ji precaución
+{ -brand-short-name } nñasɨ yaku ka̱a̱ nuu ya´a jiee ntu tuvi vatu da ya´a.
+nñasɨ yaku ka̱a̱ nuu ya´a jiee ntu tuvi vatu.
+{ -brand-short-name } nñasɨ sava página ya´a a ntu íyo vatu. Kuni jiee ya´a
+{ -brand-short-name } nsa actualizar nuu a uvi plano.
+Kuaxin nakajie´e { -brand-short-name } saa kuvi nɨ´ɨ a jíía.
+{ -brand-short-name } chinei noo'o a da nuu web nkutadaja noo'o, ya'a sa'a viji a da tutu xiko nkuntadaja noo'o ntaka nánukunu.
+Página nu kajie´e
+{ -brand-short-name } vají jiee Mozilla, vetiñu ntu ni´i xu´un je kumiji iin nuu chuva´a certificado(CA).
+Ve´i xiko CA chinei a da ñivɨ sá'á certificación kuntadaja a va´a je kumí ñivɨ ni´i ka̱a̱ ya´a.
+{ -brand-short-name } nánuku a jíía inka nuu
+{ -brand-short-name } kuvi ka̱a̱ nánuku xinañu'u
+{ -brand-short-name } nsá´á { -vendor-short-name } , iin ñuu ñu´un ké´io saa koo ka̱a̱ nántu´un ne jika, nuu kuaiyo da noo´o.
+{ -brand-short-name } ya´a vii iin a jíía je kuvi nkotiñu.
+{ -brand-short-name } ntu kuvi ka̱a̱ nánuku xinañu'u
+{ -brand-short-name } kuvi kaka inka nuu.
+{ -brand-short-name } naxi´ñao a iyo jíía
+{ -brand-short-name } ke´i tu´un
+{ -brand-short-name } nejika nakajie´e saa kuvi sna caracteristica ya´a.
+{ -brand-short-name } nejika nakajie´e saa kuvi koo caracteristica ya´a.
+{ -brand-short-name } vita kanta´an kue´ka jiee privacidad noo´o
+$BrandShortName &Kaji
+{ -brand-short-name } Preferencias
+{ -brand-short-name } nñasɨ iin red social kuntaja noo´o nee nuu ya´a
+{ -brand-short-name } chuva'a da:
+Soporte { -brand-short-name }
+{ -brand-short-name } actualizaciones
+{ -brand-short-name } ni´i nuu chuva´a Mozilla CA kuvi kune´ya conexión íyo vatu, ntu ji da certificados taji ka̱a̱ operativo.
+Je de iin antivirus a xíín iin red nasɨ nuu iin conexiòn ji certificado taji CA je ntu nchuva´a nuu CA Mozilla, conexión nko vatu.
+{ -brand-short-name }
+{ -brand-short-name } nkutuvi notificaciones de kua'a.
+{ -brand-short-name } kuna̱'an a nkanu, nxinu, formularios ji historial nnánukunu.
+Brasil
+Nuu Web ntu vatu
+Bretón
+Ñunu
+Título abreviado
+Kuaxin ji bóton kuá´á nuu pestaña kuvinu kino.
+Nake´e kuaiyo je chisoma nu
+Nake´en kuaiyo stuvima nuu
+Territorio británico en el Océano Índico
+Ka̱a̱ nánuku...
+Ka̱a̱ nánuku
+Kaka ñama, nito je yu'u ji ka̱a̱ chunta'an kua Ghostery taji kuvi nakasɨnɨ da tutu xiko.
+Nánuku yu´u
+Consola ka̱a̱ nánuku
+Caja da ka̱a̱ contenido ka̱a̱ nánuku
+[ { $browser-id } | { $id } ] { $url } { $now }
+ka̱a̱ nánuku íyo controlado a distancia
+Da sukua ka̱a̱ nánuku
+Caja da ka̱a̱ ka̱a̱ nánuku
+Nánuku nkuntadaja noo´o
+Navegación
+Hisdtorial nnánuku ji da nxinuu
+Sɨ´ɨ nnánukunu
+Historial nnánuku
+Sɨ´ɨ nnánukunu ji a ta´an ini noo´o
+Brunei
+btn
+Módulo de certificados raíz
+Bulgaria
+Búlgaro
+Burkina Faso
+Burma
+Birmano
+Burundi
+botón
+menú da botones
+menú de botones
+Botones
+Por Fecha
+Taji Fecha ji Sitio
+Nu nɨ'ɨ ne'ya ñivɨ
+A xinañu'u ne'ya ñivɨ
+por { $name }
+Ntu skuitanu ni´i dato noo´o. De a nchuva´anu tu´un nuu Firefox nuu ka̱a̱ tee nɨnuu ya´a, íyo da tu´un ya´a nuu da inka a nchu´un Firefox.
+De kakanu, noo´o kanijia ji Tutu kachi a sá´á ka̱a̱ ya´a ji Tu'un xitu a nejika kumio .
+De kakanu, noo´o kanijia ji Tutu kachi a sá´á ka̱a̱ ya´a ji Tu´un xitu a nejika kumio .
+Por Sitio
+bytes
+f
+Cabo Verde
+Caché
+Tu´un web nuu caché
+Tu'un web ji caché ({ $amount } { $unit })
+Compromiso CA
+Emisores CA
+Chunku'va ka'nu datos nuu ji caché…
+Camboya
+Ka̱a̱ natava
+Kua'a ka̱a̱ natava
+Camerún
+Canadá
+Nkuvi-ka
+Nkuvi
+¿A kuvinu siankuiñɨ kuaiyo da nxinuu?
+Nkuvi-ka xinuun
+Ntu nkuvi-ka
+canvas
+canvas: ntu nkuvi sa´a strokeStyle a xiin fillStyle nuu inka valor cadena, CanvasGradient a xiin CanvasPattern.
+leyenda
+descripción
+Catalán
+Categories
+Islas Caimán
+celda
+Centrado
+República Centroafricana
+Centroeuropeo (ISO)
+Centroeuropeo, ISO
+Centroeuropeo, Microsoft
+Centroeuropeo (Windows)
+Certificado
+Cadena de certificado:
+Detalles de certificado
+Ntu nnani'i iin extensión certificado.
+Certificado ntava ji sivɨ:
+Certificado ntava ji sivɨ: %S
+Sivɨ certificado
+La restricción a la longitud de la ruta del certificado ntu vatu.
+Certificados
+Valor de la firma del certificado
+Da certificados vaji jiee GeoTrust,RapidSSL, Symantec, Thawte y VeriSign ntu nakuni vatu jiee da vetiñu certificación ntu nnitada da tu´un va´a ichi yata.
+El campo de usos del certificado no es válido.
+Chad
+Chamorro
+Sama
+Sama lista nasɨ
+Sama sivɨ ka̱a̱...
+Sama...
+Sama da opciones…
+Sama preferencias nuu historial nnánuku, marcadores ji sugerencias pestañas
+Sama preferencias nuu sugerencias ka̱a̱ nánuku
+Sama contraseña primaria
+Sama tutu natava perfil
+Sama naja nánuku
+Sama ka̱a̱ nánuku
+Da sama ntu nchuva´a
+Da nsama perfil { -brand-short-name } noo´o
+Sama extensión nuu ventana yu´u
+Sama de kene notificaciones sitio
+Sama preferencias ke´i kuvi xitivɨ a xiin seguridad { -brand-short-name }.
+De sama nke'i sana nko vatu jee nsatiñu va'a ka̱a̱ ya´a.
+Nejika kakanu de jininu a sa'anu.
+De sama preferencias ya´a kuvi xitivɨ a xiin seguridad { -brand-short-name }.
+Codificación da tu'un
+Checheno
+Marcar
+Niko íchika saa kuninu kue´e artículos.
+Yatun nuu kají
+casilla kuvi kaji
+casilla nuu kaji
+Nkaji
+Nánuku tixin:
+Nánuku a jíía
+Nánukú a jiia...
+Nánuku actualizaciones so nejika cachini de kuvi chu'un a xíín ntuvi
+Nánukú a jíía…
+Nánuku a jíía…
+elemento de menú seleccionable
+elemento del menú seleccionable
+Kune´ya correo noo´o
+Kune'ya ortografía ntaka teenu
+Chichewa
+Chile
+Sá´á vijin
+China
+Chino
+Chino, simplificado
+Chino Simplificado
+Chino, Tradicional
+Chino Tradicional
+Kaji...
+Kaji inka ka̱a̱ nánuku xinañu'u ntu xinu nuu da ventana yu'u
+Sama look
+Kaji { crashed-restore-tab-button } a xiin { crashed-restore-all-button } nachu'un tuku tutu.
+Kaji { crashed-restore-tab-button } saa kuvi nachu'un tuku.
+Kaji carpeta chuva´a da nxinuun:
+Kaji naja { -brand-short-name } tetiñu da archivos xinuu nuu web a xíín da inka ka̱a̱ ni'inu ntaka nánukunu.
+Kaji naja tuvi da sugerencias nuu ka̱a̱ nánuku.
+Kaji tu´un kutuvi nuu menús, mensajes je notificaciones { -brand-short-name }.
+Kaji contenido kuvinu kutuvi nuu pantalla xinañu'u Firefox.
+Kaji naku kuvi kua´a
+Kaji ne´i kuvi kasɨ
+Kaji ne´i kuvi saa sincronizar
+Kaji naku kuvinu kune'yanu sa sinenu página xinañu'u, a jíía ventana ji pestaña jíía.
+Kaji tu´un kuvinu kutuvi nuu páginas web
+Isla de Navidad
+Chrome
+Chrome Beta
+Chrome Canary
+Chrome Dev
+Chromium
+Eslavo eclesiástico
+Chuvasio
+circ
+tilu
+Sno
+Sá´á noo
+Sna daa sɨ´ɨ nsá´ánu
+Xina cookies ji datos sitio
+Xina cookies ji datos sitio...
+Sno datos
+Sá´á noo datos
+Xina da nxinuu
+Xita sɨ´ɨ nsá´ánu…
+Xina historial saa nakasɨnɨ { -brand-short-name }
+Nná
+Sá´á noo ntañu´u
+Sá´áno panel vista previa
+Xina da skuata nnánukunu, cookies jíí da inka datos
+Xinó a nnánukunu ntañu´u…
+Xinó a nnánukunu...
+Xiná permiso ya'a je katu'un tuku
+Kuaxin
+clicado
+Isla Clipperton
+&Nakasɨ
+¿Nakasɨ kuaíyo contenedor pestañas?
+Nkasɨ Pestañas ji Ventanas
+Botón kasɨ
+Nakasɨ mensaje
+Nakasɨ kuaiyo da sukua
+Nakasɨ kuaiyo da pestañas
+Nakasɨ (%S)
+Nakasɨ %S
+Kasɨ barra kuá´á
+Nakasɨ tutu ya´a
+Nakasɨ pestaña
+Nakasɨ { $tabCount } pestaña contenedora
+Nakasɨ pestañas
+Nakasɨ pestañas kuá´á
+Kasɨ tu´un
+Nakasɨ pestaña ya'a
+Nakasɨ ventana
+Kasɨ ventana
+elemento cierre
+Cmd+G
+Cmd+K
+CmdOrCtrl+=
+CmdOrCtrl+-
+CmdOrCtrl+;
+CmdOrCtrl+/
+CmdOrCtrl+[
+CmdOrCtrl+]
+CmdOrCtrl+0
+CmdOrCtrl+Alt+I
+CmdOrCtrl+B
+CmdOrCtrl+E
+CmdOrCtrl+F
+CmdOrCtrl+F5
+CmdOrCtrl+G
+CmdOrCtrl+O
+CmdOrCtrl+P
+CmdOrCtrl+Plus
+CmdOrCtrl+R
+CmdOrCtrl+Shift+B
+CmdOrCtrl+Shift+C
+CmdOrCtrl+Shift+D
+CmdOrCtrl+Shift+E
+CmdOrCtrl+Shift+F
+CmdOrCtrl+Shift+G
+CmdOrCtrl+Shift+I
+CmdOrCtrl+Shift+O
+CmdOrCtrl+Shift+R
+CmdOrCtrl+Shift+Y
+CmdOrCtrl+W
+Cmd+Shift+G
+Islas Cocos (Keeling)
+Contraer
+colapsado
+Contraer / expandir
+Sección de colapso
+Sá´á luli sección
+Colombia
+Teku
+Teku:
+Teku ji contraste
+Teku...
+columna
+xini columna\u0020
+xini columna
+Columna %S
+caja desplegable
+yatun desplegable
+Yatun desplegable
+lista desplegable
+nuu kaji yatun desplejable
+¿A vajinu nu inka ka̱a̱ nánuku?
+Ntu viji kuvi kuisonu kuaiyo { -brand-short-name }.
+Da tu'un
+Tu´un nakani jiee nánuku yu'u
+Comoras
+Compacta
+complementario
+Ke´i…
+Ke´i Firefox Home.
+Ke´i naja { -brand-short-name } kivu nuu internet.
+Ke´i acceso proxy ka̱a̱ Internet
+Ke'i método conexión ji a kuvinu sá´á depurar remotamente tu dispositivo.
+Ka´a de kuvi nakasɨ ya´a
+República del Congo
+Congo (Kinshasa)
+kivɨ
+Chu'un iin ka̱a̱
+Chu´un inka ka̱a̱
+Chu´un inka ka̱a̱…
+Yi'ɨ
+Nakivɨ...
+Conexión
+Ntu nkuvi kivɨ
+Conexión ntu va´a.
+Conexión va´a
+Ke´i conexión
+Da conexiones nuu localhost, 127.0.0.1 ji ::1 ni'in ichi chu'un nuu proxy.
+Nnɨ´ɨ netu nuu conexión
+Conexión verificada ji iin vetiñu taji certificados je Mozilla ntu nakuni.
+Chu'un dispositivo Android nu equipo noo´o.
+Chunta´an ji iin { -fxaccount-brand-name }
+Consola
+Pestañas contenedoras
+contenido
+Contenido
+Nakasɨ contenido
+Error codificación contenido
+información nuu contenido
+Tipo de contenido
+Kɨ´ɨ
+&Kɨ´ɨ
+Kaka je chu'un
+Kɨ´ɨ ji Firefox
+contraste
+Skaka nuu ke´i proxy ka̱a̱ nánuku
+Ilustración de cookie nñasɨ
+cookies
+Cookies
+Cookies ji datos nuu ya´a
+Cookies jíí datos sitio ({ $amount } { $unit })
+Da cookies ji datos da nuu web naa
+Cookies nuu web ntu nne'ya
+Islas Cook
+Ntɨɨn
+tu´un nuu tutu ntɨɨn
+Tɨɨn
+Tɨɨ kua cURL
+Tɨɨn nuu nasun
+Tɨɨn link xinuun
+Tɨɨn enlace nxinuu
+Tɨɨn correo electrónico
+Tɨɨn tutu nátava
+Tɨɨn nuu tutu nátava
+Tɨɨn enlacae
+Tɨɨn nuu enlace
+Tɨɨn (%S)
+Tɨɨn captura pantalla nuu portapapeles
+Tɨɨ contraseña nchuva'a
+Tɨɨn URL
+Tɨɨn nuu tutu kana
+Islas del Mar del Coral
+Córnico
+Error jiee contenido ntívɨ
+Corso
+Costa Rica
+Costa de Marfil
+"Ntu nkuvi síne:"
+Ntu nkuvi xina privilegio.
+{ $count }Nuu kajie´e sesión
+Tutu kachi de ntu íyo vatu nchu´un íchi.
+¡Kuta´viani chineinu koo iin { -brand-short-name } va´a!
+Da tutu kachi jie'e tixí je sá´á { -brand-short-name } vii.
+Sá´á iin contraseña maestra
+Sa'a je chuva'a contraseñas nakui
+Sá´á iin contraseña primaria
+Nsá'á: { DATETIME($timeCreated, day: "numeric", month: "long", year: "numeric") }
+Sá´á jíía iin kajie´e sesión
+Sá´á jíía nuu kajie´e sesión
+Sá´á a xíín kajie´e sesión nuu { -fxaccount-brand-name } ji ka̱a̱ nuu nkajie´enu sesión nchuva´a
+Da tutu crédito
+Cree
+Tártaro de Crimea
+Crítico
+A teku CRL.
+Croacia
+Croata
+Rastreadores multisitio y de red social
+Cookies ji da sitios
+Rastreadores multisitio
+Cookies de rastreo multisitio
+Criptomineros
+Criptomineros nñasɨ
+c%Sr%S
+CSS
+CSV Archivo
+Archivo CSV
+Ctrl
+Ctrl+G
+Ctrl+L
+Ctrl+Shift+1
+Ctrl+Shift+2
+Ctrl+Shift+L
+Cuba
+Curazao
+Personalizado
+Personalizada
+Personalizar
+URL tutu nátava personalizada
+Sá´á vii
+Sá´á vii Firefox
+Sá´á vii %S
+Sá´á vii barra ka̱a̱...
+Sá´á vii barra táctil...
+Sá´á vii tutu ya´a sukua jíía
+Sa´a vii URLs
+Ke´ne
+Ke´ne (%S)
+CVV
+Kaka
+rotado
+Chipre
+Cyrillic
+Cirílico
+Cirílico (DOS)
+Cirílico (ISO)
+Cirílico (KOI8-R)
+Cirílico (KOI8-U)
+Cirílico (Windows)
+Checo
+República Checa
+d
+v
+D
+N
+l
+p
+Danés
+Teku tun
+Datos
+fecha
+date , time
+Kivɨ
+dd
+Depurador
+Depuración - Tiempo de ejecución / { $selectedRuntimeId }
+Depuración - Configuración
+Compatibilidad con depuración
+Depurar Script
+Ntu túvi va´a nu ya´a!
+Ntu túvi va´a nuu ya´a!
+Kua vaji
+Por defecto
+Kua vaji fuente
+Kua vají nuu kuaiyo nuu web:
+Koo kua vaji ji tu'un a íyo
+Kua vaji ({ $name })
+Ka̱a̱ nánuku kua vaji
+Kua vaji zoom
+naa kuni kachi
+definición
+lista de definiciones
+lista da definiciones
+Supr.
+Náxitá-má
+Xita
+Xita…
+Xita kuaiyo
+Xina cookies ji datos sitio sa nakasɨ { -brand-short-name }
+Náxitá nuu sɨ´ɨ nsá´ánu
+Xita nuu sɨ´ɨ nsá´ánu
+Xita nuu { -pocket-brand-name }
+Nxita Cookies
+Nxita Sɨ´ɨ
+Xita “%S”
+Xina nuu kajie´e sesión ya´a?
+den
+Dinamarca
+denominador
+Densidad
+Nkuvi jia´a
+Mensaje codificado ji DER kumi datos ntu ni´i.
+Escritorio
+{ detail-home.label }
+{ detail-repository.label }
+detalles
+Detalles
+Devanagari
+Desarrolar ji depurar WebExtensions, Web Workers, service workers ji kue'e ji ka̱a̱ desarrollador Firefox.
+Sivɨ ka̱a̱
+Dhekelia
+diagrama
+tu´un
+Ntu nkivɨ: Sana íyo tixi seguridad
+¿Sana kuvinu kachinu %S?
+Diego García
+Tu'un DRM (Digital Rights Management - Tetiñu da Derechos Digitales)
+Naja ka´nu:
+{ $dimx }px × { $dimy }px
+{ $dimx }px × { $dimy }px (escalado a { $scaledx }px × { $scaledy }px)
+Chiyu´u
+Xita caché
+Deshabilitar solicitud de conexión
+(deshabilitado)
+Xita extensión
+Kasɨ servicios { -fxaccount-brand-name }, ji Sync.
+Xita caché HTTP
+Xita notificaciones { -brand-short-name } ntaka kua'a
+Protección nñasɨ ntañu´u
+Xita protección de ni'i sa kua'a nu sesión ya'a
+Xita función Firefox Screenshots.
+Xita ka̱a̱ USB
+&Xita
+¿Xita nsama ntu nchuva´a?
+Kene
+Kene…
+¿Kene { -brand-product-name }?
+Ntu yi'ɨ
+¿Kene { -sync-brand-short-name }?
+{ $displayName }
+{ $displayName }{ $deviceName }
+Xine´e notificaciones
+Xituvi naja kumani da a xinuun (%S)
+Distrito
+Divehi
+Djibouti
+DNS %S ms
+Tee íchi satí
+docs
+tutu
+Tutu
+Documento expirado
+Signo de dólar
+DOM
+Dominica
+República Dominicana
+DOM (%S)
+Nsá´á
+Xinɨ´ɨ
+Nsa´a
+Nkatu'unu tutu de contraseña nchuva'a
+&Nkatu'unu tuku
+Nkatu´unu ichika
+Nte kutuvi HTTPS
+¿Ntu kuminu iin cuenta?
+Kajie´e
+Nkuiso ni'in
+Nnaku´u nnánuku je historial formularios.
+Nxina a ta´a ini noo´o ya´a
+Nchuva´a
+Ntu chuva'a
+Ntu xine´enuka mensajes kua ya´a
+Nkutuvi recomendación ya´a
+Punto
+raya diagonal ichí chuve
+Xinuu
+Xinuu iin copia jíía
+Xinun iin a jíía nachu´un { -brand-shorter-name }.
+Xinuun { -brand-product-name } nuu iOS a xíín Android je saa sincronizar datos ji inka ka̱a̱.
+Xinuu a jíía
+Detalles nxinuun
+Nxinuu
+Nkene iin error sa nxinuu
+Xinuu archivos je ka´vi je sama historial nxinuu nu ka̱a̱ nánuku
+Xinuun Firefox Android a xíín saa sincronizar ji ka̱a̱ noo´o.
+Xinuu...
+Xinuu a jía { -brand-shorter-name }
+Xinú a jíía —
+Xinuun ka̱a̱ nánuku nuu celular
+Xinuun nuu App Store
+Da nxinú
+Da a xinuun
+Xinuun captura pantalla
+¿A kuvinu { -brand-short-name } kaka ji a naxi´ñá?
+¿A kuvinu a tutu ya´a kuvi tutu xina ñu'un nuu kajie´e kaa ya´a?
+¿A kuvinuu a tutu ya´a kuvi tutu xina ñu'un nuu kajie´e kaa ya´a?
+Staka je sía da nantiñu saa kuvi kino ini je chike´i barra herramientas...
+Staka íchi satí a xiin kuá´á saa nuvi mati´i a xiin kue´eka valor
+Espacio staka
+Staka a ta´an ini noo´o nuu barra herramientas a xiin nuu menú nechi.
+Dropping a file into a contenteditable element failed: %S.
+Tu'un clave íyo inu
+Uvi pestaña
+Holandés
+dwndiagstrike
+Dzongkha
+H
+Sá´á ñama contraseñas va´a
+Chu'un ichí pestañas ñama nuu ntaka ka̱a̱ ntu nejika tɨɨ, tee a xíín kenenu nuu ka̱a̱ nánuku.
+Ecuador
+Natee
+Natee…
+Natee nuu
+natee
+Natee acceso ñama
+Natee nuu kajie'e sesión nchuva'a
+Sama a ta´an ini noo´o ya´a
+Sama marcador ya´a
+Sama a ta´an ini noo´o
+Natee a ta´an ini noo´o ya´a ({ $shortcut })
+Natee sitio
+Natee sitio xinañu´u
+Egipto
+El Salvador
+correo electrónico
+Email
+Da nuu correo electrónico íyo monitoreado
+Chu´un íchi nasun nuu correo...
+Chu´un íchi nasun nuu correo
+Chu´un ichi tutu nátava…
+Kuni kune'ya de ya'a kuvi... { $email } noo'o
+Chu´un íchi enlace
+Chu´un íchi enlace...
+Chu'un íchi Link…
+Chu´un íchi iin Email de íyo kue´e tu´un kuvi kunini
+Chu´un íchi tutu kana…
+Chu'un íchi tutu kana…
+Anidar
+(Vacío)
+Cadena naa yɨ´ɨ nsia´a nuu getElementById().
+Naxituvi
+Habilitar solicitud de conexión
+Tee da sukua contenedoras
+Habilitado
+Tee menú desarrollador nu ka̱a̱ Android
+Tee ka̱a̱ desarrollador
+Tee DNS ji HTTPS
+Tee DRM
+Tee da ka̱a̱ Firefox Developer
+Tee da ka̱a̱ desarrollador Firefox sa ni'i Inspeccionar elemento
+Tee HTTPS nu ntaka da ventanas
+Tee HTTPS nu ntaka da ventanas yu'u
+Tee controles video picture-in-picture
+Tee protección
+Habilitar depuración USB en Firefox en el dispositivo Android.
+Habilitar depuración USB en el menú de desarrollador de Android.
+Tee ka̱a̱ USB
+ma´ñu paréntesis
+entre paréntesis
+Nichi saa noo´o kuvi kuantiñu ya´a
+{ $engineName } ({ $alias })
+{ $engineName } kuvi ka̱a̱ nánuku vaji nuu da ventana yu´u
+URL ka̱a̱, ni'i je ntu ni'i tu'un nánuku
+Inglés
+Enter
+Chu´un iin sivɨ contenedor
+Chu´un iin título
+Chu´un correo
+Kajie'e pantalla ka´nu
+Tutu nichi Empresariales
+Tee a nánukunu
+Chu´un email noo´o
+Chu'un correo electrónico
+Chu´un ya´a Email noo´o
+Chu'un ya´a Email noo´o
+Chu´un correo noo´o saa kajie´e.
+Chu´un credenciales noo´o a kajie´e sesión
+Pantalla ka'nu
+Entradas
+nuu kivɨ
+meh
+meh,es-MX,es,en-US,en
+ecuación
+Guinea Ecuatorial
+Eritrea
+Error
+Código a stivu { $error }
+Código de error: { $error }
+Detalles del error
+Ícono de error
+Errores
+Esperanto
+Estonia
+Estonio
+Etiopía
+Etíope
+Isla Europa
+Kuaíyo a sá'ádani kumi promesa datos personales: Tɨɨ mati'i.
+Kumi yu'u.
+Jee nko secretos.
+Ewe
+Kune'ya jee tee HTML ji CSS nuu inpector ka̱a̱ desarrollador.
+Kua: .mozilla.org, .net.nz, 192.168.1.0/24
+Nuu tetiñu tutu nnatava
+Excepciones…
+Excepciones - Nnakasɨ contenido
+Excepciones: Cookies ji datos sitio
+Excepciones - Nuu kajie´e sesión nchuva´a
+Sama tu´un ji daa inka ka̱a̱ ntu iyo inu ji %S
+Kene nuu pantalla ka'nu
+Kene nuu pantalla ka'nu (esc)
+Kene nuu pantalla ka'nu (Esc)
+Sá´á ka´nu
+expandido
+Sá´á ka´nu sección
+Nɨ´ɨ :
+Exportar
+Exportar…
+Kuiso da nuu kajie'e sesión...
+Kuiso da nuu kajie'e sesión ji contraseñas
+Kuiso archivo nuu kajie'e sesión
+Kuiso da nuu kajie'e sesión ji contraseñas nchuva'a
+Sa´a ka´nu da herramientas desarrolladores sa kuvi kivu nu datos noo´o nu pestañas nune.
+Extension:
+archivo { $extension }
+ID de extensión
+Extensiones
+Extension (%S)
+Complementos ji temas
+{ extensions-warning-check-compatibility-label.value }
+{ extensions-warning-safe-mode-label.value }
+{ extensions-warning-update-security-label.value }
+F
+R
+F1
+F10
+F11
+F12
+F13
+F14
+F15
+F16
+F17
+F18
+F19
+F2
+F20
+F3
+F4
+F5
+F6
+F7
+F8
+F9
+Facebook Container
+Islas Malvinas
+Codificación de texto de respaldo
+false
+Islas Faroe
+Feroés
+Ñama (1.25 )
+Ñama (1.5 × )
+Favicon para { $title }
+Kura
+Fetch
+Sna ventanas nava a sta'an noo'o
+fig
+figura
+Fiji
+Archivo
+Archivo:\u0020
+Ntu íyo archivo
+Kumaní sivɨ archivo
+Ntu nkuvi nani'i archivo
+Archivos ji da ka̱a̱
+Sxitu
+FinBit
+Nánuku
+Nánuku…
+Nánuku tuku
+Nánuku nu página
+Nánuku nuu ya´a
+Nánuku nuu página ya´a…
+Nánuku nuu página ya´a (%S)
+Nani'i nuu too memoria je sa'a ka̱a̱ koo luli je ñama. { features-learn-more }
+Nani´ikue´e ka̱a̱ nánuku
+Ke'i animaciones je alineamiento. { features-learn-more }
+Huellas dactilares
+Fingerprinters
+Nñasɨ ka̱a̱ huellas digitales
+Huellas digitales
+Xinɨ'ɨ ke'i cuenta
+Nni'i nchu'un ichí FTP
+Finlandia
+Finlandés
+Firefox
+Cuenta Firefox
+Firefox Account
+Firefox Alpenglow
+Kuaiyo da tutu nátava kuviji iin a nkuvi ke´ío chií a yósó nuu vetiñu Mozilla Foundation.
+Kuaiyo da tutu nátava nkuvi ke´ío chii a yósó nuu vetiñu Mozilla Foundation.
+Firefox ntu nkuvi ka´an ji ka̱a̱ servidor nuu %S.
+Firefox Developer Edition
+Da ka̱a̱ desarrollador íyo na'va sa kuvi tetiñu va'a ka̱a̱ nánuku.
+Tu´un xinañu´u página Firefox
+Xinañu´u página Firefox
+Firefox Lockwise
+Firefox Monitor
+Firefox Nightly blog
+Firefox Profiler
+Firefox Screenshots
+Firefox Send
+Firefox Start, kuvi iin nuu kuvi nánukunuu
+Firefox Sync
+A xinañu´u elemento
+¿Xinañu´u ni´inu { -sync-brand-name }?
+Nejika kajie´enu sesión ntaka íchi chu´unu Firefox je kuvi saa sincronizar información noo´o.
+Ajustar
+U'un minutos
+Flash
+ecuación plana
+Flexbox
+Carpeta:
+[Sivu tutu]
+Tipografía
+Letra ji teku
+Fuentes para
+A yáji
+jie´e página
+Nnaku'u
+Nnaa
+Nnaku'u sitio ya'a
+Nnaku´u nuu nɨ´ɨ
+formulario
+Elementos de formulario
+Ichi yata jinidama kua contraseña maestra
+Formularios
+Da nnánukunu ji formularios
+Sa síne ñama, kune'ya da marcadores nu barra da ka̱a̱ marcadores. Tetiñu da marcadores...
+Ichi nuu
+frac
+frac sin bar
+fracción
+fracción ntu kumi barra
+Información jiee marco - { $website }
+Francia
+Francés
+Guayana Francesa
+Polinesia Francesa
+Territorios franceses del sur y tierras antárticas
+Frisio
+Friulano
+De %S
+De { $source }
+Nantiñu sitio ya´a
+Titɨ vixin
+FTP Proxy
+Fulah
+g
+Gabón
+Ntu kuvi satiñu va´a pestaña
+Gallego
+Gambia
+Ganda
+Franja de Gaza
+GB
+Gecko
+Ntaka
+General
+Georgia
+Georgiano
+Alemán
+Alemania
+Nake'e alertas ji contraseñas vulnerables
+Ni'i { -brand-product-name } nuu télefono
+Nake´e tutu datos ne portapapeles
+Kuni tu'un desarrollo, trucos ji kue'eka a kuvi chu'un ichí nuu correo noo'o.
+Kivu ñama nuu da sitios jikanuka.
+Kua´a a da sitios nune nuu iin pestaña (nakuvi de nakajie´enu)
+Nánuku chineída noo´o
+Ni´ima nuu Google Play
+¡Tava nuu´u nu ya´a!
+Ni´i kue´eka temas
+Taji { -pocket-brand-name }
+Nakajie´e ji{ -brand-short-name }
+Ni´i app { -lockwise-brand-name } saa kuminu contraseñas ntaka nuu.
+Ni'i App
+Ni´i aplicación { -lockwise-brand-name } ntu xu´un
+Xinɨ'ɨ a kumani ji iin familia ka̱a̱ kumi yu'u noo'o nuu ntaka da ka̱a̱ kuminu.
+Ni'i a ta'an ini noo'o nuu ka̱a̱ móvil
+Da pasos xinañu'u: pantalla { $current } ji { $total }
+Kivɨ da nuu web ji iin clic.
+Nani'i ñama da nantiñu ji da nani'i { $searchEngineName } ji historial nnánukunu.
+Nani'i ñama da nantiñu ji da nani'i ji historial nnánukunu.
+Kivɨ marcadores, historial, contraseñas je kue´eka ke´i nuu kuaiyo ka̱a̱.
+Ni´i da contraseñas nuu inka ka̱a̱
+Ghana
+Ghostery
+Gibraltar
+Gift
+Islas Glorioso
+Xniko
+Kaka ichi yata
+« Niko yata
+Sniko iin página
+Sniko iin página ({ $shortcut })
+Niko nuu página ya'a
+Kaka ichi nuu
+Kaka iin página
+Kaka iin página ({ $shortcut })
+Tu'un va'a!
+Google Chrome
+Google Chrome Beta
+Google Chrome Canary
+Google Chrome Dev
+Gort!
+Klaatu barada nikto!
+Kua'an nuu página xinuun
+Kua'an nuu página nxinuun
+Kɨ'ɨ { $hostname }
+Kaka nu barra nuu.
+Kua´an nuu reporte privacidad noo´o
+gráfico
+¡Nnani´inu!
+Vitan nkinonu ji a ta´a ini noo´o ya´a nuu da ka̱a̱ móvil noo´o.
+Kajie´e ji { -fxaccount-brand-name }.
+¡Va'a nkajie'enu!
+Va´a, kuminu { -brand-short-name }
+Va´a, nchu'unu { -brand-short-name }
+Grecia
+Griego
+Griego (ISO)
+Griego (Windows)
+Teku kui
+Groenlandia
+Groenlandés
+Granada
+cuadrícula
+asa
+Guadalupe
+Guam
+Guaraní
+Guatemala
+Guernsey
+Guinea
+Guinea-Bissau
+Gujarati
+Gurmukhi
+Guyana
+h
+m
+O
+y
+Haití
+Haitiano
+kumi ventana emergente
+Hausa
+A kumini iin cuenta?
+¿Nchuva´ani contraseñas nuu web ya´a?
+¿Nneya´ni nuu web ya´a íchi yata?
+Hawaiano
+xini
+xini nuu nivel %S
+Da xini
+¡Atención!
+Islas Heard e Islas McDonald
+Hebreo
+Hebreo, visual\u0020
+Chinei
+Chineí
+Ícono chinei
+¡Kaka nuu ntu jinio!
+Herero
+Hex
+yɨɨ yu´u
+Pestañas yu'u
+Chiyu'u barra kuá´á marcadores
+Chiyu'u barra a ta´a ini noo´o
+Chiyu´un { -brand-shorter-name }
+Chiyu´un
+Chiyu´u controles
+Chiyu'u barra kuá´á historial
+Chiyu´u da inka
+Chiyu´u contraseña
+Chiyu´u pestaña nsine
+Chiyu'u estadísticas
+Chiyu´u barra kuá´á da sukua íyo sincronizadas
+Chiyu´u complemento
+Chiyu´u da barra ka̱a̱
+Chiyu´u barra ka̱a̱
+Reflejos
+A xinañu'u
+Hiligaynon
+Hindú
+Hiri Motu
+Sɨ´ɨ
+Historial
+Da sukua ({ $restrict })
+Hmm.
+Dirección ntu tuvi vatu.
+Ntu kuvi nani'i nuu.
+Nuu kajie´e
+Página nuu kajie´e ji ventanas jíía
+Kaji nei da ya´a kutuvi saa sinenuu kaa ya’a
+Honduras
+Hong Kong
+raya horizontal
+Host
+Servidor
+{ $hostname } ni´inu iin tutu ntu íyo vatu.
+Horas
+Naja satiñu
+Isla Howland
+HSL(A)
+hstrike
+HTML
+Tu´un HTML
+HTTP Proxy
+Tee clave pública HTTP: { $hasHPKP }
+Ntu xini HTTPS
+Modo solo HTTPS
+Seguridad de transporte HTTP estricta: { $hasHSTS }
+Húngaro
+Hungría
+i
+I
+Kuka´nu inini jiee riesgo
+Islandia
+Islandés
+Ícono
+Icon
+Íconos
+ID
+Ido
+De ntu íyo tiñu, sana kuvinu xitanu HTTPS je nachu'unu tuku je ni'inu iin conexión HTTP ntu vatu.
+De íyo iin a jíía, kutuvi iin a kuvi teku lee nuu pestaña nee.
+De nsá´ánu iin a kuvi, datos perfil noo´o { -brand-short-name } kuvi nko inu datos perfil ji da inka nchu´un Firefox.
+De ntu nkachinu chu'un sivɨnu nuu tu'un Mozilla, sana nejika sa'anuma.
+Kune'ya nuu kanta correo noo'o a xíín spam jee nánukunu correo da nuu'u.
+De correo noo´o kene nu iin filtración, kachidani nu noo'o.
+De nuu kajie´e sesión chuva´a nuu inka ka̱a̱ nánuku, noo´o chu´unuma { -lockwise-brand-short-name }
+De credenciales noo'o nchuva'a chike'i { -brand-product-name }, kuvi kuisonuma ne nu inka ka̱a̱ nánuku a xíín inka archivo
+De nchuva´anu da nuu kajie´e sesión { -brand-product-name } nuu inka ka̱a̱, ya´a kutuvi naja nani´inuma je suni:
+De kuvinu kuaíyo datos perfil noo´o koo inu ntaka nuu chu´unu Firefox, kuvi ni´inu iin { -fxaccount-brand-name } je koo sincronizados.
+Igbo
+Tutu nátava
+Ntu nkuvi síne tutu natava.
+Nachu´un inka URL
+imagen.gif
+imagen.jpeg
+mapa da tutu nátava
+Da tutu nátava
+Xinuun a jíía —
+imgmap
+Kuka'nu inini a Mozilla tetiñu nuu información nuu'u kachi nuu Tutu xitu Privacidad .
+Nasia´a
+Tu´un jíía íyo
+Kuiso da marcadores...
+Kuiso archivo da marcadores
+Nasia´a marcadores vaji:
+Sá´á importar datos Chrome
+Nnɨ'ɨ nasia´a
+Nasia´a ji iin archivo…
+Tajima ji inka ka̱a̱ nánuku
+Nake'ema ji inka ka̱a̱ nánuku
+Nasia´a…
+Taji da contraseñas...
+Taji da preferencias, a ta'an ini noo'o, a nnánuku, claves ji inka datos:
+Nasia´a configuraciones ji datos
+Asistente de importación
+Nake'en marcadores, contraseñas ji kue'eka
+Nake´en nenuu kuvinuu kaji´en saa kuvi nánukunu %S
+Kuiso contraseñas, a ta'an ini noo'o ji más
+Tu'un fecha/hora ntu tuvi va'a formato.
+Kuaiyo da ventana
+Tee da URL da sitios nuu iñɨ noo´o saa { -brand-short-name } ntivɨ .
+índice
+India
+Indonesia
+Indonesio
+Información jia´anu ji nuu ya´a kuvi kune´ya inka ñivɨ (kua contraseñas, mensajes, tutu crédito, etc.).
+Saa kuvi nko viji je vatu saa sama da nchu´un Firefox (Firefox, Firefox ESR, Firefox Beta, Firefox Developer Edition je Firefox Nightly), a nchu´un ya´a ni´i iin perfil especifico.
+Nkua´a tu´un nchuva´a ji da inka nchu´un Firefox.
+Entrada
+Chu´un datos ne portapapeles
+Inspeccionar
+Kune´ya propiedades accesibilidad
+Kune'ya je sa'a nasɨ código saa sa'anu plantillas koo ji nivel pixeles. { features-learn-more }
+Kune´ya elemento
+Inspector
+Chu´un ka̱a̱ chunta´an
+Tu´un nchu´un
+Chu'un íchi sukua ñama
+Interlingua
+Interlingue
+**Módulo EXCLUSIVAMENTE interno**
+UUID interno
+Internet Explorer
+en la consola.
+Inuktitut
+Inupiaq
+Ntu íyo vatu nuu
+Formato ntu vatu
+Servidor ntu vatu { $host-value }.
+Formato netu kuvi "nombreDeServidor:numeroDePuerto".
+Nuu ka̱a̱ servidor ntu vatu
+Sivɨ módulo ntu vatu.
+PIN ntu vatu
+URL ntu vatu
+IPC
+Irán
+Irak
+Irlanda
+Irlandés
+Isla de Man
+ntañu'u kuvi pantalla ka'nu
+Israel
+Emitido por
+Emitido para
+Certificado emisor ntu vatu.
+¿Nuu web ya´a chuva´a tu´un nuu ka̱a̱ tee nɨnuu?
+Italiano
+Italia
+Elementos a importar
+Jini´ñudani kachinu de kuvi:
+Kuvi:
+Kuvini chi'ini kuachi ka̱a̱ chunta'an ya'a %S
+j
+Jamaica
+Jan Mayen
+Japón
+Japonés
+Japones
+Japonés (EUC-JP)
+Japonés (ISO-2022-JP)
+Japonés (Shift_JIS)
+Isla Jarvis
+Javanés
+JCB
+Jersey
+Atolón Johnston
+Náyonika { -brand-product-name }
+Jordania
+JS
+JSON
+JSONP → callback %S()
+Isla Juan de Nova
+Nava
+nava
+K
+Cabilio
+Kannada
+Kanuri
+Kakchiquel
+Cachemiro
+Kashubian
+Kazajo
+Kazajstán
+KB
+{ $kb } KB ({ $bytes } bytes)
+Kino { -brand-short-name } actualizado saa kuvi satiñu va'a, koo estabilidad ji seguridad.
+Kino da nsama
+¡Kaka sukuan!
+Chuva'a contraseñas je kivɨ ñama nuu cuenta noo'o ji { -lockwise-brand-name }.
+Información noo´o kino ji noo´o. { -brand-short-name } kumiji noo´o nuu kue´e da ka̱a̱ nita je ne´yada a sá´ánu nuu Web.
+Kumi yu'u da archivos nkua'anu
+Kenia
+Ka̱a̱ tee
+Sa´a ñama Ka̱a̱ tee
+Sá´á ñama ka̱a̱ tee
+Tu´un clave
+Camboyano
+Kikuyu
+Arrecife Kingman
+Kinyarwanda
+Kirguises
+Kiribati
+Kirundi
+Klingon
+Komi
+Kongo
+Konkani
+Coreano
+Corea del Norte
+Corea del Sur
+Kosovo
+Kuanyama
+Kurdo
+Kuwait
+Kirguistán
+L
+etiqueta
+{ -vendor-short-name } iin ñuu ñu´un ké´io saa koo ka̱a̱ nántu´un ne jika, nuu kuaiyo da noo´o.
+Puntos de referencia
+Tu'un
+Tu´un ji naja kutuvi
+{ languages-code-format.label }
+Lao
+Laos
+Nu nɨ'ɨ acceso %S
+Da nnɨ´ɨ kumi hora
+Nɨ´ɨ hora
+Nuu nɨ´ɨ elemento
+Nuu nɨ'ɨ a nsama
+Nuu nɨ'ɨ nsama: { DATETIME($timeChanged, day: "numeric", month: "long", year: "numeric") }
+Da nnɨ´ɨ uvi hora
+Nni´i nuu nɨ´ɨ
+Nuu nɨ'ɨ a nsá´á: { DATETIME($timeUsed, day: "numeric", month: "long", year: "numeric") }
+Latgaliano
+Latín
+Letonia
+Letón
+Kunu aplicación ya´a
+Depurador de diseño
+Kuni jie chu'un íchi pestañas...
+Kuni jie´e da inka ka̱a̱ { -brand-product-name }.
+Kuní kuaíyo kumani kuninu je koo va´anu saa nánuku.
+Sikua´a naja
+Kutu´va naja
+Kuni naja?
+Kuni kua privacidad satiñu ji pestaña jíía
+Kuni naja tetiñunu da extensiones.
+Kuni naja kaka ñama
+Ka´vi kue´eka
+Ka´vi jiee ya´a
+Kuni kueka
+Ka´vi kue´eka...
+Ka´vi kue´eka…
+Ka'vi kue'e jiee Kaka yu'u .
+Ka´vi kue´eka jie´e ka̱a̱ chunta´an
+Kutu'va kue'eka jie a kumi noo´o nu phishing je malware { -brand-short-name } nu support.mozilla.org .
+Kuni kue´eka jie da nuu ntu vatu je phishing nu www.antiphishing.org .
+Kuni kue´eka jie protección malware ji phishing a taji { -brand-short-name } nu support.mozilla.org .
+Kuni kue'e jiee da ka̱a̱ desarrollador.
+Kuni kue´eka jiee´e DRM...
+Ka´vi kue´eka jie´e Firefox Accounts
+Ka´vi kue´eka jie´e permisos
+Ka´vi kue´eka jie´e código
+Ka´vi kue´eka jiee a va´a ya´a.
+Ka´vi kue´eka jiee filtración.
+Kene nuu página ya´a
+Líbano
+satí
+Satí
+Satí:
+Sá´á ma´ñu Viewport íchi satí
+Flecha satí
+Jie´e satí
+Xini satí
+LEGADO
+Lesotho
+Kaka!
+Kune´ya kuaiyo a kuvi sá´ánu.
+Lista de bloqueo de nivel 1 (recomendado).
+Lista a nasɨ a uvi 2.
+lft
+Liberia
+Libia
+Tutu nákani saa kuantiñu ya´a
+Liechtenstein
+Ligur
+Limburgan
+Lingala
+enlace
+Link Teku
+Ntɨɨ enlace
+Enlaces
+lista
+Listas
+Kutuvi kuaiyo pestañas
+yatun da lista
+elemento de lista
+Elementos de lista
+{ $listName } { $description }
+Lituania
+Lituano
+lnk
+cargado
+Nachu'un tuku tutu nátava
+kunetu
+Kunetu
+Kunetu…
+carga nñankuiñɨ
+Kunetu\u2026
+Cargar ka̱a̱ chunta´an temporal…
+{ $locale } [{ $code }]
+(archivo local)
+Nuu iñɨnu
+Nuu iñinu
+Lockwise
+{ -lockwise-brand-name }
+{ -lockwise-brand-name } sá'á contraseñas nakui je chuva'ama ntu'un iin nuu.
+{ -lockwise-brand-name } para Android ji iOS
+{ -lockwise-brand-name } chuva'a vatu da contraseña nuu ka̱a̱ nánuku.
+{ -lockwise-brand-short-name }
+{ -lockwise-brand-short-name } para Android
+{ -lockwise-brand-short-name } iPhone jíí iPad
+{ -lockwise-brand-short-name } icon
+registro
+Kajie´e sesión
+Campos de inicio de sesión
+¡Nuu kajie'e sesiòn nxita!
+Nuu kajie´e sesión
+Da nuu kajie´e sesión ji contraseñas
+Nuu kajie´e sesión ji contraseñas
+logins.csv
+Da nuu kajie´e sesión nuu página ya´a sana kuvi sá´á xeen.
+Da nuu kajie´e sesión nuu da web nchuva´a
+Nuu kajie´e sesión a íyo inu ji a nánukunu
+Kajie'e sesión nuu red
+Descripción kani:
+divlarga
+Stasava ka´nu
+Nnani'i %1$S…
+¿Nánukunu iin ka̱a̱ desarrollador ma va'a?
+Kune'ya ka̱a̱ nánuku Firefox nsa'ada da desarrolladores ji nuu satiñu nasɨ.
+¿Nánuku da nuu kajie´e sesión nchuva´a?Ke'i { -sync-brand-short-name }.
+¿Nánuku da nuu kajie´e sesión nchuva´a?Ke'i { -sync-brand-short-name } a xiin nasia'a.
+Kumi nkene fugas da datos
+Ichika
+Náan
+Sorbio inferior
+ltr
+Luba-Katanga
+Ñamaka (2×)
+Luxemburgo
+Luxemburgués
+Macao
+Macedonia
+Macedonio
+Madagascar
+madruwb
+Ícono de lupa
+principal
+{ main-context-menu-back-2.aria-label }
+{ main-context-menu-back-2.tooltiptext }
+{ main-context-menu-back.aria-label }
+{ main-context-menu-back.tooltiptext }
+{ main-context-menu-forward-2.aria-label }
+{ main-context-menu-forward-2.tooltiptext }
+{ main-context-menu-forward.aria-label }
+{ main-context-menu-forward.tooltiptext }
+{ main-context-menu-page-save.label }
+{ main-context-menu-reload.aria-label }
+{ main-context-menu-stop.aria-label }
+Proceso principal
+Proceso principal y procesos de contenido para el navegador de destino
+Proceso principal del navegador de destino
+Maithili
+Sá´á kua vají
+Kune´ya nkajinu nuu kajie´e sesión nuu da ke´i { -sync-brand-short-name }
+Malagasy
+Malawi
+Malayo
+Malayalam
+Malasia
+Maldivas
+Malí
+Malta
+Maltés
+Tetiñu
+Administrar cuenta
+Tetiñu cuenta
+Tetiñu cuenta...
+Tetiñu da filtraciones
+Tetiñu permiso extración canvas
+Gestionar contenedores
+Tetiñu cookies ji datos nuu ya'a
+Tetiñu datos...
+Tetiñu da marcadores
+Tetiñu da ka̱a̱
+…Tetiñu da ka̱a̱…
+Tetiñu da ka̱a̱…
+Tetiñu da excepciones...
+Tetiñu da excepciones
+Tetiñu extensión
+Tetiñu da extensión
+Tetiñu da extensión...
+Tetiñu kue´e da kei´i
+Tetiñu traducción página
+Tetiñu contraseñas
+Tetiñu da contraseña noo´o kumima va´a ji noo´o.
+Tetiñu da permisos
+Tetiñu naja ni´i plugins
+Ke´i configuración protección
+Tetiñu ke´i
+Tetiñu sección
+Tetiñu nuu kei´i
+Tetiñu kua´a ka̱a̱ natava / micrófono ji sitio
+Tetiñu kua´a micrófono ji sitio
+Tetiñu kua´a ventana a xiin pantalla ji sitio
+Tetiñu da ke'i contenido íyo patrocinado
+Tetiñu naja ni´i software DRM
+Kuña´nu nuu da ka̱a̱ chunta´an kuaxin nuu menú.
+Tetiñu da ka̱a̱ chunta'an (%S)
+Tetiñu nuu kajie´e sesión
+Tetiñu ke'i privacidad ji seguridad
+URL manifiesto
+Ke´i na̱´á proxy
+Manés
+Maorí
+Maratí
+marquesina
+Marshalés
+Islas Marshall
+Martinica
+MaskBit
+MasterCard
+Sá´á inu ji barra herramientas
+matemáticas
+Matemáticas
+tabla matemática
+Mauritania
+Mauricio
+Sá'á ka'nu
+Mayotte
+MB
+Multimedia
+Vista preliminar:
+Memoria
+barra de menú
+barra da menú
+Barra de Menú
+menú emergente
+{ menu-quit.label }
+Ntu nchu´un íchi mensaje
+Meta
+México
+Zapoteco Miahuatlán
+Estados Federados de la Micronesia
+Micrófono
+Kua´a Micrófono:
+Microsoft Edge
+Microsoft Edge Beta
+Microsoft Edge Legacy
+Microsoft Internet Explorer
+Islas Midway
+Milisegundos
+Nasa´a luli
+Naja luli koo letra
+Minutos
+min-width: 23em
+min-width: 4rem
+MIR
+Mixteco de mixtepec
+mm
+A ta´a ini noo´o móviles
+Modificado:
+Moldavia
+Mónaco
+Mongolia
+Mongol
+Monitor
+{ -monitor-brand-name } kune'ya de correo noo'o kene nuu iin filtración datos a xíín kene nuu iin filtración jíía.
+{ -monitor-brand-short-name }
+Kumi naja ni´i extensión je tetiñu da temas
+Kune'ya da pedidos red a kuvi nakasɨ a xíín a sa'a kue nuu web noo'o. { features-learn-more }
+Monospace
+Montenegro
+Yoo
+Montserrat
+Kue'eka
+Kue´eka
+Kue'eka…
+Kue'eka tu'un
+Kue´eka tu´un
+Kue'eka da controles multimedia
+Kue'eka kají
+Kue´eka a kuvi ni´inu
+Nánuku DNS ma vatu je encriptado
+Kue'eka ka̱a̱...
+Kue'eka ka̱a̱
+Marruecos
+Nxinuun Ntañu´u
+Kaka chuve
+Scana chuve
+Skana barrra lateral íchi satí
+Skana pestaña
+Skana pestañas
+Skana sukua
+Skana nuu nɨ´ɨ
+Skana nuu iin ventana jia
+Skana nuu kajie´e
+Scana si̱kɨ̱
+Kaka si̱kɨ̱
+Mozambique
+Mozilla
+Mozilla Bug Tracker
+Mozilla Developer Network
+Tu'un va'a Mozilla Developer
+Mozilla ntu nakuni vetiñu certificados ya´a.
+Sana ka̱a̱ operativo a xiin ñivɨ tetiñu ntemaja. Kuni jiee ya´a
+Mozilla Firefox
+Mozilla VPN
+Caja de herramientas multiproceso
+Silenciar
+Nii
+Sá'á nii
+Da nnátava
+Temas nuu´u
+n
+N/A
+Sivɨ
+Sivɨ:
+Sivɨ (A-Z)
+{ $name } ({ $buildID })
+{ $name } Preferencias del contenedor
+{ $name } (Predeterminado)
+sivɨ@example.com
+{ $name } ({ $version })
+Sivɨ (Z-A)
+Namibia
+Nauru
+Navajo
+Isla de Navaza
+navegando
+navegación
+Barra nuu jika
+Ndebele, Norte
+Ndebele del sur
+Ndonga
+¿Nukunu chineiani noo´o?
+Kune´ya Nuu chinei{ -brand-short-name }
+¿Jiniñu'unu kue´e privacidad?
+Colonia
+Nepal
+Nepalí
+Holanda (Países Bajos)
+Red
+Ubicación de la red
+Ntivɨ protocolo de red
+Ni´in íchi
+Nkuvi ni'in íchi
+Nkua'a ni'i íchi
+Nnánukunu actualizaciones (no recomendado)
+Nna ininu íchika contraseña
+Nskuitanu íchika contraseña
+Nchuva´a historial
+Nchuva'a ni'i íchi
+Ni'in íchi kutuvi
+jíía!
+Jíía
+Marcador jíía
+Marcador jíía…
+Nueva Caledonia
+Jíía: Sama alineamiento ichi satí a xiin tee naja sá´á recarga ya´a.
+A jíía pestaña contenedora
+A jíía pestaña ini
+A jíía característica:
+Carpeta jíía
+Tee carpeta
+Carpeta jíía...
+A jíía KRL ntu kumi iin formato vatu.
+A jíía inicio sesión
+Contraseña jíía nchu´un ntu vatu.
+Chu´uma íchika.
+Ventana jíía yu´u
+Separador jíía
+A jíía acceso ñama
+jíía pestaña
+Sukua jíía
+Pestaña jíía
+Da pestaña jíía
+Da sitio xinañu'u
+Ventana jíía
+Ventanas jíía ji pestañas
+Nueva Zelanda
+Nicaragua
+Níger
+Nigeria
+Nightly Tester Tools
+Niue
+&Nkuvi
+Sin contenedor
+Na íyo ka̱a̱ conectado
+Ntu nnani'i ka̱a̱.
+Ntu nxinuun ni'i nuu sesión ya'a.
+Ntu nani´i credenciales
+Ntu nani´i nuu kajie´e sesión
+Ntu nani´i CRL va´a.
+Nominado
+None
+Ntu nakuni
+Ntu nchiso da ubicaciones red.
+Ntu nune pestañas
+Ntu íyo pestañas nune
+Ntu nnani´i ka̱a̱ kumi marcadores, da nnánuku a xíín contraseñas.
+Ntu proxy
+Nko proxy nuu
+Isla Norfolk
+Normal
+Islas Marianas del Norte
+Sami del norte
+Noruega
+Noruego
+Noruego/Bokmål
+Noruego/Nynorsk
+Naxita-má
+Naxita
+Ntu nani´i nuu kajie´e sesión sincronizados.
+Nñasɨ da cookies
+Nñasɨ da criptomineros
+Nñasɨ da huellas digitales
+ntu nkaji
+Ntu yɨ'ɨ nuu Sync
+nota
+Ntuvi, kuta'vini
+Todavía nada.
+Notificaciones
+Kachí de íyo a jía funciones
+(sin título)
+Nkuvi ntañu´u
+Ntañu´u nkuvi
+Ntu nkajie´e sesión
+(Na íyo sivɨ ñɨvɨ)
+Vitan kuvi sa'anu contraseñas vatu nu kuvi kivɨnu ntaka nu kuvi ni'inuma.
+Vitan, ntu xini kaji barra da direcciones je ku ka'nu iin cuadro ji enlaces kumi da nuu xinañu'u.
+Vitan tajiani { $addon-name }.
+NSS ntu nkuvi nakasɨ.
+Iyo nantiñu a ni´ima.
+NSS ntu íyo inicializado.
+num
+Tunin
+{ $num } (Predeterminado)
+numerador
+{ $num } filas
+{ $num } fila
+o
+Occitano
+Oriya
+xina´va
+(xina´va)
+Xina´va
+Modo ntu conexión
+Datos sitio web sa ntu íyo conexión
+Ojibwa
+Kuvi!
+OK, vatu!
+OK, Kaka!
+Omán
+stu
+Activado
+Da nánuku ji iin clic
+Ntu xini ventana yu´u
+Ntuxini nuu iin pestaña jíía
+Ntuxini ji temas alto contraste
+Oops.
+Ups, iyo iin ntu nkene vii saa kuvi síne yaa´a.
+¡Ups!
+Nkuni mati´i kuvi kivɨnu ya´a, je ntu nkuvi.
+OpCode
+Síne
+Síne panel da mensajes chu´un nachisó-kúmani
+Síne archivo (%S)
+Síne kuaiyo ji pestañas
+Síne kuaiyo ji da sukua
+Nsine iin ventana jíía
+Síne iin sukua jíía (%S)
+Síne iin ventana jíía (%S)
+Síne iin ventana yu´u
+Sine panel reproducción automática
+Síne barra kuá´á marcadores
+Síne panel permisos actividad navegación
+Síne carpeta contenedora
+Síne preferencias escritorio
+síne
+¿Síne da archivos ejecutables?
+Síne tutu
+Sine archivo
+Sine tutu
+Síne archivo…
+Sine Archivo…
+Síne da archivo nxinuu nu ka̱a̱ nichi noo´o
+Síne marco nuu iin pestaña jíía
+Síne marco nuu iin ventana jíía
+OpenGL
+Síne nuu iin ventana yu´u jíía
+Síne nuu iin pestaña jíía
+Síne nuu iin ventana jíía
+Síne nuu iin ventana jíia
+Síne nuu { -brand-short-name }
+Síne ji Finder
+elemento de apertura
+Síne panel tu´un chu´un
+Síne visor sistema
+Síne nuu JSON
+Síne enlace
+Síne enlace nuu a jíía sukua contenedora
+Síne enlace nuu a jíía pestaña contenedora
+Sikune enlace nuu ventana jíía yu´u
+Síne enlace nuu ventana jíía yu´u
+Síne enlace nuu iin pestaña jíía
+Síne enlace nuu iin sukua jíía
+Sikune enlace nuu ventana jíía
+Síne enlaces nu da sukua je ntu ventanas
+Síne nuu…
+Síne panel jiniñu´u ubicación
+Síne menu
+Síne panel da mensajes
+Síne panel MIDI
+Síne nuu nu kajie´e sesión red
+Síne panel mensajes nchuva´a ntu íyo conexión
+Síne da nu kaji
+Síne a xíín xita archivo
+Síne preferencias
+Sine prefrencias
+Síne preferencias (%S)
+Síne panel da mensajes da contraseñas nchuva´a
+Síne preferencias &syncBrand.shortName.label;
+Síne da preferencias de { -sync-brand-short-name }
+Síne da preferencias { -sync-brand-short-name }
+Síne prefrencias Sync
+Síne pestañas
+Síne pestañaS
+Pestañas nune
+Sine panel permisos realidad virtual
+Síne panel auntenticación web
+Da ka̱a̱ ñivɨ sá'á web (%S)
+kaji
+Tu´un jianininu (da tu´un ya´a kutuvi nuu kuaiyo)
+Opcional: Nakani tixin
+Opcional: Nakani da tixin
+Kaji
+Kaji:
+Kuán
+Oromo
+Osetio
+Da inka marcadores
+Inka a ta´a ini noo´o
+Inka datos
+Inka (incl. europeano occidental)
+Inka ñivɨ kuvi kune´ya tu´un noo´o a xiin sama naja satiñu nuu web ya´a.
+Inka Workers
+Inka tu´un tee
+Da patrocinadores da nuu'u ji privacidad
+yu´u
+Esquema
+elemento yu´u
+Fuera de orden.
+yoso
+Menú de desbordamiento
+sobrescritura
+Acciones de la página
+Tu´un jie´e nuu ya´a
+Información jiee página - { $website }
+Página ntu nchuva'a
+Ke'i página…
+Código vaji yata nuu ya´a
+Páginas nchuva´a { -pocket-brand-name }
+Estilo de página
+Pestañas de página
+Chisó iin ka̱a̱
+Ntu nkuvi chunta´an.
+Pakistán
+Palau
+Pali
+Atolón Palmira
+Panamá
+panel
+{ pane-general-title }
+{ pane-home-title }
+{ pane-privacy-title }
+{ pane-search-title }
+{ pane-sync-title }
+{ pane-sync-title2 }
+Papúa Nueva Guinea
+Islas Paracelso
+párrafo
+Paraguay
+Sava página ya´a ntu iyo vatu (kua da tutu nátava).
+Sava página ya´a ntu iyo vatu (kua daa tutu nátava).
+Pashto
+passwdtxt
+Contraseña
+Error saa kuvinu sama contraseña
+Nu tetiñu da contraseñas
+Da contraseña
+¡Nchuva'a contraseña!
+Ntava yu´uda contraseñas a xiin nsakui´inada nuu web ya´a nuu nɨ ´ɨ ichi nnaxi´ñanu datos nuu kajie´e sesión.
+Sama contraseña noo´o saa kuvi koo va´a cuenta.
+texto de contraseña
+Tee iin URL...
+Tee je & kuán´án
+Tee (%S)
+Tee & Nánuku
+Siankuiñɨ
+Siankuiñu
+Da nchuna
+íyo iin a sá´á ntu kuvi síne página ya´a.
+PDF.js v version (build: build )
+Peer intentó un handshake al viejo estilo (potencialmente vulnerable).
+{ $percent }%
+{ $percentage }%
+{ $percentageResolved } % nsá´á
+Sa'a vii HTML, CSS ji JavaScript nuu web noo'o ji ka̱a̱ kua inspector ji depurador.
+Sá'á handshake de TLS %1$S …
+Periodo de validez
+Permisos
+Persa
+Noo'o
+Sá´á vii { -brand-short-name } ji iin tema.
+Perú
+Tii
+ángfas
+ángulo de fase
+Filipinas
+Ntu nnani´i frase
+Picture-in-Picture
+PICTURE-IN-PICTURE
+Ícono de picture-in-picture
+Función picture-in-picture xine'e tutu kana ji iin ventana nava sa kuvi kune'yanu sa satiñunu nu da inka sukua.
+Anclar
+Ping
+Lukun
+Chiso sukua
+Fijar esta pestaña
+Islas Pitcairn
+Planet Mozilla
+Reproducir contenido controlado por DRM
+Velocidad de reproducción
+Naja ñama kajie´e
+Kune´ya, íyo vatu URL je nachu´un tuku.
+Nejika, kajinu ya´a de kuvinu kɨ´ɨnu.
+Kune'ya, ka̱a̱ nánuku nkaji nasɨ je kaka.
+Chu´un, iin correo vatu.
+Nejika, chu´unu iin URL.
+Nejika chu´unu iin tu´un vatu.
+Nejika chu´unu iin nuu vatu
+Kuamani ini noo´o je, chu´un contraseña kuña´nu saa kutuvi da nuu kajie´e sesión nchuva´a ji contraseñas
+Kuamani ini noo´o je, chu´un contraseña kuña´nu saa kutuvi da nuu kajie´e sesión ji contraseñas nchuva´a
+Nejika, chu´unu ini ya´a
+Kua'a permisos nu { -brand-short-name }
+Chu´un vatu a jitau´u ya´a.
+Nejika, koo inu ji tu´un: %S.
+Kaji iin archivo.
+Kaji, iin objeto nuu lista.
+Nejika, kajinu iin vatu.
+Uvi da tu´un iyo vatu kuvi %S y %S.
+Nejika, kakjinu iin ka´nuka nuu ya´a %S.
+Nejika, kakjinu iin valor lulika nuu ya´a %S.
+Nejika, kajinu iin da ya´a
+De kuvinuu, Kaji nei da ya´a kutuvi de nsinenuu kaa ya’a:
+Nejika sa´a lulinu ya´a %S (ntañu´u ni´inu %S tu´un).
+Kuamani ini noo´o je kajie´e sesión tuku { $email }
+{[ plural(limit) ]}
+{[ plural(total) ]}
+Pocket
+Polonia
+Errores de la política
+Sivɨ política
+Naja íyo ya´vi política
+Polaco
+Tu'un vii:
+Port
+Formato de Documento Portátil (PDF)
+Portugal
+Portugués
+Posición:
+POST
+Depurador JavaScript ji soporte nuu framework noo'o. { features-learn-more }
+Tu´un tu´va íyo tiñu
+Preferencias
+Preferencias...
+kauxin
+kuaxin
+Kuaxín Tab sa nánuku ji { $engine }
+presub
+presubíndice
+presuperíndice
+Kachi sa da servicios accesibilidad kivɨ nu ka̱a̱ nánuku
+Nkua´a kivɨ nuu botón nnaku´u.
+Nkua´a { -brand-short-name } sá´á estudios.
+Nsá´á naxi´ña ka̱a̱ nánuku.
+Vista previa
+Kune'ya nakja kino { -brand-short-name }
+Página yata
+Nátava
+Nátava…
+Iyo iin tixi nuu ka̱a̱ nátava
+Natava marco...
+Natava naja kino
+Nátava selección
+Natava página ya´a
+Natava página ya´a…(%S)
+Nátava ji JSON
+Privacidad je historial
+Tu´un xitu a nejika kumio
+Tutu xítu
+Tu´un xitu a kumiji noo´o
+Protecciones de privacidad
+Privacidad ji seguridad
+(Nánuku yu´u)
+Navegación yu´u
+Nánuku yu'u xina historial nnákunu ji navegación sa kino yu'u nuu inka ñivɨ kuvi ni'i ka̱a̱ ya'a.
+A nánuku yu´u ntu chiyu´u noo´o nuu Internet.
+Ñivɨ tatu noo´o ji Internet kuvi kune´ya da tutu ne´yanu je nánukunu nuu Internet.
+Privado por diseño
+Ntu nkuvi síne página ya´a
+De kaka:
+Kaka nuu sukua
+Kaka ji precaución
+Procesos
+A íyo perfil
+Rendimiento del perfil
+Perfilador
+{ -profiler-brand-name }
+progress %
+barra da progreso
+barra de progreso
+Propiedades
+página da propiedades
+Proporcional
+Protección antirrastreo
+Protecciones a la vista
+Panel de protecciones
+Panel de protección
+Kumi noo´o nuu ka̱a̱ nita
+Xituvi da sugerencias a nánuku
+Proxy DNS saa ni´inu SOCKS v5
+Puerto Rico
+Punjabi
+Li´i
+Push
+Servicio Push
+q
+Q
+Qatar
+Quechua
+Modo de compatibilidad
+Kene %1$S (%2$S)
+Kene { -brand-shorter-name }
+r
+rad
+radical
+botón de radio
+Botones de radio
+elemento de menú radio
+elemento de menú natiñu radio
+Nka'vi %1$Su0020
+Ka´vi je teso´o ntaka nuu
+Ka´vi jee sama a ta´a ininu
+Ka´vi je sama náke´i ka̱a̱ nánuku
+Ka´vi je nake´i nánuku yu´u
+Vista ka'vi
+Lista ka'vi (de Edge)
+Lista ka'vi (de Safari)
+ntu xini a ka´vi
+Ka'vi promesa da nuu'u
+Ka´vi tu´un kene jíía
+Ka´vi tu´un kuaiyo da pestañas nune
+Ka'vi kua vaji
+Da a skuata nsá´á
+Da nnánuku vitan
+A ta´a ini noo´o skuata ntee
+Pestañas nnakasɨ ntañu´u
+Pestañas skuata nnakasɨ
+Ventanas skuata nnakasɨ
+Recomendación
+A kachi { $provider }
+Extensión kuvi ni´inu
+Característica recomendada
+Kachi da ka̱a̱ chunta'an sa jikanu
+Kachi da funciones sa jikanu
+Nakɨvu tuku %S
+Nakɨvu tuku { -brand-product-name }...
+Nakivɨ tuku cuenta Firefox
+Nakɨvu tuku nuu %S
+Nakɨvu tuku { -sync-brand-short-name }...
+Nakɨvu tuku nuu &syncBrand.shortName.label;
+Nakɨvu tuku nuu &syncBrand.shortName.label;…
+Teku kue´e
+Nate tukuma
+Nuu referencia:
+Nasá´á { -brand-short-name }
+Naxi'ña da ka̱a̱
+Nachu´un página je nakajie´e tuku.
+región
+ñuu
+Registrando
+Nachu'un tuku
+Nachu'un tuku página ya'a (%S)
+Nachu'un tuku marco
+recargando
+Nachu'un tuku página
+Nachu´un tuku pestaña nkaji
+Nachu´un tuku pestañas nkaji
+Nachu'un tuku pestaña
+Naku'u historial nnánuku ji nxinuu
+Nasku'u historial
+Naku´u nnánuku ji formularios.
+ku̱na̱´an nuu'u nkajini ya´a
+XUL jíká
+Xina %1$S nee %2$S?
+Xina cuenta
+¿Xina nu kajie´e sesión { $count }?
+¿Xina { $count } nu kajie´e sesión ntaka da ka̱a̱?
+Xita kuaiyo nu kajie´e sesión...
+Xita kuaiyo a tuvi
+Sna kuaiyo nuu Web
+Xita a ta´a ini noo´o
+Xita menú ta'an ini noo'o nu barra ka̱a̱
+Xina excepción
+Xina extensión
+Xináan archivo
+Xita archivo
+Xina archivo a xíín kua'a xinuun
+Xinama barra da nuu
+Xita nuu historial
+Xita da barra ka̱a̱
+Xita página
+Xita %S
+Sna sección
+Xita da nkaji
+Xina a ta´a ini noo´o ya´a
+¿Xina marcador?
+Xina kajie´e sesión ya´a?
+Sna nuu Web
+De xita cookies ji datos da nuu kuvi nakasɨ da sesiones teku.
+¿A mana kuvinu sá´ánu ya'a?
+Modo de renderizado:
+Síne tuku ji contenedor
+Kachi jie´e iin nuu ntu íyo tiñu
+Kachi jie´e iin tixi
+Kachi de pestañas íyo nuu a uvi plano
+Kachi de sitio ya´a kuvi sakui´ina...
+¡Nuu ya´a nkachida a kuvi sá´á xeen!
+¡Nuu ya´a nkachida a kumi software ntu íyo va´a!
+Chu'un kuachi ka̱a̱ chunta'an
+Nchu'un íchi.
+¡Kuta'vi!
+Kachi de íyo iin tixi ji nuu ya´a
+Kachi de ntu iyo va´a
+Taji versiones ji inglés páginas web kue´eka privacidad
+nejika
+Algoritmo jiniñu´u ntu nkuvi ni´i.
+Nachu´un ichí tuku
+Chu'un íchi verificación íchika
+Niko kua íyó
+Nate nivel zoom (%S)
+Nasá'á da filtraciones
+Nasa'a da inka filtraciones nu { -monitor-brand-short-name }.
+Recursos:
+Kua diseño responsivo
+Nákajie´e
+Nakajie´e
+Nakajie´e { -brand-short-name }
+Nakajie´e { -brand-short-name } ntañu´u
+Nakajie´e { -brand-short-name } sa kuvi kino a nsama
+Nakajie´e...
+Nakajie'e inka ichi
+Nejika nakajie´e tuku
+Nakajie´e %S
+Nakajie´e kutuvi a jíía { -brand-shorter-name }
+Nakajie´e saa chu´un a jíía { -brand-shorter-name }.
+Nakajie´e sa chu'un a jíía .
+Nakaji´e ji da nachisó-kúmani na´va...
+Nakaji´e ji da a nachisó-kúmani na´va…
+Nakaji´e ji da nachisó kúmani na´va
+Nate tuku kuaíyo da pestañas ntu íyo vatu
+Nate kuaiyo da sukua
+Naa síne kuaíyo da ventana
+Natee kuaiyo da ventanas & pestañas
+Natee tuku predeterminados
+Nateema kua vaji
+Na tee tuku ka̱a̱ nánuku kua vaji
+Nate chuve
+Natee sani da a ni´inu
+Nate tuku sesión yata
+Natee tuku sesión
+Natee sesión
+Nate tuku pestaña
+Kajie´e tuku
+Nasá´á tuku
+Xinuun tuku
+Reunión
+Xituvi contraseña nchuva'a
+RGB(A)
+rght
+Rhaeto-Romanic
+kuá´á
+Kuaxin clic kuá´á a xiin staka kutuvi historial
+Kuaxin kuá´á a xiin staka kutuvi historial
+rndbox
+Kuvi kunta´a va´ao ji da robots.
+Da robots jinida nantiñu a ntu jinio a kuvio ñivɨ
+Da robots kumi daja iin su´ma ka̱a̱ xiñu je nkuvi kayɨ´ɨ.
+Da robots nkuvi sá´á xeen iin ñivɨ.
+Rol
+Rumanía
+Rumano
+raíz
+índice raíz
+yatun tilu
+fila
+xini fila\u0020
+xini fila
+Fila %S
+En ejecución
+Kunu %S
+Rusia
+Ruso
+Ruanda
+s
+u
+%S
+%S×
+%S%%
+%S…
+%S ntee
+Safari
+¡Kaka je kumidani noo'o!
+San Bartolomé
+Santa Elena, Ascensión y Tristán de Acuña
+Saint Kitts y Nevis
+Santa Lucía
+San Martín
+San Pedro y Miquelón
+San Vicente y las Granadinas
+%S a íyo.\n¿A kuvinu sama ya´a?
+sameSite
+Samoa
+Samoano
+Sango
+San Marino
+Sánscrito
+Sans-serif
+Sans Serif
+San Tome y Príncipe
+%S (ka̱a̱)
+Sardo
+Arabia Saudí
+Chuva´a
+&Chuva´a
+Chuva'a about:webrtc kua
+Chuva´a iin tutu nátava página ya´a
+Chuva´a kua...
+Chuva´a nasun kua...
+Chuva´a nsama
+Tutu crédito nchuva´a
+Historial da formularios nchuva'a
+Nuu kajie´e sesión nchuva´a
+Da nuu kajie´e sesión ji contraseñas nchuva'a
+Da contraseñas nchuva'a
+Chuva'a nu %1$S
+¡Nchuva'a nu biblioteca!
+Nchuva´a nuu Pocket
+Chuva´a archivo
+Chuva´a tutu nuu
+Chuva´a archivos nuu { $service-name }
+Chuva´a marco kua…
+Chuva'a kuaiyo página
+Chuva´a tutu nátava
+Chisó tutu nátava kua
+Chuva´a tutu nátava kua…
+Chuva´a vínculo kua...
+Chuva´a enlace nuu Pocket
+Chuva´a enlace nuu { -pocket-brand-name }
+Chuva´a página
+Chuva´a kua…
+Chuva´a página nuu Pocket
+Chuva´a página nuu { -pocket-brand-name }
+Chuva'a contraseñas
+Chuva´a captura kua...
+Chuva´a Tema
+Chuva'a da tu'un jiniñu'unu { -pocket-brand-name } je chu'un mikinu ji tu'un ka'vi vii.
+Chuva´a página ya´a (%S)
+Chuva´a nuu Pocket
+Chuva´a nátava káná kua...
+Chuva´a visible
+Chuva'a tu'un kuvinu koo de ntu íyo conexión jí { -pocket-brand-name }.
+Ka'vi, teso'o je kune'ya a kuninu, ntaka ichí kuvinu.
+%S B
+scale %
+Escala
+Escalado (%S%%)
+%S (ka̱a̱ nátava)
+%S (ka̱a̱ natava ji aplicación)
+%S (ka̱a̱ natava ji micrófono)
+%S (ka̱a̱ natva ji pantalla)
+%S (ka̱a̱ natva ji pestaña)
+%S (ka̱a̱ natava ji pestaña de audio)
+%S (ka̱a̱ natva ji ventana)
+%S (ka̱a̱ natava, micrófono ji aplicación)
+%S (ka̱a̱ natava, micrófono ji pantalla)
+%S (ka̱a̱ natava, micrófono ji pestaña)
+%S (ka̱a̱ natava, micrófono ji ventana)
+%S (ka̱a̱ natava, pestaña de audio ji aplicación)
+%S (ka̱a̱ natava, pestaña de audio ji pantalla)
+%S (ka̱a̱ natava, pestaña de audio ji pestaña)
+%S (ka̱a̱ natava, pestaña de audio ji ventana)
+Alcance
+Gaélico escocés
+Ka̱a̱ ka´vi pantalla nuu kajie´e
+Ka̱a̱ ka´vi pantalla nñankuiñɨ
+Pantalla %S
+Tutu nnátava
+guionizado
+Script: %S
+Da scripts ntu kuvi nakasɨ da ventanas ntu sinema nee nuu iin script.
+barra desplazamiento
+nánuku
+Nánuku:
+Nánuku “%2$S” nuu %1$S
+Nuu nánuku
+Nánuku a ta´a ini noo´o
+Nànuku a nxinuun
+Nánuku ji { $engine } barra nuu
+Sivɨ ka̱a̱ nánuku
+Da ka̱a̱ nánuku
+Da nnánuku
+Nánuku tipos archivos a xíín aplicaciones
+Nánuku kue´e tu´un...
+Nánuku %S ji:
+Nánuku tu'un sa kajie'enu teenu
+Nánuku historial
+Nánuku nu historial
+Nánuku HTML
+Nánuku nuu ventana yu´u
+Nánuku nuu iin ventana yu´u
+Nánuku tu´un...
+Nánuku nuu iin sukua jíía
+Nánuku nuu iin pestaña jíía
+Nánuku nuu kajie´e sesión
+Nánuku a xíín chu´un iin nuu
+Sivɨ nánuku
+Nánuku consulta
+Nánuku resultados
+Nánuku %S
+Atajos nnánukunu
+Atajos nánuku
+Nánuku sugerencias
+Nánuku pestañas sincronizadas
+Nánuku sukua
+Nánuku pestañas
+nánuku campo tu´un
+Nánuku nuu Web
+Nánuku %S nu web
+Nánuku sitios
+Nánuku ji %S
+Nánuku ji { $engine }
+Nánuku ji { $engine } barra da nuu
+Nánuku ji { $engine } nuu iin ventana yu´u
+Nánuku ji { $name } a xíín chu'un iin nuu
+Nánuku ji %S nuu iin ventana yu´u
+Nánuku ji %S a xíín chu'un iin nuu
+Segundos
+sección
+Conexión vatu
+Ntu nkuvi sá´á conexión vatu
+Chuva'a je sa sincronizar contraseñas nu ntaka da ka̱a̱ kumi noo'o.
+Chuva'a va'a contraseñas je koo nuu ntaka da ka̱a̱ kumi noo'o.
+Kumiji noo´o
+Ka̱a̱ seguridad...
+Kune´ya kuaíyo
+Kune´ya nakuvi
+Kune´ya naja satiñu
+Kune´ya protecciones
+Kune´ya a jíía íyo.
+Kaji iin contenedor nu ntaka pestaña
+Kaji iin carpeta nuu chuva´a da tutu nátava
+Kaji iin tu´un tee...
+Kaji kuaiyo
+Kaji kuaiyo da pestañas
+Kaji Kino pestaña nuu menú.
+nkaji
+Kaji elemento #%S
+Kaji iin ka̱a̱ auxiliar
+Kaji archivo manifest.json a xíín .xpi/.zip
+Kaji iin automáticamente
+Kaji perfil
+Kaji acceso directo ya´a sa nani´inu ñama da a jiniñu´unu.
+Kaji da elementos kuvi nasia´a:
+Kaji ventana a xíín pantalla
+Chu´un íchi
+Send
+Chu´un ichi tutu kachi ntu íyo vatu saa kuvi nasá´á ya´a.
+Chu´un ichi tutu kachi ntu íyo vatu saa kuvi nake´i ya´a.
+Chu´un íchi reporte
+Chu'un ichí petición %1$S…
+Chu´un íchi enlace nuu ka̱a̱-nu
+Chu´un íchi enlace nuu ka̱a̱
+Chu´un ichi página nuu ka̱a̱-nu
+Chu´un ichi página nuu ka̱a
+Chu'un íchi { $tabCount } da sukua nu ka̱a̱
+Chu'un íchi { $tabCount } da su̱ku̱a nu ka̱a̱
+Chu´un ichi nuu ntaka ka̱a̱
+Senegal
+Nchuíchí!
+Stasava da etiquetas ji comas (,)
+stasava
+separador
+Da stasava
+Serbia
+Serbio
+Serif
+Servicios
+La inspección de Service Worker ntañu'u íyo deshabilitada para multiproceso { -brand-shorter-name }
+Service Workers
+Tee kua predeterminado
+Tee tuku ka̱a̱ nánuku kua vaji
+Tee ka̱a̱ nánuku kua vaji
+Tee kua ka̱a̱ nánuku xinañu´u nuu da ventanas yu´u
+Tee kua fondo escritorio....
+Tee xi´ñe nuu Facebook
+Tee Cookies
+Tee kua fondo escritorio
+Kaji tutu xina ñu'un
+Tee tu´un xitu nuu WebExtensions kuvi kivɨ ji chrome.storage.managed.
+Ke´i
+Nachu’un-nákeii
+Nake´i
+Ke´i...
+Da ke´i...
+Ke´i - Permisos ka̱a̱ natva
+Ke'i - Permisos nuu iñinu ntañu'u
+Ke´i - Permisos ka̱a̱ micrófono
+Ke´i - Permisos notificación
+Ke´i - Permisos Realidad Aumentada
+Ke'i
+Ke´i { -sync-brand-short-name }…
+Ke´í &syncBrand.shortName.label;…
+Seychelles
+%S_files
+%S GB
+Kua´a ya´a
+Kua´a
+Shared Workers
+Kua´a yu´u PDF ya´a
+%S nsa actualizar.
+Noo´o nejika kua´a jia´a a jíía vitan ndea chu´un versión actualizada.
+A xiin kaji “Ntuvi” jee kino versión a íyo ntañu´u da ka̱a̱ chunta´an.
+Icono de escudo
+Mayús.
+Shift+CmdOrCtrl+F
+Shift+CmdOrCtrl+G
+Shift-Ctrl-Space
+Shift+F11
+Shona
+A xíko
+Ka̱a̱ ke´en
+Atajos
+Da acceso ñama
+Ntɨɨn captura
+Kutúvi
+Kune'ya tu'un nava jie da contraseña nu da nuu web ntu vatu
+Kune´yá kuaiyo
+Kune’yá kuaiyo
+Xituvi kuaiyo a ta´a ini noo´o
+Xituvi kuaiyo da nxinuun
+Tuvi kuaiyo sɨ´ɨ
+Xituvi kuaiyo da pestañas
+Xituvi kue'eka sukua nuu ka̱a̱ ya'a
+Xituvi kuaiyo da etiquetas

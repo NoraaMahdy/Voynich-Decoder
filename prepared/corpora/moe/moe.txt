@@ -1,0 +1,90 @@
+Peik = un
+Nish = deux
+Nisht = trois
+Neu = quatre
+Patetat = cinq
+Kutasht = six
+Nishuasht = sept
+Nishuaush = huit
+Peikushteu = neuf
+Peikunnu = dix
+Peikunnu ashu peik = onze
+Peikunnu ashu nish = douze
+Peikunnu ashu nisht = treize
+Peikunnu ashu neu = quatorze
+Peikunnu ashu patetat = quinze
+Nishunnu = vingt
+Nishtunnu = trente
+Neunnu = quarante
+Patetat-tatunnu = cinquante
+Kutuasht-tatunnu = soixante
+Nishuasht-tatunnu = soixante-dix
+Nishuaush-tatunnu= quatre-vingt-dix
+Peikushteu-tatunnu= cent
+Peikutshishemitashumitannu= mille
+Peikunnuetshishemitashumitannu= dix-mille
+Peik neminiau= un million
+
+Bienvenue sur la test-Wikipédia en innu-aimun. Pour créer une page, ajoutez le titre après "Wp/moe/" dans la boîte ci-dessous.
+type      = create
+width     = 40
+bgcolor   = #ffffff
+buttonlabel= Créer un nouvel article
+preload   = Template:Wp/moe/Standard content for new page
+editintro = Template:Instructions
+default   = Wp/moe/
+Articles récents écrits en innu-aimun :
+Atishauiana
+Atshakash
+Atshitashuna
+Maikan
+Mitshishu
+Pishimuat
+Tshishtekaikan
+Utsheu
+16 juillet 2017 : le test-projet de Wikipédia en innu-aimun est créé dans l'Incubateur de Wikimédia et le premier article est Pishimuat, rédigé par .
+
+Kuei ! Kuei !   « Ińnu-aimun, eukuan an iapatak ushkat tshetshi shutshishimakak ińnu-aitun, tshetshi mińikuiakᵘ, tshetshi matinuemituiakᵘ mak tshetshi ashu-patshitinamakᵘ ne tshisseńitamun aianishkat auassat tshe pet petuteht. Neńu tshe nishtuapamitishut auen mak tshe mitshiminak utińnu-aitun, eukuan auen ka kanueńitak utińnu-aimun. »    — Ka mamuituht Ushkat ka taht Ińnuat
+
+Ce tutoriel montre comment ajouter la traduction en innu-aimun sur la page d'un mot en français dans le  (dictionnaire collaboratif de Wikimédia).
+
+Eukuan eshinikateti atishauiana (mushuau-aimun : atishkauikana) :
+Kauapat
+Kakashteuat
+Kamikuat
+Kauishauat
+Kashipekut
+Kaishkuteusht
+Katshishtemauaput
+Kaiapitshiminet
+Kamitshinanushit
+Kauapińuat
+Kauapi-tshishtemauaput
+Kautushi-mikuat
+Kauapi-shipekut
+Kauasheshkunat
+
+Eukuan eshinikatakaniht pishimuat :
+Tshishe-pishimᵘ
+Epishiminishkueu
+Uinashku-pishimᵘ
+Shiship-pishimᵘ
+Nissi-pishimᵘ
+Uapikun-pishimᵘ
+Shetan-pishimᵘ
+Upau-pishimᵘ
+Ushkau-pishimᵘ
+Uashtessiu-pishimᵘ
+Takuatshi-pishimᵘ
+Pishimuss
+
+Pińeshish an shakuekanish (PESS: kautshishtunitshesht; Tachycineta bicolor kie ma Tachycineta ssp.).
+
+Peikuminashtakan tshishikua :
+Minashtakan
+Ushkat-atushkan
+Nishu-tshishikau
+Tetau-tshishikau
+Neu-tshishikau
+Namesh-muakanu
+Mashten-atushkan
