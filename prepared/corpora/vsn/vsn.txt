@@ -1,0 +1,703 @@
+A reference is assembled consisting of
+- a pragmatic abbreviation of the title: Ṛgveda-Saṃhitā = RV,
+- the number of the maṇḍala in arabic numerals,
+- the number of the sūkta in arabic numerals,
+- the number of the verse in arabic numerals.
+ṛgveda-saṁhitā
+maṇḍala 1
+agnim īḻe purohitaṁ yajñasya devam ṛtvijam |
+hotāraṁ ratnadhātamam || RV_1,001.01
+agniḥ pūrvebhir ṛṣibhir īḍyo nūtanair uta |
+sa devām̐ eha vakṣati || RV_1,001.02
+agninā rayim aśnavat poṣam eva dive-dive |
+yaśasaṁ vīravattamam || RV_1,001.03
+agne yaṁ yajñam adhvaraṁ viśvataḥ paribhūr asi |
+sa id deveṣu gacchati || RV_1,001.04
+agnir hotā kavikratuḥ satyaś citraśravastamaḥ |
+devo devebhir ā gamat || RV_1,001.05
+yad aṅga dāśuṣe tvam agne bhadraṁ kariṣyasi |
+tavet tat satyam aṅgiraḥ || RV_1,001.06
+upa tvāgne dive-dive doṣāvastar dhiyā vayam |
+namo bharanta emasi || RV_1,001.07
+rājantam adhvarāṇāṁ gopām ṛtasya dīdivim |
+vardhamānaṁ sve dame || RV_1,001.08
+sa naḥ piteva sūnave 'gne sūpāyano bhava |
+sacasvā naḥ svastaye || RV_1,001.09
+vāyav ā yāhi darśateme somā araṁkṛtāḥ |
+teṣām pāhi śrudhī havam || RV_1,002.01
+vāya ukthebhir jarante tvām acchā jaritāraḥ |
+sutasomā aharvidaḥ || RV_1,002.02
+vāyo tava prapṛñcatī dhenā jigāti dāśuṣe |
+urūcī somapītaye || RV_1,002.03
+indravāyū ime sutā upa prayobhir ā gatam |
+indavo vām uśanti hi || RV_1,002.04
+vāyav indraś ca cetathaḥ sutānāṁ vājinīvasū |
+tāv ā yātam upa dravat || RV_1,002.05
+vāyav indraś ca sunvata ā yātam upa niṣkṛtam |
+makṣv i1tthā dhiyā narā || RV_1,002.06
+mitraṁ huve pūtadakṣaṁ varuṇaṁ ca riśādasam |
+dhiyaṁ ghṛtācīṁ sādhantā || RV_1,002.07
+ṛtena mitrāvaruṇāv ṛtāvṛdhāv ṛtaspṛśā |
+kratum bṛhantam āśāthe || RV_1,002.08
+kavī no mitrāvaruṇā tuvijātā urukṣayā |
+dakṣaṁ dadhāte apasam || RV_1,002.09
+aśvinā yajvarīr iṣo dravatpāṇī śubhas patī |
+purubhujā canasyatam || RV_1,003.01
+aśvinā purudaṁsasā narā śavīrayā dhiyā |
+dhiṣṇyā vanataṁ giraḥ || RV_1,003.02
+dasrā yuvākavaḥ sutā nāsatyā vṛktabarhiṣaḥ |
+ā yātaṁ rudravartanī || RV_1,003.03
+indrā yāhi citrabhāno sutā ime tvāyavaḥ |
+aṇvībhis tanā pūtāsaḥ || RV_1,003.04
+indrā yāhi dhiyeṣito viprajūtaḥ sutāvataḥ |
+upa brahmāṇi vāghataḥ || RV_1,003.05
+indrā yāhi tūtujāna upa brahmāṇi harivaḥ |
+sute dadhiṣva naś canaḥ || RV_1,003.06
+omāsaś carṣaṇīdhṛto viśve devāsa ā gata |
+dāśvāṁso dāśuṣaḥ sutam || RV_1,003.07
+viśve devāso apturaḥ sutam ā ganta tūrṇayaḥ |
+usrā iva svasarāṇi || RV_1,003.08
+viśve devāso asridha ehimāyāso adruhaḥ |
+medhaṁ juṣanta vahnayaḥ || RV_1,003.09
+pāvakā naḥ sarasvatī vājebhir vājinīvatī |
+yajñaṁ vaṣṭu dhiyāvasuḥ || RV_1,003.10
+codayitrī sūnṛtānāṁ cetantī sumatīnām |
+yajñaṁ dadhe sarasvatī || RV_1,003.11
+maho arṇaḥ sarasvatī pra cetayati ketunā |
+dhiyo viśvā vi rājati || RV_1,003.12
+surūpakṛtnum ūtaye sudughām iva goduhe |
+juhūmasi dyavi-dyavi || RV_1,004.01
+upa naḥ savanā gahi somasya somapāḥ piba |
+godā id revato madaḥ || RV_1,004.02
+athā te antamānāṁ vidyāma sumatīnām |
+mā no ati khya ā gahi || RV_1,004.03
+parehi vigram astṛtam indram pṛcchā vipaścitam |
+yas te sakhibhya ā varam || RV_1,004.04
+uta bruvantu no nido nir anyataś cid ārata |
+dadhānā indra id duvaḥ || RV_1,004.05
+uta naḥ subhagām̐ arir voceyur dasma kṛṣṭayaḥ |
+syāmed indrasya śarmaṇi || RV_1,004.06
+em āśum āśave bhara yajñaśriyaṁ nṛmādanam |
+patayan mandayatsakham || RV_1,004.07
+asya pītvā śatakrato ghano vṛtrāṇām abhavaḥ |
+prāvo vājeṣu vājinam || RV_1,004.08
+taṁ tvā vājeṣu vājinaṁ vājayāmaḥ śatakrato |
+dhanānām indra sātaye || RV_1,004.09
+yo rāyo3 'vanir mahān supāraḥ sunvataḥ sakhā |
+tasmā indrāya gāyata || RV_1,004.10
+ā tv etā ni ṣīdatendram abhi pra gāyata |
+sakhāyaḥ stomavāhasaḥ || RV_1,005.01
+purūtamam purūṇām īśānaṁ vāryāṇām |
+indraṁ some sacā sute || RV_1,005.02
+sa ghā no yoga ā bhuvat sa rāye sa puraṁdhyām |
+gamad vājebhir ā sa naḥ || RV_1,005.03
+yasya saṁsthe na vṛṇvate harī samatsu śatravaḥ |
+tasmā indrāya gāyata || RV_1,005.04
+sutapāvne sutā ime śucayo yanti vītaye |
+somāso dadhyāśiraḥ || RV_1,005.05
+tvaṁ sutasya pītaye sadyo vṛddho ajāyathāḥ |
+indra jyaiṣṭhyāya sukrato || RV_1,005.06
+ā tvā viśantv āśavaḥ somāsa indra girvaṇaḥ |
+śaṁ te santu pracetase || RV_1,005.07
+tvāṁ stomā avīvṛdhan tvām ukthā śatakrato |
+tvāṁ vardhantu no giraḥ || RV_1,005.08
+akṣitotiḥ saned imaṁ vājam indraḥ sahasriṇam |
+yasmin viśvāni pauṁsyā || RV_1,005.09
+mā no martā abhi druhan tanūnām indra girvaṇaḥ |
+īśāno yavayā vadham || RV_1,005.10
+yuñjanti bradhnam aruṣaṁ carantam pari tasthuṣaḥ |
+rocante rocanā divi || RV_1,006.01
+yuñjanty asya kāmyā harī vipakṣasā rathe |
+śoṇā dhṛṣṇū nṛvāhasā || RV_1,006.02
+ketuṁ kṛṇvann aketave peśo maryā apeśase |
+sam uṣadbhir ajāyathāḥ || RV_1,006.03
+ād aha svadhām anu punar garbhatvam erire |
+dadhānā nāma yajñiyam || RV_1,006.04
+vīḻu cid ārujatnubhir guhā cid indra vahnibhiḥ |
+avinda usriyā anu || RV_1,006.05
+devayanto yathā matim acchā vidadvasuṁ giraḥ |
+mahām anūṣata śrutam || RV_1,006.06
+indreṇa saṁ hi dṛkṣase saṁjagmāno abibhyuṣā |
+mandū samānavarcasā || RV_1,006.07
+anavadyair abhidyubhir makhaḥ sahasvad arcati |
+gaṇair indrasya kāmyaiḥ || RV_1,006.08
+ataḥ parijmann ā gahi divo vā rocanād adhi |
+sam asminn ṛñjate giraḥ || RV_1,006.09
+ito vā sātim īmahe divo vā pārthivād adhi |
+indram maho vā rajasaḥ || RV_1,006.10
+indram id gāthino bṛhad indram arkebhir arkiṇaḥ |
+indraṁ vāṇīr anūṣata || RV_1,007.01
+indra id dharyoḥ sacā sammiśla ā vacoyujā |
+indro vajrī hiraṇyayaḥ || RV_1,007.02
+indro dīrghāya cakṣasa ā sūryaṁ rohayad divi |
+vi gobhir adrim airayat || RV_1,007.03
+indra vājeṣu no 'va sahasrapradhaneṣu ca |
+ugra ugrābhir ūtibhiḥ || RV_1,007.04
+indraṁ vayam mahādhana indram arbhe havāmahe |
+yujaṁ vṛtreṣu vajriṇam || RV_1,007.05
+sa no vṛṣann amuṁ caruṁ satrādāvann apā vṛdhi |
+asmabhyam apratiṣkutaḥ || RV_1,007.06
+tuñje-tuñje ya uttare stomā indrasya vajriṇaḥ |
+na vindhe asya suṣṭutim || RV_1,007.07
+vṛṣā yūtheva vaṁsagaḥ kṛṣṭīr iyarty ojasā |
+īśāno apratiṣkutaḥ || RV_1,007.08
+ya ekaś carṣaṇīnāṁ vasūnām irajyati |
+indraḥ pañca kṣitīnām || RV_1,007.09
+indraṁ vo viśvatas pari havāmahe janebhyaḥ |
+asmākam astu kevalaḥ || RV_1,007.10
+endra sānasiṁ rayiṁ sajitvānaṁ sadāsaham |
+varṣiṣṭham ūtaye bhara || RV_1,008.01
+ni yena muṣṭihatyayā ni vṛtrā ruṇadhāmahai |
+tvotāso ny arvatā || RV_1,008.02
+indra tvotāsa ā vayaṁ vajraṁ ghanā dadīmahi |
+jayema saṁ yudhi spṛdhaḥ || RV_1,008.03
+vayaṁ śūrebhir astṛbhir indra tvayā yujā vayam |
+sāsahyāma pṛtanyataḥ || RV_1,008.04
+mahām̐ indraḥ paraś ca nu mahitvam astu vajriṇe |
+dyaur na prathinā śavaḥ || RV_1,008.05
+samohe vā ya āśata naras tokasya sanitau |
+viprāso vā dhiyāyavaḥ || RV_1,008.06
+yaḥ kukṣiḥ somapātamaḥ samudra iva pinvate |
+urvīr āpo na kākudaḥ || RV_1,008.07
+evā hy asya sūnṛtā virapśī gomatī mahī |
+pakvā śākhā na dāśuṣe || RV_1,008.08
+evā hi te vibhūtaya ūtaya indra māvate |
+sadyaś cit santi dāśuṣe || RV_1,008.09
+evā hy asya kāmyā stoma ukthaṁ ca śaṁsyā |
+indrāya somapītaye || RV_1,008.10
+indrehi matsy andhaso viśvebhiḥ somaparvabhiḥ |
+mahām̐ abhiṣṭir ojasā || RV_1,009.01
+em enaṁ sṛjatā sute mandim indrāya mandine |
+cakriṁ viśvāni cakraye || RV_1,009.02
+matsvā suśipra mandibhiḥ stomebhir viśvacarṣaṇe |
+sacaiṣu savaneṣv ā || RV_1,009.03
+asṛgram indra te giraḥ prati tvām ud ahāsata |
+ajoṣā vṛṣabham patim || RV_1,009.04
+saṁ codaya citram arvāg rādha indra vareṇyam |
+asad it te vibhu prabhu || RV_1,009.05
+asmān su tatra codayendra rāye rabhasvataḥ |
+tuvidyumna yaśasvataḥ || RV_1,009.06
+saṁ gomad indra vājavad asme pṛthu śravo bṛhat |
+viśvāyur dhehy akṣitam || RV_1,009.07
+asme dhehi śravo bṛhad dyumnaṁ sahasrasātamam |
+indra tā rathinīr iṣaḥ || RV_1,009.08
+vasor indraṁ vasupatiṁ gīrbhir gṛṇanta ṛgmiyam |
+homa gantāram ūtaye || RV_1,009.09
+sute-sute nyokase bṛhad bṛhata ed ariḥ |
+indrāya śūṣam arcati || RV_1,009.10
+gāyanti tvā gāyatriṇo 'rcanty arkam arkiṇaḥ |
+brahmāṇas tvā śatakrata ud vaṁśam iva yemire || RV_1,010.01
+yat sānoḥ sānum āruhad bhūry aspaṣṭa kartvam |
+tad indro arthaṁ cetati yūthena vṛṣṇir ejati || RV_1,010.02
+yukṣvā hi keśinā harī vṛṣaṇā kakṣyaprā |
+athā na indra somapā girām upaśrutiṁ cara || RV_1,010.03
+ehi stomām̐ abhi svarābhi gṛṇīhy ā ruva |
+brahma ca no vaso sacendra yajñaṁ ca vardhaya || RV_1,010.04
+uktham indrāya śaṁsyaṁ vardhanam puruniṣṣidhe |
+śakro yathā suteṣu ṇo rāraṇat sakhyeṣu ca || RV_1,010.05
+tam it sakhitva īmahe taṁ rāye taṁ suvīrye |
+sa śakra uta naḥ śakad indro vasu dayamānaḥ || RV_1,010.06
+suvivṛtaṁ sunirajam indra tvādātam id yaśaḥ |
+gavām apa vrajaṁ vṛdhi kṛṇuṣva rādho adrivaḥ || RV_1,010.07
+nahi tvā rodasī ubhe ṛghāyamāṇam invataḥ |
+jeṣaḥ svarvatīr apaḥ saṁ gā asmabhyaṁ dhūnuhi || RV_1,010.08
+āśrutkarṇa śrudhī havaṁ nū cid dadhiṣva me giraḥ |
+indra stomam imam mama kṛṣvā yujaś cid antaram || RV_1,010.09
+vidmā hi tvā vṛṣantamaṁ vājeṣu havanaśrutam |
+vṛṣantamasya hūmaha ūtiṁ sahasrasātamām || RV_1,010.10
+ā tū na indra kauśika mandasānaḥ sutam piba |
+navyam āyuḥ pra sū tira kṛdhī sahasrasām ṛṣim || RV_1,010.11
+pari tvā girvaṇo gira imā bhavantu viśvataḥ |
+vṛddhāyum anu vṛddhayo juṣṭā bhavantu juṣṭayaḥ || RV_1,010.12
+indraṁ viśvā avīvṛdhan samudravyacasaṁ giraḥ |
+rathītamaṁ rathīnāṁ vājānāṁ satpatim patim || RV_1,011.01
+sakhye ta indra vājino mā bhema śavasas pate |
+tvām abhi pra ṇonumo jetāram aparājitam || RV_1,011.02
+pūrvīr indrasya rātayo na vi dasyanty ūtayaḥ |
+yadī vājasya gomataḥ stotṛbhyo maṁhate magham || RV_1,011.03
+purām bhindur yuvā kavir amitaujā ajāyata |
+indro viśvasya karmaṇo dhartā vajrī puruṣṭutaḥ || RV_1,011.04
+tvaṁ valasya gomato 'pāvar adrivo bilam |
+tvāṁ devā abibhyuṣas tujyamānāsa āviṣuḥ || RV_1,011.05
+tavāhaṁ śūra rātibhiḥ praty āyaṁ sindhum āvadan |
+upātiṣṭhanta girvaṇo viduṣ ṭe tasya kāravaḥ || RV_1,011.06
+māyābhir indra māyinaṁ tvaṁ śuṣṇam avātiraḥ |
+viduṣ ṭe tasya medhirās teṣāṁ śravāṁsy ut tira || RV_1,011.07
+indram īśānam ojasābhi stomā anūṣata |
+sahasraṁ yasya rātaya uta vā santi bhūyasīḥ || RV_1,011.08
+agniṁ dūtaṁ vṛṇīmahe hotāraṁ viśvavedasam |
+asya yajñasya sukratum || RV_1,012.01
+agnim-agniṁ havīmabhiḥ sadā havanta viśpatim |
+havyavāham purupriyam || RV_1,012.02
+agne devām̐ ihā vaha jajñāno vṛktabarhiṣe |
+asi hotā na īḍyaḥ || RV_1,012.03
+tām̐ uśato vi bodhaya yad agne yāsi dūtyam |
+devair ā satsi barhiṣi || RV_1,012.04
+ghṛtāhavana dīdivaḥ prati ṣma riṣato daha |
+agne tvaṁ rakṣasvinaḥ || RV_1,012.05
+agnināgniḥ sam idhyate kavir gṛhapatir yuvā |
+havyavāḍ juhvāsyaḥ || RV_1,012.06
+kavim agnim upa stuhi satyadharmāṇam adhvare |
+devam amīvacātanam || RV_1,012.07
+yas tvām agne haviṣpatir dūtaṁ deva saparyati |
+tasya sma prāvitā bhava || RV_1,012.08
+yo agniṁ devavītaye haviṣmām̐ āvivāsati |
+tasmai pāvaka mṛḻaya || RV_1,012.09
+sa naḥ pāvaka dīdivo 'gne devām̐ ihā vaha |
+upa yajñaṁ haviś ca naḥ || RV_1,012.10
+sa naḥ stavāna ā bhara gāyatreṇa navīyasā |
+rayiṁ vīravatīm iṣam || RV_1,012.11
+agne śukreṇa śociṣā viśvābhir devahūtibhiḥ |
+imaṁ stomaṁ juṣasva naḥ || RV_1,012.12
+susamiddho na ā vaha devām̐ agne haviṣmate |
+hotaḥ pāvaka yakṣi ca || RV_1,013.01
+madhumantaṁ tanūnapād yajñaṁ deveṣu naḥ kave |
+adyā kṛṇuhi vītaye || RV_1,013.02
+narāśaṁsam iha priyam asmin yajña upa hvaye |
+madhujihvaṁ haviṣkṛtam || RV_1,013.03
+agne sukhatame rathe devām̐ īḻita ā vaha |
+asi hotā manurhitaḥ || RV_1,013.04
+stṛṇīta barhir ānuṣag ghṛtapṛṣṭham manīṣiṇaḥ |
+yatrāmṛtasya cakṣaṇam || RV_1,013.05
+vi śrayantām ṛtāvṛdho dvāro devīr asaścataḥ |
+adyā nūnaṁ ca yaṣṭave || RV_1,013.06
+naktoṣāsā supeśasāsmin yajña upa hvaye |
+idaṁ no barhir āsade || RV_1,013.07
+tā sujihvā upa hvaye hotārā daivyā kavī |
+yajñaṁ no yakṣatām imam || RV_1,013.08
+iḻā sarasvatī mahī tisro devīr mayobhuvaḥ |
+barhiḥ sīdantv asridhaḥ || RV_1,013.09
+iha tvaṣṭāram agriyaṁ viśvarūpam upa hvaye |
+asmākam astu kevalaḥ || RV_1,013.10
+ava sṛjā vanaspate deva devebhyo haviḥ |
+pra dātur astu cetanam || RV_1,013.11
+svāhā yajñaṁ kṛṇotanendrāya yajvano gṛhe |
+tatra devām̐ upa hvaye || RV_1,013.12
+aibhir agne duvo giro viśvebhiḥ somapītaye |
+devebhir yāhi yakṣi ca || RV_1,014.01
+ā tvā kaṇvā ahūṣata gṛṇanti vipra te dhiyaḥ |
+devebhir agna ā gahi || RV_1,014.02
+indravāyū bṛhaspatim mitrāgnim pūṣaṇam bhagam |
+ādityān mārutaṁ gaṇam || RV_1,014.03
+pra vo bhriyanta indavo matsarā mādayiṣṇavaḥ |
+drapsā madhvaś camūṣadaḥ || RV_1,014.04
+īḻate tvām avasyavaḥ kaṇvāso vṛktabarhiṣaḥ |
+haviṣmanto araṁkṛtaḥ || RV_1,014.05
+ghṛtapṛṣṭhā manoyujo ye tvā vahanti vahnayaḥ |
+ā devān somapītaye || RV_1,014.06
+tān yajatrām̐ ṛtāvṛdho 'gne patnīvatas kṛdhi |
+madhvaḥ sujihva pāyaya || RV_1,014.07
+ye yajatrā ya īḍyās te te pibantu jihvayā |
+madhor agne vaṣaṭkṛti || RV_1,014.08
+ākīṁ sūryasya rocanād viśvān devām̐ uṣarbudhaḥ |
+vipro hoteha vakṣati || RV_1,014.09
+viśvebhiḥ somyam madhv agna indreṇa vāyunā |
+pibā mitrasya dhāmabhiḥ || RV_1,014.10
+tvaṁ hotā manurhito 'gne yajñeṣu sīdasi |
+semaṁ no adhvaraṁ yaja || RV_1,014.11
+yukṣvā hy aruṣī rathe harito deva rohitaḥ |
+tābhir devām̐ ihā vaha || RV_1,014.12
+indra somam piba ṛtunā tvā viśantv indavaḥ |
+matsarāsas tadokasaḥ || RV_1,015.01
+marutaḥ pibata ṛtunā potrād yajñam punītana |
+yūyaṁ hi ṣṭhā sudānavaḥ || RV_1,015.02
+abhi yajñaṁ gṛṇīhi no gnāvo neṣṭaḥ piba ṛtunā |
+tvaṁ hi ratnadhā asi || RV_1,015.03
+agne devām̐ ihā vaha sādayā yoniṣu triṣu |
+pari bhūṣa piba ṛtunā || RV_1,015.04
+brāhmaṇād indra rādhasaḥ pibā somam ṛtūm̐r anu |
+taved dhi sakhyam astṛtam || RV_1,015.05
+yuvaṁ dakṣaṁ dhṛtavrata mitrāvaruṇa dūḻabham |
+ṛtunā yajñam āśāthe || RV_1,015.06
+draviṇodā draviṇaso grāvahastāso adhvare |
+yajñeṣu devam īḻate || RV_1,015.07
+draviṇodā dadātu no vasūni yāni śṛṇvire |
+deveṣu tā vanāmahe || RV_1,015.08
+draviṇodāḥ pipīṣati juhota pra ca tiṣṭhata |
+neṣṭrād ṛtubhir iṣyata || RV_1,015.09
+yat tvā turīyam ṛtubhir draviṇodo yajāmahe |
+adha smā no dadir bhava || RV_1,015.10
+aśvinā pibatam madhu dīdyagnī śucivratā |
+ṛtunā yajñavāhasā || RV_1,015.11
+gārhapatyena santya ṛtunā yajñanīr asi |
+devān devayate yaja || RV_1,015.12
+ā tvā vahantu harayo vṛṣaṇaṁ somapītaye |
+indra tvā sūracakṣasaḥ || RV_1,016.01
+imā dhānā ghṛtasnuvo harī ihopa vakṣataḥ |
+indraṁ sukhatame rathe || RV_1,016.02
+indram prātar havāmaha indram prayaty adhvare |
+indraṁ somasya pītaye || RV_1,016.03
+upa naḥ sutam ā gahi haribhir indra keśibhiḥ |
+sute hi tvā havāmahe || RV_1,016.04
+semaṁ naḥ stomam ā gahy upedaṁ savanaṁ sutam |
+gauro na tṛṣitaḥ piba || RV_1,016.05
+ime somāsa indavaḥ sutāso adhi barhiṣi |
+tām̐ indra sahase piba || RV_1,016.06
+ayaṁ te stomo agriyo hṛdispṛg astu śaṁtamaḥ |
+athā somaṁ sutam piba || RV_1,016.07
+viśvam it savanaṁ sutam indro madāya gacchati |
+vṛtrahā somapītaye || RV_1,016.08
+semaṁ naḥ kāmam ā pṛṇa gobhir aśvaiḥ śatakrato |
+stavāma tvā svādhyaḥ || RV_1,016.09
+indrāvaruṇayor ahaṁ samrājor ava ā vṛṇe |
+tā no mṛḻāta īdṛśe || RV_1,017.01
+gantārā hi stho 'vase havaṁ viprasya māvataḥ |
+dhartārā carṣaṇīnām || RV_1,017.02
+anukāmaṁ tarpayethām indrāvaruṇa rāya ā |
+tā vāṁ nediṣṭham īmahe || RV_1,017.03
+yuvāku hi śacīnāṁ yuvāku sumatīnām |
+bhūyāma vājadāvnām || RV_1,017.04
+indraḥ sahasradāvnāṁ varuṇaḥ śaṁsyānām |
+kratur bhavaty ukthyaḥ || RV_1,017.05
+tayor id avasā vayaṁ sanema ni ca dhīmahi |
+syād uta prarecanam || RV_1,017.06
+indrāvaruṇa vām ahaṁ huve citrāya rādhase |
+asmān su jigyuṣas kṛtam || RV_1,017.07
+indrāvaruṇa nū nu vāṁ siṣāsantīṣu dhīṣv ā |
+asmabhyaṁ śarma yacchatam || RV_1,017.08
+pra vām aśnotu suṣṭutir indrāvaruṇa yāṁ huve |
+yām ṛdhāthe sadhastutim || RV_1,017.09
+somānaṁ svaraṇaṁ kṛṇuhi brahmaṇas pate |
+kakṣīvantaṁ ya auśijaḥ || RV_1,018.01
+yo revān yo amīvahā vasuvit puṣṭivardhanaḥ |
+sa naḥ siṣaktu yas turaḥ || RV_1,018.02
+mā naḥ śaṁso araruṣo dhūrtiḥ praṇaṅ martyasya |
+rakṣā ṇo brahmaṇas pate || RV_1,018.03
+sa ghā vīro na riṣyati yam indro brahmaṇas patiḥ |
+somo hinoti martyam || RV_1,018.04
+tvaṁ tam brahmaṇas pate soma indraś ca martyam |
+dakṣiṇā pātv aṁhasaḥ || RV_1,018.05
+sadasas patim adbhutam priyam indrasya kāmyam |
+sanim medhām ayāsiṣam || RV_1,018.06
+yasmād ṛte na sidhyati yajño vipaścitaś cana |
+sa dhīnāṁ yogam invati || RV_1,018.07
+ād ṛdhnoti haviṣkṛtim prāñcaṁ kṛṇoty adhvaram |
+hotrā deveṣu gacchati || RV_1,018.08
+narāśaṁsaṁ sudhṛṣṭamam apaśyaṁ saprathastamam |
+divo na sadmamakhasam || RV_1,018.09
+prati tyaṁ cārum adhvaraṁ gopīthāya pra hūyase |
+marudbhir agna ā gahi || RV_1,019.01
+nahi devo na martyo mahas tava kratum paraḥ |
+marudbhir agna ā gahi || RV_1,019.02
+ye maho rajaso vidur viśve devāso adruhaḥ |
+marudbhir agna ā gahi || RV_1,019.03
+ya ugrā arkam ānṛcur anādhṛṣṭāsa ojasā |
+marudbhir agna ā gahi || RV_1,019.04
+ye śubhrā ghoravarpasaḥ sukṣatrāso riśādasaḥ |
+marudbhir agna ā gahi || RV_1,019.05
+ye nākasyādhi rocane divi devāsa āsate |
+marudbhir agna ā gahi || RV_1,019.06
+ya īṅkhayanti parvatān tiraḥ samudram arṇavam |
+marudbhir agna ā gahi || RV_1,019.07
+ā ye tanvanti raśmibhis tiraḥ samudram ojasā |
+marudbhir agna ā gahi || RV_1,019.08
+abhi tvā pūrvapītaye sṛjāmi somyam madhu |
+marudbhir agna ā gahi || RV_1,019.09
+ayaṁ devāya janmane stomo viprebhir āsayā |
+akāri ratnadhātamaḥ || RV_1,020.01
+ya indrāya vacoyujā tatakṣur manasā harī |
+śamībhir yajñam āśata || RV_1,020.02
+takṣan nāsatyābhyām parijmānaṁ sukhaṁ ratham |
+takṣan dhenuṁ sabardughām || RV_1,020.03
+yuvānā pitarā punaḥ satyamantrā ṛjūyavaḥ |
+ṛbhavo viṣṭy akrata || RV_1,020.04
+saṁ vo madāso agmatendreṇa ca marutvatā |
+ādityebhiś ca rājabhiḥ || RV_1,020.05
+uta tyaṁ camasaṁ navaṁ tvaṣṭur devasya niṣkṛtam |
+akarta caturaḥ punaḥ || RV_1,020.06
+te no ratnāni dhattana trir ā sāptāni sunvate |
+ekam-ekaṁ suśastibhiḥ || RV_1,020.07
+adhārayanta vahnayo 'bhajanta sukṛtyayā |
+bhāgaṁ deveṣu yajñiyam || RV_1,020.08
+ihendrāgnī upa hvaye tayor it stomam uśmasi |
+tā somaṁ somapātamā || RV_1,021.01
+tā yajñeṣu pra śaṁsatendrāgnī śumbhatā naraḥ |
+tā gāyatreṣu gāyata || RV_1,021.02
+tā mitrasya praśastaya indrāgnī tā havāmahe |
+somapā somapītaye || RV_1,021.03
+ugrā santā havāmaha upedaṁ savanaṁ sutam |
+indrāgnī eha gacchatām || RV_1,021.04
+tā mahāntā sadaspatī indrāgnī rakṣa ubjatam |
+aprajāḥ santv atriṇaḥ || RV_1,021.05
+tena satyena jāgṛtam adhi pracetune pade |
+indrāgnī śarma yacchatam || RV_1,021.06
+prātaryujā vi bodhayāśvināv eha gacchatām |
+asya somasya pītaye || RV_1,022.01
+yā surathā rathītamobhā devā divispṛśā |
+aśvinā tā havāmahe || RV_1,022.02
+yā vāṁ kaśā madhumaty aśvinā sūnṛtāvatī |
+tayā yajñam mimikṣatam || RV_1,022.03
+nahi vām asti dūrake yatrā rathena gacchathaḥ |
+aśvinā somino gṛham || RV_1,022.04
+hiraṇyapāṇim ūtaye savitāram upa hvaye |
+sa cettā devatā padam || RV_1,022.05
+apāṁ napātam avase savitāram upa stuhi |
+tasya vratāny uśmasi || RV_1,022.06
+vibhaktāraṁ havāmahe vasoś citrasya rādhasaḥ |
+savitāraṁ nṛcakṣasam || RV_1,022.07
+sakhāya ā ni ṣīdata savitā stomyo nu naḥ |
+dātā rādhāṁsi śumbhati || RV_1,022.08
+agne patnīr ihā vaha devānām uśatīr upa |
+tvaṣṭāraṁ somapītaye || RV_1,022.09
+ā gnā agna ihāvase hotrāṁ yaviṣṭha bhāratīm |
+varūtrīṁ dhiṣaṇāṁ vaha || RV_1,022.10
+abhi no devīr avasā mahaḥ śarmaṇā nṛpatnīḥ |
+acchinnapatrāḥ sacantām || RV_1,022.11
+ihendrāṇīm upa hvaye varuṇānīṁ svastaye |
+agnāyīṁ somapītaye || RV_1,022.12
+mahī dyauḥ pṛthivī ca na imaṁ yajñam mimikṣatām |
+pipṛtāṁ no bharīmabhiḥ || RV_1,022.13
+tayor id ghṛtavat payo viprā rihanti dhītibhiḥ |
+gandharvasya dhruve pade || RV_1,022.14
+syonā pṛthivi bhavānṛkṣarā niveśanī |
+yacchā naḥ śarma saprathaḥ || RV_1,022.15
+ato devā avantu no yato viṣṇur vicakrame |
+pṛthivyāḥ sapta dhāmabhiḥ || RV_1,022.16
+idaṁ viṣṇur vi cakrame tredhā ni dadhe padam |
+samūḻham asya pāṁsure || RV_1,022.17
+trīṇi padā vi cakrame viṣṇur gopā adābhyaḥ |
+ato dharmāṇi dhārayan || RV_1,022.18
+viṣṇoḥ karmāṇi paśyata yato vratāni paspaśe |
+indrasya yujyaḥ sakhā || RV_1,022.19
+tad viṣṇoḥ paramam padaṁ sadā paśyanti sūrayaḥ |
+divīva cakṣur ātatam || RV_1,022.20
+tad viprāso vipanyavo jāgṛvāṁsaḥ sam indhate |
+viṣṇor yat paramam padam || RV_1,022.21
+tīvrāḥ somāsa ā gahy āśīrvantaḥ sutā ime |
+vāyo tān prasthitān piba || RV_1,023.01
+ubhā devā divispṛśendravāyū havāmahe |
+asya somasya pītaye || RV_1,023.02
+indravāyū manojuvā viprā havanta ūtaye |
+sahasrākṣā dhiyas patī || RV_1,023.03
+mitraṁ vayaṁ havāmahe varuṇaṁ somapītaye |
+jajñānā pūtadakṣasā || RV_1,023.04
+ṛtena yāv ṛtāvṛdhāv ṛtasya jyotiṣas patī |
+tā mitrāvaruṇā huve || RV_1,023.05
+varuṇaḥ prāvitā bhuvan mitro viśvābhir ūtibhiḥ |
+karatāṁ naḥ surādhasaḥ || RV_1,023.06
+marutvantaṁ havāmaha indram ā somapītaye |
+sajūr gaṇena tṛmpatu || RV_1,023.07
+indrajyeṣṭhā marudgaṇā devāsaḥ pūṣarātayaḥ |
+viśve mama śrutā havam || RV_1,023.08
+hata vṛtraṁ sudānava indreṇa sahasā yujā |
+mā no duḥśaṁsa īśata || RV_1,023.09
+viśvān devān havāmahe marutaḥ somapītaye |
+ugrā hi pṛśnimātaraḥ || RV_1,023.10
+jayatām iva tanyatur marutām eti dhṛṣṇuyā |
+yac chubhaṁ yāthanā naraḥ || RV_1,023.11
+haskārād vidyutas pary ato jātā avantu naḥ |
+maruto mṛḻayantu naḥ || RV_1,023.12
+ā pūṣañ citrabarhiṣam āghṛṇe dharuṇaṁ divaḥ |
+ājā naṣṭaṁ yathā paśum || RV_1,023.13
+pūṣā rājānam āghṛṇir apagūḻhaṁ guhā hitam |
+avindac citrabarhiṣam || RV_1,023.14
+uto sa mahyam indubhiḥ ṣaḍ yuktām̐ anuseṣidhat |
+gobhir yavaṁ na carkṛṣat || RV_1,023.15
+ambayo yanty adhvabhir jāmayo adhvarīyatām |
+pṛñcatīr madhunā payaḥ || RV_1,023.16
+amūr yā upa sūrye yābhir vā sūryaḥ saha |
+tā no hinvantv adhvaram || RV_1,023.17
+apo devīr upa hvaye yatra gāvaḥ pibanti naḥ |
+sindhubhyaḥ kartvaṁ haviḥ || RV_1,023.18
+apsv a1ntar amṛtam apsu bheṣajam apām uta praśastaye |
+devā bhavata vājinaḥ || RV_1,023.19
+apsu me somo abravīd antar viśvāni bheṣajā |
+agniṁ ca viśvaśambhuvam āpaś ca viśvabheṣajīḥ || RV_1,023.20
+āpaḥ pṛṇīta bheṣajaṁ varūthaṁ tanve3 mama |
+jyok ca sūryaṁ dṛśe || RV_1,023.21
+idam āpaḥ pra vahata yat kiṁ ca duritam mayi |
+yad vāham abhidudroha yad vā śepa utānṛtam || RV_1,023.22
+āpo adyānv acāriṣaṁ rasena sam agasmahi |
+payasvān agna ā gahi tam mā saṁ sṛja varcasā || RV_1,023.23
+sam māgne varcasā sṛja sam prajayā sam āyuṣā |
+vidyur me asya devā indro vidyāt saha ṛṣibhiḥ || RV_1,023.24
+kasya nūnaṁ katamasyāmṛtānām manāmahe cāru devasya nāma |
+ko no mahyā aditaye punar dāt pitaraṁ ca dṛśeyam mātaraṁ ca || RV_1,024.01
+agner vayam prathamasyāmṛtānām manāmahe cāru devasya nāma |
+sa no mahyā aditaye punar dāt pitaraṁ ca dṛśeyam mātaraṁ ca || RV_1,024.02
+abhi tvā deva savitar īśānaṁ vāryāṇām |
+sadāvan bhāgam īmahe || RV_1,024.03
+yaś cid dhi ta itthā bhagaḥ śaśamānaḥ purā nidaḥ |
+adveṣo hastayor dadhe || RV_1,024.04
+bhagabhaktasya te vayam ud aśema tavāvasā |
+mūrdhānaṁ rāya ārabhe || RV_1,024.05
+nahi te kṣatraṁ na saho na manyuṁ vayaś canāmī patayanta āpuḥ |
+nemā āpo animiṣaṁ carantīr na ye vātasya praminanty abhvam || RV_1,024.06
+abudhne rājā varuṇo vanasyordhvaṁ stūpaṁ dadate pūtadakṣaḥ |
+nīcīnāḥ sthur upari budhna eṣām asme antar nihitāḥ ketavaḥ syuḥ || RV_1,024.07
+uruṁ hi rājā varuṇaś cakāra sūryāya panthām anvetavā u |
+apade pādā pratidhātave 'kar utāpavaktā hṛdayāvidhaś cit || RV_1,024.08
+śataṁ te rājan bhiṣajaḥ sahasram urvī gabhīrā sumatiṣ ṭe astu |
+bādhasva dūre nirṛtim parācaiḥ kṛtaṁ cid enaḥ pra mumugdhy asmat || RV_1,024.09
+amī ya ṛkṣā nihitāsa uccā naktaṁ dadṛśre kuha cid diveyuḥ |
+adabdhāni varuṇasya vratāni vicākaśac candramā naktam eti || RV_1,024.10
+tat tvā yāmi brahmaṇā vandamānas tad ā śāste yajamāno havirbhiḥ |
+aheḻamāno varuṇeha bodhy uruśaṁsa mā na āyuḥ pra moṣīḥ || RV_1,024.11
+tad in naktaṁ tad divā mahyam āhus tad ayaṁ keto hṛda ā vi caṣṭe |
+śunaḥśepo yam ahvad gṛbhītaḥ so asmān rājā varuṇo mumoktu || RV_1,024.12
+śunaḥśepo hy ahvad gṛbhītas triṣv ādityaṁ drupadeṣu baddhaḥ |
+avainaṁ rājā varuṇaḥ sasṛjyād vidvām̐ adabdho vi mumoktu pāśān || RV_1,024.13
+ava te heḻo varuṇa namobhir ava yajñebhir īmahe havirbhiḥ |
+kṣayann asmabhyam asura pracetā rājann enāṁsi śiśrathaḥ kṛtāni || RV_1,024.14
+ud uttamaṁ varuṇa pāśam asmad avādhamaṁ vi madhyamaṁ śrathāya |
+athā vayam āditya vrate tavānāgaso aditaye syāma || RV_1,024.15
+yac cid dhi te viśo yathā pra deva varuṇa vratam |
+minīmasi dyavi-dyavi || RV_1,025.01
+mā no vadhāya hatnave jihīḻānasya rīradhaḥ |
+mā hṛṇānasya manyave || RV_1,025.02
+vi mṛḻīkāya te mano rathīr aśvaṁ na saṁditam |
+gīrbhir varuṇa sīmahi || RV_1,025.03
+parā hi me vimanyavaḥ patanti vasyaïṣṭaye |
+vayo na vasatīr upa || RV_1,025.04
+kadā kṣatraśriyaṁ naram ā varuṇaṁ karāmahe |
+mṛḻīkāyorucakṣasam || RV_1,025.05
+tad it samānam āśāte venantā na pra yucchataḥ |
+dhṛtavratāya dāśuṣe || RV_1,025.06
+vedā yo vīnām padam antarikṣeṇa patatām |
+veda nāvaḥ samudriyaḥ || RV_1,025.07
+veda māso dhṛtavrato dvādaśa prajāvataḥ |
+vedā ya upajāyate || RV_1,025.08
+veda vātasya vartanim uror ṛṣvasya bṛhataḥ |
+vedā ye adhyāsate || RV_1,025.09
+ni ṣasāda dhṛtavrato varuṇaḥ pastyā3sv ā |
+sāmrājyāya sukratuḥ || RV_1,025.10
+ato viśvāny adbhutā cikitvām̐ abhi paśyati |
+kṛtāni yā ca kartvā || RV_1,025.11
+sa no viśvāhā sukratur ādityaḥ supathā karat |
+pra ṇa āyūṁṣi tāriṣat || RV_1,025.12
+bibhrad drāpiṁ hiraṇyayaṁ varuṇo vasta nirṇijam |
+pari spaśo ni ṣedire || RV_1,025.13
+na yaṁ dipsanti dipsavo na druhvāṇo janānām |
+na devam abhimātayaḥ || RV_1,025.14
+uta yo mānuṣeṣv ā yaśaś cakre asāmy ā |
+asmākam udareṣv ā || RV_1,025.15
+parā me yanti dhītayo gāvo na gavyūtīr anu |
+icchantīr urucakṣasam || RV_1,025.16
+saṁ nu vocāvahai punar yato me madhv ābhṛtam |
+hoteva kṣadase priyam || RV_1,025.17
+darśaṁ nu viśvadarśataṁ darśaṁ ratham adhi kṣami |
+etā juṣata me giraḥ || RV_1,025.18
+imam me varuṇa śrudhī havam adyā ca mṛḻaya |
+tvām avasyur ā cake || RV_1,025.19
+tvaṁ viśvasya medhira divaś ca gmaś ca rājasi |
+sa yāmani prati śrudhi || RV_1,025.20
+ud uttamam mumugdhi no vi pāśam madhyamaṁ cṛta |
+avādhamāni jīvase || RV_1,025.21
+vasiṣvā hi miyedhya vastrāṇy ūrjām pate |
+semaṁ no adhvaraṁ yaja || RV_1,026.01
+ni no hotā vareṇyaḥ sadā yaviṣṭha manmabhiḥ |
+agne divitmatā vacaḥ || RV_1,026.02
+ā hi ṣmā sūnave pitāpir yajaty āpaye |
+sakhā sakhye vareṇyaḥ || RV_1,026.03
+ā no barhī riśādaso varuṇo mitro aryamā |
+sīdantu manuṣo yathā || RV_1,026.04
+pūrvya hotar asya no mandasva sakhyasya ca |
+imā u ṣu śrudhī giraḥ || RV_1,026.05
+yac cid dhi śaśvatā tanā devaṁ-devaṁ yajāmahe |
+tve id dhūyate haviḥ || RV_1,026.06
+priyo no astu viśpatir hotā mandro vareṇyaḥ |
+priyāḥ svagnayo vayam || RV_1,026.07
+svagnayo hi vāryaṁ devāso dadhire ca naḥ |
+svagnayo manāmahe || RV_1,026.08
+athā na ubhayeṣām amṛta martyānām |
+mithaḥ santu praśastayaḥ || RV_1,026.09
+viśvebhir agne agnibhir imaṁ yajñam idaṁ vacaḥ |
+cano dhāḥ sahaso yaho || RV_1,026.10
+aśvaṁ na tvā vāravantaṁ vandadhyā agniṁ namobhiḥ |
+samrājantam adhvarāṇām || RV_1,027.01
+sa ghā naḥ sūnuḥ śavasā pṛthupragāmā suśevaḥ |
+mīḍhvām̐ asmākam babhūyāt || RV_1,027.02
+sa no dūrāc cāsāc ca ni martyād aghāyoḥ |
+pāhi sadam id viśvāyuḥ || RV_1,027.03
+imam ū ṣu tvam asmākaṁ saniṁ gāyatraṁ navyāṁsam |
+agne deveṣu pra vocaḥ || RV_1,027.04
+ā no bhaja parameṣv ā vājeṣu madhyameṣu |
+śikṣā vasvo antamasya || RV_1,027.05
+vibhaktāsi citrabhāno sindhor ūrmā upāka ā |
+sadyo dāśuṣe kṣarasi || RV_1,027.06
+yam agne pṛtsu martyam avā vājeṣu yaṁ junāḥ |
+sa yantā śaśvatīr iṣaḥ || RV_1,027.07
+nakir asya sahantya paryetā kayasya cit |
+vājo asti śravāyyaḥ || RV_1,027.08
+sa vājaṁ viśvacarṣaṇir arvadbhir astu tarutā |
+viprebhir astu sanitā || RV_1,027.09
+jarābodha tad viviḍḍhi viśe-viśe yajñiyāya |
+stomaṁ rudrāya dṛśīkam || RV_1,027.10
+sa no mahām̐ animāno dhūmaketuḥ puruścandraḥ |
+dhiye vājāya hinvatu || RV_1,027.11
+sa revām̐ iva viśpatir daivyaḥ ketuḥ śṛṇotu naḥ |
+ukthair agnir bṛhadbhānuḥ || RV_1,027.12
+namo mahadbhyo namo arbhakebhyo namo yuvabhyo nama āśinebhyaḥ |
+yajāma devān yadi śaknavāma mā jyāyasaḥ śaṁsam ā vṛkṣi devāḥ || RV_1,027.13
+yatra grāvā pṛthubudhna ūrdhvo bhavati sotave |
+ulūkhalasutānām aved v indra jalgulaḥ || RV_1,028.01
+yatra dvāv iva jaghanādhiṣavaṇyā kṛtā |
+ulūkhalasutānām aved v indra jalgulaḥ || RV_1,028.02
+yatra nāry apacyavam upacyavaṁ ca śikṣate |
+ulūkhalasutānām aved v indra jalgulaḥ || RV_1,028.03
+yatra manthāṁ vibadhnate raśmīn yamitavā iva |
+ulūkhalasutānām aved v indra jalgulaḥ || RV_1,028.04
+yac cid dhi tvaṁ gṛhe-gṛha ulūkhalaka yujyase |
+iha dyumattamaṁ vada jayatām iva dundubhiḥ || RV_1,028.05
+uta sma te vanaspate vāto vi vāty agram it |
+atho indrāya pātave sunu somam ulūkhala || RV_1,028.06
+āyajī vājasātamā tā hy u1ccā vijarbhṛtaḥ |
+harī ivāndhāṁsi bapsatā || RV_1,028.07
+tā no adya vanaspatī ṛṣvāv ṛṣvebhiḥ sotṛbhiḥ |
+indrāya madhumat sutam || RV_1,028.08
+uc chiṣṭaṁ camvor bhara somam pavitra ā sṛja |
+ni dhehi gor adhi tvaci || RV_1,028.09
+yac cid dhi satya somapā anāśastā iva smasi |
+ā tū na indra śaṁsaya goṣv aśveṣu śubhriṣu sahasreṣu tuvīmagha || RV_1,029.01
+śiprin vājānām pate śacīvas tava daṁsanā |
+ā tū na indra śaṁsaya goṣv aśveṣu śubhriṣu sahasreṣu tuvīmagha || RV_1,029.02
+ni ṣvāpayā mithūdṛśā sastām abudhyamāne |
+ā tū na indra śaṁsaya goṣv aśveṣu śubhriṣu sahasreṣu tuvīmagha || RV_1,029.03
+sasantu tyā arātayo bodhantu śūra rātayaḥ |
+ā tū na indra śaṁsaya goṣv aśveṣu śubhriṣu sahasreṣu tuvīmagha || RV_1,029.04
+sam indra gardabham mṛṇa nuvantam pāpayāmuyā |
+ā tū na indra śaṁsaya goṣv aśveṣu śubhriṣu sahasreṣu tuvīmagha || RV_1,029.05
+patāti kuṇḍṛṇācyā dūraṁ vāto vanād adhi |
+ā tū na indra śaṁsaya goṣv aśveṣu śubhriṣu sahasreṣu tuvīmagha || RV_1,029.06
+sarvam parikrośaṁ jahi jambhayā kṛkadāśvam |
+ā tū na indra śaṁsaya goṣv aśveṣu śubhriṣu sahasreṣu tuvīmagha || RV_1,029.07
+ā va indraṁ kriviṁ yathā vājayantaḥ śatakratum |
+maṁhiṣṭhaṁ siñca indubhiḥ || RV_1,030.01
+śataṁ vā yaḥ śucīnāṁ sahasraṁ vā samāśirām |
+ed u nimnaṁ na rīyate || RV_1,030.02
+saṁ yan madāya śuṣmiṇa enā hy asyodare |
+samudro na vyaco dadhe || RV_1,030.03
+ayam u te sam atasi kapota iva garbhadhim |
+vacas tac cin na ohase || RV_1,030.04
+stotraṁ rādhānām pate girvāho vīra yasya te |
+vibhūtir astu sūnṛtā || RV_1,030.05
+ūrdhvas tiṣṭhā na ūtaye 'smin vāje śatakrato |
+sam anyeṣu bravāvahai || RV_1,030.06
+yoge-yoge tavastaraṁ vāje-vāje havāmahe |
+sakhāya indram ūtaye || RV_1,030.07
+ā ghā gamad yadi śravat sahasriṇībhir ūtibhiḥ |
+vājebhir upa no havam || RV_1,030.08
+anu pratnasyaukaso huve tuvipratiṁ naram |
+yaṁ te pūrvam pitā huve || RV_1,030.09
+taṁ tvā vayaṁ viśvavārā śāsmahe puruhūta |
+sakhe vaso jaritṛbhyaḥ || RV_1,030.10
+asmākaṁ śipriṇīnāṁ somapāḥ somapāvnām |
+sakhe vajrin sakhīnām || RV_1,030.11
+tathā tad astu somapāḥ sakhe vajrin tathā kṛṇu |
+yathā ta uśmasīṣṭaye || RV_1,030.12
+revatīr naḥ sadhamāda indre santu tuvivājāḥ |
+kṣumanto yābhir madema || RV_1,030.13
+ā gha tvāvān tmanāptaḥ stotṛbhyo dhṛṣṇav iyānaḥ |
+ṛṇor akṣaṁ na cakryoḥ || RV_1,030.14
+ā yad duvaḥ śatakratav ā kāmaṁ jaritṝṇām |
+ṛṇor akṣaṁ na śacībhiḥ || RV_1,030.15
+śaśvad indraḥ popruthadbhir jigāya nānadadbhiḥ śāśvasadbhir dhanāni |
+sa no hiraṇyarathaṁ daṁsanāvān sa naḥ sanitā sanaye sa no 'dāt || RV_1,030.16
+āśvināv aśvāvatyeṣā yātaṁ śavīrayā |
+gomad dasrā hiraṇyavat || RV_1,030.17
+samānayojano hi vāṁ ratho dasrāv amartyaḥ |
+samudre aśvineyate || RV_1,030.18
+ny a1ghnyasya mūrdhani cakraṁ rathasya yemathuḥ |
+pari dyām anyad īyate || RV_1,030.19
+kas ta uṣaḥ kadhapriye bhuje marto amartye |
+kaṁ nakṣase vibhāvari

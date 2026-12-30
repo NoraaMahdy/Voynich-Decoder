@@ -1,0 +1,650 @@
+a-na ne3-eri11-gal
+lugal uri5-ma
+i3-nu en-lil2
+in u-mi-s'u
+sza i-ra-mu
+in gu2-du8-a
+lugal in lugal-ri2
+a i-di3-s'um
+be-la-at i3-li
+a tam-gur4-ra-s'u
+a u3-szu-s'i-ir
+u3 la-az
+lu2 su4-a-ti
+szunigin dingir-dingir
+u3 ...
+u3 i7 t,a-ba-an
+u3 in <a>-pa2-ri-im
+u3 _tukul_-s'u
+_iri iri_
+u3 _sze-numun_-s'u
+_ibila_ u3 _mu_
+a i-di3-nu-s'um
+u4-mu-um a2-ni-um:
+e-s,i-ip da-ma
+anzu _u3_ pa-pah
+sza i-mi-<<ta>>-tim
+sza _ka2_ x
+sza i-mi-tim
+la-ah-mu-um a2-ni-um
+ba-la-t,am ... s'um-s'u
+sza ka2 ...
+sza szu-me-lim
+la-ah-mu-um a2-ni-um
+i-te-ak-ri-x ...
+la-az is'-de3-x x
+szum-su sza ka2-pa-pah
+la-az sza s'u-me-lim
+la-ah-mu-um a2-ni-um
+_tab_-la-su _igi-sag10_-s'u <s'um-s'u>
+sza ka2 pa-pah la-az
+sza i-mi-tim
+_nita kal-ga_
+... x x ...
+... ah ...
+... x um (x)
+... sag-bi
+... x am-gi4-a %a la im-ma-hi-ru
+_ku3-sig17 ku3-babbar_
+_x x-ga-ni_
+_ga2-la nu-dag-e-de3_
+_u4 su3-ra2-asz_
+... x
+e2 hur-sag ti-la = %a ...
+e2 szag4 sur-ra = %a ...
+e2 uri na-nam = %a ...
+e2 ki-tusz giri17-zal = %a E2 ...
+e2 an-da sa2-a = %a E2 isz-tar ...
+kib-kib = %a SZU
+gur4-gur4 = %a SZU
+tir-tir = %a SZU
+dub-dub = %a SZU
+szeg5(|URUxTU|)-szeg5(|URUxTU|) = %a SZU
+tug2 A2 LU = %a na-as,-mat-tu
+tug2 nig2-gaba-dab = %a MIN<(na-as,-mat-tu)>
+tug2 nig2-gaba-tab = %a MIN<(na-as,-mat-tu)>
+tug2 nig2-gaba-diri = %a MIN<(na-as,-mat-tu)>
+tug2 nig2-sag = %a MIN<(na-as,-mat-tu)>
+tug2 nig2-ti = %a MIN<(na-as,-mat-tu)>
+na4 1(u) gin2 = %a ...
+na4 5(disz) gin2 = %a ...
+na4 4(disz) gin2 = %a ...
+na4 3(disz) gin2 = %a MIN sza2-la-asz-ti
+gesz-zux(MI) = %a sa-as-...
+sar = %a ar2-qu
+mu-sar = %a SZU-u
+sum-sar = %a szu-u2-mu
+sum-sikil-sar = %a sza2-masz-kil-lum
+|KI.SAG.SAL| = %a i-gi-ru
+|SAG.SAL| = %a MIN<(%a/n igir^u)>
+|SAG.PA.LAGAB| = %a MIN<(%a/n igir^u)>
+|SAG.PA.LAGAB| = %a MIN<(%a/n igir^u)>
+ar-ra-ra-ah = %a MIN<(%a/n igir^u)>
+tug2 gu2 |HIxASZ2| ak-a = %a na-al-ba-szu
+tug2 gu2 |HIxASZ2| ak-a = %a gad-ma-hu
+tug2 gu2 |HIxASZ2| ak-a = %a tu-uz-zu
+tug2 |GAR.SZID| = %a u2-tuk-ku
+a-szag4 szu-zi-an-na = %a eq-lu ...
+a-szag4 |GAR.X| = %a szi-x ...
+a-szag4 gar-ra = %a SZU
+tul2-la2 gar-ra = %a SZU
+masz-gan szabra = %a masz-ka-an szab-ri-e
+masz-kan2 bu-usz = %a bu-usz
+masz-kan2 da-da = %a da-da
+masz-kan2 szi-da-da = %a szi-da-da
+... = be-el-tum
+... = x
+... = szar-ra-tum
+... = x
+... = ru-bu-u2
+... = ra-bu-u2
+a-rat-tu-u2 = MIN<(%n kabtu)>
+ba-'-u2-lu = MIN<(%n kabtu)>
+ru-us,-s,u-nu = MIN<(%n kabtu)>
+i-sza2-nu-u2 = MIN<(%n kabtu)>
+sza-nun-du = qar-ra-du
+ur-sza2-nu = MIN<(qar-ra-du)>
+ka-szu-szu = MIN<(qar-ra-du)>
+a-li-lum = MIN<(qar-ra-du)>
+pi-ia-a-mu(NU) = MIN<(qar-ra-du)>
+al-lal-lum = MIN<(qar-ra-du)>
+ma-am-lum = MIN<(qar-ra-du)>
+a-tal-lu = MIN<(qar-ra-du)>
+sza-ga-pi-ru = MIN<(qar-ra-du)>
+taq-ri-du = qit-ru-du
+sza2-ka-du = MIN<(qit-ru-du)>
+szar-ga-nu = dan-nu
+...-nu = MIN<(dan-nu)>
+ur-na-tum = MIN<(dan-nu)>
+... = MIN<(dan-nu)>
+... = MIN<(dan-nu)>
+... = MIN<(dan-nu)>
+qar-da-mu = ...
+qar-da-mu = 2(disz)
+a-dam-mu = 2(disz)
+tu-qu-um-tum = 2(disz)
+za-ma-nu = lem-nu
+a-mi-szu = MIN<(lem-nu)>
+pal-li-szu = sa-a-ru
+NITA-LU2 = MIN<(sa-a-ru)>
+kar-ri-ru = ...
+szar-ra-qu = ...
+isz qa-tum = ...
+il-lu-ur-tum = ...
+qu-un-nab-ru = ...
+ga-szi-szu = ...
+nu-par3-ri = ...
+ki(KU)-szuk-ku = ...
+hab-ba-tum = ...
+a-mir da-mu = ...
+na-bi-'-i = ...
+szu-szu-ru = MIN<(%n sz=alilu)>
+ra-a-sa = da-a-ku
+ra-sa-bi = MIN<(da-a-ku)>
+mi-e-su = MIN<(da-a-ku)>
+ra-ka-nu = MIN<(da-a-ku)>
+szub-ru-qu = MIN<(da-a-ku)>
+szup-szu-qu = MIN<(da-a-ku)>
+pa-a-TUM = MIN<(da-a-ku)>
+sa-a-dum = MIN<(da-a-ku)>
+szu-tu-u2 = ...
+pe-e-s,u = ...
+he-ru-u2 = ...
+za-ru-UM = ...
+nar3-dab-bu = ...
+ki-na-nu-u2 = ...
+it-tu-u2 = ...
+lu2-mah-hu = ...
+pi(SZI)-is-nu-qu = MIN<(%n sz=ibu)>
+NIR-TU-mu = MIN<(%n sz=ibu)>
+ki-ib-ru-u2 = MIN<(%n sz=ibu)>
+...-tum = um-mu
+a-ga-ri-in-nu = MIN<(um-mu)>
+sza2-as-su-ri = MIN<(um-mu)>
+...-TUM = a-hu-mu
+...-tum = mu-sze-niq-tu2
+szi-ir-a-nu = ...
+am-mu = ...
+na-an-na-bu = ...
+bu-ku-usz-tum = ...
+bi-in-tum = ...
+mi-ir-tum = ...
+a-szu-ba-tum = ...
+a-szub-ba-tum = ...
+szu-nun-du = ...
+IA-'-u2 = ...
+mu-a-ru = ...
+a-a-ru = ...
+mu-tum = ...
+ha-x-x-x = ...
+ha-x-x-x = ...
+pu-us-su-um-tu2 = ...
+ab-du = ...
+re-e-szu2 = MIN<(%n ardu)>
+du-usz-mi = MIN<(%n ardu)>
+du-usz-mi-tum = am-tum
+asz2-ta-pi-ru = ar-du am-ti
+ab-ra-a-tum = ni-i-szi
+ni-sa-a-tum = ...
+ba-'-la-tum = ...
+hu-usz-ra-a-ni = ab-ra-a-tum
+szu-li-la-a-ni = ...
+e-te-eb-ra-a-ni = ...
+at-mu re-sze-e-tu2 = ...
+er-bu-u2 = ...
+er-bu-u2 = ...
+ad-na-tum = ...
+un-na-tum = ...
+da-ad-mu = ...
+szu-ul-hu-u2 = ma-du-u
+si-i-tum = se-e-tum
+ar-mu = kar-mu
+ku-un-nir = ap-ti
+pa-szi-du = i-lum
+qa-ni-nu = qin-nu
+ku-ma-s,u = MIN<(qin-nu)>
+zi-iq-qu = si-ip-pu
+szi-ib-qu = ri-kis MIN<(si-ip-pu)>
+pi-ti = ba-a-bi
+ne2-re-bi = MIN<(ba-a-bi)>
+tu-'-u2 = bi-i-tum
+... = MIN<(bi-i-tum)>
+... = MIN<(bi-i-tum)>
+mu-nu-u = ...
+mu-ru-szu-u = ...
+te-ni-hu-u = ...
+dur2-ga-ru-u = ...
+a-rat-tu-u = ...
+sza2-di-it-tum = ...
+pal-tin-gu = ...
+na-at,-ba-hu = ...
+gu-du-ut-tu2-u = ...
+szur-ri-hu-mu-nu-u = ...
+me2-esz-ti-gid2-ru-u = <(...)>
+me2-esz-ti-gu-ti = <(...)>
+du-un-nu = ma-a-a-al-tum
+ta-hum-mu = mi-is,-ru
+ta-hum-mu = kip-pa-tum
+an-dul3-lum = s,u-lu-lu
+bi-in-gu-rum = <(s,u-lu-lu)>
+sag-tap-pu = <(s,u-lu-lu)>
+ur-pa-tum = ma-s,al-lu
+x-x-x-x-x = ku-ma-s,u
+a-ma-lu-uk-ku = <(ku-ma-s,u)>
+e-riq-qu = nar-kab-tum
+mar-tur-x-x = <(nar-kab-tum)>
+la-ha-ru-usz-ka = E2 ...
+ih-zu = isz-tuh-hu
+sa-as-sa-an-nu = <(isz-tuh-hu)>
+gaba-gal2-lum = ha-bad
+na-ah-ba-tum = ka-rim-gal-du
+kab-bil-lum = BI-x
+nap-sa-qu = <(BI-x)> TUR-MESZ
+qar-nu = qa-ni-nu
+za-ru-u = ma-szad-du
+szap-sa-qu = ni-i-ri
+sa-har-gu-u = E2 e-pe-ri
+asz-kup-pu = ta-ha-bat
+sa-as-su = SZA3-bi
+ma-an-za-zu = pa-an ...
+sik-kat man-za-zu = ki-me-ek
+mar-ha-s,u = hur-da-tum
+uh-hur-tum = <(hur-da-tum)>
+a-a-s,u = ...
+bi-s,il-tum = ...
+bi-s,il-tum = <(...)>
+sar-bu = <(...)>
+an-zil-lum = hi-t,u
+pi-pi-lu-u = <(hi-t,u)>
+ki-bala-u = bar-tum
+x-szi-tum = <(bar-tum)>
+x-tu-u = dab2-tu-u
+il-la-nu = <(dab2-tu-u)>
+il-la-nu = ka-ma-ri
+GIR3-BAL-u = ri-ih-s,i
+a-bu-szi-in = a-bu-bu
+szu-te-tu-nu = sa-pa-nu
+me-e-su = <(sa-pa-nu)>
+me-e-su = se-e-ri sza2 UH2-tu2
+... = x-s,i
+up-sza2-szu-u = ...
+sak-ku-u = <(...)>
+kisz-szu = nu-kur2-tum
+nu-usz qaq-qa-di = it-mu-u
+ka-ma-mu = <(it-mu-u)>
+ka-ma-mu = ga-s,a-s,u
+ne-'-u = ka-pa-lum
+ne-'-u = ra-ba-bu
+ap-pu-ut-tum = na-pu-ul-tum
+ap-pu-ut-tum = la te-e-gu
+an-nu-um-ma = <(la te-e-gu)>
+hu-tin-zu-u = szi-tap-pu-s,u
+hu-tin-zu-u = ha-la-qu
+x-x-x = <(ha-la-qu)>
+sze-ru-u = <(ha-la-qu)>
+uk-kisz = dub-pir
+qu-um-mu-u = sza2 ana za-qi2-qi2 tur-rum
+...-x = szum-su-ku
+...-x = t,u-up-pu-lu
+ar2-ha-nu-u2 = mu-ur-ri-hi
+s,u-la-ti = ta-ha-zi
+... ma-al-ku szar-ri
+1'a. ... = ...
+1'b. ... = MIN<(%n s,=eru)>
+2'a. ... = ...
+2'b. ... *(P2) u2-ga-ri
+3'a. ... = ...-tum
+3'b. *(P2) ba-ba-a-tum *(P2) MIN<(%n qerb=etu)>
+4'a. ... = ...-x
+4'b. a-rat-tu-u2 *(P2) MIN<(%n szad^u)>
+5'a. ... *(P2) MIN<(%n szad^u)>
+5'b. *(P2) hur-sza2-a-nu *(P2) MIN<(%n szad^u)>
+si-ir-x-pu = ta-am-tum
+x-x-x-tum = MIN<(ta-am-tum)>
+masz-qi2-tum = MIN<(ta-am-tum)>
+a-x-ma-a-tum = ta-ma-a-tum
+ka-ra-at-tum = na-a-ru
+11'a. hub2-bu *(P2) MIN<(na-a-ru)>
+11'b. mit,-ra-tum *(P2) MIN<(na-a-ru)>
+12'a. ra-qa-tum *(P2) u2-szal-la
+12'b. *(P2) pa-ra-at-tum *(P2) na-ba-lu
+a-ra-an-zu-u2 = i-di-ig-lat SU-BIR4-tum
+14'a. am-mu *(P2) MIN<(i-di-ig-lat)>
+14'b. i7-hal-hal-la *(P2) MIN<(i-di-ig-lat)>
+ga-at-tum = pu-rat-tum
+u2-ru-ut-tum = MIN<(pu-rat-tum)> SU-BIR4-tum
+szi-ir-ha-nu = a-gu-u2
+gi-ip-szu = MIN<(a-gu-u2)>
+la-i-ra-nu = A-MESZ pa-szi-ru-tu
+an-za-na-an-su-u2 = A-MESZ szap-lu-tum
+21'a. a-sur-rak-ku *(P2) MIN<(A-MESZ szap-lu-tum)>
+21'b. *(P2) a-ru-ru *(P2) MIN<(A-MESZ szap-lu-tum)>
+a-ru-ru = mu-s,e-e me-e
+23'a. a-ru-ru *(P2) mu-u
+23'b. *(P2) ma-a-mu *(P2) MIN<(mu-u)>
+a-du-u2 = A-MESZ na-szu-u2
+A-SIG-GA = A-MESZ na-ha-su
+la-i-ra-nu = mi-li kisz-szat
+mi-li ar2-su-up-pu = MIN<(mi-li)> har-ri
+28'a. i-lu *(P2) har-ru
+28'b. *(P2) na-'-lu *(P2) MIN<(har-ru)>
+na-'-lu = il-lum
+na-'-lu = hi-ri-tum
+na-'-lu = is-su-u2
+32'a. x-x-x *(P2) ru-szum-tum
+32'b. *(P2) na-ri-t,um = t,i-ru-tum
+na-ri-it, = ru-szum-tum
+hi-ba-ri-tum = t,i-ru-tum
+hi-ba-ri-tum = ru-szum-tum
+na-zu-zu = ap-pa-ru
+37'a. ... = ...
+37'b. x-x-x *(P2) MIN<(ap-pa-ru)>
+sza2-ra-pu = ...
+ba-'-u2 = ...
+3'a. sze-e-pi *(P2) x
+3'b. ... = ...
+bu-ru-mu = ...-x
+5'a. asz-ru *(P2) x
+5'b. er-mi a-nim *(P2) MIN<(%n szam^u)>
+s,i-in-du = kak-ka4-bu
+7'a. szu-pu-u2 *(P2) MIN<(kak-ka4-bu)>
+7'b. *(P2) an-du-gu-u2 *(P2) MIN<(kak-ka4-bu)>
+an-du-gu-u2 = u2-pu-u2
+e-lal-lum = er-pe-tum
+na-al-ba-asz AN = er-pe-e-tum
+s,u2-ul-mu = zu-un-nu
+ta-szi-la-tum = ur-qi2-tum
+ra-zi-qa-tum = MIN<(ur-qi2-tum)>
+szu-nun-du = MIN<(ur-qi2-tum)>
+gi6-pa-ru = ri-'-i-tum
+gi6-pa-ru = ta-mir-tum
+u2-ra-szu = ki-ru-u2
+s,ip-pa-tum = MIN<(ki-ru-u2)>
+mi-t,ir-tum = MIN<(ki-ru-u2)>
+mi-t,ir-tum = mu-sa-ru-u
+mu-sa-ru-u = ma-na-ha-a-tum
+e-rim-tum = gi-ri-im-mu
+23'a. er-szu-tum *(P2) ar2-qu
+23'b. *(P2) lil-la-na-tum *(P2) szam-ba-lil-tum
+24'a. ap-ki-su *(P2) szi-ir-'
+24'b. *(P2) ti-i-nu *(P2) til-la-tum
+ti-'-u2 = ti-it-tum
+szur-sza2-asz-nu = nu-ur2-mu-u2
+hi-in-zu-ru = hasz-hu-ru
+mar-ra-tum = gi-szim-ma-ru
+e-la-mit-tum = MIN<(gi-szim-ma-ru)>
+ap-lu KI-tim = MIN<(gi-szim-ma-ru)>
+ar-ha-nu-u2 = MIN<(gi-szim-ma-ru)>
+32'a. ab-nu *(P2) sis-sin-nu
+32'b. *(P2) a-nu = ...
+ne-ma-zu = MIN<(%n =is,u)>
+34'a. ku-pu2-a-lum *(P2) bi-i-nu
+34'b. *(P2) tu-ma-a-tum = ...
+tu-ma-a-nu = ...
+a-mu-mesz-tum = ...
+ba-asz-mu = x
+a-gu-x = ...
+a-ma-ri-du = a-sza2-gu
+a-pu-<<ba>>-u2 = MIN<(a-sza2-gu)>
+ni-i-mu = el-pe-tum
+in-na-bi = in-bi
+ha-ti-' = MIN<(in-bi)>
+x-GAR-ak-ku = MIN<(in-bi)>
+pal-lu-uk-ku = s,il-lu-u2
+hi-isz-sza2-nu = MIN<(s,il-lu-u2)>
+me-de-du = MIN<(s,il-lu-u2)>
+u2-ri-ib-szu2 = szal-lu-ru
+bu-ur-ra-nu = MIN<(szal-lu-ru)>
+bu-ur-ra-nu = MA-NU
+u2-di-it-tum = ed-de-et-tum
+pu-uq-da-tum *(P2) ...
+gab-gab-bu = ...
+ar-ma-hu = ki-szit-tum
+17a. a-ba-hu *(P2) MIN<(ki-szit-tum)>
+17b. *(P2) a-x-x = ...
+18a. ma-am-lu *(P2) MIN<(%n qisztu)>
+18b. *(P2) ba-ba-ru = x
+s,ar-s,a-ri = MIN<(%n qisztu)>
+ta-ni-it-tum = ka-nak-tum
+ti-ka-ni-tum = x
+ti-ia-a-lu-<<ru>> = EREN
+ka-ak-kal-tum = MIN<(EREN)>
+mu-szap-zi-ir(NI)-tum = dal-tum
+ka-ak-mi-tum = MIN<(dal-tum)>
+26a. szur-gu-u2 *(P2) MIN<(dal-tum)>
+26b. an-du-x-x = x
+ka-tim-tum = MIN<(dal-tum)>
+ar-ka-bi-in-ni = MIN<(dal-tum)> la ...
+zu-un-ti KUG-SIG17 = dal-tum ...
+ha-ap-hap-pu = isz-di ...
+sak-ka-pu = mi-di-lu
+ka-ta-mu = e-de-lu
+zi-gar-ru-u2 = er-szu
+34a. mu-nu-u2 = MIN<(er-szu)>
+34b. *(P2) mu-ru-szu-u2 = x
+te-ni-hu-u2 = MIN<(er-szu)>
+dur2-ga-ru-u2 = ku-us-su-u2
+a-rat-tu-u2 = MIN<(ku-us-su-u2)> ni-me-du
+sza2-di-it-tum = MIN<(ku-us-su-u2)> sir2-de-e
+pal-tin-gu = MIN<(ku-us-su-u2)> har-ra-ni
+na-at,-ba-hu = ma-ka-s,u
+gu-du-gu-du-u2 = ...
+x-x-x-x-x-x = ...
+... = ti-il-lu
+nap-sa-qu = MIN<(ti-il-lu)> TUR-MESZ
+qar-nu = qa-ni-nu
+za-ru-u2 = ma-szad-du
+szap-sza2-qu = ni-i-ri
+sahar-gu-u2 = E2 e-pe-ri
+as-kup-pu = ta-har-bat
+sa-as-su = SZA3-bi
+man-za-zu = pa-an ta-har-bat
+...-x = ki-me-ek
+mar-ha-s,u = hur-da-tum
+12a. ...-x *(P2) MIN<(hur-da-tum)>
+12b. *(P2) u2-hur-tu *(P2) zip-pa-tum
+x-x-pu = sap-pu
+14a. ... *(P2) E2 ha-ru
+14b. *(P2) kab-bil-lum = bu-bu-tu2
+15a. hal-la-kur-ri *(P2) li-mi-tu2
+15b. *(P2) ki-szad s,u-um-bu *(P2) MIN<(li-mi-tu2)>
+16a. ka-na-zir3-ru *(P2) MIN<(li-mi-tu2)>
+16b. *(P2) s,u-um-bu *(P2) ma-gar-ri
+i-ni s,u-um-bu = tu-le-e ma-gar-ri
+ki-szad ma-gar-ri = al-la-ak
+a-ra-ziq-qu = pa-da-a-tum
+szi-ip-ka-a-tum = MIN<(pa-da-a-tum)>
+szar-da-ap-pu = pa-gu-u2
+a-gu-uh-hu = me-sir2-ri
+szal-la-pit-tum = sze-e-nu ri-si-it-tu2
+zu-un-zu-un-na-tum = sze-e-nu
+zu-un-zu-un-na-tum = szu-hup2-pa-tum
+a-a-ba-x-x = bu-tin-nu sze-e-nu
+da-ba-szi-in-ni = sza2-at-tu-u2-tum
+28a. masz-lu-u *(P2) masz-ku
+28b. *(P2) pa-a-ri *(P2) masz-ku
+29a. hi-ri-in-nu = na-a-a-du
+29b. *(P2) pa-ti-hu(RI) *(P2) nu-u2-hu
+nu-u2-hu = na-a-a-du szam-ni
+31a. a-a-s,u *(P2) MIN<(na-a-a-du szam-ni)>
+31b. *(P2) a-a-s,u *(P2) ki-rad szam-ni
+32a. bi-s,il}-tum = MIN<(ki-rad szam-ni)>
+32b. *(P2) bi-s,il}-tum *(P2) szam-ni
+bi-s,il}-tum = ha-an-qu-la-tum
+34a. bi-s,il}-tum *(P2) li-pu-u2
+34b. *(P2) le-e-pu *(P2) MIN<(li-pu-u2)>
+35a. sar-bu *(P2) MIN<(li-pu-u2)>
+35b. an-zil-lum *(P2) hi-t,u
+36a. pi-pi-lu-u2 *(P2) MIN<(hi-t,u)>
+36b. *(P2) ki-bala-u2 *(P2) bar-tum
+37a. ki-szi-tum = x
+37b. tah-tu-u2 *(P2) dab2-tu-u2
+38a. ... = ...
+38b. ni-tu-u2 *(P2) ka-ma-rum
+39a. ... = ...
+39b. a-bu-szi-in *(P2) a-bu-bu
+40a. ... = ...
+40b. x-x-x *(P2) MIN<(%n sap=anu)>
+... = ... sza2 ru-'-tum
+na-ri-t,u = ...
+hi-ba-ri-tum = ...
+hi-ba-ri-tum = ...
+na-zu-zu = ...
+s,u-s,u-u2 = ...
+e-ma-ma = ...
+ku-pa-'-u2 = ...
+hi-is,-ri = ...
+} se-re-ku-pu = ...
+ku-pa-'-u2 = ...
+lud-lul be-lu4 ne2-me-qi2 _dingir_ ...
+e-ziz mu-szi mu-up-pa-szir3 ur-ri
+marduk be-lu4 ne2-me-qi2 _dingir_ musz-ta-lum
+e-ziz mu-szi mu-up-pa-szir3 ur-ri
+sza2 ki-ma u4-mu me-he-e na-mu-u2 ug-gat-su
+u3 ki-ma ma-nit sze-re-e-ti za-aq-szu2 t,a-a-bi
+uz-zu-usz-szu la ma-har a-bu-bu ru-'u-ub-szu2
+mu-us-sah-hir ka-ra-as-su ka-bat-tusz ta-a-a-rat
+sza2 nag-be qa-ti-szu2 la i-na-asz2-szu-u2 sza2-ma-'u-u2
+rit-tusz rab-ba-a-ti u2-kasz-szu mi-i-ti
+marduk sza2 nag-be qa-ti-szu2 la i-na-asz2-szu-u2 sza2-ma-'u-u2
+rab-ba-a-ti rit-ta-szu2 u2-kasz-szu mi-i-ti
+sza2 i-na lib-ba-ti-szu2 up-ta-at-ta-a qab-ra-a-tum
+i-nu-szu ina ka-ra-sze-e u2-szat-bi ma-aq-tam
+ik-ki-lem-mu-u2 i-ne2-es-su-u2 lamma2 u alad3
+ip-pal-la-as-ma a-na sza2 is-ki-pu-usz _dingir_-szu2 i-sah-hur-szu2
+ak-s,a-at a-na sur-ra en-ne2-ta-szu2 ka-bit-ti
+ik-ka-rit,-ma za-mar i-ta-ri a-lit-tusz
+id-du-ud-ma ri-ma-a-_mu_ u2-gan-na
+ki-i a-ra-ah bu-ri it-ta-na-as-ha-ru _egir_-ia
+zaq-ta ni-t,a-tu-szu u2-sah-ha-la zu-um-ri
+pa-asz2-hu s,i-in-du-szu u2-bal-la-t,u nam-tar
+i-qab-bi-ma gil2-la-ti usz-rasz-szu2
+i-na _u4_ i-szir3-ti-szu2 up-ta-at,-t,a-ru e'-il-ti u3 an-nu
+szu-u2-ma u2-tuk-ku ra-'i-i-bu u2-szar-szi
+ina te-e-szu usz-t,ap-pa-ru szu-ru-up-pu-u2 u hur-ba-szu2
+... _ra_-ti iszkur mi-hi-is,-ti er3-ra
+mu-sal-lim _dingir_ u esz18-dar-ti szab-ba-su-ti
+be-lum mim-ma lib3-bi _dingir-mesz_ i-bar-ri
+ma-na-ma ina _dingir-mesz_ a-lak-ta-szu2 ul i-di
+marduk mim-ma ina lib3-bi _dingir-mesz_ i-bar-ri
+_dingir_ a-a-um-ma ul i-di t,e3-en-szu2
+a-na ki-i kab-ta-at _szu_-su lib3-ba-szu2 re-me2-ni
+a-na ki-i gas,-s,u _tukul_-szu2 ka-bat-ta-szu2 musz-nesz-szat
+sza la lib3-bi-szu2 man-nu mi-hi-is,-ta-szu2 li-szap-szi-ih
+e-la kab-ta-ti-i-szu2 ia-a-u2 li-sza2-lil qat2-su
+lu-sza2-pi ug-gat-su sza2 ki-ma nu-u2-nu a-ku-lu ru-szum-tam
+i-nu-nam-ma za-mar ki-i u2-bal-li-t,u mi-tu-tu
+lu-szal-mid-ma _ug3-mesz_ qit-ru-ba gu-ma-al-szin
+hi-is-sa3-as-su _saga_-tum x-x-szi-na lit-bal
+isz-tu u4-mi be-li2 i-ni-na-an-ni
+u3 qar-ra-du marduk is-bu-su _ki_-ia
+id-dan-ni _dingir-mu_ sza2-da-a-szu2 i-li
+... isz-ta-ri i-be2-esz a-hi-tum
+... alad2 du-un-qu sza2 i-di-ia
+... la-mas-si-ma sza2-nam-ma i-sze-'-u2
+... ba-al-tum du-u2-tu u2-tam-mil
+... ip-pa-ri-is-ma ta-ra-nisz isz-hi-it,
+... i-da-a-ti pi-ri-it-ti
+...-ti ar-...
+... 4(disz)-u2 i-...
+ha-asz2-szu pi-i ha-sze-e ...
+... u se-bu-u2 i-red-du-u2 sze-du-usz-szu2
+ik-s,u-ru-nim-ma ri-kis se-bet il-lat-su-un
+u4-mi-isz la pa-du-u2 u2-tuk-kisz masz-lu
+u3 isz-ten2 _uzu_-szu-nu-ma pa-'a i-te-ed-du
+in-na-ad-ru-nim-ma na-an-hu-zu i-sza2-tisz2
+tusz-sza u3 nap-ra-ku u2-szam-ga-ru _ugu-mu_
+mut-tal-lu pi-ia a-pa-tisz2 i-te-esz-'u
+szap-ta-a-a sza2 it-ta-as,-ba-ra ha-szik-kisz e-me2
+sza2-pu-tu4 sza2-gi-ma-tum sza2-qu-um-mesz ip-par2-szid
+sza2-qa-a-tum re-sza2-a-a ik-nu-szu qaq-qar-szun
+lib3-ba kab-ba-ra-a pi-rit-tum u2-tan-ni-isz
+ra-pa-asz2-tum i-ra-tum a-ga-asz2-gu-u2 it-te-'e-e
+szad-di-ha a-ha-a-a ku-te-et-tu-ma i-tah-za
+sza2 e-tel-lisz at-tal-la-ku ha-la-lisz al-ma-ad
+szar-ra-ha-ku-ma a-tur a-na re-e-szi
+a-na rap-szi ki-ma-ti e-te-me e-da-nisz
+su-u2-qu a-ba-a-ma tur-ru-s,a u2-ba-na-a-ti
+er-ru-ub _e2-gal_-lisz-ma i-s,a-am-bu-ra i-na-a-ti
+_iri_ ki-ma a-a-bi ne2-kel-man-ni
+tu-sza2-ma nak-ra-ti na-an-dur-ti ma-a-ti
+a-na a-hi-i a-hi i-tu-ra
+a-na lem-nu u gal-le-e i-tu-ra ib-ri
+na-al-bu-bu tap-pu-u2 u2-nam-gar-an-ni
+ki-na-at-ti a-na na-aq da-mu u2-mar-ra-asz2 _tukul_
+ru-u3'-a t,a-a-bi u2-szar-ra-s,a na-pisz-ti
+szu-pi-isz ina puh-ri i-ru-ra-an-ni _ARAD_
+_geme2_ ina pa-an um-ma-ni t,a-pil-ti iq-bi
+i-mu-ra-an-ni-ma mu-du-u2 sza2-ha-ti i-mid
+a-na la _uzu-mesz_-szu2 isz-ku-na-an-ni kim-ti
+a-na qa-ab da-am-me-eq-ti-ia pe-ta-at-su hasz-ti
+mu-ta-mu-u2 t,a-pil-ti-ia sza2-kin a-na re-e-szi
+da-bi-ib nu-ul-la-ti-ia _dingir_ ri-s,u-szu2
+a-na sza2 iq-bu-u2 a-hu-lap ha-mut,-su mu-u2-tu
+sza2 la ka-szim-ma i-te-me ba-la-t,u sze-du-usz
+ul ar-szi a-lik i-di ga-ma-lu ul a-mur
+a-na s,i-in-du u bir-tum u2-za-'i-zu mim-mu-u2-a
+ina pi-i _i7_-ia u2-man-di-du sa-ki-mim-mu-x-u2-KI-x-ki
+ina qer-be2-ti-ia u2-sza2-as-su-u2 a-la-la
+ki-ma _iri_ na-ki-ri usz-qa-me2-em a-li
+par-s,i-ia u2-szal-qu-u2 sza2-nam-ma
+u3 ana pel-lu-de-e-a a-ha-a usz-ziz-zu
+44a'. u4-mu szu-ta-nu-hu mu-szi ger-ra-nu
+44b'. _iti_ qi2-ta-a-a-u2-lu i-dir-tum szat-ti
+45a'. ki-ma sim-mu a-dam-mu-um gi-mir _u4-mesz_-ia
+45b'. za-am-ma-ru qu-bi-ia u2-sza2-as,-rap
+46a'. i-na bi-tak-ki-i szub-ra-a i-na-a-a
+46b'. hasz-szisz i-na di-ma-tum s,ur-ru-pu u2-suk-ka-a-a
+47a'. us,-s,al-lim pa-ni-ia a-di-rat lib3-bi-ia
+47b'. _uzu-mesz_-ia u2-tar-ri-qu pi-rit-tum u hat-tum
+48a'. i-na-a-ti lib3-bi-ia ina gi-tal-lu-ti ir-tu-bu-u2
+48b'. dan-na ki-ma s,a-rap i-sza2-tum
+49a'. ki-ma nab-li musz-tah-mi-t,u e-sza2-ti tes2-li-tum
+49b'. ki-ma s,al-tum pu-uh2-pu-uh2-hu-u2 su-pu-u2-a
+usz-t,ib szap-ti-ia ki-i da-'i-i-mu asz2-t,u
+t,ab3-tisz a-ta-mu-u2 nap-ra-ku na-pa-lu-u2-a
+tu-sza2-ma ina ur-ri isz-szi-ra _saga-mu_
+_iti_ in-nam-ma-ru i-nam-me2-ri utu-szi
+_kur_-ud-ma ana ba-lat, a-dan-nu it-ti-iq
+2(u) 7(disz) ($ blank space $) pu-ha-lu
+_2(disz) me 1(gesz2) 2(u) 6(disz) ($ blank space $) u8-u3-tu-me_
+1(gesz2)-szu _bar-sal-me_
+_4(u) ($ blank space $) bar-gal-me_
+_1(disz) ($ blank space $) ud5-me_
+_1(disz) ($ blank space $) masz2-gal-me_
+_($ blank space $) asz2-gar3-me_
+_($ blank space $) masz2-tur-me_
+_pap 4(disz) me 1(u) 5(disz) u8-udu-hi-a_
+ina _igi_ na3-mu _a_ na3-u2-sze-pi2
+kin _2(disz)-kam2 u4 1(u)-kam2_
+_mu 1(u) 9(disz)-kam2_ kan-da-la-nu _lugal_
+_1(asz) gur 2(barig) 3(ban2) zu2-lum-ma_
+ina _szuku-hi-a_ sza2 bara2
+sza2 _simug an-bar_
+e-risz it-ta-szi
+bara2 _u4 6(disz)-kam2
+_mu 4(disz@v)-kam2_ na3-ni2-tuku _lugal_ babilax(|DIN.TIR|)
+_6(disz) gin2 4(disz@v)_-tu2 _ku3-sig17_ sza2 a-na _ugu_
+_1/3(disz) 3(disz) 1/2(disz) gin2_ bit-qa _ku3-sig17_
+_4(disz@v) igi_ tal-lu _ku3-sig17_ sza2 na-na-a
+u2-rad-du-u2 utu-mu
+_ku3-dim2_ ma-hi-ir
+kin 2(disz)-kam2_ u4 4(disz@v)-kam2_
+_mu 1(u)-kam2_ na3-ni2-tuku _lugal_ babilax(|DIN.TIR|)
+_1(disz) gin2 4(disz@v)_-tu2 _la2 ku3-sig17-me_
+1(u)-5(disz)-mu-du3 u en-du3
+_ku3-dim3-mesz_ a-na bat-qu
+sza2 ku-lu-lu sza2 gaszan sza2 unu
+sze _u4 1(disz)-kam2_
+_mu 3(u) 7(disz)-kam2_ na3-nig2-du-uri3 _lugal_ babilax(|DIN.TIR|)
+_1(disz) udu-nita2_ sza2 a-na _1(disz) 1/2(disz) gin2 ku3-babbar_
+ina _szu-min_ szu-la-a ab-ka
+ina _igi_ bad3-mah-marduk
+_sipa sa2-du11_
+sig4 _u4 1(u) 4(disz@v)-kam2_
+_mu 1(u) 2(disz)-kam2_ na3-nig2-du-uri3 _lugal_ babilax(|DIN.TIR|)
+na3-na-'i-id _lugal_ babilax(|TIN.TIR|) _nun_ na-a-du
+re-e2-a-am za-ni-nu sza2 a-na t,e4-em _dingir-mesz_ pu-tuq-qu
+e-em-qa2 mu-ut-ne2-en-nu-u2 mu-usz-te-ne2-'u-u2 asz-ra-a-ti3 _dingir-mesz gal-mesz_
+et,-lu szu-us-su-mu bi-nu-ut _abgal dingir-mesz_ marduk
+na-ab-ni-it e4-ru6 ba-na-a-ta gi-mir ma-al-ku

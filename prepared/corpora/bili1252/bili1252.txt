@@ -1,0 +1,325 @@
+-aŋ
+-badei
+-en
+-fug
+-luoŋ
+-luwu
+-ma : t
+-mas
+-mus
+-pas
+-pus
+-ruoi
+-sar
+-si
+-soŋ
+-tan
+-taŋiŋ
+ab
+abab
+ad
+adidiŋ
+ae
+ae labane
+ae manmanu
+ae watare
+ae_labane
+ae_manmanu
+ae_watare
+an
+aniŋiŋ
+anyau
+asaria-m
+asur
+atei
+au
+au aŋwi
+awa-
+awa-u
+ay
+az
+aŋwi
+aʔab
+bad
+badaiŋ
+badi
+badi foyoŋ
+badi_foyoŋ
+bale
+bale-u
+balei
+batu
+bidibed
+bisoi a-soŋan
+bisoi_a-soŋan
+boi
+buai
+buay
+buɡu aŋwi
+buɡu wakesi
+buɡu_aŋwi
+buɡu_wakesi
+daN
+dag-dage
+dai
+dal
+daleb
+dar
+daseg
+daʔal
+deʔeɡ
+di-rioi
+dim
+dima
+dofi
+duɡduɡ
+fau
+fili
+fou
+fow
+fu
+fuŋ ma?t
+fuŋ_ma?t
+gaun
+gon
+i-lum susoʔoi
+i-lum_susoʔoi
+iNo
+id
+idom
+idoʔom
+ien
+ii
+in
+in noŋi
+in_noŋi
+innaŋi
+irir
+kafurbad
+kaluŋ
+kamalulel
+kayaŋayaŋ
+kimpi
+kin
+kuko
+kumakum
+labni
+lalaʔal
+lib daban
+lib_daban
+lima
+lima-
+lima-d bad
+lima-d ru
+lima-d_bad
+limem
+lo
+loia
+loŋ
+lu
+luN
+luoN
+luʔoŋ
+maiai
+makae makesi
+makae_makesi
+makesi siboi
+mal
+mala
+mala-
+mala-u
+malaŋeni
+maldom
+malsoŋ siliwau
+malsoŋ_siliwau
+malwoi
+mam
+mamasas
+man
+man bari
+man_bari
+mara
+mareu
+mas
+mat
+mataat
+matiaw
+maʔam
+medi
+mekesi
+minda-u sinui
+minda-u_sinui
+miɡiŋe
+mot
+muat
+mudoi
+mul
+mumumaŋ
+mədoi
+n
+na-fuŋan
+na-linauie
+na-paʔanan
+na-rauilel
+na-siomam
+na-taŋaŋ
+na-udan
+nal memi
+nal_memi
+nalu
+nam
+nam na-luŋuŋ
+nam na-ŋaŋ
+nam na-ŋirer
+nam na-ɡitium man
+nam_na-luŋuŋ
+nam_na-ŋaŋ
+nam_na-ŋirer
+nam_na-ɡitium_man
+naŋai
+nin
+nun
+nuram
+nuʔon
+on
+paen
+paiagom
+palaŋoŋ
+pan
+panawai ian
+panawai_ian
+paʔar
+paʔen
+peʔen
+pis
+piʔis
+pupulu
+ran
+ran aŋ dum
+ran klot
+ran_aŋ_dum
+ran_klot
+rei
+ru
+rua-
+rua-gom
+rua-u
+sa?ab
+sab
+sababu
+sakak
+sami luoŋ
+sami_luoŋ
+saɡara-u
+si
+siNi
+silai ta-kopan
+silai_ta-kopan
+siu-
+som
+sui
+suidaŋ
+suy
+suŋ-oŋ
+ta bares-ian
+ta-siban
+ta-ŋuŋunen
+ta_bares-ian
+tabud
+talNa
+talaŋ
+talaŋa-
+talaŋa-u
+tam
+tama-
+tama-m
+tamol
+tamol tubu
+tamol_tubu
+tan
+taŋtaŋ
+taʔan
+te maʔat
+te_maʔat
+team
+tesak
+tin
+tina-
+tina-m
+tinei
+tini
+tinit pare
+tinit_pare
+titui ta-siban
+titui_ta-siban
+toi
+tol
+tola-gom
+turu
+tutu
+tutu-wau
+tuy
+tuŋ
+udi
+udom
+un
+urat
+urur
+ut
+uyu
+val
+wa?an
+wag
+wan
+wananan
+war ta-tawan
+war_ta-tawan
+wawaw
+waɡa-m
+waʔar
+wilwili bale
+wilwili_bale
+wiu
+wiu-m
+wom
+wos
+wuses
+wut
+wuyu
+ya
+yanayanaŋ
+yau
+yau sinak
+yau wos
+yau_sinak
+yau_wos
+yaw
+yaŋ
+yaŋ waʔab
+yaŋ yaɡayai
+yaŋ_waʔab
+yaŋ_yaɡayai
+ye-u
+yed
+yei
+yi
+yuwa-u
+zal
+zamom
+ŋiŋ
+ŋoŋor
+ŋus
+ɡamane-u
+ɡaruŋan na-ulan
+ɡaruŋan_na-ulan
+ɡaruʔuŋ
+ɡata-u
+ɡaɡalo
+ɡe-u
+ɡeni
+ɡeɡ
+ɡiriʔeŋ
+ɡoʔan
+ɡoʔon
+ɡui
+ɡuɡun
