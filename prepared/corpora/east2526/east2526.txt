@@ -1,0 +1,405 @@
+Ore kodomonge hanasji kigaseda.
+Ore tonarinteni naesjobanasji kigarettsjtta.
+Ore dege: odo ki:da.
+Ore amakkonge sonna godo sjtsja oenenatte itta.
+Orenganiwa zinarenena.
+Ore sengaregodo arenge zinaraseda.
+Ore sengaregodo arenge donaraseda.
+Ore arenge zinatta.
+Ore areni zinarareda.
+Ore areni donarareda.
+Ore arenge donatta.
+Orenganja aregodo tamangeragaseru.
+Ore hono odogonge jarokkogodo tamangeragasaseda.
+Jarokko hono odogoni tamangeragasareda.
+Jarokko ({ot/but})tamangeda.
+Hono odogo jarokkogodo tamangeragasjta.
+Are samugatteda.
+Ore aregodo jane noboraseda.
+Are tskubasan nobotta.
+Sense: odomegodo mida.
+Ore aregodo amakkodo egia:seda.
+Areni usangi tottjareda.
+Are kanasinderu.
+Ore jarokkonge ko:ka uda:seda.
+Ore amakkonge hon gakko:sa mottengaseda.
+Amakko gakko:sa hon mottetta.
+Ore musumekkonge hon gakko:sa oguraseda.
+Musumekko kjogugara gakko:sa hon ogutta.
+Ano amakkonganja sense:nge odomegodo mise-{rare/re}-ru.
+Sense: amakkoni odomegodo miserareda.
+Ore amakkonge sense:nge sjkudae miseraseda.
+Amakko sense:nge odomegodo miseda.
+Ore oi wagasjta.
+Ore ano amakkodo egiattajo.
+Oi waeda.
+Amakkoni hku arattja:reda.
+Orengani ano odo kigeru.
+Ore manzju: kini etta.
+Arengani arenge mmagu kore oserareru.
+Ore tonarino amakkogodo skida.
+Ore areni kore oserareda.
+Agambo ka:tjanni dakko sarededa.
+Ore sense:ni kore osatta.
+Agambo ka:tjannge dagasatteda.
+Ore arenge jarokkonge kore oseraseda.
+Ka:tjan agambogodo dakko sjteda.
+Sense: orenge su:ngagu ose:da.
+Areni pan kuttjawareda.
+Amakkongani sense:nga hon nusumeru.
+Sense: amakkoni hon nusumareda.
+Ore amakkonge sense:nga hon nusumaseda.
+Amakko sense:nga hon nusunda.
+Ano amakkongani arenga senaga oseru.
+Are amakkoni senaga osareda.
+Ore amakkonge arenga senaga osaseda.
+Amakko arenga senaga osjta.
+Arengani mmagu emo horeru.
+Ore arenge emo horaseda.
+Are emo hotteru.
+Arengani sunguni medo horeru.
+Ore arenge uena hadagesa medo horaseda.
+Ore uena hadagesa medo hotta.
+Ano amakkongani mizu mmagu nugueru.
+Ore amakkonge mizu nuguwaseda.
+Amakko te:buruno uena mizu nugutta.
+Ano amakkongani mmagu te:buru hugeru.
+Ore amakkonge te:buru hugaseda.
+Amakko te:buru hueda.
+Arengani mmagu soba higeru.
+Ore arenge esusude soba higaseda.
+Are esusude soba hi:da.
+Arengani mmagu goma sureru.
+Ore arenge goma suraseda.
+Are goma sutta.
+Orenganja usangi tonno mmaedo.
+Areni usangi torarettjtta.
+Ore arenge usangigodo toraseda.
+Ore usangigodo totta.
+Tuzituzide omaeri sjte, ame huraseru.
+Ame hutte kjtagara esoede komejo!
+Ore hku kawagasjta.
+Hku kawaeda.
+Are, hino husimazude, uzi jaetsitta.
+Ano uzi jagederu.
+Arengani umagu sagana jagera.
+Ore samma jaeda.
+Ore arenge samma jagaseda.
+Samma jageda.
+Ore hune sizumeda.
+Hune sizunda.
+Ore bo:ru korongasjta.
+Bo:ru korongatta.
+Kodomo hara herasjte kaette kjta.
+Ora hara hetta.
+Ore kanasi:.
+Ano kodomonganiwa hjtonde asuberu.
+Ore kodomoragodo asubaseda.
+Kodomora asunderu.
+Are sinda.
+Orengani samue.
+Kesa ore kosi edena.
+Ore aregodo wamegaseda.
+Are wame:da.
+Are ano amakkoni wara:reda.
+Ano amakko aregodo warattedaganna.
+Are amakkogodo wara:seda.
+Ano amakko waratta.
+Ano jarokkongani semai hejademo sumeru.
+Ore jarokkogodo sogosa sumaseda.
+Jarokko sogosa sunderu.
+Ore kodomogodo dogasjta.
+Ore kodomogodo dogeraseda.
+Ore sogogara dogede jatta.
+Arengani sogosa engerujo.
+Ore aregodo sogosa engaseda.
+Jarokko egisa etta.
+Jarokkongani mmagu udaeru.
+Jarokko ko:ka mmagu udatta.
+Ore jarokkogodo uda:seda.
+Jarokko udatta.
+Ano jarokkonganiwa tagagu tobebena.
+Ore ano jarokkogodo tobaseda.
+Ano jarokko niwade tondeda.
+Ano kodomongani, egagu nattande, hjtonde (kosi)kage(rare)rujo:ni natta.
+Ore aregodo esusa (kosi)kageraseda.
+Kodomo esusa (kosi)kageda.
+Arengani ezumademo sa:reru.
+Ore aregodo sogosa sa:raseda.
+Are sogosa sa:tteru.
+Jarokkongani subajagu kagerareru.
+Ore jarokkogodo ro:ka kageraseda.
+Jarokko ro:ka kageda.
+Arenganiwa tskubasansa noborebena.
+Ore aregodo janesa noboraseda.
+Are tskubasansa nobotta.
+Are segi sjta.
+Amakko mabadagi sjta.
+Arenganiwa ningurumasa nimotsu mmagu tsumeru.
+Ore arenge ningurumasa wara eppe tsumaseda.
+Are ningurumasa wara eppe tsunda.
+Arenganiwa, hadaragimondagara, nagaja sazumade eppeni degiru.
+Ore arenge inomi ozjade ktsieppeni saseda.
+Are inomi ozjade ktsieppeni sjta.
+Arenganiwa, me: samesasenede, kodomonge mo:hu kagerareru.
+Kodomo areni mo:hu kagerareda.
+Kodomonge mo:hu kagatteru.
+Ore arenge mo:hu kodomonge kageraseda.
+Are kodomonge mo:hu kageda.
+Arengani ozja umagu tsungene.
+Ore arenge ozja tsjawansa tsungaseda.
+Are ozja tsjawansa eppe: tsueda.
+Arenganiwa kono tsukueno uesa hon ogerujo.
+Ore arenge hon tsukueno uesa ogaseda.
+Are tsukueno uesa hon oeda.
+Arengani mmagodo mmagu kisa tunangeru.
+Ano mma areni kisa tunangareda.
+Ore arenge mmagodo kisa tunangaseda.
+Are mmagodo kisa tunaeda.
+Arenganiwa darengedemo bo:ru butskerareru.
+Ore areniwa bo:ru butskerarettsjaajo.
+Tonarinte arenge orenge bo:ru butskeraseda.
+Are orenge bo:ru butskeda.
+Arenganiwa, go:rigidagara, esi bunnangerareru.
+Ore arenge ka:sa esikoro bunnangeraseda.
+Are ka:sa esikoro bunnangeda.
+Ano amakkongani sense:nge hon mottengeru.
+Ano hon ano amakkoni sense:n togosa mottengareda.
+Ore amakkonge hon sense:nge mottengaseda.
+Amakko sense:nge hon mottetta.
+Musumekkonganja hon sense:nge ogureru.
+Sense: musumekkogara hon ogurareda.
+Ore musumekkonge hon sense:nge oguraseda.
+Musumekko kjogugara sense:nge hon ogutta.
+Ore sengarenge hon jatta.
+Sense: orenge hon kureda.
+Ano amakkonganja sense:nge sjkudae mise-{rare/re}-ru.
+Sense: amakkoni sjkudae miserareda.
+Sense: sjkudae mida.
+Ore amakkonge sense:nge odomegodo miseraseda.
+Amakko sense:nge sjkudae miseda.
+Ano amakkonganja hon kakusebena.
+Sense: ano amakkoni hon kagusareda.
+Ore ano amakkonge sense:nga hon kagusaseda.
+Ano amakko sense:nga hon kagusjta.
+Arengani mmagu emono ka: mugeru.
+Ore amakkonge emono ka: mugaseda.
+Amakko emono ka: mueda.
+Amakkongani honno pe:zi hittsabageru.
+Ore amakkonge honno pe:zi hittsbagaseda.
+Amakko honno pe:zi hittsabaeda.
+Omengani ueno ho:na kagi mongireppena?
+Ore jarokkonge kigara kagi mongiraseda.
+Jarokko kigara kagi mongitta.
+Ano jarokkongani pen hindagureru.
+Amakko jarokkoni pen hindagurareda.
+Ore jarokkonge amakkogara pen hindaguraseda.
+Jarokko amakkogara pen hindagutta.
+Oratsjino jaronganja de:ko kireru.
+Oratsjino jaroni ki: kirarettsjitta.
+Ore jarokkonge de:ko kiraseda.
+Jarokko ho:tsjode de:ko kitta.
+Ano jarokkonganja hebinge sa:reru.
+Ore jarokkogodo hebinge sa:raseda.
+Jarokko bo:de hebinge sa:tta.
+Ano jarokkonganja hebigodo sa:reru.
+Hebi jarokkoni sa:rareda.
+Ore jarokkonge hebigodo sa:raseda.
+Jarokko bo:de hebigodo sa:tta.
+Jarogodo adama bukkurasjte jakka?
+Jaronga adama bukkurasjte jakka?
+Arenganja aregodo bukkuraserammena.
+Ore ano jaroni bukkuraserareda.
+Ore arenge ano jarogodo bukkurasaseda.
+Ore ano jarogodo bukkurasjte jakkara.
+Ano jarokkonganja hebigodo buttadageru.
+Hebi jarokkoni buttadagareda.
+Ore jarokkonge bo:de hebigodo buttadagaseda.
+Jarokko bo:de hebigodo buttadaeda.
+Ano jarokkonganja sjo:zi sjttsagu godo degiru.
+Jarokkoni sjo:zi sjttsagareda.
+Sjo:zi sjttsageda.
+Ore jarokkonge sjo:zi sjttsagaseda.
+Jarokko sjo:zi sjttsaettjatta.
+Ano jarokkonganja hebigodo koroseru.
+Hebi jarokkoni korosareda.
+Ore jarokkonge hebigodo korosaseda.
+Jarokko bo:de hebigodo korosjta.
+Ano jaronganja garasumado bukkowaseme:.
+Jarokkoni garasumado bukkowasareda.
+Garasumado bukkowareda.
+Are jarokkonge garasumado bukkowasaseda.
+Jarokko garasumado bukkowasjta.
+Orengani uzi taderareru.
+Uzi tatta.
+Ore arenge uzi taderaseda.
+Ore uzi tadeda.
+Arenganja omegodo name:de jobeppena.
+Ano jaro taro:tte jobarederu.
+Ano jarokko minnange zibungodo taro:tte jobasedendado.
+Ano amakko hono jarokkogodo taro:tte jobatta.
+Arengani nanimo sjaberenagatta.
+Ano amakko ano jaroni nanimo iwarenagatta.
+Are ano jaronge ano amakkonge sore sjaberaseda.
+Ano jaro ano amakkonge nanimo sjabeNnagatta.
+Ano basamangani mugasino kodo u:nto sittekkara hanaseru.
+Ore kodomonge mugasino kodo hanasjta.
+Ano jarokkongani arenge tema se:sogu degiru.
+Are ano jarokkoni tema se:sogu sareda.
+Ore ano jarokkonge arenge tema se:sogu saseda.
+Ano jarokko arenge tema se:sogu sjta.
+Arengani ano jarokkonge ano amakkogodo hanaseru.
+Ano jarokko ano amakkogodo areni hanasareda.
+Ore arenge ano jarokkonge ano amakkogodo hanasaseda.
+Are ano jarokkonge ano amakkogodo hanasjta.
+Arengani amakkodo egiaeru.
+Ore aregodo amakkoni egia:seda.
+Ore ano amakkoni egiattajo.
+Are amakkoni tuede korareda.
+Ore amakkogodo arenge tuede engaseda.
+Amakko arenge tuedetta.
+Ano amakkonganja ano odogogodo okkagerareru.
+Odogo amakkoni okkagerareda.
+Ore amakkonge odogogodo okkageraseda.
+Amakko odogogodo okkageda.
+Arenganiwa amakkonge skerarebe:.
+Ore areni skerareda.
+Ore aregodo amakkonge skeraseda.
+Ore amakkonge skeda.
+Arenganiwa amakkogodo taskerarebe:.
+Amakko areni taskerareda.
+Amakko taskatta.
+Ore arenge amakkogodo taskeraseda.
+Are amakkogodo taskeda.
+Arengani mmagu hinge sureru.
+Ore arenge hinge suraseda.
+Are hinge sutta.
+Arengani mmagu kimono kiserareru.
+Amakko kimono kjta.
+Ore arenge amakkonge kimono kiseraseda.
+Ore amakkonge kimono kiseda.
+Ano amakkonganja hitonde hku araeru.
+Amakkoni hku ara:retjatta.
+Ore amakkonge hku ara:seda.
+Amakko hku aratta.
+Ano amakkonganiwa aregodo mekkerareru.
+Bo:ru mekkatta.
+Ore arenge bo:ru mekkeraseda.
+Are bo:ru mekkededa.
+Ore arenge sengarenga godo kangngeraseda.
+Ore sengarenga godo kangnge:da.
+Ano jaro minnani sirarederu.
+Arenge sore sirasenakutja.
+Ore ano jarogodo sitteru.
+Ore ano hjtogodo kini etta.
+Ore hosingagi skida.
+Are minnani okkanangararederu.
+Orenganja aregodo okkanegane:gara.
+Ore arenge ano jarokkogodo okkanangaraseda.
+Arewa aregodo okkanangattekkara.
+Kono negonganiwa nioe kangeru.
+Nezumi negoni nioe kangarettsitta.
+Ore negonge nezuminga nioe kangaseda.
+Negome nezuminga nioe ka{e/n}-da.
+Orenganja jarokkogodo me:da.
+Jarokko sagini mirareda.
+Tukubasan me:ru.
+Ore hono odogonge jarokkogodo miraseda.
+Hono odogo jarokkogodo mida.
+Imadara ka:tjanngani agambogodo dageru.
+Agambo ka:tjannge dakko sarededa.
+Agambo ka:tjanni dagasatteda.
+Ore ka:tjannge agambogodo dagaseda.
+Ka:tjan agambogodo daededa.
+Orengani sore kuene.
+Areni pan kuwaretjatta.
+Ore arenge pan kaseda.
+Amakko pan kutta.
+ame hur-u
+ara:
+asub-u
+bukkowas-u
+bukkurase-ru
+bunnange-ru
+butske-ru
+buttadag-u
+dag-u
+dakko su-ru
+doge-ru
+donar-u
+ede
+egia:
+eng-u
+hanas-u
+hara her-u
+hig-u
+hindagur-u
+hittsabag-u
+hor-u
+hug-u
+jage-ru
+jar-u
+jobar-u
+kage-ru
+kagus-u
+kanasi:
+kanasim-u
+kang-u nioe
+kangnge:-ru godo
+kawag-u
+ki-ni er-u
+kig-u
+kige-ru
+kir-u
+kise-ru
+korongar-u
+koros-u
+ktsieppe-ni su-ru
+ku:
+kure-ru
+mabadagi su-ru
+me:-ru
+mekke-ru
+mi-ru
+mise-ru
+mongir-u
+motteng-u
+mug-u
+no direct counterpart
+no verbal counterpart
+nobor-u
+nugu:
+nusum-u
+og-u
+ogur-u
+okkage-ru
+okkanangar-u
+os-u
+ose:-ru
+sa:r-u
+samue
+samugar-u
+se:sogu su-ru
+segi su-ru
+sin-u
+sir-u
+sizum-u
+sjaber-u
+sjttsag-u
+ske-ru
+ski-da
+sum-u
+sur-u
+tade-ru
+tamangeragas-u
+taske-ru
+tob-u
+tsum-u
+tsung-u
+tuede ng-u
+tunang-u
+uda:
+wag-u
+wameg-u
+wara:
+zinar-u
