@@ -1,0 +1,5 @@
+category,records,distinct_iso,rule
+a_bulk_available,338,335,"iso hit in probed bulk catalogues (eBible.org, BibleNLP/eBible, Kaikki/Wiktionary, Tatoeba, FineWeb-2, FLORES/FLORES+) and not indexed before batch"
+b_documented_unavailable,15,15,iso in langfeed2/langfeed3 unavailable lists and still not indexed
+c_no_iso,20155,0,"iso639_3 empty: dialect/family/other Glottolog languoid or langlist secondary name, no ISO key"
+d_unclassified,6182,5826,"has iso, no bulk catalogue hit this round, not documented unavailable"

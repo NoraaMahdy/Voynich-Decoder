@@ -1,0 +1,3 @@
+iso,name,source,reason
+ope,Old Persian,Kaikki/Wiktionary,"duplicate mapping: Old Persian already indexed as peo; ope in unified list is same language, not a new language"
+bbd,Bau,eBible.org,"download/extract failed or insufficient: insufficient 36 words, catalogue verses=0"

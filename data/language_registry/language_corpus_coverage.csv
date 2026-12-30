@@ -81,7 +81,7 @@ glottolog:abun1253,Abun Je,,not_yet_indexed
 glottolog:abun1254,Abun Tat,,not_yet_indexed
 glottolog:abun1255,Abun Ji,,not_yet_indexed
 glottolog:abur1243,Abure,abu,not_yet_indexed
-glottolog:abur1244,Abureni,mgj,not_yet_indexed
+glottolog:abur1244,Abureni,mgj,indexed
 glottolog:abus1238,Abu Sinun,,not_yet_indexed
 glottolog:abuu1241,Abu,ado,not_yet_indexed
 glottolog:abuz1234,Abuzaydabadi,,not_yet_indexed
@@ -199,7 +199,7 @@ glottolog:afri1271,Afridi,,not_yet_indexed
 glottolog:afri1272,Afrike,,not_yet_indexed
 glottolog:afri1273,Afrikaansic,,not_yet_indexed
 glottolog:afri1274,Afrikaans,afr,indexed
-glottolog:afri1275,Afrihili,afh,not_yet_indexed
+glottolog:afri1275,Afrihili,afh,indexed
 glottolog:afri1276,African American Vernacular English,,not_yet_indexed
 glottolog:afro1254,Afro-Seminole Creole,afs,not_yet_indexed
 glottolog:afro1255,Afro-Asiatic,,not_yet_indexed
@@ -278,7 +278,7 @@ glottolog:aher1237,Aheri Gondi,esg,not_yet_indexed
 glottolog:aheu1239,Thavung,thm,not_yet_indexed
 glottolog:ahin1234,Ahin-Kayapa Kalanguya,kak,indexed
 glottolog:ahir1242,Ahiri,,not_yet_indexed
-glottolog:ahir1243,Ahirani,ahr,not_yet_indexed
+glottolog:ahir1243,Ahirani,ahr,indexed
 glottolog:ahkk1235,AHK,,not_yet_indexed
 glottolog:ahom1240,Ahom,aho,not_yet_indexed
 glottolog:ahou1236,Ahouic,,not_yet_indexed
@@ -424,14 +424,14 @@ glottolog:akye1239,Akyem Bosome,,not_yet_indexed
 glottolog:alab1237,Alabama,akz,not_yet_indexed
 glottolog:alab1246,Alabat Island Agta,dul,not_yet_indexed
 glottolog:alab1247,Alabaman-Koasati,,not_yet_indexed
-glottolog:alab1254,Alaba-K'abeena,alw,not_yet_indexed
+glottolog:alab1254,Alaba-K'abeena,alw,indexed
 glottolog:alab1255,Alabat-Manide Agta,,not_yet_indexed
 glottolog:alab1256,Alabugat Tatar,,not_yet_indexed
 glottolog:alac1239,Alacalufe-Austral,,not_yet_indexed
 glottolog:alac1240,Alacalufe-Central,,not_yet_indexed
 glottolog:alac1244,Alacatlatzala Mixtec,mim,indexed
 glottolog:alad1239,Alada,,not_yet_indexed
-glottolog:alag1242,Alago,ala,not_yet_indexed
+glottolog:alag1242,Alago,ala,indexed
 glottolog:alag1243,Alag-Bako,,not_yet_indexed
 glottolog:alag1248,Alagwa,wbj,not_yet_indexed
 glottolog:alag1249,Alaguilac,,not_yet_indexed
@@ -536,7 +536,7 @@ glottolog:alts1234,Altsächsisch,,not_yet_indexed
 glottolog:alug1235,Alugu,aub,not_yet_indexed
 glottolog:aluk1238,Alu Kurumba,xua,not_yet_indexed
 glottolog:aluk1239,Aluku,,not_yet_indexed
-glottolog:alum1246,Arum,aab,not_yet_indexed
+glottolog:alum1246,Arum,aab,indexed
 glottolog:alum1247,Alumu,,not_yet_indexed
 glottolog:alum1248,Alumbis,,not_yet_indexed
 glottolog:alum1250,Alumic,,not_yet_indexed
@@ -644,7 +644,7 @@ glottolog:amol1235,Mol,alx,not_yet_indexed
 glottolog:amol1236,Amoltepec Mixtec,mbz,not_yet_indexed
 glottolog:amon1239,Amongme,,not_yet_indexed
 glottolog:amon1240,Amondava-Uru-Eu-Wau-Wau,,not_yet_indexed
-glottolog:amoo1242,Amo,amo,not_yet_indexed
+glottolog:amoo1242,Amo,amo,indexed
 glottolog:amor1238,Yamoti,,not_yet_indexed
 glottolog:amor1239,Amorite,,not_yet_indexed
 glottolog:amor1240,Amorei,,not_yet_indexed
@@ -796,7 +796,7 @@ glottolog:ango1258,Angolar,aoa,not_yet_indexed
 glottolog:ango1259,Angola Nzeto,,not_yet_indexed
 glottolog:ango1260,Angola Suku,,not_yet_indexed
 glottolog:angp1238,Angphang,,not_yet_indexed
-glottolog:angu1242,Anguthimri,awg,not_yet_indexed
+glottolog:angu1242,Anguthimri,awg,indexed
 glottolog:angu1243,Anguthimri-Yangathimri-Yuputhimri,,not_yet_indexed
 glottolog:angu1244,Anguthimri-Yangathimri,,not_yet_indexed
 glottolog:angw1241,Angwe (Batu),,not_yet_indexed
@@ -813,7 +813,7 @@ glottolog:anim1239,Animere,anf,not_yet_indexed
 glottolog:anim1240,Anim,,not_yet_indexed
 glottolog:anin1240,Anindilyakwa,aoi,indexed
 glottolog:anin1241,Anini-Y,,not_yet_indexed
-glottolog:anin1242,Aninka,aqk,not_yet_indexed
+glottolog:anin1242,Aninka,aqk,indexed
 glottolog:anio1238,Aniocha,,not_yet_indexed
 glottolog:anip1235,Ani Phowa,ypn,not_yet_indexed
 glottolog:anir1237,Warwar Feni,hrw,not_yet_indexed
@@ -832,7 +832,7 @@ glottolog:anoo1238,Ano,,not_yet_indexed
 glottolog:anor1241,Anor,anj,not_yet_indexed
 glottolog:ansb1234,Ansbacher-Neustädter-Coburger Franconian,,not_yet_indexed
 glottolog:anse1238,Anserma,ans,not_yet_indexed
-glottolog:ansu1237,Ansus,and,not_yet_indexed
+glottolog:ansu1237,Ansus,and,indexed
 glottolog:ansu1238,Ansus-Ambai,,not_yet_indexed
 glottolog:anta1252,Antarbedi,,not_yet_indexed
 glottolog:anta1253,Antakarinya,ant,not_yet_indexed
@@ -845,7 +845,7 @@ glottolog:anta1260,Antambohoaka,,not_yet_indexed
 glottolog:anta1261,Antaisaka,,not_yet_indexed
 glottolog:anta1262,Antanalana,,not_yet_indexed
 glottolog:anti1242,Antioquian,,not_yet_indexed
-glottolog:anti1245,Antigua and Barbuda Creole English,aig,not_yet_indexed
+glottolog:anti1245,Antigua and Barbuda Creole English,aig,indexed
 glottolog:anti1246,Antioch,,not_yet_indexed
 glottolog:anti1247,Antillean Arawakan,,not_yet_indexed
 glottolog:anti1248,Anti-Atlas,,not_yet_indexed
@@ -858,7 +858,7 @@ glottolog:anuk1239,Anuki,aui,indexed
 glottolog:anus1237,Korur,auq,not_yet_indexed
 glottolog:anus1238,Anus-Podena,,not_yet_indexed
 glottolog:anut1237,Anuta,aud,not_yet_indexed
-glottolog:anuu1241,Anu-Hkongso,anl,not_yet_indexed
+glottolog:anuu1241,Anu-Hkongso,anl,indexed
 glottolog:anuu1242,Anu (Ghana),,not_yet_indexed
 glottolog:anuu1243,Anu,,not_yet_indexed
 glottolog:anya1244,Anyang,,not_yet_indexed
@@ -888,7 +888,7 @@ glottolog:apac1239,Apachean,,not_yet_indexed
 glottolog:apah1238,Apahapsili,,not_yet_indexed
 glottolog:apal1237,Apalachee,xap,not_yet_indexed
 glottolog:apal1255,Apalik,apo,not_yet_indexed
-glottolog:apal1256,Apali,ena,not_yet_indexed
+glottolog:apal1256,Apali,ena,indexed
 glottolog:apal1257,Apalaí,apy,indexed
 glottolog:apal1258,Apalic,,not_yet_indexed
 glottolog:apam1237,AP-AM-AH,,not_yet_indexed
@@ -902,7 +902,7 @@ glottolog:apia1246,Apiapum,,not_yet_indexed
 glottolog:apia1247,Apiaka-Tocantins,,not_yet_indexed
 glottolog:apia1248,Apiaká,api,not_yet_indexed
 glottolog:apin1244,Apinayé,apn,indexed
-glottolog:apma1240,Apma,app,not_yet_indexed
+glottolog:apma1240,Apma,app,indexed
 glottolog:apma1241,Ap Ma,kbx,indexed
 glottolog:apmi1239,Apmisibil,,not_yet_indexed
 glottolog:apoi1238,Apoi,,not_yet_indexed
@@ -1621,7 +1621,7 @@ glottolog:bain1264,Bainounk,,not_yet_indexed
 glottolog:baip1234,Baipito,,not_yet_indexed
 glottolog:bais1241,Baish Aranés,,not_yet_indexed
 glottolog:bais1242,Baissa Fali,fah,not_yet_indexed
-glottolog:bais1246,Baiso,bsw,not_yet_indexed
+glottolog:bais1246,Baiso,bsw,indexed
 glottolog:bais1247,Baiso-Jiiddu,,not_yet_indexed
 glottolog:bais1248,Baishari,,not_yet_indexed
 glottolog:bait1246,Baitadi,,not_yet_indexed
@@ -1662,7 +1662,7 @@ glottolog:bakh1251,Bakh'a,,not_yet_indexed
 glottolog:bakh1252,Bakhtiari-Southern Lori,,not_yet_indexed
 glottolog:baki1242,Baki (Cameroon),,not_yet_indexed
 glottolog:baki1243,Baki-Bierebo,,not_yet_indexed
-glottolog:baki1244,Baki,bki,not_yet_indexed
+glottolog:baki1244,Baki,bki,indexed
 glottolog:bakk1238,Bak,,not_yet_indexed
 glottolog:bako1249,Bakoko,bkh,indexed
 glottolog:bako1250,Bakole,kme,not_yet_indexed
@@ -1856,7 +1856,7 @@ glottolog:bang1344,Bang-Ling,,not_yet_indexed
 glottolog:bang1345,Bangba,bbe,not_yet_indexed
 glottolog:bang1346,Banginda,,not_yet_indexed
 glottolog:bang1347,Ngombe-Bangandu,bgf,indexed
-glottolog:bang1348,Bangwinji,bsj,not_yet_indexed
+glottolog:bang1348,Bangwinji,bsj,indexed
 glottolog:bang1349,Banga (Nigeria),,not_yet_indexed
 glottolog:bang1350,Bangubangu,bnx,not_yet_indexed
 glottolog:bang1351,Bangwe,,not_yet_indexed
@@ -2043,7 +2043,7 @@ glottolog:barl1241,Barlavento,,not_yet_indexed
 glottolog:barm1242,Barmeri,,not_yet_indexed
 glottolog:barm1243,Barmeli,,not_yet_indexed
 glottolog:baro1252,Barombi,bbi,not_yet_indexed
-glottolog:baro1253,Barok,bjk,not_yet_indexed
+glottolog:baro1253,Barok,bjk,indexed
 glottolog:baro1254,Barongagunay,,not_yet_indexed
 glottolog:baro1255,Barotac Viejo Nagpana,,not_yet_indexed
 glottolog:barp1238,Barpak,,not_yet_indexed
@@ -2059,7 +2059,7 @@ glottolog:baru1265,Barutiya,,not_yet_indexed
 glottolog:baru1266,Barup,,not_yet_indexed
 glottolog:baru1267,Baruya,byr,indexed
 glottolog:baru1268,Baruga-Doghoro,,not_yet_indexed
-glottolog:baru1269,Baruga,bjz,not_yet_indexed
+glottolog:baru1269,Baruga,bjz,indexed
 glottolog:baru1270,Baruh,,not_yet_indexed
 glottolog:baru1271,Baruya-Simbari,,not_yet_indexed
 glottolog:barw1242,Barwari Jor,,not_yet_indexed
@@ -2073,7 +2073,7 @@ glottolog:basa1277,Basan,,not_yet_indexed
 glottolog:basa1278,Basang,,not_yet_indexed
 glottolog:basa1279,Basa,,not_yet_indexed
 glottolog:basa1280,Basa-Gumna,bsl,not_yet_indexed
-glottolog:basa1281,Basa-Gurmana,buj,not_yet_indexed
+glottolog:basa1281,Basa-Gurmana,buj,indexed
 glottolog:basa1282,Basa (Nigeria),bzw,not_yet_indexed
 glottolog:basa1283,Basaa (A.40),,not_yet_indexed
 glottolog:basa1284,Basa (Cameroon),bas,indexed
@@ -2174,7 +2174,7 @@ glottolog:batl1238,Batlux,,not_yet_indexed
 glottolog:bato1244,Batongtou,,not_yet_indexed
 glottolog:bato1245,Batoufam,,not_yet_indexed
 glottolog:bato1246,Batomo,,not_yet_indexed
-glottolog:bats1242,Bats,bbl,not_yet_indexed
+glottolog:bats1242,Bats,bbl,indexed
 glottolog:bats1243,Batshwa-Bushoong,,not_yet_indexed
 glottolog:bats1244,Batswa of Nkundo-Ntomba-Ekonda,,not_yet_indexed
 glottolog:batu1255,Batu,btu,not_yet_indexed
@@ -2216,7 +2216,7 @@ glottolog:baya1259,Bayan,,not_yet_indexed
 glottolog:baya1263,Bayano,,not_yet_indexed
 glottolog:baya1264,Bayazet,,not_yet_indexed
 glottolog:baya1266,Bayanggop,,not_yet_indexed
-glottolog:bayb1234,Baybayanon,bvy,not_yet_indexed
+glottolog:bayb1234,Baybayanon,bvy,indexed
 glottolog:baye1238,Bayezidi,,not_yet_indexed
 glottolog:baye1239,Bairisch,,not_yet_indexed
 glottolog:bayg1239,Baygo,byg,not_yet_indexed
@@ -2237,7 +2237,7 @@ glottolog:bayu1240,Bayungu,bxj,not_yet_indexed
 glottolog:bazi1237,Bazigar,bfr,not_yet_indexed
 glottolog:bazz1238,Baz,,not_yet_indexed
 glottolog:bbat1238,Bbate,,not_yet_indexed
-glottolog:beam1240,Beami,beo,not_yet_indexed
+glottolog:beam1240,Beami,beo,indexed
 glottolog:bear1240,Béarnais,,not_yet_indexed
 glottolog:bear1241,Bearlake Slavey,,not_yet_indexed
 glottolog:bear1242,Bear River,,not_yet_indexed
@@ -2298,7 +2298,7 @@ glottolog:beka1242,Bekasi,,not_yet_indexed
 glottolog:beke1238,Bekeni,,not_yet_indexed
 glottolog:beku1238,Bekuma,,not_yet_indexed
 glottolog:bekw1241,Bekwarra,bkv,indexed
-glottolog:bekw1242,Bekwil,bkw,not_yet_indexed
+glottolog:bekw1242,Bekwil,bkw,indexed
 glottolog:beky1238,Bekye,,not_yet_indexed
 glottolog:bela1254,Belarusian,bel,indexed
 glottolog:bela1255,Belanda Viri,bvi,indexed
@@ -2325,7 +2325,7 @@ glottolog:beli1260,Belize Kriol English,bzj,indexed
 glottolog:beli1261,Belize-Miskito Creole English,,not_yet_indexed
 glottolog:beli1262,Belide,,not_yet_indexed
 glottolog:beli1263,Belize Plautdietsch,,not_yet_indexed
-glottolog:bell1243,Bella Coola,blc,not_yet_indexed
+glottolog:bell1243,Bella Coola,blc,indexed
 glottolog:bell1261,Bellari,brw,not_yet_indexed
 glottolog:bell1262,Bel,,not_yet_indexed
 glottolog:bell1263,Bella Bella,,not_yet_indexed
@@ -2477,7 +2477,7 @@ glottolog:bezh1248,Bezhta,kap,not_yet_indexed
 glottolog:bezs1238,Bezshagh,,not_yet_indexed
 glottolog:bezz1234,Bezza,,not_yet_indexed
 glottolog:bhac1238,Bhaca,,not_yet_indexed
-glottolog:bhad1241,Bhadrawahi,bhd,not_yet_indexed
+glottolog:bhad1241,Bhadrawahi,bhd,indexed
 glottolog:bhad1242,Bhadauri,,not_yet_indexed
 glottolog:bhad1243,Bhadrawahi-Bhalesi-Curahi,,not_yet_indexed
 glottolog:bhad1244,Bhadarwahic,,not_yet_indexed
@@ -2494,7 +2494,7 @@ glottolog:bhar1241,Bhariati,bha,not_yet_indexed
 glottolog:bhat1237,Bhatola,btl,not_yet_indexed
 glottolog:bhat1261,Bhattiani,,not_yet_indexed
 glottolog:bhat1262,Bhatbali,,not_yet_indexed
-glottolog:bhat1263,Bhattiyali,bht,not_yet_indexed
+glottolog:bhat1263,Bhattiyali,bht,indexed
 glottolog:bhat1264,Bhattiyani,,not_yet_indexed
 glottolog:bhat1265,Bhatri,bgw,not_yet_indexed
 glottolog:bhat1266,Bhatiari,,not_yet_indexed
@@ -2503,7 +2503,7 @@ glottolog:bhay1238,Bhaya,bhe,not_yet_indexed
 glottolog:bhel1238,Bhele,bhy,not_yet_indexed
 glottolog:bhil1251,Bhili,bhb,not_yet_indexed
 glottolog:bhil1252,Bhilodi,,not_yet_indexed
-glottolog:bhil1253,Bhilali,bhi,not_yet_indexed
+glottolog:bhil1253,Bhilali,bhi,indexed
 glottolog:bhil1254,Bhil,,not_yet_indexed
 glottolog:bhim1238,Bhim,,not_yet_indexed
 glottolog:bhoi1239,Bhoi-Khasi,,not_yet_indexed
@@ -2520,7 +2520,7 @@ glottolog:bhuk1238,Bhuksa,,not_yet_indexed
 glottolog:bhul1238,Bhulia,,not_yet_indexed
 glottolog:bhum1234,Bhumij,,not_yet_indexed
 glottolog:bhun1241,Bhunjia (Halbi),,not_yet_indexed
-glottolog:bhun1242,Bhunjia,bhu,not_yet_indexed
+glottolog:bhun1242,Bhunjia,bhu,indexed
 glottolog:bhut1234,Bhutanese Sign Language,dyl,not_yet_indexed
 glottolog:biaa1238,Bia,,not_yet_indexed
 glottolog:biab1239,Biabo,,not_yet_indexed
@@ -2765,7 +2765,7 @@ glottolog:blac1271,Black South African English,,not_yet_indexed
 glottolog:blac1272,Blackwater Carrier,,not_yet_indexed
 glottolog:blac1273,Black Hmong,,not_yet_indexed
 glottolog:blaf1238,Mblafe-Ránmo,bfh,not_yet_indexed
-glottolog:blag1240,Blagar,beu,not_yet_indexed
+glottolog:blag1240,Blagar,beu,indexed
 glottolog:blag1241,Blagaric,,not_yet_indexed
 glottolog:blan1242,Blang,blr,not_yet_indexed
 glottolog:blek1238,Blekingska,,not_yet_indexed
@@ -2807,7 +2807,7 @@ glottolog:bodi1252,Bodiman,,not_yet_indexed
 glottolog:bodi1253,Bodi,,not_yet_indexed
 glottolog:bodi1256,Bodic,,not_yet_indexed
 glottolog:bodi1257,Bodish,,not_yet_indexed
-glottolog:bodo1266,Bodo Parja,bdv,not_yet_indexed
+glottolog:bodo1266,Bodo Parja,bdv,indexed
 glottolog:bodo1267,Bodo Gadaba,gbj,indexed
 glottolog:bodo1269,Bodo-Mech,brx,indexed
 glottolog:bodo1270,Bodoe,,not_yet_indexed
@@ -2822,7 +2822,7 @@ glottolog:boee1238,Boe,,not_yet_indexed
 glottolog:bofi1238,Bofi,bff,not_yet_indexed
 glottolog:boga1246,Bogandé,,not_yet_indexed
 glottolog:boga1247,Bogaya,boq,not_yet_indexed
-glottolog:boga1251,Boga,bvw,not_yet_indexed
+glottolog:boga1251,Boga,bvw,indexed
 glottolog:bogh1240,Boghomic,,not_yet_indexed
 glottolog:bogh1241,Boghom,bux,not_yet_indexed
 glottolog:bogo1240,Bogongo,,not_yet_indexed
@@ -2931,7 +2931,7 @@ glottolog:bomk1234,Bom-Kim,bmf,not_yet_indexed
 glottolog:bomm1240,Bom,,not_yet_indexed
 glottolog:bomo1238,Bomokandi,,not_yet_indexed
 glottolog:bomp1241,Bompoka,,not_yet_indexed
-glottolog:bomu1247,Bomu,bmq,not_yet_indexed
+glottolog:bomu1247,Bomu,bmq,indexed
 glottolog:bomu1248,Bomu (Gokana),,not_yet_indexed
 glottolog:bomu1249,Bomui,,not_yet_indexed
 glottolog:bomu1250,Bomudi,,not_yet_indexed
@@ -2947,7 +2947,7 @@ glottolog:bona1257,Bonäs,,not_yet_indexed
 glottolog:bond1244,Bondoy,,not_yet_indexed
 glottolog:bond1245,Bondo,bfw,not_yet_indexed
 glottolog:bond1246,Bondoukou Kulango,kzc,not_yet_indexed
-glottolog:bond1247,Bondei,bou,not_yet_indexed
+glottolog:bond1247,Bondei,bou,indexed
 glottolog:bond1248,Najamba-Kindige,dbu,not_yet_indexed
 glottolog:bond1249,Bondei-Shambala,,not_yet_indexed
 glottolog:bond1252,Bondum Dom,,not_yet_indexed
@@ -3001,7 +3001,7 @@ glottolog:boqq1234,Boqqoya,,not_yet_indexed
 glottolog:bora1261,Borail Sadri,,not_yet_indexed
 glottolog:bora1262,Boran,,not_yet_indexed
 glottolog:bora1263,Bora,boa,indexed
-glottolog:bora1271,Borana-Arsi-Guji Oromo,gax,not_yet_indexed
+glottolog:bora1271,Borana-Arsi-Guji Oromo,gax,indexed
 glottolog:bora1272,Borana,,not_yet_indexed
 glottolog:borc1242,Borcala,,not_yet_indexed
 glottolog:borc1243,Borch,,not_yet_indexed
@@ -3024,7 +3024,7 @@ glottolog:born1254,Borneo Coast Bajaw,,not_yet_indexed
 glottolog:boro1274,Bororo of Kano and Zaria,,not_yet_indexed
 glottolog:boro1275,Boroma,,not_yet_indexed
 glottolog:boro1276,Borobo,,not_yet_indexed
-glottolog:boro1277,Boro (Ethiopia),bwo,not_yet_indexed
+glottolog:boro1277,Boro (Ethiopia),bwo,indexed
 glottolog:boro1278,Boro (Papua New Guinea),,not_yet_indexed
 glottolog:boro1279,Borong,ksr,indexed
 glottolog:boro1280,Boroi,,not_yet_indexed
@@ -3126,7 +3126,7 @@ glottolog:brij1240,Brijia,,not_yet_indexed
 glottolog:brin1245,Bringen,,not_yet_indexed
 glottolog:brit1235,British Sign Language,bfi,not_yet_indexed
 glottolog:brit1243,British Creole,,not_yet_indexed
-glottolog:brit1244,Brithenig,bzt,not_yet_indexed
+glottolog:brit1244,Brithenig,bzt,indexed
 glottolog:brit1245,British Romani,,not_yet_indexed
 glottolog:brok1247,Brokskat,bkk,not_yet_indexed
 glottolog:brok1248,Brokpake,sgt,not_yet_indexed
@@ -3143,7 +3143,7 @@ glottolog:bruk1238,Bru Kok Sa-At,,not_yet_indexed
 glottolog:brul1239,Brulé,,not_yet_indexed
 glottolog:brul1240,Brule Spanish,,not_yet_indexed
 glottolog:brun1235,Bruny Island,xpz,not_yet_indexed
-glottolog:brun1242,Brunei,kxd,not_yet_indexed
+glottolog:brun1242,Brunei,kxd,indexed
 glottolog:brun1243,Brunei Malay,,not_yet_indexed
 glottolog:brun1244,Brung,,not_yet_indexed
 glottolog:brun1245,Brunei Bisaya-Dusun,bsb,not_yet_indexed
@@ -3209,11 +3209,11 @@ glottolog:bugh1239,Bughotu,bgt,indexed
 glottolog:bugi1243,Tamanic-Bugis,,not_yet_indexed
 glottolog:bugi1244,Buginese,bug,indexed
 glottolog:bugi1245,Bugis,,not_yet_indexed
-glottolog:bugl1243,Buglere,sab,not_yet_indexed
+glottolog:bugl1243,Buglere,sab,indexed
 glottolog:bugo1238,Bugombe,,not_yet_indexed
 glottolog:bugt1234,Bugti,,not_yet_indexed
 glottolog:bugu1245,Chayangtajo,,not_yet_indexed
-glottolog:bugu1246,Bugun,bgg,not_yet_indexed
+glottolog:bugu1246,Bugun,bgg,indexed
 glottolog:bugu1247,Bugumbe,,not_yet_indexed
 glottolog:bugu1248,Bugudum,,not_yet_indexed
 glottolog:bugu1249,Bugurdži,,not_yet_indexed
@@ -3230,7 +3230,7 @@ glottolog:buji1242,Buji,,not_yet_indexed
 glottolog:buji1243,Bujiyel,,not_yet_indexed
 glottolog:buka1254,Buka (Banda-Mbres),,not_yet_indexed
 glottolog:buka1255,Bukala,,not_yet_indexed
-glottolog:buka1257,Bukar-Sadung Bidayuh,sdo,not_yet_indexed
+glottolog:buka1257,Bukar-Sadung Bidayuh,sdo,indexed
 glottolog:buka1258,Bukar Bidayuh,,not_yet_indexed
 glottolog:buka1259,Bukar Sadong,,not_yet_indexed
 glottolog:buka1260,Bukau,,not_yet_indexed
@@ -3287,7 +3287,7 @@ glottolog:buma1245,Buma-Kxoe,,not_yet_indexed
 glottolog:buma1246,Bumal,,not_yet_indexed
 glottolog:buma1247,Bumang,bvp,not_yet_indexed
 glottolog:bumb1240,Bumbira,,not_yet_indexed
-glottolog:bumb1241,Bumbita Arapesh,aon,not_yet_indexed
+glottolog:bumb1241,Bumbita Arapesh,aon,indexed
 glottolog:bumd1238,Bumdemba,,not_yet_indexed
 glottolog:bumm1238,Bum,bmv,indexed
 glottolog:bumo1235,Bumo,,not_yet_indexed
@@ -3428,7 +3428,7 @@ glottolog:buto1237,Butonic,,not_yet_indexed
 glottolog:butu1242,Butuo Yi,,not_yet_indexed
 glottolog:butu1243,Butuan-Tausug,,not_yet_indexed
 glottolog:butu1244,Butuanon,btw,not_yet_indexed
-glottolog:buuu1244,Bu,jid,not_yet_indexed
+glottolog:buuu1244,Bu,jid,indexed
 glottolog:buuu1245,Bu'u,,not_yet_indexed
 glottolog:buuu1246,Buu,lfb,not_yet_indexed
 glottolog:buwa1239,Buwag,,not_yet_indexed
@@ -3472,7 +3472,7 @@ glottolog:bwel1238,Bwela,bwl,not_yet_indexed
 glottolog:bwen1238,Bwende,,not_yet_indexed
 glottolog:bwen1239,Bwenelang,,not_yet_indexed
 glottolog:bwil1244,Bwilim,,not_yet_indexed
-glottolog:bwil1245,Bwile,bwc,not_yet_indexed
+glottolog:bwil1245,Bwile,bwc,indexed
 glottolog:bwir1238,Iregi,,not_yet_indexed
 glottolog:bwis1241,Bwisha,,not_yet_indexed
 glottolog:bwis1242,Bwisi,bwz,not_yet_indexed
@@ -3508,7 +3508,7 @@ glottolog:cage1238,Cagere,,not_yet_indexed
 glottolog:cagu1236,Cagua,cbh,not_yet_indexed
 glottolog:cahi1243,Cahitan,,not_yet_indexed
 glottolog:cahu1263,Cahuilla-Cupeno,,not_yet_indexed
-glottolog:cahu1264,Cahuilla,chl,not_yet_indexed
+glottolog:cahu1264,Cahuilla,chl,indexed
 glottolog:cahu1265,Cahuapanan,,not_yet_indexed
 glottolog:cahu1266,Cahuapana,,not_yet_indexed
 glottolog:cahu1267,Cahuarano-Iquito,,not_yet_indexed
@@ -3557,7 +3557,7 @@ glottolog:came1248,Cham Tosk,,not_yet_indexed
 glottolog:came1250,Cameron,,not_yet_indexed
 glottolog:came1251,Cameeragal,,not_yet_indexed
 glottolog:came1252,Donga Mambila,mcu,indexed
-glottolog:came1254,Cameroon Pidgin,wes,not_yet_indexed
+glottolog:came1254,Cameroon Pidgin,wes,indexed
 glottolog:came1255,Cameroun-Ubangian,,not_yet_indexed
 glottolog:came1256,Cameroon English,,not_yet_indexed
 glottolog:camf1234,Camfranglais,,not_yet_indexed
@@ -4063,7 +4063,7 @@ glottolog:chad1240,Chadong,cdy,not_yet_indexed
 glottolog:chad1249,Chadian Arabic,shu,indexed
 glottolog:chad1250,Chadic,,not_yet_indexed
 glottolog:chae1235,Quanzhou,,not_yet_indexed
-glottolog:chag1247,Chagatai,chg,not_yet_indexed
+glottolog:chag1247,Chagatai,chg,indexed
 glottolog:chag1248,Kilimanjaro Bantu,,not_yet_indexed
 glottolog:chag1250,Chaga,,not_yet_indexed
 glottolog:chag1251,Chagossian Creole,,not_yet_indexed
@@ -4290,8 +4290,8 @@ glottolog:chim1310,Chimakum,xch,not_yet_indexed
 glottolog:chim1311,Chimakuan,,not_yet_indexed
 glottolog:chim1312,Chimwiini,,not_yet_indexed
 glottolog:chim1313,Chimané,,not_yet_indexed
-glottolog:chin1253,Chinese Pidgin English,cpi,not_yet_indexed
-glottolog:chin1272,Creolized Grand Ronde Chinook Jargon,chn,not_yet_indexed
+glottolog:chin1253,Chinese Pidgin English,cpi,indexed
+glottolog:chin1272,Creolized Grand Ronde Chinook Jargon,chn,indexed
 glottolog:chin1283,Chinese Sign Language,csl,not_yet_indexed
 glottolog:chin1286,Clatsop-Shoalwater Chinook,chh,not_yet_indexed
 glottolog:chin1463,Ching,,not_yet_indexed
@@ -4509,7 +4509,7 @@ glottolog:cjin1234,Basilectal Colloquial Jakarta Indonesian,,not_yet_indexed
 glottolog:clac1236,Clackamas,,not_yet_indexed
 glottolog:clal1241,Clallam,clm,not_yet_indexed
 glottolog:clas1249,Classical-Middle Armenian,xcl,indexed
-glottolog:clas1250,Classical Nahuatl,nci,not_yet_indexed
+glottolog:clas1250,Classical Nahuatl,nci,indexed
 glottolog:clas1251,Classical Quechua,qwc,not_yet_indexed
 glottolog:clas1252,Classical Syriac,syc,indexed
 glottolog:clas1253,Classical Mandaic,myz,not_yet_indexed
@@ -4639,7 +4639,7 @@ glottolog:coon1239,Côông,cnc,not_yet_indexed
 glottolog:coos1248,Coosan,,not_yet_indexed
 glottolog:coos1249,Hanis,csz,not_yet_indexed
 glottolog:copa1236,Central-South Chiapas Zoque,zoc,not_yet_indexed
-glottolog:copa1237,Copala Triqui,trc,not_yet_indexed
+glottolog:copa1237,Copala Triqui,trc,indexed
 glottolog:copa1238,Copallen,,not_yet_indexed
 glottolog:copa1239,Copainalá Zoque,,not_yet_indexed
 glottolog:copi1238,Copi,,not_yet_indexed
@@ -4771,7 +4771,7 @@ glottolog:cuya1240,Cuyamecalco Mixtec,xtu,not_yet_indexed
 glottolog:cuyo1237,Cuyonon,cyo,not_yet_indexed
 glottolog:cwib1235,Cwi Bwamu,bwy,not_yet_indexed
 glottolog:cycl1238,Cycladian,,not_yet_indexed
-glottolog:cypr1248,Cypriot Arabic,acy,not_yet_indexed
+glottolog:cypr1248,Cypriot Arabic,acy,indexed
 glottolog:cypr1249,Cypriot Greek,,not_yet_indexed
 glottolog:cypr1251,Cypriot Turkish,,not_yet_indexed
 glottolog:czec1253,Czech Sign Language,cse,not_yet_indexed
@@ -4781,7 +4781,7 @@ glottolog:czec1260,Czech-Slovak,,not_yet_indexed
 glottolog:czec1262,Czech Yiddish,,not_yet_indexed
 glottolog:daaa1238,Da'a,,not_yet_indexed
 glottolog:daai1235,Daai-Nghmoye-Muun-Kaang,,not_yet_indexed
-glottolog:daai1236,Daai Chin,dao,not_yet_indexed
+glottolog:daai1236,Daai Chin,dao,indexed
 glottolog:daak1235,Da'a Kaili,kzf,indexed
 glottolog:daan1235,Daantanai',lni,not_yet_indexed
 glottolog:daas1238,Daasanach,dsh,indexed
@@ -4813,7 +4813,7 @@ glottolog:daff1239,Daffo-Butura,,not_yet_indexed
 glottolog:daga1272,Dagaari Dioula,dgd,not_yet_indexed
 glottolog:daga1273,Dagera,,not_yet_indexed
 glottolog:daga1274,Dagan,,not_yet_indexed
-glottolog:daga1275,Daga,dgz,not_yet_indexed
+glottolog:daga1275,Daga,dgz,indexed
 glottolog:daga1276,Dagaaric,,not_yet_indexed
 glottolog:daga1277,Dagang-Baoshan-Liangcun,,not_yet_indexed
 glottolog:dagb1246,Dagbani,dag,indexed
@@ -4931,7 +4931,7 @@ glottolog:dant1235,Dan-Toura,,not_yet_indexed
 glottolog:danu1247,Danube-Tisza,,not_yet_indexed
 glottolog:danu1248,Danubian,,not_yet_indexed
 glottolog:danu1250,Danu (Papua New Guinea),,not_yet_indexed
-glottolog:danu1251,Danu,dnv,not_yet_indexed
+glottolog:danu1251,Danu,dnv,indexed
 glottolog:daod1238,Dao Do,,not_yet_indexed
 glottolog:daof1238,Rtau,,not_yet_indexed
 glottolog:daoh1238,Dao Ho,,not_yet_indexed
@@ -5128,7 +5128,7 @@ glottolog:deru1238,Deruwo,,not_yet_indexed
 glottolog:desa1247,Desano,des,indexed
 glottolog:dese1234,Desert Nyungic,,not_yet_indexed
 glottolog:dese1235,Desert Cahuilla,,not_yet_indexed
-glottolog:desi1235,Desiya,dso,not_yet_indexed
+glottolog:desi1235,Desiya,dso,indexed
 glottolog:dess1238,Dessaulya,,not_yet_indexed
 glottolog:desw1238,Deswali,,not_yet_indexed
 glottolog:deti1240,Deti,,not_yet_indexed
@@ -5149,7 +5149,7 @@ glottolog:dhab1234,Dhäbitjin,,not_yet_indexed
 glottolog:dhai1238,Dhaiso,dhs,not_yet_indexed
 glottolog:dhal1245,Dhalandji,dhl,not_yet_indexed
 glottolog:dhal1246,Dhalwangu,,not_yet_indexed
-glottolog:dhan1264,Dhanki,dhn,not_yet_indexed
+glottolog:dhan1264,Dhanki,dhn,indexed
 glottolog:dhan1265,Dewas-Done Danuwar,dwz,not_yet_indexed
 glottolog:dhan1266,Dhanusa,,not_yet_indexed
 glottolog:dhan1267,Dhanwar (India),dha,not_yet_indexed
@@ -5186,7 +5186,7 @@ glottolog:dhun1239,Dhungaloo,dhx,not_yet_indexed
 glottolog:dhur1239,Dhurga,dhu,not_yet_indexed
 glottolog:dhuw1248,Dhuwal-Dhuwala,,not_yet_indexed
 glottolog:dhuw1249,Dhuwal,duj,not_yet_indexed
-glottolog:dhuw1250,Dhuwaya,dwy,not_yet_indexed
+glottolog:dhuw1250,Dhuwaya,dwy,indexed
 glottolog:diaa1238,Alu-Sinagen,dia,not_yet_indexed
 glottolog:diab1238,Diabe,,not_yet_indexed
 glottolog:diad1234,Diadin,,not_yet_indexed
@@ -5215,7 +5215,7 @@ glottolog:dido1241,Tsez,ddo,not_yet_indexed
 glottolog:diee1238,Di'e,,not_yet_indexed
 glottolog:dieg1234,Diegueno,,not_yet_indexed
 glottolog:dier1240,Dieric,,not_yet_indexed
-glottolog:dier1241,Dieri,dif,not_yet_indexed
+glottolog:dier1241,Dieri,dif,indexed
 glottolog:dier1242,Dieri Auxiliary Sign Language,,not_yet_indexed
 glottolog:diga1241,Tawra,mhu,not_yet_indexed
 glottolog:diga1245,Digam,,not_yet_indexed
@@ -5226,7 +5226,7 @@ glottolog:dihb1240,Dih Bri,,not_yet_indexed
 glottolog:dihi1238,Dihina,,not_yet_indexed
 glottolog:diho1238,Christian Dihok Neo-Aramaic,,not_yet_indexed
 glottolog:diic1235,Diic,,not_yet_indexed
-glottolog:diii1241,Dii,dur,not_yet_indexed
+glottolog:diii1241,Dii,dur,indexed
 glottolog:diji1241,Dijim-Bwilim,cfa,not_yet_indexed
 glottolog:diji1242,Dijim,,not_yet_indexed
 glottolog:dika1237,Dikayu,,not_yet_indexed
@@ -5325,7 +5325,7 @@ glottolog:djim1235,Djimini Senoufo,dyi,indexed
 glottolog:djim1239,Djimi,,not_yet_indexed
 glottolog:djin1251,Jingulu,jig,not_yet_indexed
 glottolog:djin1252,Djinba,djb,not_yet_indexed
-glottolog:djin1253,Djinang,dji,not_yet_indexed
+glottolog:djin1253,Djinang,dji,indexed
 glottolog:djiw1240,Djiwarli-Thiin,djl,not_yet_indexed
 glottolog:djiw1241,Djiwarli,dze,not_yet_indexed
 glottolog:djof1234,Djofe,,not_yet_indexed
@@ -5417,7 +5417,7 @@ glottolog:dond1248,Dondongo,,not_yet_indexed
 glottolog:dond1249,Dondo,dok,not_yet_indexed
 glottolog:done1238,Donegal,,not_yet_indexed
 glottolog:done1239,Done Danuwar,,not_yet_indexed
-glottolog:dong1285,Dongxiang,sce,not_yet_indexed
+glottolog:dong1285,Dongxiang,sce,indexed
 glottolog:dong1286,Dongshanba Lalo,yik,not_yet_indexed
 glottolog:dong1287,Dongnu,,not_yet_indexed
 glottolog:dong1288,Dongola,dgl,not_yet_indexed
@@ -5493,7 +5493,7 @@ glottolog:drav1251,Dravidian,,not_yet_indexed
 glottolog:drav1252,Dravidian (Unattested),,not_yet_indexed
 glottolog:dree1234,Dre,,not_yet_indexed
 glottolog:dreh1238,Drehet,,not_yet_indexed
-glottolog:dren1238,Drents,drt,not_yet_indexed
+glottolog:dren1238,Drents,drt,indexed
 glottolog:drig1234,Drigung,,not_yet_indexed
 glottolog:droo1238,Dro,,not_yet_indexed
 glottolog:drun1238,Drung,duu,indexed
@@ -5589,7 +5589,7 @@ glottolog:dutc1253,Dutch Sign Language,dse,not_yet_indexed
 glottolog:dutc1256,Dutch,nld,indexed
 glottolog:dutc1258,Dutch-based pidgin,,not_yet_indexed
 glottolog:dutc1259,Dutch-Belgian Sign,,not_yet_indexed
-glottolog:dutt1234,Dutton World Speedwords,dws,not_yet_indexed
+glottolog:dutt1234,Dutton World Speedwords,dws,indexed
 glottolog:duun1241,Duungidjawu,,not_yet_indexed
 glottolog:duun1242,Duungooma,dux,not_yet_indexed
 glottolog:duun1243,Duun-Bobo,,not_yet_indexed
@@ -6046,7 +6046,7 @@ glottolog:east2830,Eastern Qinghai Amdo,,not_yet_indexed
 glottolog:east2831,East Danuwar,,not_yet_indexed
 glottolog:east2832,East Middle German,,not_yet_indexed
 glottolog:east2833,East Thuringian,,not_yet_indexed
-glottolog:east2834,Irish Anglo-Norman,yol,not_yet_indexed
+glottolog:east2834,Irish Anglo-Norman,yol,indexed
 glottolog:east2835,Eastern New England English,,not_yet_indexed
 glottolog:east2836,Eastern Mid Scots,,not_yet_indexed
 glottolog:east2837,East Dumfries Scots,,not_yet_indexed
@@ -6252,7 +6252,7 @@ glottolog:elep1240,Elepi,ele,not_yet_indexed
 glottolog:elep1241,Elepi-Kamasau-Marienberg,,not_yet_indexed
 glottolog:eles1234,El Escolín,,not_yet_indexed
 glottolog:elev1234,Eleven Pueblos,,not_yet_indexed
-glottolog:elfd1234,Elfdalian,ovd,not_yet_indexed
+glottolog:elfd1234,Elfdalian,ovd,indexed
 glottolog:elgo1240,Elgon-Mau Kalenjin,,not_yet_indexed
 glottolog:elhu1238,El Hugeirat,elh,not_yet_indexed
 glottolog:elii1237,Eli,,not_yet_indexed
@@ -6263,10 +6263,10 @@ glottolog:elip1240,Elip-Gunu,,not_yet_indexed
 glottolog:elke1240,Elkei,elk,not_yet_indexed
 glottolog:elli1239,Ellicean,,not_yet_indexed
 glottolog:elmo1238,El Molo,elo,not_yet_indexed
-glottolog:elna1235,El Nayar Cora,crn,not_yet_indexed
+glottolog:elna1235,El Nayar Cora,crn,indexed
 glottolog:elot1235,Elotepec Zapotec,zte,not_yet_indexed
 glottolog:elow1238,Elowa,,not_yet_indexed
-glottolog:eloy1241,Ajiri,afo,not_yet_indexed
+glottolog:eloy1241,Ajiri,afo,indexed
 glottolog:elpa1239,Elpaputi,,not_yet_indexed
 glottolog:elpa1240,Elpaputih,elp,not_yet_indexed
 glottolog:else1239,Elseng,mrf,not_yet_indexed
@@ -6295,7 +6295,7 @@ glottolog:emed1238,Emede,,not_yet_indexed
 glottolog:emer1243,Teko,eme,not_yet_indexed
 glottolog:emgh1234,Emghedesie,,not_yet_indexed
 glottolog:emha1238,Emhalhe,,not_yet_indexed
-glottolog:emil1241,Emiliano,egl,not_yet_indexed
+glottolog:emil1241,Emiliano,egl,indexed
 glottolog:emil1243,Emiliano-Romagnolo,eml,indexed
 glottolog:emir1237,Emira,,not_yet_indexed
 glottolog:emmm1234,Em,,not_yet_indexed
@@ -6465,7 +6465,7 @@ glottolog:etor1234,Etoro-Bedamini,,not_yet_indexed
 glottolog:etpt1234,Etp-Ti Kalam,,not_yet_indexed
 glottolog:etru1241,Etruscan,ett,indexed
 glottolog:etul1244,Akweya,,not_yet_indexed
-glottolog:etul1245,Etulo,utr,not_yet_indexed
+glottolog:etul1245,Etulo,utr,indexed
 glottolog:etul1246,Etulo-Idoma,,not_yet_indexed
 glottolog:eude1234,Eudeve,eud,not_yet_indexed
 glottolog:eudo1234,Eudokiaic,,not_yet_indexed
@@ -6526,7 +6526,7 @@ glottolog:faiw1243,Faiwol,fai,indexed
 glottolog:faiw1244,Faiwolmin,,not_yet_indexed
 glottolog:faiw1245,Faiwol-Seltaman,,not_yet_indexed
 glottolog:faiy1237,Faiyava,,not_yet_indexed
-glottolog:fala1241,Fala,fax,not_yet_indexed
+glottolog:fala1241,Fala,fax,indexed
 glottolog:fala1242,Falamic,,not_yet_indexed
 glottolog:fala1243,Falam Chin,cfm,indexed
 glottolog:fala1244,Falahu,,not_yet_indexed
@@ -6789,7 +6789,7 @@ glottolog:gaaa1245,Gaa,ttb,not_yet_indexed
 glottolog:gaak1238,G||aakhwe,,not_yet_indexed
 glottolog:gaal1238,Gaalpu,,not_yet_indexed
 glottolog:gaam1241,Gaam,tbi,not_yet_indexed
-glottolog:gaan1243,Ga'anda,gqa,not_yet_indexed
+glottolog:gaan1243,Ga'anda,gqa,indexed
 glottolog:gaan1244,Gaan Dan,,not_yet_indexed
 glottolog:gaba1234,Gǁabak’e,,not_yet_indexed
 glottolog:gabi1241,Gabiano,,not_yet_indexed
@@ -6903,8 +6903,8 @@ glottolog:gamb1262,Gambar Bijim,,not_yet_indexed
 glottolog:gamd1238,Gamdugun,,not_yet_indexed
 glottolog:game1240,Gamela of Viana,,not_yet_indexed
 glottolog:game1243,Gameta,,not_yet_indexed
-glottolog:gami1242,Gamit,gbl,not_yet_indexed
-glottolog:gami1243,Yuwaalaraay-Gamilaraay,kld,not_yet_indexed
+glottolog:gami1242,Gamit,gbl,indexed
+glottolog:gami1243,Yuwaalaraay-Gamilaraay,kld,indexed
 glottolog:gami1244,Gamila,,not_yet_indexed
 glottolog:gami1251,Gamiya,,not_yet_indexed
 glottolog:gamk1238,Gamkonora,gak,not_yet_indexed
@@ -7011,7 +7011,7 @@ glottolog:gash1251,Gashowu,,not_yet_indexed
 glottolog:gasi1239,Gasi,,not_yet_indexed
 glottolog:gasm1237,Gasmata,,not_yet_indexed
 glottolog:gass1238,Gassan,,not_yet_indexed
-glottolog:gata1239,Gata',gaq,not_yet_indexed
+glottolog:gata1239,Gata',gaq,indexed
 glottolog:gath1234,Gathang,,not_yet_indexed
 glottolog:gatu1238,Gatue,,not_yet_indexed
 glottolog:gaud1237,Gauda-Kamrupa,,not_yet_indexed
@@ -7030,7 +7030,7 @@ glottolog:gavi1248,Nuclear Gavianic,,not_yet_indexed
 glottolog:gavi1250,Gavianic,,not_yet_indexed
 glottolog:gavo1238,Gavot,,not_yet_indexed
 glottolog:gawa1246,Gawarbatic,,not_yet_indexed
-glottolog:gawa1247,Gawar-Bati,gwt,not_yet_indexed
+glottolog:gawa1247,Gawar-Bati,gwt,indexed
 glottolog:gawa1248,Gawan Naw',,not_yet_indexed
 glottolog:gawa1249,Gawambaraay,,not_yet_indexed
 glottolog:gawd1238,Gaudde Goa Hindu Konkani,,not_yet_indexed
@@ -7043,7 +7043,7 @@ glottolog:gaya1250,Gaya (East Chadic),,not_yet_indexed
 glottolog:gaya1251,Gayar,,not_yet_indexed
 glottolog:gaya1252,Gaya,,not_yet_indexed
 glottolog:gaye1238,Gayegi,,not_yet_indexed
-glottolog:gayi1237,Gayil,gyl,not_yet_indexed
+glottolog:gayi1237,Gayil,gyl,indexed
 glottolog:gayi1238,Gayiri,,not_yet_indexed
 glottolog:gaym1238,Gaymona,,not_yet_indexed
 glottolog:gayo1244,Gayo,gay,not_yet_indexed
@@ -7206,7 +7206,7 @@ glottolog:ghai1237,Ghaimuta,,not_yet_indexed
 glottolog:ghal1246,Ghale,,not_yet_indexed
 glottolog:ghal1247,Ghale-Tamangic,,not_yet_indexed
 glottolog:ghan1235,Ghanaian Sign Language,gse,not_yet_indexed
-glottolog:ghan1242,Ghanongga,ghn,not_yet_indexed
+glottolog:ghan1242,Ghanongga,ghn,indexed
 glottolog:ghan1244,Ghanaian Pidgin English,gpe,indexed
 glottolog:ghan1245,Ghandruk Sign Language,gds,not_yet_indexed
 glottolog:ghan1246,Ghanongga-Lungga,,not_yet_indexed
@@ -7228,7 +7228,7 @@ glottolog:ghom1247,Ghomálá',bbj,indexed
 glottolog:ghom1248,Ghomálá North,,not_yet_indexed
 glottolog:ghom1249,Ghomálá South,,not_yet_indexed
 glottolog:ghom1250,Ghomálá Central,,not_yet_indexed
-glottolog:ghom1257,Ghomara,gho,not_yet_indexed
+glottolog:ghom1257,Ghomara,gho,indexed
 glottolog:ghon1237,Ghone,,not_yet_indexed
 glottolog:ghot1243,Ghotuo,aaa,not_yet_indexed
 glottolog:ghud1238,Ghudavan,,not_yet_indexed
@@ -7244,7 +7244,7 @@ glottolog:giba1246,Gibaio,,not_yet_indexed
 glottolog:giba1247,Gibario,,not_yet_indexed
 glottolog:gich1238,Gichugu,,not_yet_indexed
 glottolog:gida1240,Gidabal,,not_yet_indexed
-glottolog:gida1247,Gidar,gid,not_yet_indexed
+glottolog:gida1247,Gidar,gid,indexed
 glottolog:gida1248,Gidang'oodiga of Simhha,,not_yet_indexed
 glottolog:gido1236,Gidole-Bussa,,not_yet_indexed
 glottolog:gifu1238,Gifu-Aichi,,not_yet_indexed
@@ -7309,11 +7309,11 @@ glottolog:giza1238,Gizay,,not_yet_indexed
 glottolog:gize1234,Gizey,,not_yet_indexed
 glottolog:gizi1238,Liberian Gizima,,not_yet_indexed
 glottolog:gizi1243,Giziga,,not_yet_indexed
-glottolog:gizr1240,Gizrra,tof,not_yet_indexed
+glottolog:gizr1240,Gizrra,tof,indexed
 glottolog:gjun1238,Gjunej,,not_yet_indexed
 glottolog:glar1241,Glaro-Twabo,glr,not_yet_indexed
 glottolog:glar1242,Glaro,,not_yet_indexed
-glottolog:glav1244,Glavda,glw,not_yet_indexed
+glottolog:glav1244,Glavda,glw,indexed
 glottolog:glaw1238,Glawlo,,not_yet_indexed
 glottolog:gleb1238,Glebo,,not_yet_indexed
 glottolog:glib1238,Glibe,,not_yet_indexed
@@ -7448,8 +7448,8 @@ glottolog:gove1240,Govera,,not_yet_indexed
 glottolog:gove1241,Governor Generoso Manobo,,not_yet_indexed
 glottolog:govo1238,Govoro,,not_yet_indexed
 glottolog:gowa1239,Gowa,,not_yet_indexed
-glottolog:gowl1241,Gowli,gok,not_yet_indexed
-glottolog:gowl1242,Gowlan,goj,not_yet_indexed
+glottolog:gowl1241,Gowli,gok,indexed
+glottolog:gowl1242,Gowlan,goj,indexed
 glottolog:gowr1239,Gowro,gwf,not_yet_indexed
 glottolog:goza1238,Alamuti,goz,not_yet_indexed
 glottolog:gozo1238,Gozo,,not_yet_indexed
@@ -7579,7 +7579,7 @@ glottolog:gudi1238,Gudi,,not_yet_indexed
 glottolog:gudj1237,Gudjal,,not_yet_indexed
 glottolog:gudu1250,Gudu,gdu,not_yet_indexed
 glottolog:gudu1251,Gudur,,not_yet_indexed
-glottolog:gudu1252,Guduf-Gava,gdf,not_yet_indexed
+glottolog:gudu1252,Guduf-Gava,gdf,indexed
 glottolog:gudu1253,Gudufic,,not_yet_indexed
 glottolog:gueb1239,Guebie-Lakota Dida,,not_yet_indexed
 glottolog:guel1234,Guelaya,,not_yet_indexed
@@ -7595,7 +7595,7 @@ glottolog:guga1239,Gugadj,ggd,not_yet_indexed
 glottolog:gugi1238,Gugiko,,not_yet_indexed
 glottolog:gugu1253,Gugu Badhun,gdc,not_yet_indexed
 glottolog:gugu1254,Gugubera,kkp,not_yet_indexed
-glottolog:gugu1255,Guugu Yimidhirr,kky,not_yet_indexed
+glottolog:gugu1255,Guugu Yimidhirr,kky,indexed
 glottolog:gugu1256,Roth's Gugu Warra,wrw,not_yet_indexed
 glottolog:gugu1257,Gugu Mini,ggm,not_yet_indexed
 glottolog:guhu1244,Guhu-Samane,ghs,indexed
@@ -7659,7 +7659,7 @@ glottolog:guln1239,Gulnguy,,not_yet_indexed
 glottolog:gulu1236,Gulunggulu,,not_yet_indexed
 glottolog:guma1252,Kunwinjku,,not_yet_indexed
 glottolog:guma1253,Gumatj,gnn,indexed
-glottolog:guma1254,Gumawana,gvs,not_yet_indexed
+glottolog:guma1254,Gumawana,gvs,indexed
 glottolog:guma1255,Gumalu,gmu,not_yet_indexed
 glottolog:guma1259,Gumay,,not_yet_indexed
 glottolog:gumb1242,Gumbaynggiric,,not_yet_indexed
@@ -7688,7 +7688,7 @@ glottolog:guno1235,Gunong,,not_yet_indexed
 glottolog:gunt1240,Guntur,,not_yet_indexed
 glottolog:gunt1241,Warta Thuntai,gnt,not_yet_indexed
 glottolog:gunw1250,Gunwinyguan,,not_yet_indexed
-glottolog:gunw1252,Bininj Kun-Wok,gup,not_yet_indexed
+glottolog:gunw1252,Bininj Kun-Wok,gup,indexed
 glottolog:gunx1234,Gunxo,,not_yet_indexed
 glottolog:guny1241,Gunya,gyy,not_yet_indexed
 glottolog:guny1242,Gunyamoolo,,not_yet_indexed
@@ -7886,11 +7886,11 @@ glottolog:hala1252,Halang,hal,not_yet_indexed
 glottolog:hala1253,Halang Doan,hld,not_yet_indexed
 glottolog:hala1254,Riang (Bru),,not_yet_indexed
 glottolog:hala1255,Halalt,,not_yet_indexed
-glottolog:halb1244,Halbi,hlb,not_yet_indexed
+glottolog:halb1244,Halbi,hlb,indexed
 glottolog:halb1245,Halbi (Nuclear Oriya),,not_yet_indexed
 glottolog:halb1246,Halbic,,not_yet_indexed
 glottolog:hale1239,Halerman,,not_yet_indexed
-glottolog:halh1238,Halh Mongolian,khk,not_yet_indexed
+glottolog:halh1238,Halh Mongolian,khk,indexed
 glottolog:halh1239,Halh,,not_yet_indexed
 glottolog:hali1243,Haliaic,,not_yet_indexed
 glottolog:hali1244,Halia,hla,indexed
@@ -7974,7 +7974,7 @@ glottolog:hars1241,Harsusi,hss,not_yet_indexed
 glottolog:haru1243,Harua,,not_yet_indexed
 glottolog:haru1244,Haruku,hrk,not_yet_indexed
 glottolog:haru1245,Haruai,tmd,indexed
-glottolog:hary1238,Haryanvi,bgc,not_yet_indexed
+glottolog:hary1238,Haryanvi,bgc,indexed
 glottolog:hary1239,Haryanvic,,not_yet_indexed
 glottolog:harz1239,Harzani-Kilit,hrz,not_yet_indexed
 glottolog:harz1240,Harzani,,not_yet_indexed
@@ -7988,7 +7988,7 @@ glottolog:hash1240,Hashtpari,,not_yet_indexed
 glottolog:hasi1235,Kaasik Naga,,not_yet_indexed
 glottolog:haso1241,Hasoria Bhil,,not_yet_indexed
 glottolog:haso1242,Hasoria Koli,,not_yet_indexed
-glottolog:hass1238,Hassaniyya,mey,not_yet_indexed
+glottolog:hass1238,Hassaniyya,mey,indexed
 glottolog:hata1242,Hatam-Mansim,,not_yet_indexed
 glottolog:hata1243,Hatam,had,not_yet_indexed
 glottolog:hata1244,Hata-ben,,not_yet_indexed
@@ -8136,7 +8136,7 @@ glottolog:higi1240,Higir,,not_yet_indexed
 glottolog:higi1241,Higic,,not_yet_indexed
 glottolog:higi1242,Nkafa-Kirya,,not_yet_indexed
 glottolog:higt1238,Gaji-Hajang,,not_yet_indexed
-glottolog:hija1235,Hijazi Arabic,acw,not_yet_indexed
+glottolog:hija1235,Hijazi Arabic,acw,indexed
 glottolog:hiju1238,Hijuk,hij,not_yet_indexed
 glottolog:hila1237,Hila,,not_yet_indexed
 glottolog:hili1240,Hiligaynon,hil,indexed
@@ -8239,7 +8239,7 @@ glottolog:hokk1250,Hokkaido-Kuril Ainu,,not_yet_indexed
 glottolog:hoku1242,Hokuriku,,not_yet_indexed
 glottolog:hoku1243,Hokushin,,not_yet_indexed
 glottolog:holb1234,Holbung,,not_yet_indexed
-glottolog:holi1239,Holiya,hoy,not_yet_indexed
+glottolog:holi1239,Holiya,hoy,indexed
 glottolog:holi1240,Holimombo,,not_yet_indexed
 glottolog:holi1241,Holikachuk,hoi,not_yet_indexed
 glottolog:holm1236,Holmestrand,,not_yet_indexed
@@ -8317,7 +8317,7 @@ glottolog:hran1240,Hrangkhol (Halam),,not_yet_indexed
 glottolog:hree1244,Hre,hre,indexed
 glottolog:hres1236,Hre-Sedang-Todrah-Monam,,not_yet_indexed
 glottolog:hres1237,Hre-Sedang,,not_yet_indexed
-glottolog:hrus1242,Hruso,hru,not_yet_indexed
+glottolog:hrus1242,Hruso,hru,indexed
 glottolog:htis1238,Htiselwang,,not_yet_indexed
 glottolog:huaa1247,Hua,,not_yet_indexed
 glottolog:huaa1248,East Taa,nmn,not_yet_indexed
@@ -8450,7 +8450,7 @@ glottolog:huzh1239,Huzhou,,not_yet_indexed
 glottolog:hwaa1238,Hwa,,not_yet_indexed
 glottolog:hwal1242,Hwalem,,not_yet_indexed
 glottolog:hwan1238,Hwanghaedo,,not_yet_indexed
-glottolog:hwan1240,Hwana,hwo,not_yet_indexed
+glottolog:hwan1240,Hwana,hwo,indexed
 glottolog:hwar1238,Qwara,,not_yet_indexed
 glottolog:hwee1238,Hwe,,not_yet_indexed
 glottolog:hwel1241,Hwela,,not_yet_indexed
@@ -8540,11 +8540,11 @@ glottolog:idom1260,Idoma West,,not_yet_indexed
 glottolog:idom1261,Idoma Central,,not_yet_indexed
 glottolog:idom1262,Idomoid,,not_yet_indexed
 glottolog:idom1263,Idoma-Agatu-Okpogu,,not_yet_indexed
-glottolog:idon1238,Idon,idc,not_yet_indexed
+glottolog:idon1238,Idon,idc,indexed
 glottolog:idoo1234,Ido,ido,indexed
 glottolog:idum1241,Idu,clk,not_yet_indexed
 glottolog:idum1242,Idum,,not_yet_indexed
-glottolog:idun1241,Dũya,ldb,not_yet_indexed
+glottolog:idun1241,Dũya,ldb,indexed
 glottolog:idun1242,Iduna,viv,indexed
 glottolog:iduw1238,Iduwini,,not_yet_indexed
 glottolog:ifee1241,Ifè,ife,indexed
@@ -8610,7 +8610,7 @@ glottolog:ikem1234,Ikema-Irabu,,not_yet_indexed
 glottolog:ikem1235,Ikema-Jima,,not_yet_indexed
 glottolog:ikhi1234,Ikhin-Arokho,ikh,not_yet_indexed
 glottolog:ikib1238,Ikibiri,,not_yet_indexed
-glottolog:ikiz1238,Ikizu,ikz,not_yet_indexed
+glottolog:ikiz1238,Ikizu,ikz,indexed
 glottolog:ikkk1242,Ik,ikx,not_yet_indexed
 glottolog:ikng1238,Ikngerripenhe,,not_yet_indexed
 glottolog:ikob1240,Ikobi,meb,not_yet_indexed
@@ -8764,7 +8764,7 @@ glottolog:inga1254,Ingain,,not_yet_indexed
 glottolog:inge1234,Ingelsi,,not_yet_indexed
 glottolog:ingi1240,Ingilo,,not_yet_indexed
 glottolog:ingi1242,Ingias,,not_yet_indexed
-glottolog:ingr1248,Ingrian,izh,not_yet_indexed
+glottolog:ingr1248,Ingrian,izh,indexed
 glottolog:ingu1240,Ingush,inh,indexed
 glottolog:inis1238,Inishke,,not_yet_indexed
 glottolog:inja1238,Inja,,not_yet_indexed
@@ -8807,7 +8807,7 @@ glottolog:inte1257,Interior Makwe,,not_yet_indexed
 glottolog:inte1258,Interior Bungku-Tolaki,,not_yet_indexed
 glottolog:inte1259,International Sign,ils,not_yet_indexed
 glottolog:inte1260,Interlingue (Occidental),ile,indexed
-glottolog:inte1261,Interglossa,igs,not_yet_indexed
+glottolog:inte1261,Interglossa,igs,indexed
 glottolog:inte1262,Interlingue,,not_yet_indexed
 glottolog:inte1263,Interslavic zonal constructed language,isv,indexed
 glottolog:inte1264,Interior Kasai-Ngounie,,not_yet_indexed
@@ -8854,7 +8854,7 @@ glottolog:iraq1241,Iraqw,irk,indexed
 glottolog:iraq1245,Iraqi Neo-Mandaic,,not_yet_indexed
 glottolog:iraq1246,Iraqi Sign Language,,not_yet_indexed
 glottolog:irar1238,Irarutu,irh,not_yet_indexed
-glottolog:iray1237,Iraya,iry,not_yet_indexed
+glottolog:iray1237,Iraya,iry,indexed
 glottolog:irel1234,Ireli,,not_yet_indexed
 glottolog:ires1239,Yerisiam,ire,not_yet_indexed
 glottolog:irig1241,Irigwe,iri,indexed
@@ -8884,7 +8884,7 @@ glottolog:isab1240,Isabi,isa,not_yet_indexed
 glottolog:isal1239,Isala,,not_yet_indexed
 glottolog:isam1242,Isamal,,not_yet_indexed
 glottolog:isam1243,Isam,,not_yet_indexed
-glottolog:isan1243,Isanzu,isn,not_yet_indexed
+glottolog:isan1243,Isanzu,isn,indexed
 glottolog:isan1244,Isan,,not_yet_indexed
 glottolog:isar1235,Isarog Agta,agk,not_yet_indexed
 glottolog:isco1239,Isconahua,isc,not_yet_indexed
@@ -8932,7 +8932,7 @@ glottolog:isth1243,Isthmic Chibchan,,not_yet_indexed
 glottolog:isth1244,Isthmus Zapotec,zai,indexed
 glottolog:isth1245,Isthmus Nahuatl,,not_yet_indexed
 glottolog:isth1246,Isthmus-Pipil Nahuatl,,not_yet_indexed
-glottolog:istr1244,Istriot,ist,not_yet_indexed
+glottolog:istr1244,Istriot,ist,indexed
 glottolog:istr1245,Istro-Romanian,ruo,not_yet_indexed
 glottolog:istr1246,Istrian,,not_yet_indexed
 glottolog:istr1247,Istra Albanian,,not_yet_indexed
@@ -9037,7 +9037,7 @@ glottolog:iyob1237,Iyo-ben,,not_yet_indexed
 glottolog:iyoj1235,Riverine Chorote,crt,indexed
 glottolog:iyok1238,Iyoko,,not_yet_indexed
 glottolog:iyon1237,Iyongut,,not_yet_indexed
-glottolog:iyoo1238,Iyo,nca,not_yet_indexed
+glottolog:iyoo1238,Iyo,nca,indexed
 glottolog:iyow1238,Iyowo,,not_yet_indexed
 glottolog:iyow1239,Forest Chorote,crq,not_yet_indexed
 glottolog:izem1238,Izem,,not_yet_indexed
@@ -9123,7 +9123,7 @@ glottolog:jang1256,Jangkoti,,not_yet_indexed
 glottolog:jang1257,Jangkang,djo,not_yet_indexed
 glottolog:jang1258,Jango of Soncha,,not_yet_indexed
 glottolog:jang1259,Jango of Nassarawa Koma,,not_yet_indexed
-glottolog:janj1240,Janji,jni,not_yet_indexed
+glottolog:janj1240,Janji,jni,indexed
 glottolog:japa1238,Japanese Sign Language,jsl,not_yet_indexed
 glottolog:japa1256,Japanesic,,not_yet_indexed
 glottolog:japa1257,Japanese-based pidgin,,not_yet_indexed
@@ -9399,7 +9399,7 @@ glottolog:julu1237,Julud,,not_yet_indexed
 glottolog:juma1248,Jumano,,not_yet_indexed
 glottolog:juma1249,Júma,jua,not_yet_indexed
 glottolog:juma1250,Jumana,,not_yet_indexed
-glottolog:jumj1238,Jumjum,jum,not_yet_indexed
+glottolog:jumj1238,Jumjum,jum,indexed
 glottolog:juml1238,Jumli,jml,not_yet_indexed
 glottolog:juml1239,Jumla Sign Language,jus,not_yet_indexed
 glottolog:jumu1239,Jumu,,not_yet_indexed
@@ -9540,7 +9540,7 @@ glottolog:kaga1258,Kagawa-ben,,not_yet_indexed
 glottolog:kaga1259,Kagan-Kalagan,,not_yet_indexed
 glottolog:kagb1241,Kagbaaga,,not_yet_indexed
 glottolog:kagb1242,Kagbo,,not_yet_indexed
-glottolog:kagf1238,Ut-Main,gel,not_yet_indexed
+glottolog:kagf1238,Ut-Main,gel,indexed
 glottolog:kagg1238,Kag,,not_yet_indexed
 glottolog:kagh1234,Kaghani,,not_yet_indexed
 glottolog:kago1246,Kagoro (Nigeria),,not_yet_indexed
@@ -9939,7 +9939,7 @@ glottolog:kapa1255,Kapal,,not_yet_indexed
 glottolog:kapa1256,Kapanawa of the Juruá River,,not_yet_indexed
 glottolog:kapi1248,Kapinawá,xpn,not_yet_indexed
 glottolog:kapi1249,Kapingamarangi,kpg,indexed
-glottolog:kapi1250,Kapin,tbx,not_yet_indexed
+glottolog:kapi1250,Kapin,tbx,indexed
 glottolog:kapo1248,Kapontori,,not_yet_indexed
 glottolog:kapo1249,Kapona,,not_yet_indexed
 glottolog:kapo1250,Kapori,khp,not_yet_indexed
@@ -9987,13 +9987,13 @@ glottolog:kara1477,Karangic,,not_yet_indexed
 glottolog:kara1478,Karang,kzr,not_yet_indexed
 glottolog:kara1479,Karaboro,,not_yet_indexed
 glottolog:kara1480,Karanga (Atlantic-Congo),,not_yet_indexed
-glottolog:kara1481,Kara (Tanzania),reg,not_yet_indexed
+glottolog:kara1481,Kara (Tanzania),reg,indexed
 glottolog:kara1482,Kara (Central African Republic),kah,not_yet_indexed
 glottolog:kara1483,Karamojong,kdj,indexed
 glottolog:kara1484,Karanga,kth,not_yet_indexed
 glottolog:kara1485,Karanjan,,not_yet_indexed
 glottolog:kara1486,Kara (Papua New Guinea),leu,indexed
-glottolog:kara1487,Karao,kyj,not_yet_indexed
+glottolog:kara1487,Karao,kyj,indexed
 glottolog:kara1488,Karagawan,,not_yet_indexed
 glottolog:kara1489,Mandaya,mry,indexed
 glottolog:kara1490,Karau,,not_yet_indexed
@@ -10201,7 +10201,7 @@ glottolog:kaur1275,Kauravi,,not_yet_indexed
 glottolog:kauu1239,Kau,,not_yet_indexed
 glottolog:kauw1242,Kauwera,xau,not_yet_indexed
 glottolog:kava1240,Kavardi,,not_yet_indexed
-glottolog:kava1241,Kavalan,ckv,not_yet_indexed
+glottolog:kava1241,Kavalan,ckv,indexed
 glottolog:kave1238,Kavet,krv,not_yet_indexed
 glottolog:kavi1234,Kavir,,not_yet_indexed
 glottolog:kawa1274,Kawar,,not_yet_indexed
@@ -10337,7 +10337,7 @@ glottolog:kele1262,Bantu B20B,,not_yet_indexed
 glottolog:kele1263,Kele-Poke,,not_yet_indexed
 glottolog:kele1265,Kele-Lombo,,not_yet_indexed
 glottolog:kele1266,Kélendé,,not_yet_indexed
-glottolog:keli1248,Keliko,kbo,not_yet_indexed
+glottolog:keli1248,Keliko,kbo,indexed
 glottolog:keli1249,Kelingan,,not_yet_indexed
 glottolog:keli1250,Keli,,not_yet_indexed
 glottolog:keli1251,Kelimuri,,not_yet_indexed
@@ -10479,7 +10479,7 @@ glottolog:khai1247,Khairagarhi,,not_yet_indexed
 glottolog:khai1248,Khaikent,,not_yet_indexed
 glottolog:khak1248,Khakas,kjh,indexed
 glottolog:khak1249,Khakhae,,not_yet_indexed
-glottolog:khal1270,Khalaj,kjf,not_yet_indexed
+glottolog:khal1270,Khalaj,kjf,indexed
 glottolog:khal1271,Khalkhal,,not_yet_indexed
 glottolog:khal1272,Khalari,,not_yet_indexed
 glottolog:khal1273,Khalkha-Buriat,,not_yet_indexed
@@ -10524,7 +10524,7 @@ glottolog:khar1282,Kharwa,,not_yet_indexed
 glottolog:khar1283,Kharia Thar,ksy,not_yet_indexed
 glottolog:khar1285,Kharmangi,,not_yet_indexed
 glottolog:khar1287,Kharia,khr,not_yet_indexed
-glottolog:khar1288,Kharam Naga,kfw,not_yet_indexed
+glottolog:khar1288,Kharam Naga,kfw,indexed
 glottolog:khar1289,Kharlali,,not_yet_indexed
 glottolog:khar1290,Khartamche,,not_yet_indexed
 glottolog:khar1291,Kharbari,,not_yet_indexed
@@ -10789,7 +10789,7 @@ glottolog:kise1238,Kisede,,not_yet_indexed
 glottolog:kise1239,Kisedje,,not_yet_indexed
 glottolog:kish1245,Kishtwari,,not_yet_indexed
 glottolog:kish1246,Kishamba,,not_yet_indexed
-glottolog:kisi1243,Kisi,kiz,not_yet_indexed
+glottolog:kisi1243,Kisi,kiz,indexed
 glottolog:kisi1244,Kisi-Pangwa,,not_yet_indexed
 glottolog:kisi1245,Kisikongo,,not_yet_indexed
 glottolog:kisi1246,Kisibemba,,not_yet_indexed
@@ -10814,7 +10814,7 @@ glottolog:kiti1241,Kitimat,,not_yet_indexed
 glottolog:kitj1240,Kitja,gia,not_yet_indexed
 glottolog:kits1249,Kitsai,kii,not_yet_indexed
 glottolog:kits1250,Kitsootso,,not_yet_indexed
-glottolog:kitu1245,Kituba (Congo),mkw,not_yet_indexed
+glottolog:kitu1245,Kituba (Congo),mkw,indexed
 glottolog:kitu1246,Kituba (Democratic Republic of Congo),ktu,indexed
 glottolog:kitu1247,Kituhwa,,not_yet_indexed
 glottolog:kiun1241,Kiunthali,,not_yet_indexed
@@ -10881,7 +10881,7 @@ glottolog:koch1249,Kochic,,not_yet_indexed
 glottolog:koch1250,Koch,kdq,not_yet_indexed
 glottolog:koch1252,Kochariya,,not_yet_indexed
 glottolog:koch1253,Kochariya-East Danuwar,dhw,not_yet_indexed
-glottolog:koda1236,Koda,cdz,not_yet_indexed
+glottolog:koda1236,Koda,cdz,indexed
 glottolog:koda1254,Kodaku,ksz,not_yet_indexed
 glottolog:koda1255,Kodava,kfa,not_yet_indexed
 glottolog:koda1256,Kodaku-Korwa,,not_yet_indexed
@@ -11033,7 +11033,7 @@ glottolog:kona1243,Konawe,,not_yet_indexed
 glottolog:kona1244,Kona,,not_yet_indexed
 glottolog:kond1293,Kondoma Shor,,not_yet_indexed
 glottolog:kond1294,Konda-Kui,,not_yet_indexed
-glottolog:kond1295,Konda-Dora,kfc,not_yet_indexed
+glottolog:kond1295,Konda-Dora,kfc,indexed
 glottolog:kond1296,Konde,,not_yet_indexed
 glottolog:kond1297,Kondoa (Sagala),,not_yet_indexed
 glottolog:kond1298,Kondoa,,not_yet_indexed
@@ -11481,7 +11481,7 @@ glottolog:kuma1276,Nêlêmwa-Nixumwak,nee,not_yet_indexed
 glottolog:kuma1277,Kumalahu,,not_yet_indexed
 glottolog:kuma1278,Kumalu,ksl,not_yet_indexed
 glottolog:kuma1279,Kuman-Dom-Gunaa,,not_yet_indexed
-glottolog:kuma1280,Kuman,kue,not_yet_indexed
+glottolog:kuma1280,Kuman,kue,indexed
 glottolog:kuma1281,Kumamoto-ben,,not_yet_indexed
 glottolog:kuma1282,Kumandene Tariana,,not_yet_indexed
 glottolog:kuma1283,Kumanovo,,not_yet_indexed
@@ -11543,14 +11543,14 @@ glottolog:kung1261,North-Central Ju,knw,not_yet_indexed
 glottolog:kung1262,Kunggara,kvs,not_yet_indexed
 glottolog:kuni1263,Kuni,kse,not_yet_indexed
 glottolog:kuni1264,Kunini,,not_yet_indexed
-glottolog:kuni1265,Kuni-Boazi,kvg,not_yet_indexed
+glottolog:kuni1265,Kuni-Boazi,kvg,indexed
 glottolog:kuni1266,Kuni (Western Province),,not_yet_indexed
-glottolog:kuni1267,Kunimaipa,kup,not_yet_indexed
+glottolog:kuni1267,Kunimaipa,kup,indexed
 glottolog:kuni1268,Kunigami,xug,not_yet_indexed
 glottolog:kuni1269,Kunindirri,,not_yet_indexed
 glottolog:kuni1270,Kunimaipan,,not_yet_indexed
 glottolog:kuni1271,Kuningan Sundanese,,not_yet_indexed
-glottolog:kunj1245,Kunjen,kjn,not_yet_indexed
+glottolog:kunj1245,Kunjen,kjn,indexed
 glottolog:kunj1246,Kánchá,pep,not_yet_indexed
 glottolog:kunj1247,Kunjip,,not_yet_indexed
 glottolog:kunj1248,Southwestern Alaya-Athima,,not_yet_indexed
@@ -11573,7 +11573,7 @@ glottolog:kupo1240,Kupome,,not_yet_indexed
 glottolog:kups1238,Kupsabiny,kpz,indexed
 glottolog:kura1247,Kurangal,,not_yet_indexed
 glottolog:kura1248,Kura Ede Nago,nqk,not_yet_indexed
-glottolog:kura1249,Kurama,krh,not_yet_indexed
+glottolog:kura1249,Kurama,krh,indexed
 glottolog:kura1250,Kuranko,knk,indexed
 glottolog:kura1251,Kura,,not_yet_indexed
 glottolog:kura1252,Kurada-Tubetube,,not_yet_indexed
@@ -11585,7 +11585,7 @@ glottolog:kure1239,Kure,,not_yet_indexed
 glottolog:kure1240,Kureinji,,not_yet_indexed
 glottolog:kurf1238,Kurfey,,not_yet_indexed
 glottolog:kuri1256,Kurichiya,kfh,not_yet_indexed
-glottolog:kuri1259,Kuria,kuj,not_yet_indexed
+glottolog:kuri1259,Kuria,kuj,indexed
 glottolog:kuri1260,Nabi,nbn,not_yet_indexed
 glottolog:kuri1265,Kuri (Buduma),,not_yet_indexed
 glottolog:kuri1269,Kuria Muria,,not_yet_indexed
@@ -11645,7 +11645,7 @@ glottolog:kuti1243,Kuti,,not_yet_indexed
 glottolog:kuto1237,Kuto-Kute,,not_yet_indexed
 glottolog:kutt1236,Kutto,kpa,not_yet_indexed
 glottolog:kutu1261,Kutule,,not_yet_indexed
-glottolog:kutu1262,Kuturmi,khj,not_yet_indexed
+glottolog:kutu1262,Kuturmi,khj,indexed
 glottolog:kutu1263,Kutu,kdc,indexed
 glottolog:kutu1264,Kutu (Mongo),,not_yet_indexed
 glottolog:kutu1265,Kutu (Libinza),,not_yet_indexed
@@ -11660,7 +11660,7 @@ glottolog:kuun1237,Kuunem,,not_yet_indexed
 glottolog:kuva1242,Kuvakan,,not_yet_indexed
 glottolog:kuva1244,Kuvale,olu,not_yet_indexed
 glottolog:kuve1239,Kuvenmas,,not_yet_indexed
-glottolog:kuvi1243,Kuvi,kxv,not_yet_indexed
+glottolog:kuvi1243,Kuvi,kxv,indexed
 glottolog:kuwa1246,Kuwaataay,cwt,indexed
 glottolog:kuwa1247,Kuwaa,blh,indexed
 glottolog:kuwa1251,Kuwaiti Hadari Arabic,,not_yet_indexed
@@ -11834,7 +11834,7 @@ glottolog:labu1250,Labuk (Kadazan),,not_yet_indexed
 glottolog:labu1251,Labuandiri,,not_yet_indexed
 glottolog:labu1252,Labuan,,not_yet_indexed
 glottolog:labu1253,Labuk (Tidund),,not_yet_indexed
-glottolog:labw1238,Labwor,lth,not_yet_indexed
+glottolog:labw1238,Labwor,lth,indexed
 glottolog:laca1243,Lacandon,lac,indexed
 glottolog:laca1244,Lacanjá,,not_yet_indexed
 glottolog:lacc1239,Lac,,not_yet_indexed
@@ -11933,7 +11933,7 @@ glottolog:lakk1252,Lak,lbe,indexed
 glottolog:lako1244,Lakota Dida,dic,not_yet_indexed
 glottolog:lako1245,Lakon,lkn,not_yet_indexed
 glottolog:lako1246,Lakor,,not_yet_indexed
-glottolog:lako1247,Lakota,lkt,not_yet_indexed
+glottolog:lako1247,Lakota,lkt,indexed
 glottolog:lako1248,Lakondê,lkd,not_yet_indexed
 glottolog:laku1237,Lakudo,,not_yet_indexed
 glottolog:laku1238,Lakurumau,lxm,not_yet_indexed
@@ -12046,7 +12046,7 @@ glottolog:lang1316,Langnian Buyang,yln,not_yet_indexed
 glottolog:lang1317,Langba,,not_yet_indexed
 glottolog:lang1318,Langbashe,lna,not_yet_indexed
 glottolog:lang1319,Langantere,,not_yet_indexed
-glottolog:lang1320,Langi,lag,not_yet_indexed
+glottolog:lang1320,Langi,lag,indexed
 glottolog:lang1321,Langa,,not_yet_indexed
 glottolog:lang1322,Lango-Logire-Logir,lno,not_yet_indexed
 glottolog:lang1323,Lango-Kumam,,not_yet_indexed
@@ -12095,8 +12095,8 @@ glottolog:lapa1247,Lapalama 1,,not_yet_indexed
 glottolog:lapa1248,Lapalama 2,,not_yet_indexed
 glottolog:lapa1249,Lapaguía-Guivini Zapotec,ztl,not_yet_indexed
 glottolog:lapr1238,Laprak,,not_yet_indexed
-glottolog:lapu1236,Lapuyan Subanun,laa,not_yet_indexed
-glottolog:lara1258,Laragia,lrg,not_yet_indexed
+glottolog:lapu1236,Lapuyan Subanun,laa,indexed
+glottolog:lara1258,Laragia,lrg,indexed
 glottolog:lara1259,Lara,,not_yet_indexed
 glottolog:lara1260,Larantuka Malay,lrt,not_yet_indexed
 glottolog:lara1261,Laraos,,not_yet_indexed
@@ -12563,7 +12563,7 @@ glottolog:lock1234,Lockhart River Creole,,not_yet_indexed
 glottolog:loda1240,Lodang,,not_yet_indexed
 glottolog:lodh1244,Lodhanti,,not_yet_indexed
 glottolog:lodh1245,Lodhi (Indo-European),,not_yet_indexed
-glottolog:lodh1246,Lodhi,lbm,not_yet_indexed
+glottolog:lodh1246,Lodhi,lbm,indexed
 glottolog:lodi1234,Lodiya,,not_yet_indexed
 glottolog:lodz1235,Lodz Yiddish,,not_yet_indexed
 glottolog:loga1242,Logar,,not_yet_indexed
@@ -12594,7 +12594,7 @@ glottolog:loii1242,Loi (Congo),,not_yet_indexed
 glottolog:loit1238,Loitai,,not_yet_indexed
 glottolog:loja1235,Loja Highland Quichua,qvj,not_yet_indexed
 glottolog:lojb1234,Lojban,jbo,indexed
-glottolog:loka1252,Lokaa,yaz,not_yet_indexed
+glottolog:loka1252,Lokaa,yaz,indexed
 glottolog:loka1253,Lokalo,,not_yet_indexed
 glottolog:loka1254,Lokay,,not_yet_indexed
 glottolog:loka1255,Lokai,,not_yet_indexed
@@ -12603,7 +12603,7 @@ glottolog:loke1237,Lokep,,not_yet_indexed
 glottolog:loko1252,Lokoic,,not_yet_indexed
 glottolog:loko1253,Lokoko,,not_yet_indexed
 glottolog:loko1254,Lokoya,lky,not_yet_indexed
-glottolog:loko1255,Loko,lok,not_yet_indexed
+glottolog:loko1255,Loko,lok,indexed
 glottolog:loku1238,Lokundu,,not_yet_indexed
 glottolog:lola1247,Lolatavola,,not_yet_indexed
 glottolog:lola1248,Lola,lcd,not_yet_indexed
@@ -12734,7 +12734,7 @@ glottolog:loso1234,Losongo,,not_yet_indexed
 glottolog:lota1238,Lotanga,,not_yet_indexed
 glottolog:lote1237,Lote,uvl,indexed
 glottolog:lotf1234,Lotf-Abad,,not_yet_indexed
-glottolog:loth1237,Lotha Naga,njh,not_yet_indexed
+glottolog:loth1237,Lotha Naga,njh,indexed
 glottolog:loth1238,Lothringisch,,not_yet_indexed
 glottolog:loti1239,Lotilla,,not_yet_indexed
 glottolog:loto1239,Lotora,,not_yet_indexed
@@ -12745,7 +12745,7 @@ glottolog:lotu1250,Lotud,dtr,indexed
 glottolog:lotu1251,Lotuko-Lokoya,,not_yet_indexed
 glottolog:loud1234,Loudi,,not_yet_indexed
 glottolog:loug1237,Lougaw,,not_yet_indexed
-glottolog:loui1240,Louisiana Creole French,lou,not_yet_indexed
+glottolog:loui1240,Louisiana Creole French,lou,indexed
 glottolog:loui1241,Isleño Spanish of St. Bernard Parish,,not_yet_indexed
 glottolog:loun1239,Loun,lox,not_yet_indexed
 glottolog:louo1238,Louome,,not_yet_indexed
@@ -12799,7 +12799,7 @@ glottolog:lowe1419,Lower Samenage,,not_yet_indexed
 glottolog:lowe1420,Lower Asaro,,not_yet_indexed
 glottolog:lowe1421,Lower Bamu,,not_yet_indexed
 glottolog:lowe1423,Lower Sepik,,not_yet_indexed
-glottolog:lowe1425,Lower Tanana,taa,not_yet_indexed
+glottolog:lowe1425,Lower Tanana,taa,indexed
 glottolog:lowe1426,Lower Chehalis (Quinault),,not_yet_indexed
 glottolog:lowe1427,Lower Chehalis,cea,not_yet_indexed
 glottolog:lowe1435,Lower Barwari,,not_yet_indexed
@@ -12852,7 +12852,7 @@ glottolog:lowl1274,Low Latvian,,not_yet_indexed
 glottolog:lowp1238,Low Piemontese,,not_yet_indexed
 glottolog:lowu1240,Lowudo,,not_yet_indexed
 glottolog:lowu1241,Lowu-Lowu,,not_yet_indexed
-glottolog:loxi1235,Loxicha Zapotec,ztp,not_yet_indexed
+glottolog:loxi1235,Loxicha Zapotec,ztp,indexed
 glottolog:loya1239,Loyalty Islands,,not_yet_indexed
 glottolog:lozi1239,Lozi,loz,indexed
 glottolog:lozo1238,Lozoua,,not_yet_indexed
@@ -12953,7 +12953,7 @@ glottolog:lund1274,Lundu-Balong (A.10),,not_yet_indexed
 glottolog:lund1275,Lunda-Ruund-Kete,,not_yet_indexed
 glottolog:lund1276,Dir-Nyamzak-Mbarimi,nzr,not_yet_indexed
 glottolog:lung1248,Longchang,,not_yet_indexed
-glottolog:lung1249,Lungga,lga,not_yet_indexed
+glottolog:lung1249,Lungga,lga,indexed
 glottolog:lung1252,Lungu,,not_yet_indexed
 glottolog:lung1253,Lungphi-Muishaung,,not_yet_indexed
 glottolog:lung1254,Lungnak,,not_yet_indexed
@@ -12983,7 +12983,7 @@ glottolog:lush1248,Southern Lisu,,not_yet_indexed
 glottolog:lush1249,Mizo,lus,indexed
 glottolog:lush1250,Lushangi,,not_yet_indexed
 glottolog:lush1251,Lushootseed-Puget,,not_yet_indexed
-glottolog:lush1252,Northern Lushootseed,lut,not_yet_indexed
+glottolog:lush1252,Northern Lushootseed,lut,indexed
 glottolog:lush1256,Dokshi,dsk,not_yet_indexed
 glottolog:lush1257,Lushoto,,not_yet_indexed
 glottolog:lusi1235,Lusitanian,xls,not_yet_indexed
@@ -13020,7 +13020,7 @@ glottolog:luxe1243,Luxemburgish,,not_yet_indexed
 glottolog:luxe1244,Luxemburgic,,not_yet_indexed
 glottolog:luxi1238,Luxi Achang,,not_yet_indexed
 glottolog:luxi1239,Luxi,,not_yet_indexed
-glottolog:luya1241,Luyi,lyn,not_yet_indexed
+glottolog:luya1241,Luyi,lyn,indexed
 glottolog:luya1242,Luya-Ginam-Mamusi,,not_yet_indexed
 glottolog:luyi1234,Luyia,,not_yet_indexed
 glottolog:luza1234,Luza-Letka,,not_yet_indexed
@@ -13074,7 +13074,7 @@ glottolog:mabu1248,Mabuyag,,not_yet_indexed
 glottolog:maca1259,Hitnu,mbn,not_yet_indexed
 glottolog:maca1260,Maká,mca,indexed
 glottolog:maca1261,Macaguaje,mcl,not_yet_indexed
-glottolog:maca1262,Macanese,mzs,not_yet_indexed
+glottolog:maca1262,Macanese,mzs,indexed
 glottolog:maca1263,Macaísta,,not_yet_indexed
 glottolog:maca1264,Macao Pidgin Portuguese,,not_yet_indexed
 glottolog:maca1265,Macaguane del Cuiloto,,not_yet_indexed
@@ -13190,7 +13190,7 @@ glottolog:magp1237,Magpet Manobo,,not_yet_indexed
 glottolog:magr1238,Magra Ki Boli,,not_yet_indexed
 glottolog:magu1243,Maguindanao,mdh,not_yet_indexed
 glottolog:maha1286,Mahali (Iran),,not_yet_indexed
-glottolog:maha1287,Mahasu Pahari,bfz,not_yet_indexed
+glottolog:maha1287,Mahasu Pahari,bfz,indexed
 glottolog:maha1288,Maharashtra Lamani,,not_yet_indexed
 glottolog:maha1289,Mahari,,not_yet_indexed
 glottolog:maha1290,Mahari (Konkani),,not_yet_indexed
@@ -13219,7 +13219,7 @@ glottolog:maho1249,Mahou,mxx,not_yet_indexed
 glottolog:maho1250,Mahouka,,not_yet_indexed
 glottolog:mahu1237,Mahuan,,not_yet_indexed
 glottolog:maia1240,Mayak,,not_yet_indexed
-glottolog:maia1251,Maiadomu,mzz,not_yet_indexed
+glottolog:maia1251,Maiadomu,mzz,indexed
 glottolog:maia1252,Maiabare,,not_yet_indexed
 glottolog:maia1253,Maiani,tnh,not_yet_indexed
 glottolog:maia1254,Maia,sks,not_yet_indexed
@@ -13527,7 +13527,7 @@ glottolog:mana1304,Manala,,not_yet_indexed
 glottolog:manb1234,Manbhumi,,not_yet_indexed
 glottolog:manc1250,Manchu-Jurchen,,not_yet_indexed
 glottolog:manc1251,Manchu-Xibe,,not_yet_indexed
-glottolog:manc1252,Manchu,mnc,not_yet_indexed
+glottolog:manc1252,Manchu,mnc,indexed
 glottolog:manc1253,Manchurian Evenki,,not_yet_indexed
 glottolog:manc1254,Manchuria Pidgin Chinese,,not_yet_indexed
 glottolog:manc1255,Manchuria Pidgin Japanese,,not_yet_indexed
@@ -13560,7 +13560,7 @@ glottolog:mand1436,Mandinka,mnk,indexed
 glottolog:mand1437,Mande Samo,,not_yet_indexed
 glottolog:mand1438,Mando,,not_yet_indexed
 glottolog:mand1439,Mandusir,,not_yet_indexed
-glottolog:mand1440,Mandara,tbf,not_yet_indexed
+glottolog:mand1440,Mandara,tbf,indexed
 glottolog:mand1442,Mandar,mdr,indexed
 glottolog:mand1443,Mander,mqr,not_yet_indexed
 glottolog:mand1444,Mandobo Atas,aax,not_yet_indexed
@@ -13746,7 +13746,7 @@ glottolog:mapp1234,Mappi-Digul Awyu,,not_yet_indexed
 glottolog:mapr1240,Maprik,,not_yet_indexed
 glottolog:mapu1244,Mapun,sjm,not_yet_indexed
 glottolog:mapu1245,Mapudungun,arn,indexed
-glottolog:maqu1238,Ye'kwana,mch,not_yet_indexed
+glottolog:maqu1238,Ye'kwana,mch,indexed
 glottolog:maqu1239,Maquiritari-Wayumara,,not_yet_indexed
 glottolog:mara1266,Maratino,,not_yet_indexed
 glottolog:mara1372,Maramuresh,,not_yet_indexed
@@ -13814,7 +13814,7 @@ glottolog:marg1252,Margany-Gunya,,not_yet_indexed
 glottolog:marg1253,Margany,zmc,not_yet_indexed
 glottolog:marg1254,Margos-Yarowilca-Lauricocha Quechua,qvm,indexed
 glottolog:marg1265,Marghi Central,mrt,not_yet_indexed
-glottolog:marg1266,Marghi South,mfm,not_yet_indexed
+glottolog:marg1266,Marghi South,mfm,indexed
 glottolog:marg1267,Margi-Mandara-Mofu,,not_yet_indexed
 glottolog:marh1238,Marheti,,not_yet_indexed
 glottolog:mari1278,Mari,chm,indexed
@@ -13892,7 +13892,7 @@ glottolog:mart1251,Martha's Vineyard Sign Language,mre,not_yet_indexed
 glottolog:mart1253,Martiang,,not_yet_indexed
 glottolog:mart1254,Marti Ke,zmg,not_yet_indexed
 glottolog:mart1255,Martuthunira,vma,not_yet_indexed
-glottolog:mart1256,Martu Wangka,mpj,not_yet_indexed
+glottolog:mart1256,Martu Wangka,mpj,indexed
 glottolog:mart1257,Martuwangkic,,not_yet_indexed
 glottolog:mart1259,Martinique Creole French,,not_yet_indexed
 glottolog:maru1249,Maru,mhx,indexed
@@ -13998,7 +13998,7 @@ glottolog:matc1242,Matchin,,not_yet_indexed
 glottolog:mate1237,Matema,,not_yet_indexed
 glottolog:mate1256,Materi,,not_yet_indexed
 glottolog:mate1257,Mate,,not_yet_indexed
-glottolog:mate1258,Matengo,mgv,not_yet_indexed
+glottolog:mate1258,Matengo,mgv,indexed
 glottolog:mate1259,Mate-Nul-Filakara,,not_yet_indexed
 glottolog:mate1260,Matepi,mqe,not_yet_indexed
 glottolog:mate1261,South Mbinda,,not_yet_indexed
@@ -14026,7 +14026,7 @@ glottolog:matt1238,Mattole-Bear River,mvb,not_yet_indexed
 glottolog:matt1239,Mattole,,not_yet_indexed
 glottolog:matu1256,Matupi Daai,,not_yet_indexed
 glottolog:matu1257,Matumba,,not_yet_indexed
-glottolog:matu1259,Matumbi,mgw,not_yet_indexed
+glottolog:matu1259,Matumbi,mgw,indexed
 glottolog:matu1260,Matupit,,not_yet_indexed
 glottolog:matu1261,Matukar,mjk,not_yet_indexed
 glottolog:matu1262,Matu Melanau,,not_yet_indexed
@@ -14173,7 +14173,7 @@ glottolog:mbec1238,Mbeki Ajiri,,not_yet_indexed
 glottolog:mbed1238,Mbedzi,,not_yet_indexed
 glottolog:mbed1242,Mbedam,xmd,indexed
 glottolog:mbee1248,Mbeere,,not_yet_indexed
-glottolog:mbee1249,Mbe,mfo,not_yet_indexed
+glottolog:mbee1249,Mbe,mfo,indexed
 glottolog:mbee1250,Mbe',mtk,not_yet_indexed
 glottolog:mbej1238,Riverside Ajiri,,not_yet_indexed
 glottolog:mbel1240,Mbelime,mql,not_yet_indexed
@@ -14234,7 +14234,7 @@ glottolog:mbuk1243,Mbuko,mqb,indexed
 glottolog:mbuk1244,Mbuk,bpc,not_yet_indexed
 glottolog:mbul1258,Mbulungish,mbv,not_yet_indexed
 glottolog:mbul1259,Mbuli,,not_yet_indexed
-glottolog:mbul1260,Mbula-Bwazza,mbu,not_yet_indexed
+glottolog:mbul1260,Mbula-Bwazza,mbu,indexed
 glottolog:mbul1261,Mbula (Atlantic-Congo),,not_yet_indexed
 glottolog:mbul1262,Mbule,mlb,not_yet_indexed
 glottolog:mbul1263,Mbula,mna,indexed
@@ -14339,7 +14339,7 @@ glottolog:melk1240,Melkhin,,not_yet_indexed
 glottolog:melk1241,Melkoi,,not_yet_indexed
 glottolog:melk1242,Mel-Khaonh,hkn,not_yet_indexed
 glottolog:melo1241,Melong,,not_yet_indexed
-glottolog:melo1242,Melo,mfx,not_yet_indexed
+glottolog:melo1242,Melo,mfx,indexed
 glottolog:melo1243,Melolo,,not_yet_indexed
 glottolog:melo1244,Melokwo,,not_yet_indexed
 glottolog:melp1238,Melpa,med,indexed
@@ -14384,7 +14384,7 @@ glottolog:ment1251,Menterap,,not_yet_indexed
 glottolog:ment1252,Mentasta,,not_yet_indexed
 glottolog:menu1237,Menui,,not_yet_indexed
 glottolog:meny1244,Menya (Uganda),,not_yet_indexed
-glottolog:meny1245,Menya,mcr,not_yet_indexed
+glottolog:meny1245,Menya,mcr,indexed
 glottolog:menz1238,Menzime,,not_yet_indexed
 glottolog:meos1237,Meoswar,mvx,not_yet_indexed
 glottolog:meph1234,Mephaa,,not_yet_indexed
@@ -14402,7 +14402,7 @@ glottolog:mere1247,Mereic Gula,,not_yet_indexed
 glottolog:merg1238,Myeik,,not_yet_indexed
 glottolog:meri1242,Campidanese Meridionale,,not_yet_indexed
 glottolog:meri1243,Merina,,not_yet_indexed
-glottolog:meri1244,Meriam,ulk,not_yet_indexed
+glottolog:meri1244,Meriam,ulk,indexed
 glottolog:meri1245,Meri,,not_yet_indexed
 glottolog:merl1237,Merlav,mrm,not_yet_indexed
 glottolog:merm1234,Mer (Meriam),,not_yet_indexed
@@ -14521,7 +14521,7 @@ glottolog:midd1359,Middle Breton,xbm,indexed
 glottolog:midd1360,Middle Irish (10-12th century),mga,indexed
 glottolog:midd1361,Mid Dumfries Scots,,not_yet_indexed
 glottolog:midd1363,Middle Welsh,wlm,indexed
-glottolog:midd1364,Middle Armenian,axm,not_yet_indexed
+glottolog:midd1364,Middle Armenian,axm,indexed
 glottolog:midd1365,Middle Amur Dagur,,not_yet_indexed
 glottolog:midd1366,Middle Aramaic,,not_yet_indexed
 glottolog:midd1367,Middle-Modern Aramaic,,not_yet_indexed
@@ -14578,7 +14578,7 @@ glottolog:miji1239,Miji,,not_yet_indexed
 glottolog:miji1240,Mijikenda-Pokomo-Comorian,,not_yet_indexed
 glottolog:miju1243,Kman,mxj,not_yet_indexed
 glottolog:miju1244,Mìjuu,,not_yet_indexed
-glottolog:mika1239,Mikasuki,mik,not_yet_indexed
+glottolog:mika1239,Mikasuki,mik,indexed
 glottolog:mika1254,Mikarewan,,not_yet_indexed
 glottolog:mika1255,Mikawa,,not_yet_indexed
 glottolog:mika1256,Mikaya-Bambengangale-Baluma,,not_yet_indexed
@@ -14753,7 +14753,7 @@ glottolog:miya1266,Miya,mkf,not_yet_indexed
 glottolog:miya1267,Miyak-Bun-Biwat,,not_yet_indexed
 glottolog:miya1268,Miyakubo Sign Language,ehs,not_yet_indexed
 glottolog:miye1238,Miyemu,,not_yet_indexed
-glottolog:miyo1238,Miyobe,soy,not_yet_indexed
+glottolog:miyo1238,Miyobe,soy,indexed
 glottolog:miza1238,Miza,,not_yet_indexed
 glottolog:mizm1238,Mizmast,,not_yet_indexed
 glottolog:mizo1244,Mizoic,,not_yet_indexed
@@ -14863,7 +14863,7 @@ glottolog:moji1238,Moji,ymi,not_yet_indexed
 glottolog:moke1240,Mokerang,mft,not_yet_indexed
 glottolog:moke1241,Moken-Moklen,,not_yet_indexed
 glottolog:moke1242,Moken,mwt,not_yet_indexed
-glottolog:moki1238,Mokilese,mkj,not_yet_indexed
+glottolog:moki1238,Mokilese,mkj,indexed
 glottolog:moki1243,Mokilko,,not_yet_indexed
 glottolog:moki1244,Mokiba-Ngando,,not_yet_indexed
 glottolog:mokk1242,Mokkan Tila Sadri,,not_yet_indexed
@@ -14972,7 +14972,7 @@ glottolog:mono1275,Mono (USA),mnr,not_yet_indexed
 glottolog:mono1279,Monogoy,,not_yet_indexed
 glottolog:mono1280,Mono-Uruavan,,not_yet_indexed
 glottolog:monq1236,Monqui,,not_yet_indexed
-glottolog:mons1234,Monsang Naga,nmh,not_yet_indexed
+glottolog:mons1234,Monsang Naga,nmh,indexed
 glottolog:mont1268,Montagnais,moe,not_yet_indexed
 glottolog:mont1269,Montauk,,not_yet_indexed
 glottolog:mont1271,Monte Verde Mixtec,,not_yet_indexed
@@ -15014,7 +15014,7 @@ glottolog:mori1265,Morigele,,not_yet_indexed
 glottolog:mori1266,Morie,,not_yet_indexed
 glottolog:mori1267,Moriori,rrm,not_yet_indexed
 glottolog:mori1268,Mori Bawah,xmz,not_yet_indexed
-glottolog:mori1269,Mori Atas,mzq,not_yet_indexed
+glottolog:mori1269,Mori Atas,mzq,indexed
 glottolog:mori1270,Mori,,not_yet_indexed
 glottolog:mori1271,Morigi,mdb,not_yet_indexed
 glottolog:mori1272,Morioka,,not_yet_indexed
@@ -15116,7 +15116,7 @@ glottolog:mpon1253,Mpongo,,not_yet_indexed
 glottolog:mpon1254,Mpongmpong,mgg,indexed
 glottolog:mpon1255,Mpongwe,,not_yet_indexed
 glottolog:mpoo1238,Mpo,,not_yet_indexed
-glottolog:mpot1240,Mpoto,mpa,not_yet_indexed
+glottolog:mpot1240,Mpoto,mpa,indexed
 glottolog:mpot1241,Mpotovoro,mvt,not_yet_indexed
 glottolog:mpra1235,Mpra,,not_yet_indexed
 glottolog:mpuo1241,Mbuun,zmp,not_yet_indexed
@@ -15156,7 +15156,7 @@ glottolog:mudh1235,Mudhili Gadaba,gau,not_yet_indexed
 glottolog:mudi1234,Mùdǐqīng Pumi,,not_yet_indexed
 glottolog:mudu1239,Muduga,udg,indexed
 glottolog:mudu1241,Mudu Koraga,vmd,not_yet_indexed
-glottolog:mudu1242,Muduapa,wiv,not_yet_indexed
+glottolog:mudu1242,Muduapa,wiv,indexed
 glottolog:mudu1245,Muduga-Palu,,not_yet_indexed
 glottolog:muel1234,Muellamues,,not_yet_indexed
 glottolog:muer1238,Muerzong,,not_yet_indexed
@@ -15207,7 +15207,7 @@ glottolog:mulu1242,Mulung,,not_yet_indexed
 glottolog:mulu1243,Muluridyi,vmu,not_yet_indexed
 glottolog:muly1238,Mulyen,,not_yet_indexed
 glottolog:mume1239,Mumeng,,not_yet_indexed
-glottolog:mumm1238,Mum,kqa,not_yet_indexed
+glottolog:mumm1238,Mum,kqa,indexed
 glottolog:mumo1239,Mumoni,,not_yet_indexed
 glottolog:mumu1249,Mumuye-Yandang,,not_yet_indexed
 glottolog:mumu1250,Mumuyic,,not_yet_indexed
@@ -15217,14 +15217,14 @@ glottolog:muna1246,Muna-Buton,,not_yet_indexed
 glottolog:muna1247,Muna,mnb,indexed
 glottolog:munc1235,Mün Chin,mwq,indexed
 glottolog:mund1320,Mundari,unr,indexed
-glottolog:mund1321,Munda,unx,not_yet_indexed
+glottolog:mund1321,Munda,unx,indexed
 glottolog:mund1324,Mundangic,,not_yet_indexed
 glottolog:mund1325,Mundang,mua,indexed
 glottolog:mund1326,Mündü,muh,indexed
 glottolog:mund1327,Mundani,mnf,indexed
 glottolog:mund1328,Mundabli-Mufu,boe,not_yet_indexed
 glottolog:mund1329,Mundurukuic,,not_yet_indexed
-glottolog:mund1330,Mundurukú,myu,not_yet_indexed
+glottolog:mund1330,Mundurukú,myu,indexed
 glottolog:mund1334,Mindat,mmf,not_yet_indexed
 glottolog:mund1335,Mundaic,,not_yet_indexed
 glottolog:mund1336,Mundaric,,not_yet_indexed
@@ -15288,7 +15288,7 @@ glottolog:murl1244,Murle,mur,indexed
 glottolog:muro1241,Muromachi,,not_yet_indexed
 glottolog:murp1234,Mur Pano,tkv,not_yet_indexed
 glottolog:murr1257,Murrungun,,not_yet_indexed
-glottolog:murr1258,Murriny Patha,mwf,not_yet_indexed
+glottolog:murr1258,Murriny Patha,mwf,indexed
 glottolog:murr1259,Murrinhpatha,,not_yet_indexed
 glottolog:murr1260,Murrinhdiminin,,not_yet_indexed
 glottolog:murr1261,Murrinhkura,,not_yet_indexed
@@ -15371,14 +15371,14 @@ glottolog:mwal1238,Mwalukwasia,,not_yet_indexed
 glottolog:mwam1244,Mwamba,,not_yet_indexed
 glottolog:mwam1245,Mwamenam,,not_yet_indexed
 glottolog:mwam1246,Mwambong,,not_yet_indexed
-glottolog:mwan1247,Mwani,wmw,not_yet_indexed
+glottolog:mwan1247,Mwani,wmw,indexed
 glottolog:mwan1248,Mwanda,,not_yet_indexed
 glottolog:mwan1249,Mwani (Haya),,not_yet_indexed
 glottolog:mwan1250,Mwan,moa,indexed
 glottolog:mwat1237,Mwatebu,mwa,not_yet_indexed
 glottolog:mwen1238,Mwenyi,,not_yet_indexed
 glottolog:mwer1247,Mwera (Nyasa),mjh,not_yet_indexed
-glottolog:mwer1248,Mwera (Chimwera),mwe,not_yet_indexed
+glottolog:mwer1248,Mwera (Chimwera),mwe,indexed
 glottolog:mwer1249,Mweri,,not_yet_indexed
 glottolog:mwer1250,Mwerig,,not_yet_indexed
 glottolog:mwes1234,Mwesa,,not_yet_indexed
@@ -15393,7 +15393,7 @@ glottolog:mwim1242,Mwimbi,,not_yet_indexed
 glottolog:mwin1241,Mwini,,not_yet_indexed
 glottolog:mwom1234,Mwomo Shilluk,,not_yet_indexed
 glottolog:myan1234,Myanmar Sign,,not_yet_indexed
-glottolog:myce1241,Achaean Greek,gmy,not_yet_indexed
+glottolog:myce1241,Achaean Greek,gmy,indexed
 glottolog:myce1242,Mycenaean Greek,,not_yet_indexed
 glottolog:myen1241,Myene,mye,not_yet_indexed
 glottolog:myns1238,Mynso,,not_yet_indexed
@@ -15437,7 +15437,7 @@ glottolog:nafa1259,Nafana,,not_yet_indexed
 glottolog:nafi1237,Nafi,srf,not_yet_indexed
 glottolog:nafr1241,Nafri,nxx,not_yet_indexed
 glottolog:nafu1238,Nafusi,jbn,not_yet_indexed
-glottolog:naga1394,Naga Pidgin,nag,not_yet_indexed
+glottolog:naga1394,Naga Pidgin,nag,indexed
 glottolog:naga1395,Nagari-Malayalam,,not_yet_indexed
 glottolog:naga1397,Naga Maoic,,not_yet_indexed
 glottolog:naga1398,Nagar,,not_yet_indexed
@@ -15468,7 +15468,7 @@ glottolog:nagu1244,Nagumi,ngv,not_yet_indexed
 glottolog:nagu1245,Naguri,,not_yet_indexed
 glottolog:naha1259,Nahavandi,,not_yet_indexed
 glottolog:naha1260,Nahari (Bhili),,not_yet_indexed
-glottolog:naha1261,Nahali-Baglani,nlx,not_yet_indexed
+glottolog:naha1261,Nahali-Baglani,nlx,indexed
 glottolog:naha1262,Nahari,nhh,not_yet_indexed
 glottolog:naha1263,Naharra,,not_yet_indexed
 glottolog:naha1264,Naha,,not_yet_indexed
@@ -15494,7 +15494,7 @@ glottolog:nair1239,Nairo,,not_yet_indexed
 glottolog:nais1236,Naish,,not_yet_indexed
 glottolog:naja1241,Najanaja,,not_yet_indexed
 glottolog:naja1242,Najá,,not_yet_indexed
-glottolog:najd1235,Najdi Arabic,ars,not_yet_indexed
+glottolog:najd1235,Najdi Arabic,ars,indexed
 glottolog:naji1238,Najil,,not_yet_indexed
 glottolog:naji1240,Najit,,not_yet_indexed
 glottolog:najr1234,Najran-Ghatan,,not_yet_indexed
@@ -15528,7 +15528,7 @@ glottolog:nalc1240,Nalca,nlc,indexed
 glottolog:nale1237,Nalea,,not_yet_indexed
 glottolog:nalg1238,Nalguno,,not_yet_indexed
 glottolog:nali1243,Nali (India),,not_yet_indexed
-glottolog:nali1244,Nalik,nal,not_yet_indexed
+glottolog:nali1244,Nalik,nal,indexed
 glottolog:nali1245,Nali,nss,indexed
 glottolog:nalo1235,Nalögo,nlz,not_yet_indexed
 glottolog:nalu1239,Naluo Yi,ylo,not_yet_indexed
@@ -15559,7 +15559,7 @@ glottolog:nami1249,Namibian Sign Language,nbs,not_yet_indexed
 glottolog:nami1255,Namidama,,not_yet_indexed
 glottolog:nami1256,Namia,nnm,not_yet_indexed
 glottolog:nami1257,Nami,,not_yet_indexed
-glottolog:nami1258,Namiae,nvm,not_yet_indexed
+glottolog:nami1258,Namiae,nvm,indexed
 glottolog:naml1238,Namlung,,not_yet_indexed
 glottolog:naml1239,Namla-Tofanma,,not_yet_indexed
 glottolog:naml1240,Namla,naa,not_yet_indexed
@@ -15646,7 +15646,7 @@ glottolog:naro1250,Narovorovo,,not_yet_indexed
 glottolog:naro1251,Narom,nrm,indexed
 glottolog:narp1239,Nar Phu,npa,not_yet_indexed
 glottolog:narr1258,Nar,,not_yet_indexed
-glottolog:narr1259,Narrinyeri,nay,not_yet_indexed
+glottolog:narr1259,Narrinyeri,nay,indexed
 glottolog:narr1278,Nar (Chad),,not_yet_indexed
 glottolog:narr1279,Narrow Talodi,,not_yet_indexed
 glottolog:narr1280,Narrangansett,xnt,not_yet_indexed
@@ -15721,7 +15721,7 @@ glottolog:nayo1234,Nayoro,,not_yet_indexed
 glottolog:naze1238,Naze,,not_yet_indexed
 glottolog:nazk1234,Nazko,,not_yet_indexed
 glottolog:ncan1244,Ncanm,,not_yet_indexed
-glottolog:ncan1245,Ncane-Mungong,ncr,not_yet_indexed
+glottolog:ncan1245,Ncane-Mungong,ncr,indexed
 glottolog:ncan1246,Ncane-Cung,,not_yet_indexed
 glottolog:ncha1238,Ncha,,not_yet_indexed
 glottolog:nchu1238,Nchumbulu,nlu,not_yet_indexed
@@ -15754,8 +15754,8 @@ glottolog:ndel1238,Ndele,,not_yet_indexed
 glottolog:ndem1247,Ndema Sherbro,,not_yet_indexed
 glottolog:ndem1248,Ndembu,,not_yet_indexed
 glottolog:ndem1249,Ndemli,nml,not_yet_indexed
-glottolog:nden1248,Ndengereko,ndg,not_yet_indexed
-glottolog:nden1249,Ndendeule,dne,not_yet_indexed
+glottolog:nden1248,Ndengereko,ndg,indexed
+glottolog:nden1249,Ndendeule,dne,indexed
 glottolog:nden1250,Nde-Nsele-Nta,ndd,not_yet_indexed
 glottolog:nden1251,Ndendeule-Ngindo-Nindi,,not_yet_indexed
 glottolog:nder1244,Vomnem,,not_yet_indexed
@@ -15787,7 +15787,7 @@ glottolog:ndol1238,Ndolo,ndl,not_yet_indexed
 glottolog:ndom1244,Ndombe,ndq,not_yet_indexed
 glottolog:ndom1245,Ndom,nqm,not_yet_indexed
 glottolog:ndon1251,Ndonge,,not_yet_indexed
-glottolog:ndon1252,Ndonde Hamba,njd,not_yet_indexed
+glottolog:ndon1252,Ndonde Hamba,njd,indexed
 glottolog:ndon1253,Ndonga (R.20),,not_yet_indexed
 glottolog:ndon1254,Ndonga,ndo,indexed
 glottolog:ndon1255,Ndoni,,not_yet_indexed
@@ -15812,7 +15812,7 @@ glottolog:ndur1238,Ndura,,not_yet_indexed
 glottolog:ndut1239,Ndut,ndv,not_yet_indexed
 glottolog:nduu1242,Ndu,,not_yet_indexed
 glottolog:nduv1238,Nduvum,,not_yet_indexed
-glottolog:ndwe1234,Ndwewe,nww,not_yet_indexed
+glottolog:ndwe1234,Ndwewe,nww,indexed
 glottolog:ndxh1238,Ndxhonge,,not_yet_indexed
 glottolog:ndyu1241,Ndyuka-Trio Pidgin,njt,not_yet_indexed
 glottolog:ndyu1242,Aukan,djk,indexed
@@ -15861,7 +15861,7 @@ glottolog:nemb1238,Nembe,,not_yet_indexed
 glottolog:nemb1239,Nemba,,not_yet_indexed
 glottolog:neme1244,Neme,nex,not_yet_indexed
 glottolog:nemi1240,Nemi,nem,not_yet_indexed
-glottolog:nend1239,Nend,anh,not_yet_indexed
+glottolog:nend1239,Nend,anh,indexed
 glottolog:nene1249,Tundra Nenets,yrk,indexed
 glottolog:nene1250,Nêlêmwa,,not_yet_indexed
 glottolog:nene1251,Nenets,,not_yet_indexed
@@ -15917,7 +15917,7 @@ glottolog:neyo1238,Neyo,ney,not_yet_indexed
 glottolog:neys1234,Neyshaburi,,not_yet_indexed
 glottolog:neyy1238,Ney,,not_yet_indexed
 glottolog:nezp1238,Nez Perce,nez,not_yet_indexed
-glottolog:ngaa1240,Ngaanyatjarra,ntj,not_yet_indexed
+glottolog:ngaa1240,Ngaanyatjarra,ntj,indexed
 glottolog:ngaa1241,Ngaalam,,not_yet_indexed
 glottolog:ngaa1242,Ngaati Porou,,not_yet_indexed
 glottolog:ngaa1243,Ngaati Kahungunu,,not_yet_indexed
@@ -16054,7 +16054,7 @@ glottolog:ngie1242,Ngie,ngj,not_yet_indexed
 glottolog:ngie1243,Ngie-Oshie,,not_yet_indexed
 glottolog:ngil1241,Buram Hill Chain,,not_yet_indexed
 glottolog:ngil1242,Ngile,jle,not_yet_indexed
-glottolog:ngin1244,Ngindo,nnq,not_yet_indexed
+glottolog:ngin1244,Ngindo,nnq,indexed
 glottolog:ngin1245,Nginyukwur,,not_yet_indexed
 glottolog:ngin1246,Nginia,,not_yet_indexed
 glottolog:ngin1247,Ngindadj,,not_yet_indexed
@@ -16337,7 +16337,7 @@ glottolog:nkaa1238,Nka',,not_yet_indexed
 glottolog:nkaf1238,Nkafa-Kirya-Bana,,not_yet_indexed
 glottolog:nkam1238,Nkambe,,not_yet_indexed
 glottolog:nkam1239,Nkami,nkq,not_yet_indexed
-glottolog:nkan1238,Nkangala,nkn,not_yet_indexed
+glottolog:nkan1238,Nkangala,nkn,indexed
 glottolog:nkar1238,Nkari,nkz,not_yet_indexed
 glottolog:nkem1242,Nkem-Nkum,isi,not_yet_indexed
 glottolog:nkem1243,Nkem,,not_yet_indexed
@@ -16474,7 +16474,7 @@ glottolog:nort1527,Northern Sahaptin,,not_yet_indexed
 glottolog:nort1545,Northern Guiyang Hmong,huj,not_yet_indexed
 glottolog:nort1546,Northern Mashan Hmong,hmp,not_yet_indexed
 glottolog:nort1547,Northern Daly,,not_yet_indexed
-glottolog:nort1550,Taos Northern Tiwa,twf,not_yet_indexed
+glottolog:nort1550,Taos Northern Tiwa,twf,indexed
 glottolog:nort1551,North Northern Paiute,,not_yet_indexed
 glottolog:nort1552,Northern East Cree,crl,indexed
 glottolog:nort1624,North Dogri,,not_yet_indexed
@@ -16500,7 +16500,7 @@ glottolog:nort2614,North Komedia,,not_yet_indexed
 glottolog:nort2617,Northern Scots,,not_yet_indexed
 glottolog:nort2626,Northern Frisian,frr,indexed
 glottolog:nort2627,Eastern Low German,nds,indexed
-glottolog:nort2628,German Northern Low Saxon,frs,not_yet_indexed
+glottolog:nort2628,German Northern Low Saxon,frs,indexed
 glottolog:nort2629,North Drente,,not_yet_indexed
 glottolog:nort2630,North Veluws,,not_yet_indexed
 glottolog:nort2631,Northwestern Yiddish,,not_yet_indexed
@@ -16548,7 +16548,7 @@ glottolog:nort2678,Northern Great Andamanese,,not_yet_indexed
 glottolog:nort2682,North Aslian,,not_yet_indexed
 glottolog:nort2683,Northern Vietnamese,,not_yet_indexed
 glottolog:nort2684,Northern Khmer,kxm,indexed
-glottolog:nort2686,Northern Altai,atv,not_yet_indexed
+glottolog:nort2686,Northern Altai,atv,indexed
 glottolog:nort2687,Northeastern Tuvin,,not_yet_indexed
 glottolog:nort2688,Sakha-Dolgan,,not_yet_indexed
 glottolog:nort2689,North Khorasan Turkic,,not_yet_indexed
@@ -16661,7 +16661,7 @@ glottolog:nort2814,Northern Lwoo,,not_yet_indexed
 glottolog:nort2815,Northeastern Dinka,dip,indexed
 glottolog:nort2816,Northwestern Dinka,diw,not_yet_indexed
 glottolog:nort2818,Northern Masalit,,not_yet_indexed
-glottolog:nort2819,Northern Bobo Madaré,bbo,not_yet_indexed
+glottolog:nort2819,Northern Bobo Madaré,bbo,indexed
 glottolog:nort2820,Northern Seeku,,not_yet_indexed
 glottolog:nort2821,Northern Kono,,not_yet_indexed
 glottolog:nort2822,Northwest Songhay,,not_yet_indexed
@@ -16755,7 +16755,7 @@ glottolog:nort2926,North Waibuk,,not_yet_indexed
 glottolog:nort2927,North Kamberataro,,not_yet_indexed
 glottolog:nort2928,North-South Udab,,not_yet_indexed
 glottolog:nort2929,Northeast Fuyug,,not_yet_indexed
-glottolog:nort2930,Northeast Kiwai,kiw,not_yet_indexed
+glottolog:nort2930,Northeast Kiwai,kiw,indexed
 glottolog:nort2931,Northern Ambakich,,not_yet_indexed
 glottolog:nort2932,North Awin,,not_yet_indexed
 glottolog:nort2933,North Bougainville,,not_yet_indexed
@@ -17126,7 +17126,7 @@ glottolog:noyy1238,Noy,noy,not_yet_indexed
 glottolog:nrum1234,Nrumee,,not_yet_indexed
 glottolog:nsaa1238,Nsa,,not_yet_indexed
 glottolog:nsad1238,Nsadop,,not_yet_indexed
-glottolog:nsar1238,Nsari,asj,not_yet_indexed
+glottolog:nsar1238,Nsari,asj,indexed
 glottolog:nsar1239,Nsari-Nooni-Ncane,,not_yet_indexed
 glottolog:nsel1238,Nsele,,not_yet_indexed
 glottolog:nsen1242,Nsenga,nse,indexed
@@ -17233,7 +17233,7 @@ glottolog:nucl1324,Nuclear Biao Mon,,not_yet_indexed
 glottolog:nucl1327,Limilngan,lmc,not_yet_indexed
 glottolog:nucl1328,Wambaya,,not_yet_indexed
 glottolog:nucl1332,Nuclear Mayabic,,not_yet_indexed
-glottolog:nucl1333,Nuclear Dhuwal,dwu,not_yet_indexed
+glottolog:nucl1333,Nuclear Dhuwal,dwu,indexed
 glottolog:nucl1334,Nuclear Gupapuyngu,,not_yet_indexed
 glottolog:nucl1335,Nuclear Kulin,,not_yet_indexed
 glottolog:nucl1336,Nuclear Dyaabugay,,not_yet_indexed
@@ -17275,7 +17275,7 @@ glottolog:nucl1375,Nuclear Agwagwune,,not_yet_indexed
 glottolog:nucl1376,Nuclear Jere,,not_yet_indexed
 glottolog:nucl1377,Nuclear Kgalagadi,,not_yet_indexed
 glottolog:nucl1378,Nuclear Ndau,,not_yet_indexed
-glottolog:nucl1379,Kinga,zga,not_yet_indexed
+glottolog:nucl1379,Kinga,zga,indexed
 glottolog:nucl1380,Nuclear Mbangala,,not_yet_indexed
 glottolog:nucl1381,Nuclear Boguru,,not_yet_indexed
 glottolog:nucl1382,Nuclear Ila,,not_yet_indexed
@@ -17560,7 +17560,7 @@ glottolog:nucl1688,Nuclear Malgbe,,not_yet_indexed
 glottolog:nucl1689,Nuclear Maslam,,not_yet_indexed
 glottolog:nucl1690,Nuclear Mpade,,not_yet_indexed
 glottolog:nucl1691,Nuclear Mser,,not_yet_indexed
-glottolog:nucl1692,Gyaazi,gyz,not_yet_indexed
+glottolog:nucl1692,Gyaazi,gyz,indexed
 glottolog:nucl1693,Tulai,tvi,not_yet_indexed
 glottolog:nucl1694,Kopti,,not_yet_indexed
 glottolog:nucl1695,Bole,bol,indexed
@@ -17813,7 +17813,7 @@ glottolog:nyah1250,Nyahkur,cbn,not_yet_indexed
 glottolog:nyai1238,Nyai,,not_yet_indexed
 glottolog:nyak1258,Nyak,,not_yet_indexed
 glottolog:nyak1259,Nyaku,,not_yet_indexed
-glottolog:nyak1260,Nyakyusa-Ngonde,nyy,not_yet_indexed
+glottolog:nyak1260,Nyakyusa-Ngonde,nyy,indexed
 glottolog:nyak1261,Nyakyusa,,not_yet_indexed
 glottolog:nyak1262,Nyakisisa,,not_yet_indexed
 glottolog:nyak1263,Nyakwai,,not_yet_indexed
@@ -17839,7 +17839,7 @@ glottolog:nyam1284,Polci-Luri,,not_yet_indexed
 glottolog:nyam1285,Nyam,nmi,not_yet_indexed
 glottolog:nyam1286,Nyamwezic,,not_yet_indexed
 glottolog:nyan1300,Yangkaal,nny,not_yet_indexed
-glottolog:nyan1301,Nyangumarta,nna,not_yet_indexed
+glottolog:nyan1301,Nyangumarta,nna,indexed
 glottolog:nyan1302,Nyangbo,nyb,not_yet_indexed
 glottolog:nyan1303,Nyanga-li,nyc,not_yet_indexed
 glottolog:nyan1304,Nyanga,nyj,not_yet_indexed
@@ -17928,7 +17928,7 @@ glottolog:nyub1238,Nyubi,,not_yet_indexed
 glottolog:nyul1247,Nyulnyul,nyv,not_yet_indexed
 glottolog:nyul1248,Nyulnyulan,,not_yet_indexed
 glottolog:nyul1250,Nyulnyulic,,not_yet_indexed
-glottolog:nyun1247,Nyunga,nys,not_yet_indexed
+glottolog:nyun1247,Nyunga,nys,indexed
 glottolog:nyun1248,Nyungwe,nyu,indexed
 glottolog:nyun1249,Nyungweic,,not_yet_indexed
 glottolog:nyuo1238,Nyuong,,not_yet_indexed
@@ -18105,7 +18105,7 @@ glottolog:okum1234,Okumu,,not_yet_indexed
 glottolog:okun1240,Okuni,,not_yet_indexed
 glottolog:okus1237,Okushin,,not_yet_indexed
 glottolog:okuu1242,Oku (Bokyi),,not_yet_indexed
-glottolog:okuu1243,Oku,oku,not_yet_indexed
+glottolog:okuu1243,Oku,oku,indexed
 glottolog:okuy1237,Oku-yoshino,,not_yet_indexed
 glottolog:okwa1235,Okwanuchu,,not_yet_indexed
 glottolog:okwa1236,Okwa,,not_yet_indexed
@@ -18140,7 +18140,7 @@ glottolog:olde1241,Oldenburgisch,,not_yet_indexed
 glottolog:olde1242,Old Egyptian,,not_yet_indexed
 glottolog:oldf1239,Old French (842-ca. 1400),fro,indexed
 glottolog:oldf1241,Old Frisian,ofs,indexed
-glottolog:oldg1234,Old Georgian,oge,not_yet_indexed
+glottolog:oldg1234,Old Georgian,oge,indexed
 glottolog:oldh1241,Old High German (ca. 750-1050),goh,indexed
 glottolog:oldh1242,Old Hungarian,ohu,not_yet_indexed
 glottolog:oldi1244,Old Indic,qmx,not_yet_indexed
@@ -18149,7 +18149,7 @@ glottolog:oldi1246,Old Irish (8-9th century),,not_yet_indexed
 glottolog:oldi1247,Old Iyus,,not_yet_indexed
 glottolog:oldj1239,Old Japanese,ojp,indexed
 glottolog:oldk1238,Old Kentish Sign Language,okl,not_yet_indexed
-glottolog:oldk1249,Old Khmer,okz,not_yet_indexed
+glottolog:oldk1249,Old Khmer,okz,indexed
 glottolog:oldk1250,Old Kannada,qkn,not_yet_indexed
 glottolog:oldk1252,Northwestern Kuki-Chin,,not_yet_indexed
 glottolog:oldl1238,Old Latin,qbb,not_yet_indexed
@@ -18268,7 +18268,7 @@ glottolog:onjo1240,Onjob,onj,not_yet_indexed
 glottolog:onko1235,Onko,,not_yet_indexed
 glottolog:onob1238,Onobasulu,onn,not_yet_indexed
 glottolog:onon1246,Onondaga,ono,not_yet_indexed
-glottolog:onoo1246,Ono,ons,not_yet_indexed
+glottolog:onoo1246,Ono,ons,indexed
 glottolog:onoo1247,Ono (weri),,not_yet_indexed
 glottolog:onot1238,Onotsu,,not_yet_indexed
 glottolog:onte1239,Ontenu,ont,not_yet_indexed
@@ -18479,7 +18479,7 @@ glottolog:oxal1234,Oxalac,,not_yet_indexed
 glottolog:oxyr1237,Oxyrhynchite,,not_yet_indexed
 glottolog:oyan1240,Oyana,,not_yet_indexed
 glottolog:oyao1237,Oya'oya,oyy,not_yet_indexed
-glottolog:oyda1235,Oyda,oyd,not_yet_indexed
+glottolog:oyda1235,Oyda,oyd,indexed
 glottolog:oyed1238,Oyede,,not_yet_indexed
 glottolog:oyia1238,Oyiakiri,,not_yet_indexed
 glottolog:oyin1238,Oyin,,not_yet_indexed
@@ -18525,7 +18525,7 @@ glottolog:padi1241,Pa Di,pdi,not_yet_indexed
 glottolog:padi1242,Pa'disua,,not_yet_indexed
 glottolog:padm1234,Padma,,not_yet_indexed
 glottolog:pado1241,Padoa,,not_yet_indexed
-glottolog:pado1242,Padoe,pdo,not_yet_indexed
+glottolog:pado1242,Padoe,pdo,indexed
 glottolog:padv1238,Padvi,,not_yet_indexed
 glottolog:paek1234,Paekche,pkc,not_yet_indexed
 glottolog:pael1234,Paelignian,pgn,not_yet_indexed
@@ -18617,7 +18617,7 @@ glottolog:pale1251,Palee'n,,not_yet_indexed
 glottolog:pale1252,Paletwa Daai,,not_yet_indexed
 glottolog:pale1254,Palewyami Yokuts,,not_yet_indexed
 glottolog:pale1260,Palenquero,pln,not_yet_indexed
-glottolog:pale1261,Jewish Palestinian Aramaic,jpa,not_yet_indexed
+glottolog:pale1261,Jewish Palestinian Aramaic,jpa,indexed
 glottolog:pale1262,Palen,pnl,not_yet_indexed
 glottolog:pale1264,Palembang,plm,not_yet_indexed
 glottolog:pale1265,Palembang Lama,,not_yet_indexed
@@ -18650,7 +18650,7 @@ glottolog:palu1252,Palu'e,ple,not_yet_indexed
 glottolog:palu1253,Paluan,plz,not_yet_indexed
 glottolog:palu1254,Palu,pbz,not_yet_indexed
 glottolog:palu1255,Dangari,,not_yet_indexed
-glottolog:paly1238,Palya Bareli,bpx,not_yet_indexed
+glottolog:paly1238,Palya Bareli,bpx,indexed
 glottolog:pama1250,Pama-Nyungan,,not_yet_indexed
 glottolog:pama1251,Paman,,not_yet_indexed
 glottolog:pama1253,Paman Kuku,,not_yet_indexed
@@ -18903,7 +18903,7 @@ glottolog:patp1244,Patpatar-Minigir-Tolai,,not_yet_indexed
 glottolog:pats1234,Patsho,,not_yet_indexed
 glottolog:patt1247,Pattapu,ptq,not_yet_indexed
 glottolog:patt1248,Pattani,lae,not_yet_indexed
-glottolog:patt1249,Kelantan-Pattani Malay,mfa,not_yet_indexed
+glottolog:patt1249,Kelantan-Pattani Malay,mfa,indexed
 glottolog:patt1250,Pattae',,not_yet_indexed
 glottolog:patt1251,Pattinjo,,not_yet_indexed
 glottolog:patt1253,Pattani-Nonthaburi Malay,,not_yet_indexed
@@ -18950,7 +18950,7 @@ glottolog:pedi1238,Pedi,nso,indexed
 glottolog:peee1238,Pye,pai,not_yet_indexed
 glottolog:peee1242,Pe (Chadic),,not_yet_indexed
 glottolog:peem1238,Peemba,,not_yet_indexed
-glottolog:peer1241,Peere,pfe,not_yet_indexed
+glottolog:peer1241,Peere,pfe,indexed
 glottolog:peer1242,Peer Muure,,not_yet_indexed
 glottolog:peff1234,Pef,,not_yet_indexed
 glottolog:pega1234,Pegagan,,not_yet_indexed
@@ -18999,7 +18999,7 @@ glottolog:pend1243,Pend D'oreille,,not_yet_indexed
 glottolog:pend1244,Pending Report Release,,not_yet_indexed
 glottolog:pene1237,Penesak,pen,not_yet_indexed
 glottolog:pene1238,Penelakut,,not_yet_indexed
-glottolog:peng1244,Pengo,peg,not_yet_indexed
+glottolog:peng1244,Pengo,peg,indexed
 glottolog:peng1245,Penghulu,,not_yet_indexed
 glottolog:peni1239,Peninsula Sherbro,,not_yet_indexed
 glottolog:peni1240,Peninsular Eastern Saamic,,not_yet_indexed
@@ -19075,7 +19075,7 @@ glottolog:pfun1238,Pfunde,,not_yet_indexed
 glottolog:phad1238,Phadang,,not_yet_indexed
 glottolog:phai1238,Prai,prt,not_yet_indexed
 glottolog:phak1238,Phake,phk,not_yet_indexed
-glottolog:phal1254,Palula,phl,not_yet_indexed
+glottolog:phal1254,Palula,phl,indexed
 glottolog:phal1255,Phalo,,not_yet_indexed
 glottolog:phal1256,Phala,ypa,not_yet_indexed
 glottolog:phal1257,Phali,,not_yet_indexed
@@ -19177,7 +19177,7 @@ glottolog:piji1239,Pijin,pis,indexed
 glottolog:pika1238,Pikaru,,not_yet_indexed
 glottolog:pikw1234,Pikwurrung,,not_yet_indexed
 glottolog:pila1244,Pilaga-Toba,,not_yet_indexed
-glottolog:pila1245,Pilagá,plg,not_yet_indexed
+glottolog:pila1245,Pilagá,plg,indexed
 glottolog:pila1246,Pila,,not_yet_indexed
 glottolog:pila1247,Pilakoy,,not_yet_indexed
 glottolog:pila1248,Pilaltxw,,not_yet_indexed
@@ -19322,7 +19322,7 @@ glottolog:poko1262,Poko,,not_yet_indexed
 glottolog:poko1263,Pökoot,pko,not_yet_indexed
 glottolog:pola1249,Polari,pld,not_yet_indexed
 glottolog:pola1254,Polar Eskimo,,not_yet_indexed
-glottolog:pola1255,Polabian,pox,not_yet_indexed
+glottolog:pola1255,Polabian,pox,indexed
 glottolog:polc1243,Pesse,pze,not_yet_indexed
 glottolog:polc1245,Polcic,,not_yet_indexed
 glottolog:pole1240,Poleo,,not_yet_indexed
@@ -19423,7 +19423,7 @@ glottolog:pouu1234,Pou,,not_yet_indexed
 glottolog:pouy1238,Pouye,bye,not_yet_indexed
 glottolog:pouy1239,Pouye-Karawa,,not_yet_indexed
 glottolog:powa1244,Powadhi,,not_yet_indexed
-glottolog:powa1246,Powari,pwr,not_yet_indexed
+glottolog:powa1246,Powari,pwr,indexed
 glottolog:powh1243,Powhatan,pim,not_yet_indexed
 glottolog:poya1239,Poya,,not_yet_indexed
 glottolog:poya1240,Poyanawa Subgroup,,not_yet_indexed
@@ -19481,7 +19481,7 @@ glottolog:puer1237,Puerto Rican Sign Language,psl,not_yet_indexed
 glottolog:puer1238,Puerto Rican Spanish,,not_yet_indexed
 glottolog:pugl1238,Pugliese,,not_yet_indexed
 glottolog:puim1234,Puimei Naga,npu,not_yet_indexed
-glottolog:puin1248,Puinave,pui,not_yet_indexed
+glottolog:puin1248,Puinave,pui,indexed
 glottolog:puka1242,Pukapuka,pkp,not_yet_indexed
 glottolog:puka1243,Pukamigl-Andegabu,,not_yet_indexed
 glottolog:puka1244,Pukaunu,,not_yet_indexed
@@ -19533,7 +19533,7 @@ glottolog:puni1238,Punial,,not_yet_indexed
 glottolog:puni1241,Punic,xpu,not_yet_indexed
 glottolog:puno1238,Puno Quechua,qxp,not_yet_indexed
 glottolog:punt1240,Punthamara,xpt,not_yet_indexed
-glottolog:punu1239,Punu,puu,not_yet_indexed
+glottolog:punu1239,Punu,puu,indexed
 glottolog:punu1240,Punu-Vungu,,not_yet_indexed
 glottolog:puoc1238,Ksingmul,puo,not_yet_indexed
 glottolog:pupi1239,Pupitau,,not_yet_indexed
@@ -19558,7 +19558,7 @@ glottolog:puru1262,Purum (Retired),puz,not_yet_indexed
 glottolog:puru1263,Purung,,not_yet_indexed
 glottolog:puru1264,Puruborá,pur,not_yet_indexed
 glottolog:puru1265,Purus,,not_yet_indexed
-glottolog:puru1266,Purum,pub,not_yet_indexed
+glottolog:puru1266,Purum,pub,indexed
 glottolog:puru1267,Puruguay,,not_yet_indexed
 glottolog:puru1268,Purubora-Ramarama,,not_yet_indexed
 glottolog:puru1269,Purus-Chamicuro,,not_yet_indexed
@@ -19668,7 +19668,7 @@ glottolog:quec1387,Quechuan,,not_yet_indexed
 glottolog:quec1389,Southern Quechua,,not_yet_indexed
 glottolog:quec1390,Quechua-Puquina,,not_yet_indexed
 glottolog:quee1234,Queensland Kanaka English,,not_yet_indexed
-glottolog:quen1234,Quenya,qya,not_yet_indexed
+glottolog:quen1234,Quenya,qya,indexed
 glottolog:quep1238,Quepos,,not_yet_indexed
 glottolog:quer1236,Querétaro Otomi,otq,indexed
 glottolog:quer1237,Querandi,,not_yet_indexed
@@ -19766,7 +19766,7 @@ glottolog:ramh1234,Ramhormozi,,not_yet_indexed
 glottolog:ramk1239,Ramkokamekra,,not_yet_indexed
 glottolog:ramm1241,Ram,,not_yet_indexed
 glottolog:ramo1243,Ramo,,not_yet_indexed
-glottolog:ramo1244,Ramoaaina,rai,not_yet_indexed
+glottolog:ramo1244,Ramoaaina,rai,indexed
 glottolog:ramo1245,Ramopa,kjx,not_yet_indexed
 glottolog:ramp1242,Rampuri,,not_yet_indexed
 glottolog:ramp1243,Rampi,lje,not_yet_indexed
@@ -19774,7 +19774,7 @@ glottolog:ramp1244,Rampi-Seko-Badaic,,not_yet_indexed
 glottolog:rams1234,Ramsari,,not_yet_indexed
 glottolog:ramu1234,Ramu,,not_yet_indexed
 glottolog:rana1245,Ranawat,,not_yet_indexed
-glottolog:rana1246,Rana Tharu,thr,not_yet_indexed
+glottolog:rana1246,Rana Tharu,thr,indexed
 glottolog:rana1247,Rana,,not_yet_indexed
 glottolog:rana1248,Ranau,,not_yet_indexed
 glottolog:rana1249,Ranau (Retired),rae,not_yet_indexed
@@ -19870,12 +19870,12 @@ glottolog:reel1238,Reel,atu,not_yet_indexed
 glottolog:regi1238,Regi,,not_yet_indexed
 glottolog:regn1234,Regnitz,,not_yet_indexed
 glottolog:reii1237,Rei,,not_yet_indexed
-glottolog:reja1240,Rejang,rej,not_yet_indexed
+glottolog:reja1240,Rejang,rej,indexed
 glottolog:reja1241,Rejang Kayan,ree,not_yet_indexed
 glottolog:reja1244,Rejang-Makaham Kayan,,not_yet_indexed
 glottolog:rekh1239,Rekhta,,not_yet_indexed
 glottolog:rekk1238,Rek,,not_yet_indexed
-glottolog:reli1238,Reli,rei,not_yet_indexed
+glottolog:reli1238,Reli,rei,indexed
 glottolog:rema1238,Rema,bow,not_yet_indexed
 glottolog:remb1249,Rembarrnga,rmb,not_yet_indexed
 glottolog:remb1250,Rembong-Wangka,reb,not_yet_indexed
@@ -20035,7 +20035,7 @@ glottolog:rong1261,Labrang,,not_yet_indexed
 glottolog:rong1262,Conservative Amdo Farmer,,not_yet_indexed
 glottolog:rong1264,Rongpo,rnp,not_yet_indexed
 glottolog:rong1265,Rong Kethang,,not_yet_indexed
-glottolog:rong1266,Rongmei Naga,nbu,not_yet_indexed
+glottolog:rong1266,Rongmei Naga,nbu,indexed
 glottolog:rong1268,Ronga,rng,indexed
 glottolog:rong1269,Rongga,ror,not_yet_indexed
 glottolog:rong1270,Rongkong,,not_yet_indexed
@@ -20171,7 +20171,7 @@ glottolog:ryuk1243,Ryukyuan,,not_yet_indexed
 glottolog:ryuk1244,Southern Ryukyu,,not_yet_indexed
 glottolog:saaa1240,Sa'a,apb,indexed
 glottolog:saaa1241,Sa,sax,not_yet_indexed
-glottolog:saaf1238,Saafi-Saafi,sav,not_yet_indexed
+glottolog:saaf1238,Saafi-Saafi,sav,indexed
 glottolog:saaf1239,Saafi-Noon-Lehar,,not_yet_indexed
 glottolog:saal1237,Saalum,,not_yet_indexed
 glottolog:saam1281,Saamic,,not_yet_indexed
@@ -20241,7 +20241,7 @@ glottolog:safa1245,Safaitic,,not_yet_indexed
 glottolog:safa1246,Safaliba-Dagaare,,not_yet_indexed
 glottolog:safa1247,Safaree Aweer,,not_yet_indexed
 glottolog:safe1240,Safeyoka,apz,indexed
-glottolog:safw1238,Safwa,sbk,not_yet_indexed
+glottolog:safw1238,Safwa,sbk,indexed
 glottolog:saga1256,Sagala,sbm,not_yet_indexed
 glottolog:saga1260,Sagai,,not_yet_indexed
 glottolog:saga1261,Sagadin,,not_yet_indexed
@@ -20279,7 +20279,7 @@ glottolog:sais1237,Saisiyat,xsy,not_yet_indexed
 glottolog:saja1240,Sajolang,sjl,not_yet_indexed
 glottolog:saja1241,Sajau-Latti,sjb,not_yet_indexed
 glottolog:saka1282,Sakai of Plus Korbu,,not_yet_indexed
-glottolog:saka1283,Sakachep-Chorei,sch,not_yet_indexed
+glottolog:saka1283,Sakachep-Chorei,sch,indexed
 glottolog:saka1284,Saaka,,not_yet_indexed
 glottolog:saka1285,Saka (DRC),,not_yet_indexed
 glottolog:saka1286,Sakanyi,,not_yet_indexed
@@ -20405,7 +20405,7 @@ glottolog:sami1248,Samihim,,not_yet_indexed
 glottolog:sami1249,Samish,,not_yet_indexed
 glottolog:sami1250,Samiot,,not_yet_indexed
 glottolog:samm1243,Sammarinese,,not_yet_indexed
-glottolog:samm1244,Sam,snx,not_yet_indexed
+glottolog:samm1244,Sam,snx,indexed
 glottolog:samo1265,Samogitian,sgs,indexed
 glottolog:samo1298,Samoyedic,,not_yet_indexed
 glottolog:samo1299,Samoyed Koibal,zkb,not_yet_indexed
@@ -20487,7 +20487,7 @@ glottolog:sang1322,Sang,,not_yet_indexed
 glottolog:sang1326,Shangwal,,not_yet_indexed
 glottolog:sang1327,Sangoic,,not_yet_indexed
 glottolog:sang1328,Sango,sag,indexed
-glottolog:sang1329,Sanga (Nigeria),xsn,not_yet_indexed
+glottolog:sang1329,Sanga (Nigeria),xsn,indexed
 glottolog:sang1330,Sangu (Tanzania),sbp,not_yet_indexed
 glottolog:sang1331,Sanga (Democratic Republic of Congo),sng,not_yet_indexed
 glottolog:sang1332,Sangwe,,not_yet_indexed
@@ -20763,7 +20763,7 @@ glottolog:sasi1238,Sasi,,not_yet_indexed
 glottolog:sass1235,Sassarese Sardinian,sdc,indexed
 glottolog:sast1234,Pluniakitkes,,not_yet_indexed
 glottolog:sasu1234,Sasun,,not_yet_indexed
-glottolog:sata1237,Satawalese,stw,not_yet_indexed
+glottolog:sata1237,Satawalese,stw,indexed
 glottolog:sata1238,Satawalese-Carolinian,,not_yet_indexed
 glottolog:sate1242,Ems-Weser Frisian,stq,indexed
 glottolog:sate1243,Sateré-Mawé,mav,indexed
@@ -20816,7 +20816,7 @@ glottolog:saya1244,Sayan,,not_yet_indexed
 glottolog:saya1246,Saya,say,not_yet_indexed
 glottolog:sayh1236,Sayhadic,,not_yet_indexed
 glottolog:sayn1234,Saynáwa,,not_yet_indexed
-glottolog:sayu1241,Sayula Popoluca,pos,not_yet_indexed
+glottolog:sayu1241,Sayula Popoluca,pos,indexed
 glottolog:sazi1238,Sazin,,not_yet_indexed
 glottolog:sbbo1237,SBB Occidental,,not_yet_indexed
 glottolog:scan1238,East Danish,,not_yet_indexed
@@ -20909,7 +20909,7 @@ glottolog:sela1262,Selako,skl,not_yet_indexed
 glottolog:sela1263,Selangor Malay,,not_yet_indexed
 glottolog:sele1248,Selek,,not_yet_indexed
 glottolog:sele1249,Selee,snw,indexed
-glottolog:sele1250,Selepet,spl,not_yet_indexed
+glottolog:sele1250,Selepet,spl,indexed
 glottolog:sele1251,Selepet-Komba,,not_yet_indexed
 glottolog:seli1235,Selil,,not_yet_indexed
 glottolog:selk1253,Selkup,sel,indexed
@@ -21144,7 +21144,7 @@ glottolog:shas1238,Shastan,,not_yet_indexed
 glottolog:shas1239,Shasta,sht,not_yet_indexed
 glottolog:shas1264,Shasha,,not_yet_indexed
 glottolog:shat1243,Shatt (Mundu),,not_yet_indexed
-glottolog:shat1244,Shatt,shj,not_yet_indexed
+glottolog:shat1244,Shatt,shj,indexed
 glottolog:shau1238,Shau,sqh,not_yet_indexed
 glottolog:shau1239,Shaurasenic,,not_yet_indexed
 glottolog:shaw1248,Shawasha,,not_yet_indexed
@@ -21191,7 +21191,7 @@ glottolog:shif1234,Shifted Western Romance,,not_yet_indexed
 glottolog:shig1237,Shiga,,not_yet_indexed
 glottolog:shig1238,Shigatse,,not_yet_indexed
 glottolog:shih1239,Ru'us al-Jibal,ssh,not_yet_indexed
-glottolog:shii1238,Shi,shr,not_yet_indexed
+glottolog:shii1238,Shi,shr,indexed
 glottolog:shik1242,Shiki,gua,not_yet_indexed
 glottolog:shik1243,Shikoku,,not_yet_indexed
 glottolog:shil1260,Shilmani,,not_yet_indexed
@@ -21240,7 +21240,7 @@ glottolog:shiz1238,Shizunai,,not_yet_indexed
 glottolog:shoa1234,Shoalwater,,not_yet_indexed
 glottolog:shoa1235,Shoa Amharic,,not_yet_indexed
 glottolog:shoe1243,Shoe,,not_yet_indexed
-glottolog:shol1240,Sholaga,sle,not_yet_indexed
+glottolog:shol1240,Sholaga,sle,indexed
 glottolog:shol1241,Sholio,,not_yet_indexed
 glottolog:shom1245,Shom Peng,sii,not_yet_indexed
 glottolog:shom1246,Shomba,,not_yet_indexed
@@ -21283,7 +21283,7 @@ glottolog:shun1239,Shunchang,,not_yet_indexed
 glottolog:shur1242,Shuru,,not_yet_indexed
 glottolog:shur1243,Shuri,,not_yet_indexed
 glottolog:shus1247,Shusha,,not_yet_indexed
-glottolog:shus1248,Shuswap,shs,not_yet_indexed
+glottolog:shus1248,Shuswap,shs,indexed
 glottolog:shus1252,Shushtar,,not_yet_indexed
 glottolog:shus1253,Shushtari,,not_yet_indexed
 glottolog:shut1241,Shutul,,not_yet_indexed
@@ -21291,7 +21291,7 @@ glottolog:shut1242,Shutul (Northwest Pashayi),,not_yet_indexed
 glottolog:shuu1237,Shu,,not_yet_indexed
 glottolog:shuw1238,Shuwa-Zamani,ksa,not_yet_indexed
 glottolog:shwa1239,Shwai,shw,not_yet_indexed
-glottolog:shwe1236,Shwe Palaung,pll,not_yet_indexed
+glottolog:shwe1236,Shwe Palaung,pll,indexed
 glottolog:siak1238,Siaka,,not_yet_indexed
 glottolog:siak1239,Siak Malay,,not_yet_indexed
 glottolog:sial1240,Sialum,slw,not_yet_indexed
@@ -21377,7 +21377,7 @@ glottolog:sika1263,Sikaritai,tty,not_yet_indexed
 glottolog:sika1264,North Sogeram,,not_yet_indexed
 glottolog:sikh1239,Sikhota Alin,,not_yet_indexed
 glottolog:siki1239,Sikiana,sik,not_yet_indexed
-glottolog:sikk1242,Sikkimese,sip,not_yet_indexed
+glottolog:sikk1242,Sikkimese,sip,indexed
 glottolog:sikk1243,Sikka Natar,,not_yet_indexed
 glottolog:sikp1238,Sikpi,,not_yet_indexed
 glottolog:siks1238,Siksika,bla,indexed
@@ -21453,7 +21453,7 @@ glottolog:sind1277,Sindihui Mixtec,xts,not_yet_indexed
 glottolog:sind1278,Sindhi-Lahnda,,not_yet_indexed
 glottolog:sind1279,Sindhic,,not_yet_indexed
 glottolog:sind1280,Sindang Kelingi,sdi,not_yet_indexed
-glottolog:sind1281,Sindarin,sjn,not_yet_indexed
+glottolog:sind1281,Sindarin,sjn,indexed
 glottolog:sind1282,Sindhi-Kachchi,,not_yet_indexed
 glottolog:sind1284,Sindihuic,,not_yet_indexed
 glottolog:sine1238,Siin,,not_yet_indexed
@@ -21768,7 +21768,7 @@ glottolog:sout1499,South West Bird's Head,,not_yet_indexed
 glottolog:sout1502,Southern Sahaptin,,not_yet_indexed
 glottolog:sout1516,Nuclear South Bird's Head,,not_yet_indexed
 glottolog:sout1528,Serbian-Croatian-Bosnian,hbs,indexed
-glottolog:sout1549,Southeastern Kolami,nit,not_yet_indexed
+glottolog:sout1549,Southeastern Kolami,nit,indexed
 glottolog:sout1554,Southern Karen,,not_yet_indexed
 glottolog:sout1555,Southern Guiyang Hmong,hmy,not_yet_indexed
 glottolog:sout1556,Southern Mashan Hmong,hma,not_yet_indexed
@@ -22083,7 +22083,7 @@ glottolog:sout2972,Southeastern Tarahumara,tcu,not_yet_indexed
 glottolog:sout2973,Southeastern Puebla Nahuatl,npl,indexed
 glottolog:sout2974,Southeastern Huasteca Nahuatl,,not_yet_indexed
 glottolog:sout2975,Southern Tepehuan,,not_yet_indexed
-glottolog:sout2976,Southeastern Tepehuan,stp,not_yet_indexed
+glottolog:sout2976,Southeastern Tepehuan,stp,indexed
 glottolog:sout2977,Southwestern Tepehuan,tla,not_yet_indexed
 glottolog:sout2978,Southern East Cree,crj,indexed
 glottolog:sout2979,Southern Micmac,,not_yet_indexed
@@ -22506,7 +22506,7 @@ glottolog:stod1242,Stod,,not_yet_indexed
 glottolog:ston1242,Stoney,sto,not_yet_indexed
 glottolog:ston1243,Stoney Creek,,not_yet_indexed
 glottolog:stra1243,Straits Dobel,,not_yet_indexed
-glottolog:stra1244,Northern Straits Salish,str,not_yet_indexed
+glottolog:stra1244,Northern Straits Salish,str,indexed
 glottolog:stra1246,Straits Salish,,not_yet_indexed
 glottolog:stra1247,Strandberg-Katkop,,not_yet_indexed
 glottolog:stre1234,Strelitzsch,,not_yet_indexed
@@ -22516,7 +22516,7 @@ glottolog:suab1238,Suabo,szp,not_yet_indexed
 glottolog:suaf1237,Suafa,,not_yet_indexed
 glottolog:suan1234,Suansu,,not_yet_indexed
 glottolog:suar1238,Asabano,seo,not_yet_indexed
-glottolog:suau1242,Suau,swp,not_yet_indexed
+glottolog:suau1242,Suau,swp,indexed
 glottolog:suau1243,Suauic,,not_yet_indexed
 glottolog:suau1245,Suau chain,,not_yet_indexed
 glottolog:suba1238,Suba,sxb,indexed
@@ -22533,8 +22533,8 @@ glottolog:subt1249,Subtiaba-Tlapanec,,not_yet_indexed
 glottolog:subt1250,Subtiaba,sut,not_yet_indexed
 glottolog:sucr1238,Sucre,,not_yet_indexed
 glottolog:suda1235,Sudanese-Chadian Arabic,,not_yet_indexed
-glottolog:suda1236,Sudanese Arabic,apd,not_yet_indexed
-glottolog:suda1237,South Sudanese Creole Arabic,pga,not_yet_indexed
+glottolog:suda1236,Sudanese Arabic,apd,indexed
+glottolog:suda1237,South Sudanese Creole Arabic,pga,indexed
 glottolog:sude1239,Sudest,tgo,indexed
 glottolog:sudh1238,Súdhoeksk,,not_yet_indexed
 glottolog:sudh1239,Südhessisch,,not_yet_indexed
@@ -22596,7 +22596,7 @@ glottolog:suma1266,Sumambu,,not_yet_indexed
 glottolog:suma1267,Sumare-Rangas,,not_yet_indexed
 glottolog:suma1268,Sumang,,not_yet_indexed
 glottolog:suma1269,Sumariup,siv,not_yet_indexed
-glottolog:suma1270,Sumau,six,not_yet_indexed
+glottolog:suma1270,Sumau,six,indexed
 glottolog:suma1272,Sumalpan,,not_yet_indexed
 glottolog:suma1273,Sumambu-Tagal,,not_yet_indexed
 glottolog:suma1274,Sumararu,,not_yet_indexed
@@ -22702,7 +22702,7 @@ glottolog:suwa1241,Suwawa,swu,not_yet_indexed
 glottolog:suwa1242,Suwal,,not_yet_indexed
 glottolog:suya1243,Suyá,suy,not_yet_indexed
 glottolog:suzh1234,Suzhou,,not_yet_indexed
-glottolog:svan1243,Svan,sva,not_yet_indexed
+glottolog:svan1243,Svan,sva,indexed
 glottolog:svea1239,Sveamål,,not_yet_indexed
 glottolog:swab1242,Swabian,swg,indexed
 glottolog:swab1243,Swabou,,not_yet_indexed
@@ -22777,7 +22777,7 @@ glottolog:taca1256,Tacana,tna,indexed
 glottolog:taca1257,Tacahua-Yolotepec Mixtec,xtt,not_yet_indexed
 glottolog:taca1258,Tacanec,mtz,not_yet_indexed
 glottolog:tach1242,Tachoni,lts,indexed
-glottolog:tach1249,Chaouia of the Aures,shy,not_yet_indexed
+glottolog:tach1249,Chaouia of the Aures,shy,indexed
 glottolog:tach1250,Tachelhit,shi,indexed
 glottolog:tach1251,Tachenwit,,not_yet_indexed
 glottolog:tacu1234,Tacunyape,,not_yet_indexed
@@ -22801,12 +22801,12 @@ glottolog:taga1264,Tagaur,,not_yet_indexed
 glottolog:taga1265,Tagau,,not_yet_indexed
 glottolog:taga1266,Tagara,,not_yet_indexed
 glottolog:taga1267,Tagalisa,,not_yet_indexed
-glottolog:taga1268,Tagakaulu Kalagan,klg,not_yet_indexed
+glottolog:taga1268,Tagakaulu Kalagan,klg,indexed
 glottolog:taga1269,Tagalog-Filipino,,not_yet_indexed
 glottolog:taga1270,Tagalog,tgl,indexed
 glottolog:taga1271,Tagakawanan,,not_yet_indexed
 glottolog:taga1272,Tagabawa,bgs,indexed
-glottolog:taga1273,Tagal Murut,mvv,not_yet_indexed
+glottolog:taga1273,Tagal Murut,mvv,indexed
 glottolog:taga1274,Tagal,,not_yet_indexed
 glottolog:taga1278,Ouargli,oua,not_yet_indexed
 glottolog:taga1279,Tagalaka,tgz,not_yet_indexed
@@ -22814,19 +22814,19 @@ glottolog:taga1280,Tagalogic,,not_yet_indexed
 glottolog:tagb1255,Tagbu,tbm,not_yet_indexed
 glottolog:tagb1256,Tagbari,,not_yet_indexed
 glottolog:tagb1257,Tagboussikan,,not_yet_indexed
-glottolog:tagb1258,Tagbanwa,tbw,not_yet_indexed
+glottolog:tagb1258,Tagbanwa,tbw,indexed
 glottolog:tagb1262,Tagbana-Jimini,,not_yet_indexed
 glottolog:tagb1263,Tagbana Sud,,not_yet_indexed
 glottolog:tagb1264,Tagbu-Sere,,not_yet_indexed
 glottolog:tagd1238,Tagdal,tda,not_yet_indexed
 glottolog:tagh1234,Taghzut,,not_yet_indexed
 glottolog:tagi1240,Tagish,tgx,not_yet_indexed
-glottolog:tagi1241,Tagin,tgj,not_yet_indexed
+glottolog:tagi1241,Tagin,tgj,indexed
 glottolog:tago1246,Tagoi,tag,not_yet_indexed
 glottolog:tago1247,Tagota,,not_yet_indexed
 glottolog:tagw1240,Tagwana Senoufo,tgw,not_yet_indexed
 glottolog:taha1240,Tahamba,,not_yet_indexed
-glottolog:taha1241,Tahaggart Tamahaq,thv,not_yet_indexed
+glottolog:taha1241,Tahaggart Tamahaq,thv,indexed
 glottolog:tahi1242,Tahitian,tah,indexed
 glottolog:tahi1243,Tahitian-based pidgin,,not_yet_indexed
 glottolog:tahi1244,Tahitian-Austral,,not_yet_indexed
@@ -22929,7 +22929,7 @@ glottolog:taku1255,Takum (Kpan),,not_yet_indexed
 glottolog:taku1256,Takum,,not_yet_indexed
 glottolog:taku1257,Takuu,nho,indexed
 glottolog:taku1258,Takuuic,,not_yet_indexed
-glottolog:takw1238,Takwane,tke,not_yet_indexed
+glottolog:takw1238,Takwane,tke,indexed
 glottolog:tala1278,Tala (Vietnam),,not_yet_indexed
 glottolog:tala1279,Telengit (Kosh-Agach and Ulagan),,not_yet_indexed
 glottolog:tala1281,Talahundra,,not_yet_indexed
@@ -23040,7 +23040,7 @@ glottolog:tana1285,Tañala,,not_yet_indexed
 glottolog:tana1286,Tana Toa,,not_yet_indexed
 glottolog:tana1287,Tanan,,not_yet_indexed
 glottolog:tana1288,Tanahmerah,tcm,not_yet_indexed
-glottolog:tana1289,Dena'ina,tfn,not_yet_indexed
+glottolog:tana1289,Dena'ina,tfn,indexed
 glottolog:tana1290,Tanacross,tcb,not_yet_indexed
 glottolog:tana1291,Tana-Lincha,,not_yet_indexed
 glottolog:tana1297,Tanassfarwat,,not_yet_indexed
@@ -23125,7 +23125,7 @@ glottolog:tanp1235,Tanpachoa,,not_yet_indexed
 glottolog:tant1234,Tantará,,not_yet_indexed
 glottolog:tanz1238,Tanzanian Sign Language,tza,not_yet_indexed
 glottolog:tanz1240,Tanzanian English,,not_yet_indexed
-glottolog:tanz1241,Tanzanian Ngoni,xnj,not_yet_indexed
+glottolog:tanz1241,Tanzanian Ngoni,xnj,indexed
 glottolog:taob1238,Taoba,,not_yet_indexed
 glottolog:taob1239,Táobā,,not_yet_indexed
 glottolog:taoi1247,Ta'oihic,,not_yet_indexed
@@ -23178,7 +23178,7 @@ glottolog:tare1240,Tarecuato,,not_yet_indexed
 glottolog:tari1254,Tarimuki,,not_yet_indexed
 glottolog:tari1255,Tariku,,not_yet_indexed
 glottolog:tari1256,Tariana,tae,not_yet_indexed
-glottolog:tari1263,Tarifiyt-Beni-Iznasen-Eastern Middle Atlas Berber,rif,not_yet_indexed
+glottolog:tari1263,Tarifiyt-Beni-Iznasen-Eastern Middle Atlas Berber,rif,indexed
 glottolog:tari1264,Tariyit,,not_yet_indexed
 glottolog:tari1267,Tarim-Moghal-Kucha,,not_yet_indexed
 glottolog:tari1268,Tarim,,not_yet_indexed
@@ -23187,7 +23187,7 @@ glottolog:tarj1235,Tarjumo,txj,not_yet_indexed
 glottolog:taro1259,Tarof,,not_yet_indexed
 glottolog:taro1260,Tarom,,not_yet_indexed
 glottolog:taro1261,Taron,,not_yet_indexed
-glottolog:taro1263,Tarok,yer,not_yet_indexed
+glottolog:taro1263,Tarok,yer,indexed
 glottolog:taro1264,Seediq,trv,indexed
 glottolog:taro1265,Tarokoid,,not_yet_indexed
 glottolog:taro1266,Tarok-Pe,,not_yet_indexed
@@ -23230,7 +23230,7 @@ glottolog:taun1249,Taung,,not_yet_indexed
 glottolog:taun1250,Taunita,,not_yet_indexed
 glottolog:taun1251,Tauna,,not_yet_indexed
 glottolog:taup1241,Taupota linkage,,not_yet_indexed
-glottolog:taup1242,Taupota,tpa,not_yet_indexed
+glottolog:taup1242,Taupota,tpa,indexed
 glottolog:taup1243,Taup,,not_yet_indexed
 glottolog:taup1244,Taupota-Waiema,,not_yet_indexed
 glottolog:taur1239,Taurepan,,not_yet_indexed
@@ -23246,7 +23246,7 @@ glottolog:tave1240,Taveta,tvs,indexed
 glottolog:tave1241,Taveak,,not_yet_indexed
 glottolog:tavh1238,Tavha-Tsindi,,not_yet_indexed
 glottolog:tavo1241,Tavoy,,not_yet_indexed
-glottolog:tavo1242,Tavoyan,tvn,not_yet_indexed
+glottolog:tavo1242,Tavoyan,tvn,indexed
 glottolog:tavr1235,Tavringer Romani,rmu,not_yet_indexed
 glottolog:tawa1269,Tawana,,not_yet_indexed
 glottolog:tawa1270,Tawara,twl,not_yet_indexed
@@ -23342,7 +23342,7 @@ glottolog:teja1235,Tejalapan Zapotec,ztt,not_yet_indexed
 glottolog:teke1272,Teke,,not_yet_indexed
 glottolog:teke1274,Teke-Fuumu,ifm,not_yet_indexed
 glottolog:teke1275,Latege,teg,not_yet_indexed
-glottolog:teke1276,Teke-Tyee,tyx,not_yet_indexed
+glottolog:teke1276,Teke-Tyee,tyx,indexed
 glottolog:teke1277,Teke-Laali,lli,not_yet_indexed
 glottolog:teke1278,Teke-Eboo-Nzikou,ebo,not_yet_indexed
 glottolog:teke1279,Teke-Nzikou,nzu,not_yet_indexed
@@ -23354,7 +23354,7 @@ glottolog:tekt1235,Tektiteko,ttc,indexed
 glottolog:tela1240,Telangana,,not_yet_indexed
 glottolog:tela1241,Tela-Masbuar,tvm,not_yet_indexed
 glottolog:tele1255,Telemar,,not_yet_indexed
-glottolog:tele1256,Telefol,tlf,not_yet_indexed
+glottolog:tele1256,Telefol,tlf,indexed
 glottolog:tele1257,Teleut,,not_yet_indexed
 glottolog:tele1258,Teleut-Kalmak,,not_yet_indexed
 glottolog:teli1241,Teli,,not_yet_indexed
@@ -23467,10 +23467,10 @@ glottolog:tere1283,Terengganu Malay,,not_yet_indexed
 glottolog:terg1238,Tergawar,,not_yet_indexed
 glottolog:teri1243,Teri,,not_yet_indexed
 glottolog:teri1244,Terik,tec,not_yet_indexed
-glottolog:teri1250,Teribe,tfr,not_yet_indexed
+glottolog:teri1250,Teribe,tfr,indexed
 glottolog:term1237,Termanu,twu,indexed
 glottolog:tern1246,Ternatean,,not_yet_indexed
-glottolog:tern1247,Ternate,tft,not_yet_indexed
+glottolog:tern1247,Ternate,tft,indexed
 glottolog:tern1248,Ternateño,tmg,not_yet_indexed
 glottolog:tern1253,Ternate-Zamboanga-Cavite,,not_yet_indexed
 glottolog:terr1239,Ter,,not_yet_indexed
@@ -23517,7 +23517,7 @@ glottolog:texc1235,Texcatepec Otomi,otx,not_yet_indexed
 glottolog:texi1237,Texistepec Popoluca,poq,not_yet_indexed
 glottolog:texi1238,Texistepec-Ayapa Zoque,,not_yet_indexed
 glottolog:texm1235,Texmelucan Zapotec,zpz,indexed
-glottolog:tezo1238,Tezoatlán Mixtec,mxb,not_yet_indexed
+glottolog:tezo1238,Tezoatlán Mixtec,mxb,indexed
 glottolog:tezo1239,Tezoatlán,,not_yet_indexed
 glottolog:tezo1241,Tezoatlanic,,not_yet_indexed
 glottolog:tezz1239,Tez,,not_yet_indexed
@@ -23533,7 +23533,7 @@ glottolog:thai1240,Thai Sign Language,tsq,not_yet_indexed
 glottolog:thai1259,Thai Song,soa,not_yet_indexed
 glottolog:thai1260,Thai Malay,,not_yet_indexed
 glottolog:thai1261,Thai,tha,indexed
-glottolog:thai1262,Thaipum Chin,cth,not_yet_indexed
+glottolog:thai1262,Thaipum Chin,cth,indexed
 glottolog:thak1243,Thakuri,,not_yet_indexed
 glottolog:thak1244,Thakali-Chantyal,,not_yet_indexed
 glottolog:thak1245,Thakali,ths,not_yet_indexed
@@ -23559,7 +23559,7 @@ glottolog:thar1286,Thar Bede,,not_yet_indexed
 glottolog:thaw1238,Thawa,,not_yet_indexed
 glottolog:thay1247,Thayetmyo,,not_yet_indexed
 glottolog:thay1248,Thaypan,typ,not_yet_indexed
-glottolog:thay1249,Thayore,thd,not_yet_indexed
+glottolog:thay1249,Thayore,thd,indexed
 glottolog:thay1250,Thaypanic,,not_yet_indexed
 glottolog:theb1237,Thebor,,not_yet_indexed
 glottolog:thee1239,Theen,,not_yet_indexed
@@ -23623,7 +23623,7 @@ glottolog:tibi1237,Tibia,,not_yet_indexed
 glottolog:tibo1240,Ti-Bozo,,not_yet_indexed
 glottolog:tibo1243,Nuclear Tibor,,not_yet_indexed
 glottolog:tibo1244,Tibor,,not_yet_indexed
-glottolog:tich1238,Tichurong,tcn,not_yet_indexed
+glottolog:tich1238,Tichurong,tcn,indexed
 glottolog:tici1238,Ticinese,,not_yet_indexed
 glottolog:ticu1244,Ticuna-Yuri,,not_yet_indexed
 glottolog:ticu1245,Ticuna,tca,indexed
@@ -23667,7 +23667,7 @@ glottolog:tiit1238,Tiitaal,,not_yet_indexed
 glottolog:tija1235,Tijaltepec Mixtec,xtl,not_yet_indexed
 glottolog:tiju1234,Tijuana Sign Language,,not_yet_indexed
 glottolog:tika1245,Tika,,not_yet_indexed
-glottolog:tika1246,Tikar,tik,not_yet_indexed
+glottolog:tika1246,Tikar,tik,indexed
 glottolog:tikh1241,Tikhir,,not_yet_indexed
 glottolog:tikh1243,Tikhakic,,not_yet_indexed
 glottolog:tikh1244,Tikhak,,not_yet_indexed
@@ -23730,7 +23730,7 @@ glottolog:tinn1238,Drindari–Kalajdži–Bugurdži,,not_yet_indexed
 glottolog:tinn1239,Tin,,not_yet_indexed
 glottolog:tino1235,Tinoc Kallahan,tne,not_yet_indexed
 glottolog:tino1236,Tinoric,,not_yet_indexed
-glottolog:tinp1237,Tinputz,tpz,not_yet_indexed
+glottolog:tinp1237,Tinputz,tpz,indexed
 glottolog:tinp1238,Tinputzic,,not_yet_indexed
 glottolog:tins1238,Drindari,,not_yet_indexed
 glottolog:tint1241,Tintekiya,,not_yet_indexed
@@ -23774,7 +23774,7 @@ glottolog:tiwa1253,Tiwa (India),lax,not_yet_indexed
 glottolog:tiwa1254,Tiwa-Piro,,not_yet_indexed
 glottolog:tiwa1255,Tiwa,,not_yet_indexed
 glottolog:tiwa1256,Tiwa-Boro,,not_yet_indexed
-glottolog:tiwi1244,Tiwi,tiw,not_yet_indexed
+glottolog:tiwi1244,Tiwi,tiw,indexed
 glottolog:tiwo1237,Tiworo,,not_yet_indexed
 glottolog:tiya1238,Tiyal,,not_yet_indexed
 glottolog:tjak1234,Tjakut,,not_yet_indexed
@@ -23818,7 +23818,7 @@ glottolog:toaa1239,Toa,,not_yet_indexed
 glottolog:toab1237,To'abaita,mlu,indexed
 glottolog:toak1237,Toak,,not_yet_indexed
 glottolog:toal1234,Toala',tlz,not_yet_indexed
-glottolog:toar1246,Toaripi,tqo,not_yet_indexed
+glottolog:toar1246,Toaripi,tqo,indexed
 glottolog:toba1264,Toba (Ethiopia),,not_yet_indexed
 glottolog:toba1265,Batakic,,not_yet_indexed
 glottolog:toba1266,Tobati,tti,not_yet_indexed
@@ -23940,7 +23940,7 @@ glottolog:tong1315,Tonga (Chopi),,not_yet_indexed
 glottolog:tong1316,Tonga of the Bikita and Gutu Districts,,not_yet_indexed
 glottolog:tong1318,Tonga (Zambia),toi,indexed
 glottolog:tong1320,Tongwe,tny,not_yet_indexed
-glottolog:tong1321,Tonga (Nyasa),tog,not_yet_indexed
+glottolog:tong1321,Tonga (Nyasa),tog,indexed
 glottolog:tong1322,Tongariki Island,,not_yet_indexed
 glottolog:tong1323,Tongoa Island,,not_yet_indexed
 glottolog:tong1324,Tongic,,not_yet_indexed
@@ -24136,7 +24136,7 @@ glottolog:tsim1259,Tsimihety-Betsimisaraka,,not_yet_indexed
 glottolog:tsim1260,Ts'imu,,not_yet_indexed
 glottolog:tsin1239,Tutsingo,,not_yet_indexed
 glottolog:tsir1238,Tsiracua,,not_yet_indexed
-glottolog:tsis1238,Salka-Tsishingini,tsw,not_yet_indexed
+glottolog:tsis1238,Salka-Tsishingini,tsw,indexed
 glottolog:tsis1239,Tsishaat,,not_yet_indexed
 glottolog:tsit1235,Tsitsekeic,,not_yet_indexed
 glottolog:tsix1234,Ts'ixa,,not_yet_indexed
@@ -24297,7 +24297,7 @@ glottolog:tupa1250,Tuparí,tpr,not_yet_indexed
 glottolog:tupa1251,Tuparic,,not_yet_indexed
 glottolog:tupe1234,Tupe,,not_yet_indexed
 glottolog:tupi1272,Tupinikin,tpk,not_yet_indexed
-glottolog:tupi1273,Tupinambá,tpn,not_yet_indexed
+glottolog:tupi1273,Tupinambá,tpn,indexed
 glottolog:tupi1274,Lingua Geral Paulista,tpw,indexed
 glottolog:tupi1275,Tupian,,not_yet_indexed
 glottolog:tupi1276,Tupi-Guarani,,not_yet_indexed
@@ -24361,7 +24361,7 @@ glottolog:tute1247,Tutelo,tta,not_yet_indexed
 glottolog:tutk1234,Tutkaboni,,not_yet_indexed
 glottolog:tuto1241,Tutong,ttg,not_yet_indexed
 glottolog:tuto1242,Tutong 1,ttx,not_yet_indexed
-glottolog:tuts1235,Tutsa Naga,tvt,not_yet_indexed
+glottolog:tuts1235,Tutsa Naga,tvt,indexed
 glottolog:tuts1236,Tutsic,,not_yet_indexed
 glottolog:tutu1241,Tutuba,tmi,not_yet_indexed
 glottolog:tutu1242,Tututni,tuu,not_yet_indexed
@@ -24436,7 +24436,7 @@ glottolog:ubui1237,Ubuia,,not_yet_indexed
 glottolog:ubuu1238,Ubu,,not_yet_indexed
 glottolog:ubwe1238,Ubwebwe,,not_yet_indexed
 glottolog:ubye1238,Ubye,,not_yet_indexed
-glottolog:ubyk1235,Ubykh,uby,not_yet_indexed
+glottolog:ubyk1235,Ubykh,uby,indexed
 glottolog:ucay1237,Ucayali-Yurúa Ashéninka,cpb,indexed
 glottolog:ucha1239,Uchai Sadri,,not_yet_indexed
 glottolog:uchu1234,Uchur-Zeya,,not_yet_indexed
@@ -24522,7 +24522,7 @@ glottolog:ulch1241,Ulch,ulc,not_yet_indexed
 glottolog:ulch1242,Ulchaic,,not_yet_indexed
 glottolog:ulga1234,Ulgatcho,,not_yet_indexed
 glottolog:ulia1238,Uliase,,not_yet_indexed
-glottolog:ulit1238,Ulithian,uli,not_yet_indexed
+glottolog:ulit1238,Ulithian,uli,indexed
 glottolog:ulku1238,Ulkulu,,not_yet_indexed
 glottolog:ulla1237,Ullatan,ull,not_yet_indexed
 glottolog:ulst1239,Ulster,,not_yet_indexed
@@ -24596,7 +24596,7 @@ glottolog:umur1238,Umuruta,,not_yet_indexed
 glottolog:unaa1239,Una,mtg,indexed
 glottolog:unai1234,Unainuman,,not_yet_indexed
 glottolog:unal1234,Unaliq,,not_yet_indexed
-glottolog:unam1242,Unami,unm,not_yet_indexed
+glottolog:unam1242,Unami,unm,indexed
 glottolog:unam1243,Unambal,,not_yet_indexed
 glottolog:unat1236,Unattested,,not_yet_indexed
 glottolog:uncl1493,Unclassifiable,,not_yet_indexed
@@ -24847,7 +24847,7 @@ glottolog:ural1276,Uralian Torguud,,not_yet_indexed
 glottolog:uram1241,Urama,,not_yet_indexed
 glottolog:uran1238,Uran,,not_yet_indexed
 glottolog:urap1239,Urapmin,urm,not_yet_indexed
-glottolog:urap1240,Ura (Papua New Guinea),uro,not_yet_indexed
+glottolog:urap1240,Ura (Papua New Guinea),uro,indexed
 glottolog:urar1245,Urartian,xur,indexed
 glottolog:urar1246,Urarina,ura,indexed
 glottolog:urat1244,Urat,urt,indexed
@@ -24885,7 +24885,7 @@ glottolog:urua1244,Uruangnirin,urn,not_yet_indexed
 glottolog:urua1245,Uruak,,not_yet_indexed
 glottolog:urua1246,Uruachi Tarahumara,,not_yet_indexed
 glottolog:urub1243,Urubú-Kaapor Sign Language,uks,not_yet_indexed
-glottolog:urub1250,Urubú-Kaapor,urb,not_yet_indexed
+glottolog:urub1250,Urubú-Kaapor,urb,indexed
 glottolog:urub1251,Urubamba Yine,,not_yet_indexed
 glottolog:uruc1241,Urucuiana,,not_yet_indexed
 glottolog:uruc1242,Uru-Chipaya,,not_yet_indexed
@@ -24914,9 +24914,9 @@ glottolog:usar1244,Usari,,not_yet_indexed
 glottolog:usen1237,Usen,,not_yet_indexed
 glottolog:usha1238,Ushaku,,not_yet_indexed
 glottolog:ushn1238,Ushno,,not_yet_indexed
-glottolog:usho1238,Ushojo,ush,not_yet_indexed
+glottolog:usho1238,Ushojo,ush,indexed
 glottolog:ushu1238,Ushu,,not_yet_indexed
-glottolog:usil1237,Usila Chinantec,cuc,not_yet_indexed
+glottolog:usil1237,Usila Chinantec,cuc,indexed
 glottolog:usir1238,Usirampia,,not_yet_indexed
 glottolog:usku1243,Usku,ulf,not_yet_indexed
 glottolog:usoi1234,Usoi-Riang,,not_yet_indexed
@@ -24963,7 +24963,7 @@ glottolog:uzbi1238,Uzbin,,not_yet_indexed
 glottolog:uzek1238,Uzekwe,eze,not_yet_indexed
 glottolog:uzer1238,Uzere,,not_yet_indexed
 glottolog:uzic1234,Užican,,not_yet_indexed
-glottolog:vaag1238,Vaagri Booli,vaa,not_yet_indexed
+glottolog:vaag1238,Vaagri Booli,vaa,indexed
 glottolog:vaal1235,Vaal-Orange,kqu,not_yet_indexed
 glottolog:vaaz1238,Vaazin,,not_yet_indexed
 glottolog:vach1239,Vach Khanty,,not_yet_indexed
@@ -24975,7 +24975,7 @@ glottolog:vado1245,Vado-Vaene',,not_yet_indexed
 glottolog:vaen1237,Vaene',,not_yet_indexed
 glottolog:vafs1240,Vafsi,vaf,not_yet_indexed
 glottolog:vafs1241,Vafsic,,not_yet_indexed
-glottolog:vagh1246,Vaghri,vgr,not_yet_indexed
+glottolog:vagh1246,Vaghri,vgr,indexed
 glottolog:vagh1247,Kwangic,,not_yet_indexed
 glottolog:vagh1248,Kadung,dkg,not_yet_indexed
 glottolog:vagh1249,Vaghua,tva,not_yet_indexed
@@ -25204,7 +25204,7 @@ glottolog:vute1244,Vute,vut,indexed
 glottolog:vute1245,Vute Mbanjo,,not_yet_indexed
 glottolog:vute1246,Vute-Wawa,,not_yet_indexed
 glottolog:vuti1235,Vutic,,not_yet_indexed
-glottolog:vwan1235,Vwanji,wbi,not_yet_indexed
+glottolog:vwan1235,Vwanji,wbi,indexed
 glottolog:vwez1238,Vwezhi,,not_yet_indexed
 glottolog:vymm1234,Vym',,not_yet_indexed
 glottolog:vyne1238,Vyneganga Powari,,not_yet_indexed
@@ -25233,7 +25233,7 @@ glottolog:wada1260,Wada,,not_yet_indexed
 glottolog:wada1261,Wada (Central Sudanic),,not_yet_indexed
 glottolog:wada1262,Wadalei,,not_yet_indexed
 glottolog:wada1263,Wadaginam,wdg,not_yet_indexed
-glottolog:wadd1237,Waddar,wbq,not_yet_indexed
+glottolog:wadd1237,Waddar,wbq,indexed
 glottolog:wadi1248,Wadiyara Koli,kxp,indexed
 glottolog:wadi1249,Wadiwadi,,not_yet_indexed
 glottolog:wadi1250,Wadimbisa,,not_yet_indexed
@@ -25307,7 +25307,7 @@ glottolog:waiw1244,Waiwai,waw,not_yet_indexed
 glottolog:waiw1245,Waiwaian,,not_yet_indexed
 glottolog:waiw1246,Waiwadan,,not_yet_indexed
 glottolog:waja1257,Wajarri,wbv,not_yet_indexed
-glottolog:waja1259,Waja,wja,not_yet_indexed
+glottolog:waja1259,Waja,wja,indexed
 glottolog:waja1260,Wajakes,,not_yet_indexed
 glottolog:waja1261,Wajapuku,,not_yet_indexed
 glottolog:wajo1237,Wajo,,not_yet_indexed
@@ -25833,9 +25833,9 @@ glottolog:west2550,West Southern Cordilleran,,not_yet_indexed
 glottolog:west2551,Western Addasen,,not_yet_indexed
 glottolog:west2552,Western Mansakan,,not_yet_indexed
 glottolog:west2554,WBM-Livunganen-Ilianen,,not_yet_indexed
-glottolog:west2555,Western Bukidnon Manobo,mbb,not_yet_indexed
+glottolog:west2555,Western Bukidnon Manobo,mbb,indexed
 glottolog:west2556,West Gorontalo,,not_yet_indexed
-glottolog:west2557,Western Subanon,suc,not_yet_indexed
+glottolog:west2557,Western Subanon,suc,indexed
 glottolog:west2558,Western Kolibugan,,not_yet_indexed
 glottolog:west2559,Western Tawbuid,twb,indexed
 glottolog:west2560,West Coast Bajau,bdr,indexed
@@ -25870,8 +25870,8 @@ glottolog:west2594,Western Dani,dnw,indexed
 glottolog:west2595,Western Dani of Pyramid,,not_yet_indexed
 glottolog:west2596,Western Dani of Bokondini,,not_yet_indexed
 glottolog:west2597,West Gimi,,not_yet_indexed
-glottolog:west2599,West Kewa,kew,not_yet_indexed
-glottolog:west2600,West Makian,mqs,not_yet_indexed
+glottolog:west2599,West Kewa,kew,indexed
+glottolog:west2600,West Makian,mqs,indexed
 glottolog:west2601,West Koita,,not_yet_indexed
 glottolog:west2602,West Sentani,,not_yet_indexed
 glottolog:west2603,West Fuyug,,not_yet_indexed
@@ -26208,7 +26208,7 @@ glottolog:wike1239,Wik-Epa,wie,not_yet_indexed
 glottolog:wiki1239,Wik-Iiyanh,wij,not_yet_indexed
 glottolog:wikk1239,Wik-Keyangan,wif,not_yet_indexed
 glottolog:wikm1246,Wik-Me'anha,wih,not_yet_indexed
-glottolog:wikm1247,Wik-Mungkan,wim,not_yet_indexed
+glottolog:wikm1247,Wik-Mungkan,wim,indexed
 glottolog:wikn1244,Wik-Ngandjara,,not_yet_indexed
 glottolog:wikn1245,Wik-Ngathana,wig,not_yet_indexed
 glottolog:wikn1246,Wikngenchera,wua,not_yet_indexed
@@ -26270,7 +26270,7 @@ glottolog:woib1234,Woibalaga,,not_yet_indexed
 glottolog:woig1238,Woigo,,not_yet_indexed
 glottolog:woii1237,Woi,wbw,not_yet_indexed
 glottolog:woim1234,Woima,,not_yet_indexed
-glottolog:woiw1237,Woiwurrung-Thagungwurrung,wyi,not_yet_indexed
+glottolog:woiw1237,Woiwurrung-Thagungwurrung,wyi,indexed
 glottolog:woiw1238,Woiwurrung,,not_yet_indexed
 glottolog:woje1238,Wojenaka,jod,not_yet_indexed
 glottolog:wojo1239,Wojo,,not_yet_indexed
@@ -26281,7 +26281,7 @@ glottolog:wola1253,Wolane,wle,not_yet_indexed
 glottolog:wola1254,Wolam,,not_yet_indexed
 glottolog:wole1240,Woleaian,woe,not_yet_indexed
 glottolog:woli1240,Wolio-Kamaru,,not_yet_indexed
-glottolog:woli1241,Wolio,wlo,not_yet_indexed
+glottolog:woli1241,Wolio,wlo,indexed
 glottolog:woll1234,Wollaston-South Yámana,,not_yet_indexed
 glottolog:woll1235,Wollaston Yámana,,not_yet_indexed
 glottolog:woll1236,Wollo Amharic,,not_yet_indexed
@@ -26308,7 +26308,7 @@ glottolog:woro1257,Worodougouka,,not_yet_indexed
 glottolog:woro1258,Worora,,not_yet_indexed
 glottolog:woro1259,Woro (South Sudan),,not_yet_indexed
 glottolog:worr1236,Worrorran,,not_yet_indexed
-glottolog:worr1237,Worrorra,wro,not_yet_indexed
+glottolog:worr1237,Worrorra,wro,indexed
 glottolog:worr1238,Worrorran (Unattested),,not_yet_indexed
 glottolog:woru1234,Woru Kan,,not_yet_indexed
 glottolog:wose1243,Wosera-Mamu,,not_yet_indexed
@@ -26546,12 +26546,12 @@ glottolog:yahu1241,Yahuna,ynu,not_yet_indexed
 glottolog:yaik1238,Yaikole,,not_yet_indexed
 glottolog:yais1238,Yaisu,,not_yet_indexed
 glottolog:yait1239,Yaitepec Chatino,,not_yet_indexed
-glottolog:yaka1269,Yaka-Pelende-Lonzo,yaf,not_yet_indexed
+glottolog:yaka1269,Yaka-Pelende-Lonzo,yaf,indexed
 glottolog:yaka1270,Yaka,,not_yet_indexed
 glottolog:yaka1271,Yakahanga,,not_yet_indexed
 glottolog:yaka1272,Yaka (Central African Republic),axk,not_yet_indexed
 glottolog:yaka1273,Yakalak,,not_yet_indexed
-glottolog:yaka1274,Yaka (Congo),iyx,not_yet_indexed
+glottolog:yaka1274,Yaka (Congo),iyx,indexed
 glottolog:yaka1275,Yakaikeke,ykk,not_yet_indexed
 glottolog:yaka1276,Yakamul,,not_yet_indexed
 glottolog:yaka1277,Yakan,yka,indexed
@@ -26577,7 +26577,7 @@ glottolog:yala1266,Yalahatan-Haruru-Awaiya,jal,not_yet_indexed
 glottolog:yala1267,Yalálag Zapotec,zpu,indexed
 glottolog:yala1268,Yala (Loma),,not_yet_indexed
 glottolog:yale1245,Yaleba,,not_yet_indexed
-glottolog:yale1246,Yale,nce,not_yet_indexed
+glottolog:yale1246,Yale,nce,indexed
 glottolog:yali1254,Yalima,,not_yet_indexed
 glottolog:yali1255,Yaliambi,,not_yet_indexed
 glottolog:yali1256,Yalina,,not_yet_indexed
@@ -26593,7 +26593,7 @@ glottolog:yama1265,Yamasee,,not_yet_indexed
 glottolog:yama1266,Yamandim,,not_yet_indexed
 glottolog:yama1267,Yamaye,,not_yet_indexed
 glottolog:yamb1251,Yamba,yam,indexed
-glottolog:yamb1252,Yambeta,yat,not_yet_indexed
+glottolog:yamb1252,Yambeta,yat,indexed
 glottolog:yamb1254,Yambes,ymb,not_yet_indexed
 glottolog:yamb1255,Yambe,,not_yet_indexed
 glottolog:yamb1257,Yamben,ynb,not_yet_indexed
@@ -26668,10 +26668,10 @@ glottolog:yano1267,Yanomam-Yanimamo,,not_yet_indexed
 glottolog:yano1268,Yanomamic,,not_yet_indexed
 glottolog:yano1269,Yãnoma,,not_yet_indexed
 glottolog:yanr1238,Yanrakinot,,not_yet_indexed
-glottolog:yans1239,Yansi,yns,not_yet_indexed
+glottolog:yans1239,Yansi,yns,indexed
 glottolog:yans1241,Yans Nkara,,not_yet_indexed
 glottolog:yant1237,Yanta,,not_yet_indexed
-glottolog:yany1243,Yanyuwa,jao,not_yet_indexed
+glottolog:yany1243,Yanyuwa,jao,indexed
 glottolog:yanz1241,Yanzhou,,not_yet_indexed
 glottolog:yaoa1238,Yao'an Lolopho,,not_yet_indexed
 glottolog:yaoa1239,Yaio,,not_yet_indexed
@@ -26792,7 +26792,7 @@ glottolog:yemb1245,Yembana,,not_yet_indexed
 glottolog:yemb1246,Yemba,ybb,indexed
 glottolog:yeme1237,Yemeni Sign Language,,not_yet_indexed
 glottolog:yemn1234,Yemne-Kimbi,,not_yet_indexed
-glottolog:yems1235,Yemsa,jnj,not_yet_indexed
+glottolog:yems1235,Yemsa,jnj,indexed
 glottolog:yend1240,Yendang (Retired),yen,not_yet_indexed
 glottolog:yend1241,Yendang,ynq,not_yet_indexed
 glottolog:yeng1244,Yengono,,not_yet_indexed
@@ -26850,7 +26850,7 @@ glottolog:yinb1236,Yinbaw Karen,kvu,not_yet_indexed
 glottolog:yinc1238,Yinchia,yin,indexed
 glottolog:yinc1239,Yinchuan Mandarin,,not_yet_indexed
 glottolog:yind1246,Yindi,,not_yet_indexed
-glottolog:yind1247,Yindjibarndi,yij,not_yet_indexed
+glottolog:yind1247,Yindjibarndi,yij,indexed
 glottolog:yind1248,Yindjilandji,yil,not_yet_indexed
 glottolog:yind1249,Yindjibarndi-Kurrama,,not_yet_indexed
 glottolog:yine1238,Yine,pib,indexed
@@ -26880,7 +26880,7 @@ glottolog:yoan1239,Yoangen,,not_yet_indexed
 glottolog:yoba1237,Yoba,yob,not_yet_indexed
 glottolog:yoco1235,Yocoboué Dida,gud,indexed
 glottolog:yofo1238,Yofo,,not_yet_indexed
-glottolog:yoga1237,Yogad,yog,not_yet_indexed
+glottolog:yoga1237,Yogad,yog,indexed
 glottolog:yogl1238,Yoglei,,not_yet_indexed
 glottolog:yogy1234,Yogyakarta Sign Language,,not_yet_indexed
 glottolog:yoho1239,Yohoraa,,not_yet_indexed
@@ -27028,7 +27028,7 @@ glottolog:yura1255,Yuracaré,yuz,indexed
 glottolog:yura1256,Yurats,rts,not_yet_indexed
 glottolog:yuri1250,Yuri,,not_yet_indexed
 glottolog:yurm1239,Yurmaty,,not_yet_indexed
-glottolog:yuro1248,Yurok,yur,not_yet_indexed
+glottolog:yuro1248,Yurok,yur,indexed
 glottolog:yurt1234,Yurt Tatar,,not_yet_indexed
 glottolog:yuru1243,Yurumanguí,,not_yet_indexed
 glottolog:yuru1261,Yürük,,not_yet_indexed
@@ -27085,7 +27085,7 @@ glottolog:zamr1238,Zamre,,not_yet_indexed
 glottolog:zamu1243,Zamucoan,,not_yet_indexed
 glottolog:zamu1244,Zamuco-Ayoreo,,not_yet_indexed
 glottolog:zamu1245,Zamuco,,not_yet_indexed
-glottolog:zana1238,Zanaki,zak,not_yet_indexed
+glottolog:zana1238,Zanaki,zak,indexed
 glottolog:zand1246,Zandic,,not_yet_indexed
 glottolog:zand1247,Zande-Nzakara,,not_yet_indexed
 glottolog:zand1248,Zande,zne,indexed
@@ -27116,9 +27116,9 @@ glottolog:zapo1438,Zapotitlán,,not_yet_indexed
 glottolog:zaqa1241,Zaqatala (Turkic),,not_yet_indexed
 glottolog:zaqa1242,Zaqatala,,not_yet_indexed
 glottolog:zara1246,Zarama,,not_yet_indexed
-glottolog:zara1247,Zaramo,zaj,not_yet_indexed
+glottolog:zara1247,Zaramo,zaj,indexed
 glottolog:zara1248,Zara,,not_yet_indexed
-glottolog:zara1252,Bu (Zaranda),zbu,not_yet_indexed
+glottolog:zara1252,Bu (Zaranda),zbu,indexed
 glottolog:zard1234,Zardayana,,not_yet_indexed
 glottolog:zarg1238,Zargari,,not_yet_indexed
 glottolog:zari1242,Zari,zaz,not_yet_indexed
@@ -27205,7 +27205,7 @@ glottolog:zimb1251,Zimba,zmb,not_yet_indexed
 glottolog:zina1234,Zina,,not_yet_indexed
 glottolog:zina1239,Zinacantec family homesign,,not_yet_indexed
 glottolog:zinn1239,Zing,,not_yet_indexed
-glottolog:zinz1238,Zinza,zin,not_yet_indexed
+glottolog:zinz1238,Zinza,zin,indexed
 glottolog:ziog1238,Ziogba,,not_yet_indexed
 glottolog:zipi1234,Zipiajo,,not_yet_indexed
 glottolog:zira1238,Zirak-Boli,,not_yet_indexed
@@ -27710,7 +27710,7 @@ iso639-3-retired:dgu,Degaru,dgu,not_yet_indexed
 iso639-3-retired:drr,Dororo,drr,not_yet_indexed
 iso639-3-retired:ekc,Eastern Karnic,ekc,not_yet_indexed
 iso639-3-retired:gli,Guliguli,gli,not_yet_indexed
-iso639-3-retired:kjf,Khalaj,kjf,not_yet_indexed
+iso639-3-retired:kjf,Khalaj,kjf,indexed
 iso639-3-retired:kxl,Nepali Kurux,kxl,not_yet_indexed
 iso639-3-retired:kxu,Kui (India),kxu,not_yet_indexed
 iso639-3-retired:lmz,Lumbee,lmz,not_yet_indexed
@@ -27732,7 +27732,7 @@ iso639-3-retired:pat,Papitalai,pat,not_yet_indexed
 iso639-3-retired:vki,Ija-Zuba,vki,not_yet_indexed
 iso639-3-retired:wra,Warapu,wra,not_yet_indexed
 iso639-3-retired:ajt,Judeo-Tunisian Arabic,ajt,not_yet_indexed
-iso639-3-retired:cug,Chungmboko,cug,not_yet_indexed
+iso639-3-retired:cug,Chungmboko,cug,indexed
 iso639-3-retired:lak,Laka (Nigeria),lak,not_yet_indexed
 iso639-3-retired:lno,Lango (South Sudan),lno,not_yet_indexed
 iso639-3-retired:pii,Pini,pii,not_yet_indexed
@@ -27745,7 +27745,7 @@ iso639-3-retired:ajp,South Levantine Arabic,ajp,indexed
 iso639-3-retired:kgm,Karipúna,kgm,not_yet_indexed
 iso639-3-retired:ksa,Shuwa-Zamani,ksa,not_yet_indexed
 iso639-3-retired:nom,Nocamán,nom,not_yet_indexed
-iso639-3-retired:plj,Polci,plj,not_yet_indexed
+iso639-3-retired:plj,Polci,plj,indexed
 iso639-3-retired:pmk,Pamlico,pmk,not_yet_indexed
 iso639-3-retired:prp,Parsi,prp,not_yet_indexed
 iso639-3-retired:slq,Salchuq,slq,not_yet_indexed
@@ -27757,7 +27757,7 @@ iso639-3-retired:zkb,Koibal,zkb,not_yet_indexed
 iso639-3-retired:zua,Zeem,zua,not_yet_indexed
 iso639-3-retired:dek,Dek,dek,not_yet_indexed
 iso639-3-retired:nte,Nathembo,nte,not_yet_indexed
-iso639-3-retired:yol,Yola,yol,not_yet_indexed
+iso639-3-retired:yol,Yola,yol,indexed
 iso639-3-retired:mrd,Western Magar,mrd,not_yet_indexed
 iso639-3-retired:shl,Shendu,shl,not_yet_indexed
 langlist:indo-european-languages,Indo-European languages,,not_yet_indexed
