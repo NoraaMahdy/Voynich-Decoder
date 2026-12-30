@@ -2105,3 +2105,50 @@ iso639-3:zxx,No linguistic content,zxx,,prepared/corpora/zxx/zxx.txt,1250,8096,7
 glottolog:yong1276,Yongbei Zhuang,zyb,yong1276,prepared/corpora/zyb/zyb.txt,2636,18783,e87687d8c10a79cd40d8a458def251c55d83b9490d82df8a8f638b61ec6275d4,indexed
 glottolog:zyph1238,Zyphe,zyp,zyph1238,prepared/corpora/zyp/zyp.txt,1832,10301,450c176235761f9f856aa3874755c9f268363e4a51172061591131ca813ee197,indexed
 glottolog:zaza1246,Zaza,zza,zaza1246,prepared/corpora/zza/zza.txt,1206,8035,68150a28625464497d59c53ccdbeb3a3c68b4d08baaae3eada1ab60abd4c89cc,indexed
+glottolog:awab1243,Awabakal,awk,awab1243,prepared/corpora/awk/awk.txt,10000,63557,703de5036e085daf2510b448260d2d9a841989320c81cf625ca8d4552ba66cea,indexed
+glottolog:corn1251,Cornish,cor,corn1251,prepared/corpora/cor/cor-ancient.txt,10000,49346,97e9edbb30a100a650c018a2c048aebfb0af67c82e585f0cee2617f694ad98e2,indexed
+glottolog:dalm1243,Dalmatian,dlm,dalm1243,prepared/corpora/dlm/dlm.txt,261,1484,3c87a9cf64d67ef2f0ee560a345b417d7decb4246dc8cf2d3b1223282c81c3e8,indexed
+glottolog:elam1244,Elamite,elx,elam1244,prepared/corpora/elx/elx.txt,3394,42121,f098711ed1b5131dac7817f2a9b88a50a6fb6176796d17643c427d4c171e922d,indexed
+glottolog:etru1241,Etruscan,ett,etru1241,prepared/corpora/ett/ett.txt,10000,59750,9b72012038a62c1b0882e713c425598fb8bb82b0ea57bc64ffe23bd3669989e4,indexed
+glottolog:manx1243,Manx,glv,manx1243,prepared/corpora/glv/glv-ancient.txt,3080,16747,44485784774d5f1466f040671d7c9ee20da18413942768a944075ed5442f7d61,indexed
+glottolog:midd1343,Middle High German,gmh,midd1343,prepared/corpora/gmh/gmh.txt,10000,48431,b643d8e00ab7fa305f9b42ae708afae684fae642d296460c87c4667e200effaf,indexed
+glottolog:midd1318,Middle Low German,gml,midd1318,prepared/corpora/gml/gml.txt,5104,23810,a2db50247fa0b636f7e4176ef8dfee7920a1d7094aaadb544992d28da94ebbcf,indexed
+glottolog:kawi1241,Kawi,kaw,kawi1241,prepared/corpora/kaw/kaw.txt,5445,39509,d95cef925aa9ff95b0eea2b8fa8be992fccdadb45888e9a8884c4de6214b932e,indexed
+glottolog:ladi1251,Ladino,lad,ladi1251,prepared/corpora/lad/lad-ancient.txt,2685,13838,d456ba16e114758e30d4c9905bf628aa4e0588952839b30df7ed549f04fd1c2f,indexed
+glottolog:midd1360,Middle Irish (10-12th century),mga,midd1360,prepared/corpora/mga/mga.txt,10000,51339,95410d4e022bcdc65198eda71e0a60a22531690da6eb431fdc4f1b1f678456b5,indexed
+glottolog:moza1249,Mozarabic,mxi,moza1249,prepared/corpora/mxi/mxi-ancient.txt,291,1610,691bf980bd415caf1621972b622ffc3b3c1b91c45c263461d8291d790fdc57d9,indexed
+glottolog:oldn1246,Old Norn,nrn,oldn1246,prepared/corpora/nrn/nrn.txt,153,761,a55047cf68bb7bc1a19343d3cbbedc06826f14af522bffff795d50041224634c,indexed
+glottolog:oldb1235,Old Burmese,obr,oldb1235,prepared/corpora/obr/obr.txt,444,1876,97d90247f507f8a955e42dbd5d3975fe5144c416a6cea09bb54eb3c8b753c409,indexed
+glottolog:oldd1237,Old Dutch-Old Frankish,odt,oldd1237,prepared/corpora/odt/odt.txt,6104,31866,caefb162398ca9749888448718eb5174600b24ea4c9d754e61e44eedf41f9c86,indexed
+glottolog:oldf1241,Old Frisian,ofs,oldf1241,prepared/corpora/ofs/ofs.txt,10000,50571,77bf13a4415330252596eda1d7edfa97902f9939ab245df54ad2c35d6cc84952,indexed
+glottolog:oldj1239,Old Japanese,ojp,oldj1239,prepared/corpora/ojp/ojp.txt,2339,11676,e313db84b008891139802c2b9c81fc8af8700ca918ea3ef71bc6121978803cbd,indexed
+glottolog:midd1372,Middle Korean,okm,midd1372,prepared/corpora/okm/okm.txt,918,4795,3f65d932aa8121d4156573f1394f28d25460940fa416540842d361a4b9c51655,indexed
+iso639-3:oko,Old Korean (3rd-9th cent.),oko,,prepared/corpora/oko/oko.txt,11,90,9a021ca1e576aa463a16ebdb92a31dad9f6b1153787b9c4fdbb56f80cfaa261f,indexed
+glottolog:oldm1242,Old Mon,omx,oldm1242,prepared/corpora/omx/omx.txt,331,1558,4caaa3d46c563f7c6d2c5f28de1b4957f93ee619a244aa0ed1a043f3c694ef91,indexed
+glottolog:opao1240,Opao,opo,opao1240,prepared/corpora/opo/opo.txt,7557,37891,57f44635b516d27d47b3ccde361e2cc44ddbb0ff66183ed1409539a793de6b96,indexed
+glottolog:oldr1238,Old Russian,orv,oldr1238,prepared/corpora/orv/orv-ancient.txt,3850,20974,43a62fb97945976d1511f3223669ddb9bbe44467a40058bbf259efda24c0e094,indexed
+glottolog:osca1245,Oscan,osc,osca1245,prepared/corpora/osc/osc.txt,10000,62229,32784b3b42f86ad415107d418533cea2fd35b50bfad7f7ff27e857a50ec9d5b7,indexed
+glottolog:olds1250,Old Saxon,osx,olds1250,prepared/corpora/osx/osx.txt,10000,54511,f995f44ca05cdbe95bcae45b48c23e0d08f30f71fd6f134824799085c9c0561e,indexed
+glottolog:oldt1247,Old Turkish,otk,oldt1247,prepared/corpora/otk/otk.txt,4902,36274,ec85e103ec684c12d7f02d530287ede9a4ef440383522f46f5a448db8ebaec4f,indexed
+glottolog:oldu1238,Old Turkic,oui,oldu1238,prepared/corpora/oui/oui.txt,753,4960,2872612aed5fe9dd897d546dd5c56001672d4bfeb0de590842ffb4dc0c17a918,indexed
+glottolog:oldw1239,Old-Middle Welsh,owl,oldw1239,prepared/corpora/owl/owl.txt,128,865,da22e36b3f974694dc051dcc73f9ffa7956fb4fc9d4d552299a036e2b09dbb47,indexed
+glottolog:pahl1241,Pahlavi,pal,pahl1241,prepared/corpora/pal/pal.txt,10000,48311,1a132656a3feea1c6dd3bd496fab068940794d1a8c69d7b89e120163b990f257,indexed
+glottolog:gand1259,Gandhari,pgd,gand1259,prepared/corpora/pgd/pgd.txt,5453,31976,be58778fdbb5ac5a1c44547ae1345de9763c6b1fbc70ff34a7142a648552b296,indexed
+glottolog:pali1273,Pali,pli,pali1273,prepared/corpora/pli/pli-ancient.txt,10000,93063,5ae8cb7066a8d0a74f58df991f936dd926e3292f5bf7925e409c71cb4f9f2575,indexed
+iso639-3:pra,Prakrit (Ardhamāgadhī),pra,,prepared/corpora/pra/pra.txt,10000,65740,8c98d7d22c4cd885b1239630aff659f767f6167da2e7bec86158191a36e58a60,indexed
+glottolog:prus1238,Old Prussian,prg,prus1238,prepared/corpora/prg/prg-ancient.txt,9299,56427,a09d9b526fbbb6392a66ecd332e0d30039aa540a407f5664ba30af7b4e150f6c,indexed
+glottolog:oldp1253,Old Provençal,pro,oldp1253,prepared/corpora/pro/pro.txt,2441,13313,a8ef2ee931bd8f39540b9d8c68032c3af905deeb88822c8c5e170a4e604337dd,indexed
+glottolog:oldi1245,Early Irish,sga,oldi1245,prepared/corpora/sga/sga.txt,10000,59778,f8265b7c49671930e73f1b44c062dc8e316834aad50bcd1b1c4019f093a9b97d,indexed
+glottolog:sogd1245,Sogdian,sog,sogd1245,prepared/corpora/sog/sog.txt,10000,47735,981b4d67e7b1013d82470b4fcdcdac00316824af3f7c5785e9fb9599dd5fc9b2,indexed
+glottolog:sume1241,Sumerian,sux,sume1241,prepared/corpora/sux/sux.txt,9940,82540,013f5d9512e78d925df642fd54bc401dde129285708c19da7a45687b814e6b67,indexed
+glottolog:tokh1243,Tokharian B,txb,tokh1243,prepared/corpora/txb/txb.txt,2235,14602,0414aee6cfbd8163e530930c32a9d68d2646e6b3d53b73941503beafff34c0e4,indexed
+glottolog:tang1334,Tangut,txg,tang1334,prepared/corpora/txg/txg.txt,381,11199,fe7d34db8a627d821ce60a35475e404b9b4429b97b2a8b834d841df2ab50dfcc,indexed
+glottolog:wamp1249,Wampanoag,wam,wamp1249,prepared/corpora/wam/wam.txt,9999,77811,117a7cf41c3455efd2e9b97f51842cf261297c020d9c38d2d96008b1e5d9a421,indexed
+glottolog:midd1363,Middle Welsh,wlm,midd1363,prepared/corpora/wlm/wlm.txt,10000,42765,47ffad2f4c0144842bad913fde03cbc5eddcd685346f7cb8b47d77c39ba84161,indexed
+glottolog:bact1239,Bactrian,xbc,bact1239,prepared/corpora/xbc/xbc.txt,10000,67920,b78ecc80affeeec36e320f456ed1d4a8d24c2744a5baae24c4d420b55a290165,indexed
+glottolog:cisa1237,Cisalpine Gaulish,xcg,cisa1237,prepared/corpora/xcg/xcg.txt,38,293,f57d4178042b7961a958964434df9da022e84d5af4228ddf28e9828e92c8c4cf,indexed
+glottolog:lyci1241,Lycian A,xlc,lyci1241,prepared/corpora/xlc/xlc.txt,8269,48440,158bac56510c7431ffe598c80aa47840df80ac06930ec4d6745c7052b7385275,indexed
+glottolog:lydi1241,Lydian,xld,lydi1241,prepared/corpora/xld/xld.txt,1722,11519,0150104347bbd9aa417d9ac43c0bdfdcdc86b1437149ce7e1749a1e9eeb1c239,indexed
+glottolog:part1239,Parthian,xpr,part1239,prepared/corpora/xpr/xpr.txt,817,4023,a552b73c8a9c0c809dc8f8287a0f752bd642baac87af272ef49600227e7dd119,indexed
+glottolog:umbr1253,Umbrian,xum,umbr1253,prepared/corpora/xum/xum.txt,10000,44554,c4468de14561510d800b48dee77b349b9077e1951577a1a4a50d3a460c6c02aa,indexed
+glottolog:kaur1267,Kaurna,zku,kaur1267,prepared/corpora/zku/zku.txt,466,3424,11defe70909c4db5feb6bc3f8e21bd204dbea8aefc03efcf3d0b53b563c449aa,indexed

@@ -1348,7 +1348,7 @@ glottolog:avok1244,Avok,,not_yet_indexed
 glottolog:avok1245,Avokayic,,not_yet_indexed
 glottolog:avun1237,Avunatari,,not_yet_indexed
 glottolog:awaa1246,Awa,,not_yet_indexed
-glottolog:awab1243,Awabakal,awk,not_yet_indexed
+glottolog:awab1243,Awabakal,awk,indexed
 glottolog:awab1244,Awabagal,,not_yet_indexed
 glottolog:awac1238,Lavia-Awalai-Damangnuo Awa,vwa,not_yet_indexed
 glottolog:awac1239,Awa-Cuaiquer,kwi,indexed
@@ -1492,7 +1492,7 @@ glottolog:baca1249,Baca (Cameroon),,not_yet_indexed
 glottolog:bach1242,Bachadi,,not_yet_indexed
 glottolog:bach1243,Bachit-Gashish,,not_yet_indexed
 glottolog:bach1244,Bachen of Hor,,not_yet_indexed
-glottolog:bact1239,Bactrian,xbc,not_yet_indexed
+glottolog:bact1239,Bactrian,xbc,indexed
 glottolog:bada1257,Badaga,bfq,not_yet_indexed
 glottolog:bada1258,Bada (Nigeria),bau,not_yet_indexed
 glottolog:bada1259,Badara Duguri,,not_yet_indexed
@@ -4494,7 +4494,7 @@ glottolog:cire1239,Mid-East Sundanese,,not_yet_indexed
 glottolog:cire1240,Cirebon Javanese,,not_yet_indexed
 glottolog:cire1241,Cirebon Sundanese,,not_yet_indexed
 glottolog:cirx1234,Cirxe,,not_yet_indexed
-glottolog:cisa1237,Cisalpine Gaulish,xcg,not_yet_indexed
+glottolog:cisa1237,Cisalpine Gaulish,xcg,indexed
 glottolog:cisa1238,Cisalpine Celtic,,not_yet_indexed
 glottolog:cish1238,Western-Kambari-Cishingini,asg,indexed
 glottolog:cist1236,Cistercian Sign Language,,not_yet_indexed
@@ -4867,7 +4867,7 @@ glottolog:dali1244,Dali (Lelak),,not_yet_indexed
 glottolog:dalk1234,Dalkalaen,,not_yet_indexed
 glottolog:dall1239,Dallol,,not_yet_indexed
 glottolog:dall1240,Dallman,,not_yet_indexed
-glottolog:dalm1243,Dalmatian,dlm,not_yet_indexed
+glottolog:dalm1243,Dalmatian,dlm,indexed
 glottolog:dalm1244,Dalmatian Romance,,not_yet_indexed
 glottolog:dalo1238,Daloa Bété,bev,not_yet_indexed
 glottolog:dalo1239,Daloka,,not_yet_indexed
@@ -6240,7 +6240,7 @@ glottolog:ekpe1253,Ekpeye,ekp,not_yet_indexed
 glottolog:ekpo1238,Ekpon,,not_yet_indexed
 glottolog:ekwe1238,Ekwe,,not_yet_indexed
 glottolog:elal1235,El Alto Zapotec,zpp,not_yet_indexed
-glottolog:elam1244,Elamite,elx,not_yet_indexed
+glottolog:elam1244,Elamite,elx,indexed
 glottolog:elat1240,Elat,,not_yet_indexed
 glottolog:elat1241,Elati,,not_yet_indexed
 glottolog:elbe1234,Elbostfälisch,,not_yet_indexed
@@ -6463,7 +6463,7 @@ glottolog:eton1255,Eton (Vanuatu),etn,not_yet_indexed
 glottolog:eton1256,Eton,,not_yet_indexed
 glottolog:etor1234,Etoro-Bedamini,,not_yet_indexed
 glottolog:etpt1234,Etp-Ti Kalam,,not_yet_indexed
-glottolog:etru1241,Etruscan,ett,not_yet_indexed
+glottolog:etru1241,Etruscan,ett,indexed
 glottolog:etul1244,Akweya,,not_yet_indexed
 glottolog:etul1245,Etulo,utr,not_yet_indexed
 glottolog:etul1246,Etulo-Idoma,,not_yet_indexed
@@ -6936,7 +6936,7 @@ glottolog:gand1255,Ganda,lug,indexed
 glottolog:gand1256,Ganda-Kiaka,,not_yet_indexed
 glottolog:gand1257,Gandua,,not_yet_indexed
 glottolog:gand1258,Gandomabi,,not_yet_indexed
-glottolog:gand1259,Gandhari,pgd,not_yet_indexed
+glottolog:gand1259,Gandhari,pgd,indexed
 glottolog:gane1237,Gane,gzn,not_yet_indexed
 glottolog:gane1238,!Gã!ne,,not_yet_indexed
 glottolog:gang1264,Gangadi,,not_yet_indexed
@@ -10191,7 +10191,7 @@ glottolog:kauk1241,Kaukasus Kipchak,,not_yet_indexed
 glottolog:kaul1240,Kaulong,pss,indexed
 glottolog:kaum1238,Kauma,,not_yet_indexed
 glottolog:kaur1266,Kauri,,not_yet_indexed
-glottolog:kaur1267,Kaurna,zku,not_yet_indexed
+glottolog:kaur1267,Kaurna,zku,indexed
 glottolog:kaur1268,Kauru,,not_yet_indexed
 glottolog:kaur1269,Kaur,vkk,not_yet_indexed
 glottolog:kaur1271,Kaure-Narau,bpp,not_yet_indexed
@@ -10224,7 +10224,7 @@ glottolog:kawe1237,Kawesqar,,not_yet_indexed
 glottolog:kawe1240,Kawe,kgb,not_yet_indexed
 glottolog:kawe1241,Kawela,,not_yet_indexed
 glottolog:kawi1240,Kawiku,,not_yet_indexed
-glottolog:kawi1241,Kawi,kaw,not_yet_indexed
+glottolog:kawi1241,Kawi,kaw,indexed
 glottolog:kawk1239,Kawkareik,,not_yet_indexed
 glottolog:kawr1234,Kawrareg,,not_yet_indexed
 glottolog:kaxa1239,Kaxararí,ktx,not_yet_indexed
@@ -13032,11 +13032,11 @@ glottolog:lwer1234,Lweric,,not_yet_indexed
 glottolog:lwoo1234,Lwoo,,not_yet_indexed
 glottolog:lyac1234,Lyackson,,not_yet_indexed
 glottolog:lyam1234,Lyamin Nenets,,not_yet_indexed
-glottolog:lyci1241,Lycian A,xlc,not_yet_indexed
+glottolog:lyci1241,Lycian A,xlc,indexed
 glottolog:lyco1237,Lycopolitan,,not_yet_indexed
 glottolog:lyco1238,Lyco-Carian,,not_yet_indexed
 glottolog:lyco1239,Lyco-Sidetic,,not_yet_indexed
-glottolog:lydi1241,Lydian,xld,not_yet_indexed
+glottolog:lydi1241,Lydian,xld,indexed
 glottolog:lyel1241,Lyélé,lee,indexed
 glottolog:lyha1238,Ly Ha,,not_yet_indexed
 glottolog:lyng1240,Lyngngamic,,not_yet_indexed
@@ -14494,7 +14494,7 @@ glottolog:micr1243,Micronesian,,not_yet_indexed
 glottolog:mida1234,Mid-Atlantic American English,,not_yet_indexed
 glottolog:midd1316,Middle French,frm,indexed
 glottolog:midd1317,Middle English,enm,indexed
-glottolog:midd1318,Middle Low German,gml,not_yet_indexed
+glottolog:midd1318,Middle Low German,gml,indexed
 glottolog:midd1319,Middle Franconian,,not_yet_indexed
 glottolog:midd1321,Middle Dutch,dum,indexed
 glottolog:midd1322,Middle Estonian,,not_yet_indexed
@@ -14504,7 +14504,7 @@ glottolog:midd1326,Middle Kheng,,not_yet_indexed
 glottolog:midd1327,Middle Watut,mpl,not_yet_indexed
 glottolog:midd1332,Middle Egypt,,not_yet_indexed
 glottolog:midd1342,Northern Middle Egypt Arabic,,not_yet_indexed
-glottolog:midd1343,Middle High German,gmh,not_yet_indexed
+glottolog:midd1343,Middle High German,gmh,indexed
 glottolog:midd1344,Middle Chinese,ltc,not_yet_indexed
 glottolog:midd1345,Middle-Modern Low German,,not_yet_indexed
 glottolog:midd1347,Middle-Modern Dutch,,not_yet_indexed
@@ -14518,9 +14518,9 @@ glottolog:midd1354,Middle-Modern Sinitic,,not_yet_indexed
 glottolog:midd1357,Middle Clarence Bandjalang,bdy,not_yet_indexed
 glottolog:midd1358,Middle Even,,not_yet_indexed
 glottolog:midd1359,Middle Breton,xbm,not_yet_indexed
-glottolog:midd1360,Middle Irish (10-12th century),mga,not_yet_indexed
+glottolog:midd1360,Middle Irish (10-12th century),mga,indexed
 glottolog:midd1361,Mid Dumfries Scots,,not_yet_indexed
-glottolog:midd1363,Middle Welsh,wlm,not_yet_indexed
+glottolog:midd1363,Middle Welsh,wlm,indexed
 glottolog:midd1364,Middle Armenian,axm,not_yet_indexed
 glottolog:midd1365,Middle Amur Dagur,,not_yet_indexed
 glottolog:midd1366,Middle Aramaic,,not_yet_indexed
@@ -14529,7 +14529,7 @@ glottolog:midd1368,Middle Kuskokwim Ingalik,,not_yet_indexed
 glottolog:midd1369,Middle Egyptian,,not_yet_indexed
 glottolog:midd1370,Middle Babylonian,,not_yet_indexed
 glottolog:midd1371,Middle Assyrian,,not_yet_indexed
-glottolog:midd1372,Middle Korean,okm,not_yet_indexed
+glottolog:midd1372,Middle Korean,okm,indexed
 glottolog:midd1373,Middle Lozva,,not_yet_indexed
 glottolog:midd1374,Middle Konda,,not_yet_indexed
 glottolog:midd1375,Middle-Modern Indo-Aryan,,not_yet_indexed
@@ -18117,7 +18117,7 @@ glottolog:olda1246,Old Aramaic (up to 700 BCE),,not_yet_indexed
 glottolog:olda1247,Old Akkadian,,not_yet_indexed
 glottolog:olda1248,Old Assyrian,,not_yet_indexed
 glottolog:oldb1234,Old Bomokandian,,not_yet_indexed
-glottolog:oldb1235,Old Burmese,obr,not_yet_indexed
+glottolog:oldb1235,Old Burmese,obr,indexed
 glottolog:oldb1247,Old Bangkok Sign Language,,not_yet_indexed
 glottolog:oldb1248,Old Breton,obt,not_yet_indexed
 glottolog:oldb1249,Old Babylonian,,not_yet_indexed
@@ -18130,7 +18130,7 @@ glottolog:oldc1252,Old South-West British,oco,not_yet_indexed
 glottolog:oldc1253,Old Czech,,not_yet_indexed
 glottolog:oldc1254,Old Cornish,,not_yet_indexed
 glottolog:oldc1255,Old Cham,ocm,not_yet_indexed
-glottolog:oldd1237,Old Dutch-Old Frankish,odt,not_yet_indexed
+glottolog:oldd1237,Old Dutch-Old Frankish,odt,indexed
 glottolog:oldd1238,Old Dutch,,not_yet_indexed
 glottolog:oldd1239,Old Danish,,not_yet_indexed
 glottolog:olde1238,Old English (ca. 450-1100),ang,indexed
@@ -18139,22 +18139,22 @@ glottolog:olde1240,Old East Norse,,not_yet_indexed
 glottolog:olde1241,Oldenburgisch,,not_yet_indexed
 glottolog:olde1242,Old Egyptian,,not_yet_indexed
 glottolog:oldf1239,Old French (842-ca. 1400),fro,indexed
-glottolog:oldf1241,Old Frisian,ofs,not_yet_indexed
+glottolog:oldf1241,Old Frisian,ofs,indexed
 glottolog:oldg1234,Old Georgian,oge,not_yet_indexed
 glottolog:oldh1241,Old High German (ca. 750-1050),goh,indexed
 glottolog:oldh1242,Old Hungarian,ohu,not_yet_indexed
 glottolog:oldi1244,Old Indic,qmx,not_yet_indexed
-glottolog:oldi1245,Early Irish,sga,not_yet_indexed
+glottolog:oldi1245,Early Irish,sga,indexed
 glottolog:oldi1246,Old Irish (8-9th century),,not_yet_indexed
 glottolog:oldi1247,Old Iyus,,not_yet_indexed
-glottolog:oldj1239,Old Japanese,ojp,not_yet_indexed
+glottolog:oldj1239,Old Japanese,ojp,indexed
 glottolog:oldk1238,Old Kentish Sign Language,okl,not_yet_indexed
 glottolog:oldk1249,Old Khmer,okz,not_yet_indexed
 glottolog:oldk1250,Old Kannada,qkn,not_yet_indexed
 glottolog:oldk1252,Northwestern Kuki-Chin,,not_yet_indexed
 glottolog:oldl1238,Old Latin,qbb,not_yet_indexed
 glottolog:oldl1240,Old Lithuanian,olt,not_yet_indexed
-glottolog:oldm1242,Old Mon,omx,not_yet_indexed
+glottolog:oldm1242,Old Mon,omx,indexed
 glottolog:oldm1243,Old Malay,omy,not_yet_indexed
 glottolog:oldm1244,Old Marathi,omr,not_yet_indexed
 glottolog:oldm1245,Early Old Tibetan,,not_yet_indexed
@@ -18162,9 +18162,9 @@ glottolog:oldm1247,Old-Modern Welsh,,not_yet_indexed
 glottolog:oldm1248,Old-Modern Marathi,,not_yet_indexed
 glottolog:oldn1244,Old Norse,non,indexed
 glottolog:oldn1245,Old Nubian,onw,not_yet_indexed
-glottolog:oldn1246,Old Norn,nrn,not_yet_indexed
+glottolog:oldn1246,Old Norn,nrn,indexed
 glottolog:oldo1234,Old Ossetic,oos,not_yet_indexed
-glottolog:oldp1253,Old Provençal,pro,not_yet_indexed
+glottolog:oldp1253,Old Provençal,pro,indexed
 glottolog:oldp1254,Old Persian (ca. 600-400 B.C.),peo,indexed
 glottolog:oldp1255,Old Persian,ope,not_yet_indexed
 glottolog:oldp1256,Old Polish,,not_yet_indexed
@@ -18173,17 +18173,17 @@ glottolog:oldp1258,Old Guarani,,not_yet_indexed
 glottolog:oldr1238,Old Russian,orv,indexed
 glottolog:oldr1239,Old Rapa,,not_yet_indexed
 glottolog:olds1249,Old Spanish,osp,indexed
-glottolog:olds1250,Old Saxon,osx,not_yet_indexed
+glottolog:olds1250,Old Saxon,osx,indexed
 glottolog:olds1251,Old Shirazi,,not_yet_indexed
 glottolog:olds1252,Old Swedish,,not_yet_indexed
 glottolog:olds1253,Old Shtokavian,,not_yet_indexed
-glottolog:oldt1247,Old Turkish,otk,not_yet_indexed
+glottolog:oldt1247,Old Turkish,otk,indexed
 glottolog:oldt1248,Old Tamil,oty,not_yet_indexed
 glottolog:oldt1249,Old Telugu,,not_yet_indexed
-glottolog:oldu1238,Old Turkic,oui,not_yet_indexed
+glottolog:oldu1238,Old Turkic,oui,indexed
 glottolog:oldu1239,Old Uyghur,,not_yet_indexed
 glottolog:oldw1238,Old Wanji,,not_yet_indexed
-glottolog:oldw1239,Old-Middle Welsh,owl,not_yet_indexed
+glottolog:oldw1239,Old-Middle Welsh,owl,indexed
 glottolog:oldw1240,Old West Norse,,not_yet_indexed
 glottolog:oldw1241,Old Welsh,,not_yet_indexed
 glottolog:oldy1234,Old Yellowknife Chipewyan,,not_yet_indexed
@@ -18283,7 +18283,7 @@ glottolog:oost1243,Oosterend,,not_yet_indexed
 glottolog:oowe1239,Ooweekeeno,,not_yet_indexed
 glottolog:opai1241,Opaina,,not_yet_indexed
 glottolog:opal1238,Opalo,,not_yet_indexed
-glottolog:opao1240,Opao,opo,not_yet_indexed
+glottolog:opao1240,Opao,opo,indexed
 glottolog:opat1246,Teguima,opt,not_yet_indexed
 glottolog:opat1247,Opata-Eudeve,,not_yet_indexed
 glottolog:open1238,Opëno,,not_yet_indexed
@@ -18376,7 +18376,7 @@ glottolog:osak1241,Osaka Sign Language,,not_yet_indexed
 glottolog:osam1235,Osamayi,syx,not_yet_indexed
 glottolog:osat1238,Osatu,ost,not_yet_indexed
 glottolog:osay1238,Osayen,,not_yet_indexed
-glottolog:osca1245,Oscan,osc,not_yet_indexed
+glottolog:osca1245,Oscan,osc,indexed
 glottolog:osel1234,Osele,,not_yet_indexed
 glottolog:osha1234,Oshamambe,,not_yet_indexed
 glottolog:oshi1235,Oshima,,not_yet_indexed
@@ -18551,7 +18551,7 @@ glottolog:pahe1240,Paheng,,not_yet_indexed
 glottolog:pahi1245,Pahi (Austroasiatic),,not_yet_indexed
 glottolog:pahi1246,Pahi,lgt,not_yet_indexed
 glottolog:pahl1240,Pahlavani,phv,not_yet_indexed
-glottolog:pahl1241,Pahlavi,pal,not_yet_indexed
+glottolog:pahl1241,Pahlavi,pal,indexed
 glottolog:pahn1237,Pa-Hng,pha,not_yet_indexed
 glottolog:paho1240,Pahoturi,,not_yet_indexed
 glottolog:pahu1239,Pahu,,not_yet_indexed
@@ -18848,7 +18848,7 @@ glottolog:pars1250,Parsiwan,,not_yet_indexed
 glottolog:pars1251,Parsi,prp,not_yet_indexed
 glottolog:pars1252,Parsi-Dari,prd,not_yet_indexed
 glottolog:pars1253,Parsi (Zoroastrian),,not_yet_indexed
-glottolog:part1239,Parthian,xpr,not_yet_indexed
+glottolog:part1239,Parthian,xpr,indexed
 glottolog:paru1239,Parukotoan,,not_yet_indexed
 glottolog:paru1240,Parung,,not_yet_indexed
 glottolog:parv1238,Parvati,,not_yet_indexed
@@ -21629,7 +21629,7 @@ glottolog:sodr1234,Södra Venjan,,not_yet_indexed
 glottolog:soga1242,Soga,xog,indexed
 glottolog:soga1243,Sogal,,not_yet_indexed
 glottolog:soga1244,Soga-Kenyi,,not_yet_indexed
-glottolog:sogd1245,Sogdian,sog,not_yet_indexed
+glottolog:sogd1245,Sogdian,sog,indexed
 glottolog:sogd1246,Sogdian-Yagnobi,,not_yet_indexed
 glottolog:sogd1248,Sogdic,,not_yet_indexed
 glottolog:soge1235,Sogeram,,not_yet_indexed
@@ -22608,7 +22608,7 @@ glottolog:sumb1241,Sumbawa,smw,not_yet_indexed
 glottolog:sumb1242,Sumba-Hawu,,not_yet_indexed
 glottolog:sumb1243,Sumba,,not_yet_indexed
 glottolog:sume1240,Sumer,,not_yet_indexed
-glottolog:sume1241,Sumerian,sux,not_yet_indexed
+glottolog:sume1241,Sumerian,sux,indexed
 glottolog:sume1242,Sumenep,,not_yet_indexed
 glottolog:sume1243,Sumedang,,not_yet_indexed
 glottolog:sumi1235,Sumi Naga,nsm,indexed
@@ -23061,7 +23061,7 @@ glottolog:tang1330,Tangchangya,tnv,not_yet_indexed
 glottolog:tang1331,Tangir,,not_yet_indexed
 glottolog:tang1332,Tang (Bhutan),,not_yet_indexed
 glottolog:tang1333,Tangbe,,not_yet_indexed
-glottolog:tang1334,Tangut,txg,not_yet_indexed
+glottolog:tang1334,Tangut,txg,indexed
 glottolog:tang1335,Tangkhul-Maring,,not_yet_indexed
 glottolog:tang1336,East-Central Tangkhul Naga,nmf,indexed
 glottolog:tang1338,Tang (India),,not_yet_indexed
@@ -23872,7 +23872,7 @@ glottolog:toka1246,Tokachi,,not_yet_indexed
 glottolog:toke1240,Tokelau,tkl,indexed
 glottolog:tokh1241,Tokharian,,not_yet_indexed
 glottolog:tokh1242,Tokharian A,xto,not_yet_indexed
-glottolog:tokh1243,Tokharian B,txb,not_yet_indexed
+glottolog:tokh1243,Tokharian B,txb,indexed
 glottolog:toki1238,Tokita,,not_yet_indexed
 glottolog:toki1239,Toki Pona,tok,indexed
 glottolog:toko1242,Toko,,not_yet_indexed
@@ -24566,7 +24566,7 @@ glottolog:umat1247,Uma Timai,,not_yet_indexed
 glottolog:umay1237,Umayam,,not_yet_indexed
 glottolog:umbi1242,Umbindhamuic,,not_yet_indexed
 glottolog:umbi1243,Umbindhamu,umd,not_yet_indexed
-glottolog:umbr1253,Umbrian,xum,not_yet_indexed
+glottolog:umbr1253,Umbrian,xum,indexed
 glottolog:umbr1254,Umbrul,,not_yet_indexed
 glottolog:umbu1235,Umbugarla,umr,not_yet_indexed
 glottolog:umbu1256,Umbuygamu,umg,not_yet_indexed
@@ -25381,7 +25381,7 @@ glottolog:wami1239,Wamin,wmi,not_yet_indexed
 glottolog:wamo1241,Wamora,,not_yet_indexed
 glottolog:wamp1247,Wampar,lbq,not_yet_indexed
 glottolog:wamp1248,Wampur,waz,not_yet_indexed
-glottolog:wamp1249,Wampanoag,wam,not_yet_indexed
+glottolog:wamp1249,Wampanoag,wam,indexed
 glottolog:wamp1250,Wampano,qyp,not_yet_indexed
 glottolog:wamp1251,Wampurun,,not_yet_indexed
 glottolog:wamw1237,Wamwan,,not_yet_indexed
@@ -27315,7 +27315,7 @@ iso639-3:nwy,Nottoway-Meherrin,nwy,not_yet_indexed
 iso639-3:oav,Old Avar,oav,not_yet_indexed
 iso639-3:oht,Old Hittite,oht,not_yet_indexed
 iso639-3:oji,Ojibwa,oji,indexed
-iso639-3:oko,Old Korean (3rd-9th cent.),oko,not_yet_indexed
+iso639-3:oko,Old Korean (3rd-9th cent.),oko,indexed
 iso639-3:omp,Old Manipuri,omp,not_yet_indexed
 iso639-3:ori,Oriya (macrolanguage),ori,indexed
 iso639-3:orm,Oromo,orm,indexed
@@ -27760,3 +27760,1091 @@ iso639-3-retired:nte,Nathembo,nte,not_yet_indexed
 iso639-3-retired:yol,Yola,yol,not_yet_indexed
 iso639-3-retired:mrd,Western Magar,mrd,not_yet_indexed
 iso639-3-retired:shl,Shendu,shl,not_yet_indexed
+langlist:indo-european-languages,Indo-European languages,,not_yet_indexed
+langlist:aeolis,Aeolis,,not_yet_indexed
+langlist:aeolians,Aeolians,,not_yet_indexed
+langlist:linguist-list,Linguist List,,not_yet_indexed
+langlist:italy,Italy,,not_yet_indexed
+langlist:aequi,Aequi,,not_yet_indexed
+langlist:akkala-sami,Akkala Sámi,,not_yet_indexed
+langlist:uralic-languages,Uralic languages,,not_yet_indexed
+langlist:kola-peninsula,Kola Peninsula,,not_yet_indexed
+langlist:sami-peoples,Sámi peoples,,not_yet_indexed
+langlist:alavese-dialect,Alavese dialect,,not_yet_indexed
+langlist:alava,Álava,,not_yet_indexed
+langlist:basques,Basques,,not_yet_indexed
+langlist:ancient-belgian,Ancient Belgian,,not_yet_indexed
+langlist:nordwestblock,Nordwestblock,,not_yet_indexed
+langlist:belgae,Belgae,,not_yet_indexed
+langlist:macedonia-ancient-kingdom,Macedonia (ancient kingdom),,not_yet_indexed
+langlist:ancient-macedonians,Ancient Macedonians,,not_yet_indexed
+langlist:angel-danish,Angel Danish,,not_yet_indexed
+langlist:angeln,Angeln,,not_yet_indexed
+langlist:danes,Danes,,not_yet_indexed
+langlist:andalusi-arabic,Andalusi Arabic,,not_yet_indexed
+langlist:afroasiatic-languages,Afroasiatic languages,,not_yet_indexed
+langlist:brill-publishers,Brill Publishers,,not_yet_indexed
+langlist:al-andalus,Al-Andalus,,not_yet_indexed
+langlist:andalusi-romance,Andalusi Romance,,not_yet_indexed
+langlist:mozarabs,Mozarabs,,not_yet_indexed
+langlist:antrim-irish,Antrim Irish,,not_yet_indexed
+langlist:county-antrim,County Antrim,,not_yet_indexed
+langlist:irish-people,Irish people,,not_yet_indexed
+langlist:arcadia-region,Arcadia (region),,not_yet_indexed
+langlist:armeno-kipchak,Armeno-Kipchak,,not_yet_indexed
+langlist:turkic-languages,Turkic languages,,not_yet_indexed
+langlist:crimea,Crimea,,not_yet_indexed
+langlist:armenians-in-crimea,Armenians in Crimea,,not_yet_indexed
+langlist:army-slavic,Army Slavic,,not_yet_indexed
+langlist:austria-hungary,Austria-Hungary,,not_yet_indexed
+langlist:austro-hungarian-army,Austro-Hungarian Army,,not_yet_indexed
+langlist:arran-gaelic,Arran Gaelic,,not_yet_indexed
+langlist:university-of-mannheim,University of Mannheim,,not_yet_indexed
+langlist:isle-of-arran,Isle of Arran,,not_yet_indexed
+langlist:auregnais,Auregnais,,not_yet_indexed
+langlist:toronto-star,Toronto Star,,not_yet_indexed
+langlist:alderney,Alderney,,not_yet_indexed
+langlist:basqueicelandic-pidgin,Basque–Icelandic pidgin,,not_yet_indexed
+langlist:westfjords,Westfjords,,not_yet_indexed
+langlist:history-of-basque-whaling,History of Basque whaling,,not_yet_indexed
+langlist:batz-sur-mer-breton,Batz-sur-Mer Breton,,not_yet_indexed
+langlist:batz-sur-mer,Batz-sur-Mer,,not_yet_indexed
+langlist:bretons,Bretons,,not_yet_indexed
+langlist:bjarmian-languages,Bjarmian languages,,not_yet_indexed
+langlist:bjarmaland,Bjarmaland,,not_yet_indexed
+langlist:northern-dvina,Northern Dvina,,not_yet_indexed
+langlist:bohemia,Bohemia,,not_yet_indexed
+langlist:lapland-sweden,Lapland (Sweden),,not_yet_indexed
+langlist:swedes,Swedes,,not_yet_indexed
+langlist:palma-de-mallorca,Palma de Mallorca,,not_yet_indexed
+langlist:botifarra-mallorca,Botifarra (Mallorca),,not_yet_indexed
+langlist:british-latin,British Latin,,not_yet_indexed
+langlist:oxford-university-press,Oxford University Press,,not_yet_indexed
+langlist:roman-britain,Roman Britain,,not_yet_indexed
+langlist:bulgar,Bulgar,,not_yet_indexed
+langlist:first-bulgarian-empire,First Bulgarian Empire,,not_yet_indexed
+langlist:bulgars,Bulgars,,not_yet_indexed
+langlist:buri,Buri,,not_yet_indexed
+langlist:slovakia,Slovakia,,not_yet_indexed
+langlist:buri-tribe,Buri tribe,,not_yet_indexed
+langlist:hutchinson-publisher,Hutchinson (publisher),,not_yet_indexed
+langlist:kingdom-of-the-burgundians,Kingdom of the Burgundians,,not_yet_indexed
+langlist:burgundians,Burgundians,,not_yet_indexed
+langlist:unclassified,Unclassified,,not_yet_indexed
+langlist:val-camonica,Val Camonica,,not_yet_indexed
+langlist:camunni,Camunni,,not_yet_indexed
+langlist:capraia-isola,Capraia Isola,,not_yet_indexed
+langlist:iberian-peninsula,Iberian Peninsula,,not_yet_indexed
+langlist:celtiberians,Celtiberians,,not_yet_indexed
+langlist:chinato-dialect,Chinato dialect,,not_yet_indexed
+langlist:malpartida-de-plasencia,Malpartida de Plasencia,,not_yet_indexed
+langlist:extremadurans,Extremadurans,,not_yet_indexed
+langlist:chwalim-dialect,Chwalim dialect,,not_yet_indexed
+langlist:cimmerian,Cimmerian,,not_yet_indexed
+langlist:ancient-civilizations-from-scythia-to-siberia,Ancient Civilizations from Scythia to Siberia,,not_yet_indexed
+langlist:north-caucasus,North Caucasus,,not_yet_indexed
+langlist:cimmerians,Cimmerians,,not_yet_indexed
+langlist:cisalpine-gaul,Cisalpine Gaul,,not_yet_indexed
+langlist:gauls,Gauls,,not_yet_indexed
+langlist:kingdom-of-aragon,Kingdom of Aragon,,not_yet_indexed
+langlist:aragonese-people,Aragonese people,,not_yet_indexed
+langlist:university-of-texas-at-austin,University of Texas at Austin,,not_yet_indexed
+langlist:crimean-goths,Crimean Goths,,not_yet_indexed
+langlist:cromarty-dialect,Cromarty dialect,,not_yet_indexed
+langlist:bbc,BBC,,not_yet_indexed
+langlist:scottish-people,Scottish people,,not_yet_indexed
+langlist:cumania,Cumania,,not_yet_indexed
+langlist:cumans,Cumans,,not_yet_indexed
+langlist:batsford-books,Batsford Books,,not_yet_indexed
+langlist:cumbria,Cumbria,,not_yet_indexed
+langlist:klagenfurt,Klagenfurt,,not_yet_indexed
+langlist:courland,Courland,,not_yet_indexed
+langlist:curonians,Curonians,,not_yet_indexed
+langlist:dacia,Dacia,,not_yet_indexed
+langlist:dacians,Dacians,,not_yet_indexed
+langlist:dalmatia,Dalmatia,,not_yet_indexed
+langlist:kingdom-of-dardania,Kingdom of Dardania,,not_yet_indexed
+langlist:dardani,Dardani,,not_yet_indexed
+langlist:deeside-gaelic,Deeside Gaelic,,not_yet_indexed
+langlist:aberdeenshire,Aberdeenshire,,not_yet_indexed
+langlist:gaels,Gaels,,not_yet_indexed
+langlist:dician-dialect,Dician dialect,,not_yet_indexed
+langlist:adevarul,Adevărul,,not_yet_indexed
+langlist:dobruja,Dobruja,,not_yet_indexed
+langlist:east-sutherland-gaelic,East Sutherland Gaelic,,not_yet_indexed
+langlist:sutherland,Sutherland,,not_yet_indexed
+langlist:eastern-navarrese-dialect,Eastern Navarrese dialect,,not_yet_indexed
+langlist:navarre,Navarre,,not_yet_indexed
+langlist:ebro,Ebro,,not_yet_indexed
+langlist:eiderstedt-frisian,Eiderstedt Frisian,,not_yet_indexed
+langlist:eiderstedt,Eiderstedt,,not_yet_indexed
+langlist:sicily,Sicily,,not_yet_indexed
+langlist:elymians,Elymians,,not_yet_indexed
+langlist:crete,Crete,,not_yet_indexed
+langlist:cyprus,Cyprus,,not_yet_indexed
+langlist:tyrsenian-languages,Tyrsenian languages,,not_yet_indexed
+langlist:etruria,Etruria,,not_yet_indexed
+langlist:etruscan-civilization,Etruscan civilization,,not_yet_indexed
+langlist:lazio,Lazio,,not_yet_indexed
+langlist:falisci,Falisci,,not_yet_indexed
+langlist:figun-dialect,Figun dialect,,not_yet_indexed
+langlist:arrondissement-of-grasse,Arrondissement of Grasse,,not_yet_indexed
+langlist:fingal,Fingal,,not_yet_indexed
+langlist:franco-italian,Franco-Italian,,not_yet_indexed
+langlist:northern-italy,Northern Italy,,not_yet_indexed
+langlist:gallaecian,Gallaecian,,not_yet_indexed
+langlist:gallaecia,Gallaecia,,not_yet_indexed
+langlist:gallaeci,Gallaeci,,not_yet_indexed
+langlist:galwegian-gaelic,Galwegian Gaelic,,not_yet_indexed
+langlist:galloway,Galloway,,not_yet_indexed
+langlist:gaulish,Gaulish,,not_yet_indexed
+langlist:gaul,Gaul,,not_yet_indexed
+langlist:vorskla,Vorskla,,not_yet_indexed
+langlist:gepids,Gepids,,not_yet_indexed
+langlist:golyad,Golyad,,not_yet_indexed
+langlist:protva,Protva,,not_yet_indexed
+langlist:europe,Europe,,not_yet_indexed
+langlist:goths,Goths,,not_yet_indexed
+langlist:harlingerland-frisian,Harlingerland Frisian,,not_yet_indexed
+langlist:harlingerland,Harlingerland,,not_yet_indexed
+langlist:east-frisians,East Frisians,,not_yet_indexed
+langlist:latium,Latium,,not_yet_indexed
+langlist:hernici,Hernici,,not_yet_indexed
+langlist:danube,Danube,,not_yet_indexed
+langlist:heruli,Heruli,,not_yet_indexed
+langlist:hiberno-latin,Hiberno-Latin,,not_yet_indexed
+langlist:researchgate,ResearchGate,,not_yet_indexed
+langlist:ireland,Ireland,,not_yet_indexed
+langlist:hiberno-scottish-mission,Hiberno-Scottish mission,,not_yet_indexed
+langlist:huns,Huns,,not_yet_indexed
+langlist:iazychie,Iazychie,,not_yet_indexed
+langlist:galicia-eastern-europe,Galicia (Eastern Europe),,not_yet_indexed
+langlist:ukrainians,Ukrainians,,not_yet_indexed
+langlist:iberians,Iberians,,not_yet_indexed
+langlist:illyria,Illyria,,not_yet_indexed
+langlist:illyrians,Illyrians,,not_yet_indexed
+langlist:isla-cristina,Isla Cristina,,not_yet_indexed
+langlist:catalans,Catalans,,not_yet_indexed
+langlist:istrian-albanian,Istrian Albanian,,not_yet_indexed
+langlist:istria,Istria,,not_yet_indexed
+langlist:albanians-of-croatia,Albanians of Croatia,,not_yet_indexed
+langlist:jaszsag,Jászság,,not_yet_indexed
+langlist:jasz-people,Jasz people,,not_yet_indexed
+langlist:judaeo-aragonese,Judaeo-Aragonese,,not_yet_indexed
+langlist:aragon,Aragon,,not_yet_indexed
+langlist:judaeo-catalan,Judaeo-Catalan,,not_yet_indexed
+langlist:catalan-countries,Catalan Countries,,not_yet_indexed
+langlist:jews-of-catalonia,Jews of Catalonia,,not_yet_indexed
+langlist:judaeo-piedmontese,Judaeo-Piedmontese,,not_yet_indexed
+langlist:piedmont,Piedmont,,not_yet_indexed
+langlist:jews,Jews,,not_yet_indexed
+langlist:judaeo-portuguese,Judaeo-Portuguese,,not_yet_indexed
+langlist:portugal,Portugal,,not_yet_indexed
+langlist:portuguese-people,Portuguese people,,not_yet_indexed
+langlist:judeo-gascon,Judeo-Gascon,,not_yet_indexed
+langlist:gascony,Gascony,,not_yet_indexed
+langlist:spanish-and-portuguese-jews,Spanish and Portuguese Jews,,not_yet_indexed
+langlist:judeo-livornese,Judeo-Livornese,,not_yet_indexed
+langlist:livorno,Livorno,,not_yet_indexed
+langlist:judeo-mantuan,Judeo-Mantuan,,not_yet_indexed
+langlist:mantua,Mantua,,not_yet_indexed
+langlist:judeo-provencal,Judeo-Provençal,,not_yet_indexed
+langlist:provence,Provence,,not_yet_indexed
+langlist:salento,Salento,,not_yet_indexed
+langlist:history-of-the-jews-in-sicily,History of the Jews in Sicily,,not_yet_indexed
+langlist:judeo-venetian-dialect,Judeo-Venetian dialect,,not_yet_indexed
+langlist:los-angeles-times,Los Angeles Times,,not_yet_indexed
+langlist:venice,Venice,,not_yet_indexed
+langlist:history-of-the-jews-in-venice,History of the Jews in Venice,,not_yet_indexed
+langlist:kainuu-sami,Kainuu Sámi,,not_yet_indexed
+langlist:kainuu,Kainuu,,not_yet_indexed
+langlist:karamanli-turkish,Karamanli Turkish,,not_yet_indexed
+langlist:greece,Greece,,not_yet_indexed
+langlist:karamanlides,Karamanlides,,not_yet_indexed
+langlist:kemi-sami,Kemi Sámi,,not_yet_indexed
+langlist:lapland-finland,Lapland (Finland),,not_yet_indexed
+langlist:khazars,Khazars,,not_yet_indexed
+langlist:kartvelian-languages,Kartvelian languages,,not_yet_indexed
+langlist:kizlyar,Kizlyar,,not_yet_indexed
+langlist:georgians,Georgians,,not_yet_indexed
+langlist:klezmer-loshn,Klezmer-loshn,,not_yet_indexed
+langlist:eastern-europe,Eastern Europe,,not_yet_indexed
+langlist:klezmer,Klezmer,,not_yet_indexed
+langlist:knaanic,Knaanic,,not_yet_indexed
+langlist:central-europe,Central Europe,,not_yet_indexed
+langlist:west-slavs,West Slavs,,not_yet_indexed
+langlist:krasnogorodsk,Krasnogorodsk,,not_yet_indexed
+langlist:krevinian-dialect,Krevinian dialect,,not_yet_indexed
+langlist:latvia,Latvia,,not_yet_indexed
+langlist:kreevins,Kreevins,,not_yet_indexed
+langlist:lachoudisch,Lachoudisch,,not_yet_indexed
+langlist:schopfloch-bavaria,"Schopfloch, Bavaria",,not_yet_indexed
+langlist:history-of-the-jews-in-germany,History of the Jews in Germany,,not_yet_indexed
+langlist:laiuse-romani,Laiuse Romani,,not_yet_indexed
+langlist:laiuse,Laiuse,,not_yet_indexed
+langlist:romani-people,Romani people,,not_yet_indexed
+langlist:lanuvian,Lanuvian,,not_yet_indexed
+langlist:lanuvium,Lanuvium,,not_yet_indexed
+langlist:leinster,Leinster,,not_yet_indexed
+langlist:gauja,Gauja,,not_yet_indexed
+langlist:gauja-estonians,Gauja Estonians,,not_yet_indexed
+langlist:lemnos,Lemnos,,not_yet_indexed
+langlist:lepontii,Lepontii,,not_yet_indexed
+langlist:liburnia,Liburnia,,not_yet_indexed
+langlist:liburnians,Liburnians,,not_yet_indexed
+langlist:ligurian-ancient-language,Ligurian (ancient language),,not_yet_indexed
+langlist:liguria,Liguria,,not_yet_indexed
+langlist:ligures,Ligures,,not_yet_indexed
+langlist:locrian-greek,Locrian Greek,,not_yet_indexed
+langlist:locrians,Locrians,,not_yet_indexed
+langlist:lombardic,Lombardic,,not_yet_indexed
+langlist:pannonia,Pannonia,,not_yet_indexed
+langlist:lombards,Lombards,,not_yet_indexed
+langlist:lotegorisch,Lotegorisch,,not_yet_indexed
+langlist:leiningerland,Leiningerland,,not_yet_indexed
+langlist:ludza-dialect,Ludza dialect,,not_yet_indexed
+langlist:latgale,Latgale,,not_yet_indexed
+langlist:ludza-estonians,Ludza Estonians,,not_yet_indexed
+langlist:lusitania,Lusitania,,not_yet_indexed
+langlist:lusitanians,Lusitanians,,not_yet_indexed
+langlist:northeast-caucasian-languages,Northeast Caucasian languages,,not_yet_indexed
+langlist:malkh,Malkh,,not_yet_indexed
+langlist:isle-of-man,Isle of Man,,not_yet_indexed
+langlist:manx-people,Manx people,,not_yet_indexed
+langlist:marcho-magdeburgian-dialect,Marcho-Magdeburgian dialect,,not_yet_indexed
+langlist:altmark,Altmark,,not_yet_indexed
+langlist:marsica,Marsica,,not_yet_indexed
+langlist:marsi,Marsi,,not_yet_indexed
+langlist:chieti,Chieti,,not_yet_indexed
+langlist:marrucini,Marrucini,,not_yet_indexed
+langlist:merya,Merya,,not_yet_indexed
+langlist:academia-edu,Academia.edu,,not_yet_indexed
+langlist:volga-region,Volga region,,not_yet_indexed
+langlist:meryans,Meryans,,not_yet_indexed
+langlist:meshchera,Meshchera,,not_yet_indexed
+langlist:meshchera-lowlands,Meshchera Lowlands,,not_yet_indexed
+langlist:de-gruyter,De Gruyter,,not_yet_indexed
+langlist:messapians,Messapians,,not_yet_indexed
+langlist:minoan-civilization,Minoan civilization,,not_yet_indexed
+langlist:moselle-romance,Moselle Romance,,not_yet_indexed
+langlist:moselle,Moselle,,not_yet_indexed
+langlist:muglisano-dialect,Muglisano dialect,,not_yet_indexed
+langlist:matteo-bartoli,Matteo Bartoli,,not_yet_indexed
+langlist:province-of-trieste,Province of Trieste,,not_yet_indexed
+langlist:friulians,Friulians,,not_yet_indexed
+langlist:murcian-catalan,Murcian Catalan,,not_yet_indexed
+langlist:region-of-murcia,Region of Murcia,,not_yet_indexed
+langlist:muromian,Muromian,,not_yet_indexed
+langlist:oka-river,Oka (river),,not_yet_indexed
+langlist:mycenaean-greece,Mycenaean Greece,,not_yet_indexed
+langlist:greeks,Greeks,,not_yet_indexed
+langlist:balkans,Balkans,,not_yet_indexed
+langlist:mysians,Mysians,,not_yet_indexed
+langlist:navarrese-romance,Navarrese Romance,,not_yet_indexed
+langlist:kingdom-of-navarre,Kingdom of Navarre,,not_yet_indexed
+langlist:noricum,Noricum,,not_yet_indexed
+langlist:taurisci,Taurisci,,not_yet_indexed
+langlist:norn,Norn,,not_yet_indexed
+langlist:northern-isles,Northern Isles,,not_yet_indexed
+langlist:norsemen,Norsemen,,not_yet_indexed
+langlist:picenum,Picenum,,not_yet_indexed
+langlist:picentes,Picentes,,not_yet_indexed
+langlist:southern-italy,Southern Italy,,not_yet_indexed
+langlist:oenotrians,Oenotrians,,not_yet_indexed
+langlist:old-novgorod-dialect,Old Novgorod dialect,,not_yet_indexed
+langlist:proquest,ProQuest,,not_yet_indexed
+langlist:novgorod-republic,Novgorod Republic,,not_yet_indexed
+langlist:prussia-region,Prussia (region),,not_yet_indexed
+langlist:old-prussians,Old Prussians,,not_yet_indexed
+langlist:old-pskov-dialect,Old Pskov dialect,,not_yet_indexed
+langlist:pskov-republic,Pskov Republic,,not_yet_indexed
+langlist:old-riojan,Old Riojan,,not_yet_indexed
+langlist:la-rioja,La Rioja,,not_yet_indexed
+langlist:germany,Germany,,not_yet_indexed
+langlist:language-isolate,Language isolate,,not_yet_indexed
+langlist:kent,Kent,,not_yet_indexed
+langlist:campania,Campania,,not_yet_indexed
+langlist:osci,Osci,,not_yet_indexed
+langlist:paduan-dialect,Paduan dialect,,not_yet_indexed
+langlist:padua,Padua,,not_yet_indexed
+langlist:valle-peligna,Valle Peligna,,not_yet_indexed
+langlist:paeligni,Paeligni,,not_yet_indexed
+langlist:paeonian,Paeonian,,not_yet_indexed
+langlist:paeonia-kingdom,Paeonia (kingdom),,not_yet_indexed
+langlist:paeonians,Paeonians,,not_yet_indexed
+langlist:paleo-corsican,Paleo-Corsican,,not_yet_indexed
+langlist:corsica,Corsica,,not_yet_indexed
+langlist:corsi-people,Corsi people,,not_yet_indexed
+langlist:paleo-sardinian,Paleo-Sardinian,,not_yet_indexed
+langlist:sardinia,Sardinia,,not_yet_indexed
+langlist:nuragic-civilization,Nuragic civilization,,not_yet_indexed
+langlist:pamphylian-greek,Pamphylian Greek,,not_yet_indexed
+langlist:pamphylia,Pamphylia,,not_yet_indexed
+langlist:pannonian-basin,Pannonian Basin,,not_yet_indexed
+langlist:pannonian-avars,Pannonian Avars,,not_yet_indexed
+langlist:pannonian-latin,Pannonian Latin,,not_yet_indexed
+langlist:pantelleria,Pantelleria,,not_yet_indexed
+langlist:pechenegs,Pechenegs,,not_yet_indexed
+langlist:aegean-islands,Aegean Islands,,not_yet_indexed
+langlist:pelasgians,Pelasgians,,not_yet_indexed
+langlist:bryges,Bryges,,not_yet_indexed
+langlist:scotland,Scotland,,not_yet_indexed
+langlist:picts,Picts,,not_yet_indexed
+langlist:zagreb,Zagreb,,not_yet_indexed
+langlist:polabian-slavs,Polabian Slavs,,not_yet_indexed
+langlist:pontic-scythian,Pontic Scythian,,not_yet_indexed
+langlist:scythians,Scythians,,not_yet_indexed
+langlist:ponticcaspian-steppe,Pontic–Caspian steppe,,not_yet_indexed
+langlist:praenestinian,Praenestinian,,not_yet_indexed
+langlist:palestrina-lazio,"Palestrina, Lazio",,not_yet_indexed
+langlist:prague-german,Prague German,,not_yet_indexed
+langlist:prague,Prague,,not_yet_indexed
+langlist:germans-in-the-czech-republic,Germans in the Czech Republic,,not_yet_indexed
+langlist:broadcasting,Broadcasting,,not_yet_indexed
+langlist:tsakonia,Tsakonia,,not_yet_indexed
+langlist:punic-people,Punic people,,not_yet_indexed
+langlist:rani-dialect,Rani dialect,,not_yet_indexed
+langlist:rugen,Rügen,,not_yet_indexed
+langlist:rani-tribe,Rani (tribe),,not_yet_indexed
+langlist:rhaetic,Rhaetic,,not_yet_indexed
+langlist:raetia,Raetia,,not_yet_indexed
+langlist:rhaetian-people,Rhaetian people,,not_yet_indexed
+langlist:rotvlsk,Rotvælsk,,not_yet_indexed
+langlist:denmark,Denmark,,not_yet_indexed
+langlist:lower-austria,Lower Austria,,not_yet_indexed
+langlist:rugii,Rugii,,not_yet_indexed
+langlist:northern-norway,Northern Norway,,not_yet_indexed
+langlist:pomors,Pomors,,not_yet_indexed
+langlist:sabina-region,Sabina (region),,not_yet_indexed
+langlist:sabines,Sabines,,not_yet_indexed
+langlist:romance-languages,Romance languages,,not_yet_indexed
+langlist:mediterranean-basin,Mediterranean Basin,,not_yet_indexed
+langlist:medieval,Medieval,,not_yet_indexed
+langlist:salaca,Salaca,,not_yet_indexed
+langlist:livonians,Livonians,,not_yet_indexed
+langlist:selonian,Selonian,,not_yet_indexed
+langlist:selonia,Selonia,,not_yet_indexed
+langlist:selonians,Selonians,,not_yet_indexed
+langlist:semigallian,Semigallian,,not_yet_indexed
+langlist:semigallia,Semigallia,,not_yet_indexed
+langlist:semigallians,Semigallians,,not_yet_indexed
+langlist:shirvani-arabic,Shirvani Arabic,,not_yet_indexed
+langlist:dagestan,Dagestan,,not_yet_indexed
+langlist:arabs-in-the-caucasus,Arabs in the Caucasus,,not_yet_indexed
+langlist:sicani,Sicani,,not_yet_indexed
+langlist:siculian,Siculian,,not_yet_indexed
+langlist:sicels,Sicels,,not_yet_indexed
+langlist:sidicini,Sidicini,,not_yet_indexed
+langlist:scalovia,Scalovia,,not_yet_indexed
+langlist:skalvians,Skalvians,,not_yet_indexed
+langlist:sciri,Sciri,,not_yet_indexed
+langlist:kashubia,Kashubia,,not_yet_indexed
+langlist:slovincians,Slovincians,,not_yet_indexed
+langlist:solombala-shipyard,Solombala Shipyard,,not_yet_indexed
+langlist:english-people,English people,,not_yet_indexed
+langlist:urnfield-culture,Urnfield culture,,not_yet_indexed
+langlist:goesharde-frisian,Goesharde Frisian,,not_yet_indexed
+langlist:university-of-erlangen-nuremberg,University of Erlangen-Nuremberg,,not_yet_indexed
+langlist:frisians,Frisians,,not_yet_indexed
+langlist:spasell,Spasell,,not_yet_indexed
+langlist:valassina,Valassina,,not_yet_indexed
+langlist:yotvingia,Yotvingia,,not_yet_indexed
+langlist:yotvingians,Yotvingians,,not_yet_indexed
+langlist:elbe,Elbe,,not_yet_indexed
+langlist:suebi,Suebi,,not_yet_indexed
+langlist:tartessos,Tartessos,,not_yet_indexed
+langlist:tergestino-dialect,Tergestino dialect,,not_yet_indexed
+langlist:thracia,Thracia,,not_yet_indexed
+langlist:thracians,Thracians,,not_yet_indexed
+langlist:ethnologue,Ethnologue,,not_yet_indexed
+langlist:northwest-caucasian-languages,Northwest Caucasian languages,,not_yet_indexed
+langlist:ubykhia,Ubykhia,,not_yet_indexed
+langlist:ubykh-people,Ubykh people,,not_yet_indexed
+langlist:umbria,Umbria,,not_yet_indexed
+langlist:umbri,Umbri,,not_yet_indexed
+langlist:upgant-frisian,Upgant Frisian,,not_yet_indexed
+langlist:upgant-schott,Upgant-Schott,,not_yet_indexed
+langlist:valencian-aragonese,Valencian Aragonese,,not_yet_indexed
+langlist:kingdom-of-valencia,Kingdom of Valencia,,not_yet_indexed
+langlist:valencians,Valencians,,not_yet_indexed
+langlist:vandalic,Vandalic,,not_yet_indexed
+langlist:vandals,Vandals,,not_yet_indexed
+langlist:varmland-savonian-dialect,Värmland Savonian dialect,,not_yet_indexed
+langlist:varmland,Värmland,,not_yet_indexed
+langlist:forest-finns,Forest Finns,,not_yet_indexed
+langlist:university-of-cambridge,University of Cambridge,,not_yet_indexed
+langlist:veneto,Veneto,,not_yet_indexed
+langlist:adriatic-veneti,Adriatic Veneti,,not_yet_indexed
+langlist:abruzzo,Abruzzo,,not_yet_indexed
+langlist:vestini,Vestini,,not_yet_indexed
+langlist:volsci,Volsci,,not_yet_indexed
+langlist:physorg,PhysOrg,,not_yet_indexed
+langlist:wangerooge-frisian,Wangerooge Frisian,,not_yet_indexed
+langlist:wangerooge,Wangerooge,,not_yet_indexed
+langlist:wales,Wales,,not_yet_indexed
+langlist:wursten-frisian,Wursten Frisian,,not_yet_indexed
+langlist:land-wursten,Land Wursten,,not_yet_indexed
+langlist:forth-county-wexford-barony,Forth (County Wexford barony),,not_yet_indexed
+langlist:norman-irish,Norman Irish,,not_yet_indexed
+langlist:hebrew-union-college-jewish-institute-of-religion,Hebrew Union College – Jewish Institute of Religion,,not_yet_indexed
+langlist:france,France,,not_yet_indexed
+langlist:history-of-the-jews-in-france,History of the Jews in France,,not_yet_indexed
+langlist:cornwall,Cornwall,,not_yet_indexed
+langlist:cornish-people,Cornish people,,not_yet_indexed
+langlist:livonian,Livonian,,not_yet_indexed
+langlist:the-times,The Times,,not_yet_indexed
+langlist:livonian-coast,Livonian Coast,,not_yet_indexed
+langlist:african-romance,African Romance,,not_yet_indexed
+langlist:africa-roman-province,Africa (Roman province),,not_yet_indexed
+langlist:roman-africans,Roman Africans,,not_yet_indexed
+langlist:bauchi-state,Bauchi State,,not_yet_indexed
+langlist:nigerians,Nigerians,,not_yet_indexed
+langlist:kaduna-state,Kaduna State,,not_yet_indexed
+langlist:tanzania,Tanzania,,not_yet_indexed
+langlist:asa-people,Asa people,,not_yet_indexed
+langlist:atlanticcongo-languages,Atlantic–Congo languages,,not_yet_indexed
+langlist:jigawa-state,Jigawa State,,not_yet_indexed
+langlist:chanchaga,Chanchaga,,not_yet_indexed
+langlist:beigo,Beigo,,not_yet_indexed
+langlist:eastern-sudanic-languages,Eastern Sudanic languages,,not_yet_indexed
+langlist:central-sudanic-languages,Central Sudanic languages,,not_yet_indexed
+langlist:chad,Chad,,not_yet_indexed
+langlist:saharan-languages,Saharan languages,,not_yet_indexed
+langlist:south-darfur,South Darfur,,not_yet_indexed
+langlist:berti-people,Berti people,,not_yet_indexed
+langlist:cameroon,Cameroon,,not_yet_indexed
+langlist:birgid,Birgid,,not_yet_indexed
+langlist:north-darfur,North Darfur,,not_yet_indexed
+langlist:boro-language-ghana,Boro language (Ghana),,not_yet_indexed
+langlist:ghana,Ghana,,not_yet_indexed
+langlist:kingdom-of-garo,Kingdom of Garo,,not_yet_indexed
+langlist:oromo-people,Oromo people,,not_yet_indexed
+langlist:adamawa-region,Adamawa Region,,not_yet_indexed
+langlist:nigercongo-languages,Niger–Congo languages,,not_yet_indexed
+langlist:egypt,Egypt,,not_yet_indexed
+langlist:copts,Copts,,not_yet_indexed
+langlist:duli,Duli,,not_yet_indexed
+langlist:lake-turkana,Lake Turkana,,not_yet_indexed
+langlist:el-molo-people,El Molo people,,not_yet_indexed
+langlist:assinie-mafia,Assinie-Mafia,,not_yet_indexed
+langlist:ivory-coast,Ivory Coast,,not_yet_indexed
+langlist:sciencedaily,ScienceDaily,,not_yet_indexed
+langlist:ancient-egypt,Ancient Egypt,,not_yet_indexed
+langlist:egyptians,Egyptians,,not_yet_indexed
+langlist:ethiopia,Ethiopia,,not_yet_indexed
+langlist:gafat-people,Gafat people,,not_yet_indexed
+langlist:mande-languages,Mande languages,,not_yet_indexed
+langlist:bondoukou,Bondoukou,,not_yet_indexed
+langlist:eritrea,Eritrea,,not_yet_indexed
+langlist:ethiopians,Ethiopians,,not_yet_indexed
+langlist:canary-islands,Canary Islands,,not_yet_indexed
+langlist:guanches,Guanches,,not_yet_indexed
+langlist:koman-languages,Koman languages,,not_yet_indexed
+langlist:sudan,Sudan,,not_yet_indexed
+langlist:south-sudan,South Sudan,,not_yet_indexed
+langlist:italian-eritrean,Italian Eritrean,,not_yet_indexed
+langlist:italians,Italians,,not_yet_indexed
+langlist:nigeria,Nigeria,,not_yet_indexed
+langlist:kasabe,Kasabe,,not_yet_indexed
+langlist:kehek,Kehek,,not_yet_indexed
+langlist:ancient-libya,Ancient Libya,,not_yet_indexed
+langlist:taraba-state,Taraba State,,not_yet_indexed
+langlist:khoekwadi-languages,Khoe–Kwadi languages,,not_yet_indexed
+langlist:angola,Angola,,not_yet_indexed
+langlist:lisan-al-gharbi,Lisan al-Gharbi,,not_yet_indexed
+langlist:morocco,Morocco,,not_yet_indexed
+langlist:berbers,Berbers,,not_yet_indexed
+langlist:lower-nossob,Lower Nossob,,not_yet_indexed
+langlist:tuu-languages,Tuu languages,,not_yet_indexed
+langlist:south-africa,South Africa,,not_yet_indexed
+langlist:lung,Lung,,not_yet_indexed
+langlist:mamluk-kipchak,Mamluk-Kipchak,,not_yet_indexed
+langlist:mamluk,Mamluk,,not_yet_indexed
+langlist:unclassified-languages,Unclassified languages,,not_yet_indexed
+langlist:kingdom-of-kush,Kingdom of Kush,,not_yet_indexed
+langlist:morokodo-people,Morokodo people,,not_yet_indexed
+langlist:north-africa,North Africa,,not_yet_indexed
+langlist:chadic-languages,Chadic languages,,not_yet_indexed
+langlist:north-region-cameroon,North Region (Cameroon),,not_yet_indexed
+langlist:ngasa-people,Ngasa people,,not_yet_indexed
+langlist:democratic-republic-of-the-congo,Democratic Republic of the Congo,,not_yet_indexed
+langlist:numidia,Numidia,,not_yet_indexed
+langlist:numidians,Numidians,,not_yet_indexed
+langlist:palmyrene-aramaic,Palmyrene Aramaic,,not_yet_indexed
+langlist:palmyrene-empire,Palmyrene Empire,,not_yet_indexed
+langlist:ancient-carthage,Ancient Carthage,,not_yet_indexed
+langlist:horn-of-africa,Horn of Africa,,not_yet_indexed
+langlist:sabaeans,Sabaeans,,not_yet_indexed
+langlist:tunisia,Tunisia,,not_yet_indexed
+langlist:sened-tunisia,"Sened, Tunisia",,not_yet_indexed
+langlist:rusinga-island,Rusinga Island,,not_yet_indexed
+langlist:socotra-swahili,Socotra Swahili,,not_yet_indexed
+langlist:socotra,Socotra,,not_yet_indexed
+langlist:soqotri-people,Soqotri people,,not_yet_indexed
+langlist:sokna,Sokna,,not_yet_indexed
+langlist:fezzan,Fezzan,,not_yet_indexed
+langlist:ubangian-languages,Ubangian languages,,not_yet_indexed
+langlist:unesco,UNESCO,,not_yet_indexed
+langlist:vallee-du-bandama-district,Vallée du Bandama District,,not_yet_indexed
+langlist:djimini-people,Djimini people,,not_yet_indexed
+langlist:south-kordofan,South Kordofan,,not_yet_indexed
+langlist:austronesian-languages,Austronesian languages,,not_yet_indexed
+langlist:madagascar,Madagascar,,not_yet_indexed
+langlist:lake-tana,Lake Tana,,not_yet_indexed
+langlist:weyto-caste,Weyto caste,,not_yet_indexed
+langlist:lake-chrissie,Lake Chrissie,,not_yet_indexed
+langlist:central-asia,Central Asia,,not_yet_indexed
+langlist:zoroastrianism,Zoroastrianism,,not_yet_indexed
+langlist:bactria,Bactria,,not_yet_indexed
+langlist:fergana-kipchak,Fergana Kipchak,,not_yet_indexed
+langlist:fergana-valley,Fergana Valley,,not_yet_indexed
+langlist:gorgani,Gorgani,,not_yet_indexed
+langlist:semnani-people,Semnani people,,not_yet_indexed
+langlist:gorgan,Gorgan,,not_yet_indexed
+langlist:eurasian-steppe,Eurasian Steppe,,not_yet_indexed
+langlist:afghanistan,Afghanistan,,not_yet_indexed
+langlist:kambojas,Kambojas,,not_yet_indexed
+langlist:khwarazm,Khwarazm,,not_yet_indexed
+langlist:moghol,Moghol,,not_yet_indexed
+langlist:mongolic-languages,Mongolic languages,,not_yet_indexed
+langlist:moghol-people,Moghol people,,not_yet_indexed
+langlist:herat-province,Herat Province,,not_yet_indexed
+langlist:sino-tibetan-languages,Sino-Tibetan languages,,not_yet_indexed
+langlist:tungusic-languages,Tungusic languages,,not_yet_indexed
+langlist:solons,Solons,,not_yet_indexed
+langlist:xinjiang,Xinjiang,,not_yet_indexed
+langlist:chakhansur-district,Chakhansur District,,not_yet_indexed
+langlist:parthia,Parthia,,not_yet_indexed
+langlist:sarghulami,Sarghulami,,not_yet_indexed
+langlist:badakhshan-province,Badakhshan Province,,not_yet_indexed
+langlist:nangarhar-province,Nangarhar Province,,not_yet_indexed
+langlist:vanji,Vanji,,not_yet_indexed
+langlist:vanj-river,Vanj (river),,not_yet_indexed
+langlist:emirate-of-bukhara,Emirate of Bukhara,,not_yet_indexed
+langlist:yueban,Yueban,,not_yet_indexed
+langlist:jetisu,Jetisu,,not_yet_indexed
+langlist:alchuka,Alchuka,,not_yet_indexed
+langlist:heilongjiang,Heilongjiang,,not_yet_indexed
+langlist:babuza-people,Babuza people,,not_yet_indexed
+langlist:taiwan,Taiwan,,not_yet_indexed
+langlist:baekje,Baekje,,not_yet_indexed
+langlist:koreanic-languages,Koreanic languages,,not_yet_indexed
+langlist:bailang,Bailang,,not_yet_indexed
+langlist:sichuan,Sichuan,,not_yet_indexed
+langlist:zhangguangcai-range,Zhangguangcai Range,,not_yet_indexed
+langlist:balhae,Balhae,,not_yet_indexed
+langlist:qauqaut-people,Qauqaut people,,not_yet_indexed
+langlist:buyeo,Buyeo,,not_yet_indexed
+langlist:yemaek,Yemaek,,not_yet_indexed
+langlist:manchuria,Manchuria,,not_yet_indexed
+langlist:di-five-barbarians,Di (Five Barbarians),,not_yet_indexed
+langlist:china,China,,not_yet_indexed
+langlist:dingling,Dingling,,not_yet_indexed
+langlist:para-mongolic-languages,Para-Mongolic languages,,not_yet_indexed
+langlist:duan-tribe,Duan tribe,,not_yet_indexed
+langlist:liaoxi-commandery,Liaoxi Commandery,,not_yet_indexed
+langlist:emishi,Emishi,,not_yet_indexed
+langlist:ainu-languages,Ainu languages,,not_yet_indexed
+langlist:emishi-people,Emishi people,,not_yet_indexed
+langlist:japan,Japan,,not_yet_indexed
+langlist:gaya-confederacy,Gaya confederacy,,not_yet_indexed
+langlist:goguryeo,Goguryeo,,not_yet_indexed
+langlist:gyami-dialect,Gyami dialect,,not_yet_indexed
+langlist:han-chinese,Han Chinese,,not_yet_indexed
+langlist:ainu-people,Ainu people,,not_yet_indexed
+langlist:yeniseian-languages,Yeniseian languages,,not_yet_indexed
+langlist:jie-people,Jie people,,not_yet_indexed
+langlist:northern-and-southern-china,Northern and southern China,,not_yet_indexed
+langlist:kiautschou-german-pidgin,Kiautschou German pidgin,,not_yet_indexed
+langlist:kiautschou-bay-leased-territory,Kiautschou Bay Leased Territory,,not_yet_indexed
+langlist:khitan,Khitan,,not_yet_indexed
+langlist:khitan-people,Khitan people,,not_yet_indexed
+langlist:khotons,Khotons,,not_yet_indexed
+langlist:inner-mongolia,Inner Mongolia,,not_yet_indexed
+langlist:kyakala-language-china,Kyakala language (China),,not_yet_indexed
+langlist:lewu,Lewu,,not_yet_indexed
+langlist:yao-people-asia,Yao people (Asia),,not_yet_indexed
+langlist:yunnan,Yunnan,,not_yet_indexed
+langlist:longjia-people,Longjia people,,not_yet_indexed
+langlist:guizhou,Guizhou,,not_yet_indexed
+langlist:luilang,Luilang,,not_yet_indexed
+langlist:ketagalan-people,Ketagalan people,,not_yet_indexed
+langlist:banqiao-district,Banqiao District,,not_yet_indexed
+langlist:mahan,Mahan,,not_yet_indexed
+langlist:mahan-confederacy,Mahan confederacy,,not_yet_indexed
+langlist:matagi-dialect,Matagi dialect,,not_yet_indexed
+langlist:japonic-languages,Japonic languages,,not_yet_indexed
+langlist:akita-prefecture,Akita Prefecture,,not_yet_indexed
+langlist:mulao-language-kra,Mulao language (Kra),,not_yet_indexed
+langlist:kradai-languages,Kra–Dai languages,,not_yet_indexed
+langlist:mulao-people,Mulao people,,not_yet_indexed
+langlist:okjeo,Okjeo,,not_yet_indexed
+langlist:old-yue,Old Yue,,not_yet_indexed
+langlist:nanyue,Nanyue,,not_yet_indexed
+langlist:papora-people,Papora people,,not_yet_indexed
+langlist:kaxabu-people,Kaxabu people,,not_yet_indexed
+langlist:xianbei,Xianbei,,not_yet_indexed
+langlist:western-qin,Western Qin,,not_yet_indexed
+langlist:rouran,Rouran,,not_yet_indexed
+langlist:cambridge-university-press,Cambridge University Press,,not_yet_indexed
+langlist:rouran-khaganate,Rouran Khaganate,,not_yet_indexed
+langlist:tarim-basin,Tarim Basin,,not_yet_indexed
+langlist:siraya-people,Siraya people,,not_yet_indexed
+langlist:taivoan-people,Taivoan people,,not_yet_indexed
+langlist:jeju-people,Jeju people,,not_yet_indexed
+langlist:tamna,Tamna,,not_yet_indexed
+langlist:tangut-people,Tangut people,,not_yet_indexed
+langlist:northwestern-china,Northwestern China,,not_yet_indexed
+langlist:tocharian-a,Tocharian A,,not_yet_indexed
+langlist:tocharians,Tocharians,,not_yet_indexed
+langlist:tocharian-b,Tocharian B,,not_yet_indexed
+langlist:tuyuhun,Tuyuhun,,not_yet_indexed
+langlist:tuoba,Tuoba,,not_yet_indexed
+langlist:wuhuan,Wuhuan,,not_yet_indexed
+langlist:wusun,Wusun,,not_yet_indexed
+langlist:qilian-mountains,Qilian Mountains,,not_yet_indexed
+langlist:xiongnu-empire,Xiongnu Empire,,not_yet_indexed
+langlist:xianbei-state,Xianbei state,,not_yet_indexed
+langlist:yokohama-pidgin-japanese,Yokohama Pidgin Japanese,,not_yet_indexed
+langlist:university-of-hawaii-at-manoa,University of Hawaiʻi at Mānoa,,not_yet_indexed
+langlist:ethnic-groups-in-europe,Ethnic groups in Europe,,not_yet_indexed
+langlist:yokohama,Yokohama,,not_yet_indexed
+langlist:tibet,Tibet,,not_yet_indexed
+langlist:madhya-pradesh,Madhya Pradesh,,not_yet_indexed
+langlist:ahom-people,Ahom people,,not_yet_indexed
+langlist:assam,Assam,,not_yet_indexed
+langlist:nagaland,Nagaland,,not_yet_indexed
+langlist:ashokan-prakrit,Ashokan Prakrit,,not_yet_indexed
+langlist:ashoka,Ashoka,,not_yet_indexed
+langlist:maurya-empire,Maurya Empire,,not_yet_indexed
+langlist:bengali-portuguese-creole,Bengali Portuguese Creole,,not_yet_indexed
+langlist:portuguese-based-creole-languages,Portuguese-based creole languages,,not_yet_indexed
+langlist:india,India,,not_yet_indexed
+langlist:indo-portuguese-creole-of-bombay,Indo-Portuguese Creole of Bombay,,not_yet_indexed
+langlist:mumbai,Mumbai,,not_yet_indexed
+langlist:manipur,Manipur,,not_yet_indexed
+langlist:cochin-portuguese-creole,Cochin Portuguese Creole,,not_yet_indexed
+langlist:kochi,Kochi,,not_yet_indexed
+langlist:nepal,Nepal,,not_yet_indexed
+langlist:gandhara,Gandhara,,not_yet_indexed
+langlist:indus-river,Indus River,,not_yet_indexed
+langlist:baghdadi-jews,Baghdadi Jews,,not_yet_indexed
+langlist:lubanki-dialect,Lubanki dialect,,not_yet_indexed
+langlist:labana,Labana,,not_yet_indexed
+langlist:punjab,Punjab,,not_yet_indexed
+langlist:dravidian-languages,Dravidian languages,,not_yet_indexed
+langlist:kerala,Kerala,,not_yet_indexed
+langlist:moran,Moran,,not_yet_indexed
+langlist:central-india,Central India,,not_yet_indexed
+langlist:paishachi,Paishachi,,not_yet_indexed
+langlist:north-india,North India,,not_yet_indexed
+langlist:rangas,Rangas,,not_yet_indexed
+langlist:george-van-driem,George van Driem,,not_yet_indexed
+langlist:uttarakhand,Uttarakhand,,not_yet_indexed
+langlist:shauraseni-prakrit,Shauraseni Prakrit,,not_yet_indexed
+langlist:indian-people,Indian people,,not_yet_indexed
+langlist:medieval-india,Medieval India,,not_yet_indexed
+langlist:niti-valley,Niti Valley,,not_yet_indexed
+langlist:ulladan,Ulladan,,not_yet_indexed
+langlist:bijdragen-tot-de-taal-land-en-volkenkunde,"Bijdragen tot de Taal-, Land- en Volkenkunde",,not_yet_indexed
+langlist:kutai-kartanegara-regency,Kutai Kartanegara Regency,,not_yet_indexed
+langlist:akabale,Akabale,,not_yet_indexed
+langlist:andamanese-languages,Andamanese languages,,not_yet_indexed
+langlist:ritchie-s-archipelago,Ritchie's Archipelago,,not_yet_indexed
+langlist:south-andaman-island,South Andaman Island,,not_yet_indexed
+langlist:bo-people-andaman,Bo people (Andaman),,not_yet_indexed
+langlist:north-andaman-island,North Andaman Island,,not_yet_indexed
+langlist:northern-andamanese,Northern Andamanese,,not_yet_indexed
+langlist:akachari-dialect,Akachari dialect,,not_yet_indexed
+langlist:cari-people,Cari people,,not_yet_indexed
+langlist:aeta-people,Aeta people,,not_yet_indexed
+langlist:luzon,Luzon,,not_yet_indexed
+langlist:maluku-islands,Maluku Islands,,not_yet_indexed
+langlist:myanmar,Myanmar,,not_yet_indexed
+langlist:jangil,Jangil,,not_yet_indexed
+langlist:rutland-island,Rutland Island,,not_yet_indexed
+langlist:judeo-malay,Judeo-Malay,,not_yet_indexed
+langlist:history-of-the-jews-in-malaysia,History of the Jews in Malaysia,,not_yet_indexed
+langlist:penang,Penang,,not_yet_indexed
+langlist:middle-andaman-island,Middle Andaman Island,,not_yet_indexed
+langlist:seram-island,Seram Island,,not_yet_indexed
+langlist:katabangan,Katabangan,,not_yet_indexed
+langlist:bondoc-peninsula,Bondoc Peninsula,,not_yet_indexed
+langlist:kayeli-people,Kayeli people,,not_yet_indexed
+langlist:negeri-sembilan,Negeri Sembilan,,not_yet_indexed
+langlist:okol-dialect,Okol dialect,,not_yet_indexed
+langlist:akakhora-dialect,Akakhora dialect,,not_yet_indexed
+langlist:the-hindu,The Hindu,,not_yet_indexed
+langlist:kora-people,Kora people,,not_yet_indexed
+langlist:sarawak,Sarawak,,not_yet_indexed
+langlist:luhu,Luhu,,not_yet_indexed
+langlist:makuva,Makuva,,not_yet_indexed
+langlist:transnew-guinea-languages,Trans–New Guinea languages,,not_yet_indexed
+langlist:mardijker-creole,Mardijker Creole,,not_yet_indexed
+langlist:mardijker-people,Mardijker people,,not_yet_indexed
+langlist:jakarta,Jakarta,,not_yet_indexed
+langlist:strait-island,Strait Island,,not_yet_indexed
+langlist:buru-island,Buru Island,,not_yet_indexed
+langlist:mount-iraya-agta,Mount Iraya Agta,,not_yet_indexed
+langlist:lake-buhi,Lake Buhi,,not_yet_indexed
+langlist:nila-island,Nila Island,,not_yet_indexed
+langlist:opucikwar-dialect,Opucikwar dialect,,not_yet_indexed
+langlist:pucikwar,Pucikwar,,not_yet_indexed
+langlist:phalok,Phalok,,not_yet_indexed
+langlist:austroasiatic-languages,Austroasiatic languages,,not_yet_indexed
+langlist:chiang-mai-province,Chiang Mai province,,not_yet_indexed
+langlist:portugis,Portugis,,not_yet_indexed
+langlist:christians,Christians,,not_yet_indexed
+langlist:indonesia,Indonesia,,not_yet_indexed
+langlist:pyu-language-sino-tibetan,Pyu language (Sino-Tibetan),,not_yet_indexed
+langlist:rusenu,Rusenu,,not_yet_indexed
+langlist:malaysia,Malaysia,,not_yet_indexed
+langlist:shan-people,Shan people,,not_yet_indexed
+langlist:tamanthi,Tamanthi,,not_yet_indexed
+langlist:papuan-languages,Papuan languages,,not_yet_indexed
+langlist:jstor,JSTOR,,not_yet_indexed
+langlist:tambora-culture,Tambora culture,,not_yet_indexed
+langlist:tay-boi-pidgin-french,Tây Bồi Pidgin French,,not_yet_indexed
+langlist:french-based-creole-languages,French-based creole languages,,not_yet_indexed
+langlist:vietnamese-people,Vietnamese people,,not_yet_indexed
+langlist:vietnam,Vietnam,,not_yet_indexed
+langlist:bidau-creole-portuguese,Bidau Creole Portuguese,,not_yet_indexed
+langlist:dili,Dili,,not_yet_indexed
+langlist:wila,Wila',,not_yet_indexed
+langlist:arin-people,Arin people,,not_yet_indexed
+langlist:yenisey,Yenisey,,not_yet_indexed
+langlist:evens,Evens,,not_yet_indexed
+langlist:arman-river,Arman (river),,not_yet_indexed
+langlist:asan-people,Asan people,,not_yet_indexed
+langlist:krasnoyarsk-krai,Krasnoyarsk Krai,,not_yet_indexed
+langlist:eskaleut-languages,Eskaleut languages,,not_yet_indexed
+langlist:aleuts,Aleuts,,not_yet_indexed
+langlist:kamchatka-krai,Kamchatka Krai,,not_yet_indexed
+langlist:chuvan,Chuvan,,not_yet_indexed
+langlist:yukaghir-languages,Yukaghir languages,,not_yet_indexed
+langlist:chuvans,Chuvans,,not_yet_indexed
+langlist:anadyr-river,Anadyr (river),,not_yet_indexed
+langlist:eastern-itelmen,Eastern Itelmen,,not_yet_indexed
+langlist:chukotko-kamchatkan-languages,Chukotko-Kamchatkan languages,,not_yet_indexed
+langlist:itelmens,Itelmens,,not_yet_indexed
+langlist:kamchatka-peninsula,Kamchatka Peninsula,,not_yet_indexed
+langlist:eastern-mansi,Eastern Mansi,,not_yet_indexed
+langlist:mansi-people,Mansi people,,not_yet_indexed
+langlist:khanty-mansi-autonomous-okrug,Khanty-Mansi Autonomous Okrug,,not_yet_indexed
+langlist:nganasan-people,Nganasan people,,not_yet_indexed
+langlist:taymyr-peninsula,Taymyr Peninsula,,not_yet_indexed
+langlist:kamas,Kamas,,not_yet_indexed
+langlist:kamasins,Kamasins,,not_yet_indexed
+langlist:sayan-mountains,Sayan Mountains,,not_yet_indexed
+langlist:kamas-turk,Kamas Turk,,not_yet_indexed
+langlist:koibal-people,Koibal people,,not_yet_indexed
+langlist:khakassia,Khakassia,,not_yet_indexed
+langlist:kereks,Kereks,,not_yet_indexed
+langlist:chukotka-autonomous-okrug,Chukotka Autonomous Okrug,,not_yet_indexed
+langlist:kott-people,Kott people,,not_yet_indexed
+langlist:mana-russia,Mana (Russia),,not_yet_indexed
+langlist:ainu-in-russia,Ainu in Russia,,not_yet_indexed
+langlist:kuril-islands,Kuril Islands,,not_yet_indexed
+langlist:kyakhta-russianchinese-pidgin,Kyakhta Russian–Chinese Pidgin,,not_yet_indexed
+langlist:russians,Russians,,not_yet_indexed
+langlist:kyakhta,Kyakhta,,not_yet_indexed
+langlist:lower-chulym-dialect,Lower Chulym dialect,,not_yet_indexed
+langlist:chulyms,Chulyms,,not_yet_indexed
+langlist:siberia,Siberia,,not_yet_indexed
+langlist:chulym,Chulym,,not_yet_indexed
+langlist:mator,Mator,,not_yet_indexed
+langlist:alaskan-creole-people,Alaskan Creole people,,not_yet_indexed
+langlist:commander-islands,Commander Islands,,not_yet_indexed
+langlist:omok,Omok,,not_yet_indexed
+langlist:sakha-republic,Sakha Republic,,not_yet_indexed
+langlist:oroch-people,Oroch people,,not_yet_indexed
+langlist:khabarovsk-krai,Khabarovsk Krai,,not_yet_indexed
+langlist:pumpokol-people,Pumpokol people,,not_yet_indexed
+langlist:sakhalin,Sakhalin,,not_yet_indexed
+langlist:sireniki-eskimo,Sireniki Eskimo,,not_yet_indexed
+langlist:sirenik-eskimos,Sirenik Eskimos,,not_yet_indexed
+langlist:bering-strait,Bering Strait,,not_yet_indexed
+langlist:southern-itelmen,Southern Itelmen,,not_yet_indexed
+langlist:khanty,Khanty,,not_yet_indexed
+langlist:irtysh,Irtysh,,not_yet_indexed
+langlist:sverdlovsk-oblast,Sverdlovsk Oblast,,not_yet_indexed
+langlist:western-mansi,Western Mansi,,not_yet_indexed
+langlist:yugh-people,Yugh people,,not_yet_indexed
+langlist:old-azeri,Old Azeri,,not_yet_indexed
+langlist:encyclopdia-iranica,Encyclopædia Iranica,,not_yet_indexed
+langlist:azaris,Azaris,,not_yet_indexed
+langlist:iranian-azerbaijan,Iranian Azerbaijan,,not_yet_indexed
+langlist:mesopotamia,Mesopotamia,,not_yet_indexed
+langlist:jordan,Jordan,,not_yet_indexed
+langlist:amorites,Amorites,,not_yet_indexed
+langlist:levant,Levant,,not_yet_indexed
+langlist:ancient-cappadocian,Ancient Cappadocian,,not_yet_indexed
+langlist:south-caucasus,South Caucasus,,not_yet_indexed
+langlist:hatran-aramaic,Hatran Aramaic,,not_yet_indexed
+langlist:cambridge,Cambridge,,not_yet_indexed
+langlist:assur,Assur,,not_yet_indexed
+langlist:upper-mesopotamia,Upper Mesopotamia,,not_yet_indexed
+langlist:carians,Carians,,not_yet_indexed
+langlist:caria,Caria,,not_yet_indexed
+langlist:jewish-neo-aramaic-dialect-of-challa,Jewish Neo-Aramaic dialect of Challa,,not_yet_indexed
+langlist:tyari,Tyari,,not_yet_indexed
+langlist:cukurca,Çukurca,,not_yet_indexed
+langlist:melkite,Melkite,,not_yet_indexed
+langlist:palestine-region,Palestine (region),,not_yet_indexed
+langlist:west-asia,West Asia,,not_yet_indexed
+langlist:lihyan,Lihyan,,not_yet_indexed
+langlist:daylami,Daylami,,not_yet_indexed
+langlist:daylamites,Daylamites,,not_yet_indexed
+langlist:caspian-sea,Caspian Sea,,not_yet_indexed
+langlist:arabs,Arabs,,not_yet_indexed
+langlist:dilmun,Dilmun,,not_yet_indexed
+langlist:ebla,Ebla,,not_yet_indexed
+langlist:elam,Elam,,not_yet_indexed
+langlist:galatians-people,Galatians (people),,not_yet_indexed
+langlist:galatia,Galatia,,not_yet_indexed
+langlist:garachi,Garachi,,not_yet_indexed
+langlist:azerbaijan,Azerbaijan,,not_yet_indexed
+langlist:gutian-people,Gutian people,,not_yet_indexed
+langlist:zagros-mountains,Zagros Mountains,,not_yet_indexed
+langlist:hadramautic,Hadramautic,,not_yet_indexed
+langlist:yemen,Yemen,,not_yet_indexed
+langlist:al-ahsa-oasis,Al-Ahsa Oasis,,not_yet_indexed
+langlist:hatra,Hatra,,not_yet_indexed
+langlist:hattians,Hattians,,not_yet_indexed
+langlist:himyaritic,Himyaritic,,not_yet_indexed
+langlist:himyar,Himyar,,not_yet_indexed
+langlist:hittites,Hittites,,not_yet_indexed
+langlist:hurrians,Hurrians,,not_yet_indexed
+langlist:mitanni,Mitanni,,not_yet_indexed
+langlist:isaurian,Isaurian,,not_yet_indexed
+langlist:isauria,Isauria,,not_yet_indexed
+langlist:jewish-babylonian-aramaic,Jewish Babylonian Aramaic,,not_yet_indexed
+langlist:babylonian-captivity,Babylonian captivity,,not_yet_indexed
+langlist:babylon,Babylon,,not_yet_indexed
+langlist:judea,Judea,,not_yet_indexed
+langlist:persian-jews,Persian Jews,,not_yet_indexed
+langlist:golpayegan,Golpayegan,,not_yet_indexed
+langlist:kalasma,Kalašma,,not_yet_indexed
+langlist:turkey,Turkey,,not_yet_indexed
+langlist:karapapakhs,Karapapakhs,,not_yet_indexed
+langlist:kaskian,Kaskian,,not_yet_indexed
+langlist:kaskians,Kaskians,,not_yet_indexed
+langlist:kassites,Kassites,,not_yet_indexed
+langlist:talysh-people,Talysh people,,not_yet_indexed
+langlist:nakhchivan-autonomous-republic,Nakhchivan Autonomous Republic,,not_yet_indexed
+langlist:lebanese-aramaic,Lebanese Aramaic,,not_yet_indexed
+langlist:arameans,Arameans,,not_yet_indexed
+langlist:mount-lebanon,Mount Lebanon,,not_yet_indexed
+langlist:lullubi,Lullubi,,not_yet_indexed
+langlist:luwian,Luwian,,not_yet_indexed
+langlist:luwians,Luwians,,not_yet_indexed
+langlist:lycaonian,Lycaonian,,not_yet_indexed
+langlist:lycaonia,Lycaonia,,not_yet_indexed
+langlist:lycian,Lycian,,not_yet_indexed
+langlist:lycians,Lycians,,not_yet_indexed
+langlist:lycia,Lycia,,not_yet_indexed
+langlist:lydians,Lydians,,not_yet_indexed
+langlist:lydia,Lydia,,not_yet_indexed
+langlist:malatia-dialect,Malatia dialect,,not_yet_indexed
+langlist:armenians,Armenians,,not_yet_indexed
+langlist:adyaman,Adıyaman,,not_yet_indexed
+langlist:armenian,Armenian,,not_yet_indexed
+langlist:syria,Syria,,not_yet_indexed
+langlist:mannaea,Mannaea,,not_yet_indexed
+langlist:medes,Medes,,not_yet_indexed
+langlist:history-of-iran,History of Iran,,not_yet_indexed
+langlist:milyas,Milyas,,not_yet_indexed
+langlist:minaeans,Minaeans,,not_yet_indexed
+langlist:indo-aryan-superstrate-in-mitanni,Indo-Aryan superstrate in Mitanni,,not_yet_indexed
+langlist:indo-aryan-peoples,Indo-Aryan peoples,,not_yet_indexed
+langlist:syriac-orthodox-church,Syriac Orthodox Church,,not_yet_indexed
+langlist:qamishli,Qamishli,,not_yet_indexed
+langlist:moab,Moab,,not_yet_indexed
+langlist:mysia,Mysia,,not_yet_indexed
+langlist:nabataean-arabic,Nabataean Arabic,,not_yet_indexed
+langlist:nabataeans,Nabataeans,,not_yet_indexed
+langlist:nabataean-aramaic,Nabataean Aramaic,,not_yet_indexed
+langlist:arabia-petraea,Arabia Petraea,,not_yet_indexed
+langlist:old-kazeruni-dialect,Old Kazeruni dialect,,not_yet_indexed
+langlist:kazerun,Kazerun,,not_yet_indexed
+langlist:pala-anatolia,Pala (Anatolia),,not_yet_indexed
+langlist:syrian-desert,Syrian Desert,,not_yet_indexed
+langlist:philistine-canaanite,Philistine Canaanite,,not_yet_indexed
+langlist:philistines,Philistines,,not_yet_indexed
+langlist:philistia,Philistia,,not_yet_indexed
+langlist:philistine-indo-european,Philistine Indo-European,,not_yet_indexed
+langlist:canaan,Canaan,,not_yet_indexed
+langlist:phrygians,Phrygians,,not_yet_indexed
+langlist:pisidia,Pisidia,,not_yet_indexed
+langlist:tsakonian-greek,Tsakonian Greek,,not_yet_indexed
+langlist:qataban,Qataban,,not_yet_indexed
+langlist:qatrayith,Qatrayith,,not_yet_indexed
+langlist:eastern-arabia,Eastern Arabia,,not_yet_indexed
+langlist:razi-dialect,Razi dialect,,not_yet_indexed
+langlist:ray-iran,"Ray, Iran",,not_yet_indexed
+langlist:samal,Samʾal,,not_yet_indexed
+langlist:shirvan,Shirvan,,not_yet_indexed
+langlist:side-turkey,"Side, Turkey",,not_yet_indexed
+langlist:deir-alla-inscription,Deir Alla inscription,,not_yet_indexed
+langlist:deir-alla,Deir Alla,,not_yet_indexed
+langlist:subarians,Subarians,,not_yet_indexed
+langlist:subartu,Subartu,,not_yet_indexed
+langlist:sutean,Sutean,,not_yet_indexed
+langlist:suteans,Suteans,,not_yet_indexed
+langlist:tayma,Tayma,,not_yet_indexed
+langlist:thamudic,Thamudic,,not_yet_indexed
+langlist:thamud,Thamud,,not_yet_indexed
+langlist:trojan,Trojan,,not_yet_indexed
+langlist:troy,Troy,,not_yet_indexed
+langlist:ugarit,Ugarit,,not_yet_indexed
+langlist:urarteans,Urarteans,,not_yet_indexed
+langlist:urartu,Urartu,,not_yet_indexed
+langlist:iroquoian-languages,Iroquoian languages,,not_yet_indexed
+langlist:neutral-huron,Neutral Huron,,not_yet_indexed
+langlist:nicola,Nicola,,not_yet_indexed
+langlist:na-dene-languages,Na-Dene languages,,not_yet_indexed
+langlist:salishan-languages,Salishan languages,,not_yet_indexed
+langlist:douglas-mcintyre,Douglas & McIntyre,,not_yet_indexed
+langlist:tsimshianic-languages,Tsimshianic languages,,not_yet_indexed
+langlist:newfoundland-irish,Newfoundland Irish,,not_yet_indexed
+langlist:algonquianbasque-pidgin,Algonquian–Basque pidgin,,not_yet_indexed
+langlist:haida-jargon,Haida Jargon,,not_yet_indexed
+langlist:inuktitut-english-pidgin,Inuktitut-English Pidgin,,not_yet_indexed
+langlist:inuktitut,Inuktitut,,not_yet_indexed
+langlist:labrador-inuit-pidgin-french,Labrador Inuit Pidgin French,,not_yet_indexed
+langlist:nootka-jargon,Nootka Jargon,,not_yet_indexed
+langlist:slavey-jargon,Slavey Jargon,,not_yet_indexed
+langlist:slavey,Slavey,,not_yet_indexed
+langlist:arawakan-languages,Arawakan languages,,not_yet_indexed
+langlist:abc-islands-leeward-antilles,ABC islands (Leeward Antilles),,not_yet_indexed
+langlist:ciguayo,Ciguayo,,not_yet_indexed
+langlist:hispaniola,Hispaniola,,not_yet_indexed
+langlist:guanahatabey,Guanahatabey,,not_yet_indexed
+langlist:windward-islands,Windward Islands,,not_yet_indexed
+langlist:macorix,Macorix,,not_yet_indexed
+langlist:trinidad,Trinidad,,not_yet_indexed
+langlist:caribbean,Caribbean,,not_yet_indexed
+langlist:yao-language-cariban,Yao language (Cariban),,not_yet_indexed
+langlist:cariban-languages,Cariban languages,,not_yet_indexed
+langlist:guatemala,Guatemala,,not_yet_indexed
+langlist:misumalpan-languages,Misumalpan languages,,not_yet_indexed
+langlist:el-salvador,El Salvador,,not_yet_indexed
+langlist:chiquimulilla,Chiquimulilla,,not_yet_indexed
+langlist:xincan-languages,Xincan languages,,not_yet_indexed
+langlist:mayan-languages,Mayan languages,,not_yet_indexed
+langlist:corobici,Corobicí,,not_yet_indexed
+langlist:chibchan-languages,Chibchan languages,,not_yet_indexed
+langlist:costa-rica,Costa Rica,,not_yet_indexed
+langlist:panama,Panama,,not_yet_indexed
+langlist:guazacapan,Guazacapán,,not_yet_indexed
+langlist:jumaytepeque,Jumaytepeque,,not_yet_indexed
+langlist:honduran-lenca,Honduran Lenca,,not_yet_indexed
+langlist:lencan-languages,Lencan languages,,not_yet_indexed
+langlist:honduras,Honduras,,not_yet_indexed
+langlist:oto-manguean-languages,Oto-Manguean languages,,not_yet_indexed
+langlist:nicaragua,Nicaragua,,not_yet_indexed
+langlist:sinacantan,Sinacantán,,not_yet_indexed
+langlist:voto,Voto,,not_yet_indexed
+langlist:jicaquean-languages,Jicaquean languages,,not_yet_indexed
+langlist:yupiltepeque,Yupiltepeque,,not_yet_indexed
+langlist:greenlandic-norse,Greenlandic Norse,,not_yet_indexed
+langlist:west-greenlandic-pidgin,West Greenlandic Pidgin,,not_yet_indexed
+langlist:greenlandic,Greenlandic,,not_yet_indexed
+langlist:acaxee,Acaxee,,not_yet_indexed
+langlist:uto-aztecan-languages,Uto-Aztecan languages,,not_yet_indexed
+langlist:cabil,Cabil,,not_yet_indexed
+langlist:cazcan,Cazcan,,not_yet_indexed
+langlist:guerrero-chontal,Guerrero Chontal,,not_yet_indexed
+langlist:chumbia,Chumbia,,not_yet_indexed
+langlist:yumancochimi-languages,Yuman–Cochimí languages,,not_yet_indexed
+langlist:comecrudan-languages,Comecrudan languages,,not_yet_indexed
+langlist:nahuatl,Nahuatl,,not_yet_indexed
+langlist:lingua-franca,lingua franca,,not_yet_indexed
+langlist:guachichil,Guachichil,,not_yet_indexed
+langlist:otomi-language-jalisco,Otomi language (Jalisco),,not_yet_indexed
+langlist:pame-languages,Pame languages,,not_yet_indexed
+langlist:solteco-zapotec,Solteco Zapotec,,not_yet_indexed
+langlist:zapotec-languages,Zapotec languages,,not_yet_indexed
+langlist:mixezoque-languages,Mixe–Zoque languages,,not_yet_indexed
+langlist:tequistlatec,Tequistlatec,,not_yet_indexed
+langlist:tequistlatecan-languages,Tequistlatecan languages,,not_yet_indexed
+langlist:waikuri,Waikuri,,not_yet_indexed
+langlist:xiximes,Xiximes,,not_yet_indexed
+langlist:zacateco,Zacateco,,not_yet_indexed
+langlist:zapotec-language-jalisco,Zapotec language (Jalisco),,not_yet_indexed
+langlist:palaihnihan-languages,Palaihnihan languages,,not_yet_indexed
+langlist:ais,Ais,,not_yet_indexed
+langlist:algic-languages,Algic languages,,not_yet_indexed
+langlist:muskogean-languages,Muskogean languages,,not_yet_indexed
+langlist:utian-languages,Utian languages,,not_yet_indexed
+langlist:chumashan-languages,Chumashan languages,,not_yet_indexed
+langlist:siouan-languages,Siouan languages,,not_yet_indexed
+langlist:caddoan-languages,Caddoan languages,,not_yet_indexed
+langlist:cahto,Cahto,,not_yet_indexed
+langlist:chemakum,Chemakum,,not_yet_indexed
+langlist:chimakuan-languages,Chimakuan languages,,not_yet_indexed
+langlist:chico,Chico,,not_yet_indexed
+langlist:maiduan-languages,Maiduan languages,,not_yet_indexed
+langlist:chiwere,Chiwere,,not_yet_indexed
+langlist:chochenyo,Chochenyo,,not_yet_indexed
+langlist:columbia-moses,Columbia-Moses,,not_yet_indexed
+langlist:the-spokesman-review,The Spokesman-Review,,not_yet_indexed
+langlist:halchidhoma,Halchidhoma,,not_yet_indexed
+langlist:coosan-languages,Coosan languages,,not_yet_indexed
+langlist:houma,Houma,,not_yet_indexed
+langlist:island-chumash,Island Chumash,,not_yet_indexed
+langlist:kalapuyan-languages,Kalapuyan languages,,not_yet_indexed
+langlist:chinookan-languages,Chinookan languages,,not_yet_indexed
+langlist:kiksht,Kiksht,,not_yet_indexed
+langlist:klallam,Klallam,,not_yet_indexed
+langlist:klamath,Klamath,,not_yet_indexed
+langlist:plateau-penutian-languages,Plateau Penutian languages,,not_yet_indexed
+langlist:shastan-languages,Shastan languages,,not_yet_indexed
+langlist:loup,Loup,,not_yet_indexed
+langlist:lower-chinook,Lower Chinook,,not_yet_indexed
+langlist:lushootseed,Lushootseed,,not_yet_indexed
+langlist:maidu,Maidu,,not_yet_indexed
+langlist:wakashan-languages,Wakashan languages,,not_yet_indexed
+langlist:massachusett,Massachusett,,not_yet_indexed
+langlist:pbs-newshour,PBS Newshour,,not_yet_indexed
+langlist:miami-illinois,Miami-Illinois,,not_yet_indexed
+langlist:mitchigamea,Mitchigamea,,not_yet_indexed
+langlist:mohican,Mohican,,not_yet_indexed
+langlist:mohegan-pequot,Mohegan-Pequot,,not_yet_indexed
+langlist:molala,Molala,,not_yet_indexed
+langlist:nansemond,Nansemond,,not_yet_indexed
+langlist:narragansett,Narragansett,,not_yet_indexed
+langlist:nicoleno,Nicoleño,,not_yet_indexed
+langlist:wintuan-languages,Wintuan languages,,not_yet_indexed
+langlist:northern-kalapuyan,Northern Kalapuyan,,not_yet_indexed
+langlist:second,second,,not_yet_indexed
+langlist:piro-pueblo,Piro Pueblo,,not_yet_indexed
+langlist:tanoan-languages,Tanoan languages,,not_yet_indexed
+langlist:plains-apache,Plains Apache,,not_yet_indexed
+langlist:lipan,Lipan,,not_yet_indexed
+langlist:pomoan-languages,Pomoan languages,,not_yet_indexed
+langlist:northeastern-pomo,Northeastern Pomo,,not_yet_indexed
+langlist:scahentoarrhonon,Scahentoarrhonon,,not_yet_indexed
+langlist:tamien,Tamien,,not_yet_indexed
+langlist:tataviam,Tataviam,,not_yet_indexed
+langlist:yukiwappo-languages,Yuki–Wappo languages,,not_yet_indexed
+langlist:jersey-dutch,Jersey Dutch,,not_yet_indexed
+langlist:mohawk-dutch,Mohawk Dutch,,not_yet_indexed
+langlist:dutch-creole,Dutch creole,,not_yet_indexed
+langlist:ojibwe,Ojibwe,,not_yet_indexed
+langlist:delaware-languages,Delaware languages,,not_yet_indexed
+langlist:massachusett-pidgin,Massachusett Pidgin,,not_yet_indexed
+langlist:massachusett-pidgin-english,Massachusett Pidgin English,,not_yet_indexed
+langlist:mobilian-jargon,Mobilian Jargon,,not_yet_indexed
+langlist:henniker-sign-language,Henniker Sign Language,,not_yet_indexed
+langlist:plateau-sign-language,Plateau Sign Language,,not_yet_indexed
+langlist:sandy-river-valley-sign-language,Sandy River Valley Sign Language,,not_yet_indexed
+langlist:negerhollands,Negerhollands,,not_yet_indexed
+langlist:wyandotte-nation,Wyandotte Nation,,not_yet_indexed
+langlist:na-dene,Na-Dene,,not_yet_indexed
+langlist:eskimo-trade-jargon,Eskimo Trade Jargon,,not_yet_indexed
+langlist:inupiaq,Iñupiaq,,not_yet_indexed
+langlist:opata,Opata,,not_yet_indexed
+langlist:opata-people,Opata people,,not_yet_indexed
+langlist:solano,Solano,,not_yet_indexed
+iso639-3:pra,Prakrit (Ardhamāgadhī),pra,indexed
