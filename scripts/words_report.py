@@ -1195,7 +1195,7 @@ def write_pdf(html, out_path):
     HTML(string=html, base_url=str(ROOT)).write_pdf(str(out_path))
 
 
-def md_to_html(md):
+def md_to_html(md, title="كلمات المخطوط"):
     """محوّل صغير لماركداون التقرير: عناوين، جداول، فقرات، كود."""
     import html as H
 
@@ -1243,6 +1243,13 @@ def md_to_html(md):
                 out.append("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in r) + "</tr>")
             out.append("</tbody></table>")
             continue
+        if ln.startswith("- "):
+            items = []
+            while i < len(lines) and lines[i].startswith("- "):
+                items.append(inline(lines[i][2:]))
+                i += 1
+            out.append("<ul>" + "".join(f"<li>{x}</li>" for x in items) + "</ul>")
+            continue
         if ln.startswith("```"):
             i += 1
             code = []
@@ -1254,7 +1261,7 @@ def md_to_html(md):
             continue
         para = [ln]
         i += 1
-        while i < len(lines) and lines[i].strip() and not lines[i].startswith(("|", "#", "```", ">")):
+        while i < len(lines) and lines[i].strip() and not lines[i].startswith(("|", "#", "```", ">", "- ")):
             para.append(lines[i])
             i += 1
         out.append("<p>" + inline(" ".join(para)) + "</p>")
@@ -1272,6 +1279,7 @@ def md_to_html(md):
             padding: 5pt 8pt; margin: 0 0 10pt 0; }
     .warn p { margin: 0 0 3pt 0; }
     .warn a { color: #0b5cad; }
+    ul { margin: 0 0 8pt 0; padding-right: 16pt; }
     table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt 0; font-size: 8.4pt; }
     th, td { border: 1px solid #999; padding: 2.5pt 3.5pt; text-align: center; vertical-align: middle; }
     th { background: #ececec; font-weight: bold; }
@@ -1285,7 +1293,7 @@ def md_to_html(md):
           border: 1px solid #ccc; font-size: 9pt; }
     """
     return ("<!doctype html><html lang=\"ar\" dir=\"rtl\"><head><meta charset=\"utf-8\">"
-            f"<title>كلمات المخطوط</title><style>{css}</style></head><body>"
+            f"<title>{H.escape(title)}</title><style>{css}</style></head><body>"
             + "\n".join(out) + "</body></html>")
 
 
