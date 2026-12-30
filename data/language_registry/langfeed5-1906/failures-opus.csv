@@ -1,0 +1,51 @@
+iso,name,source,reason
+akl,Aklanon,OPUS Tatoeba v2026-07-08,only 66 words after cleaning/dedup (raw 66 words); below 100-word minimum
+ase,American Sign Language,OPUS,"QED text is English subtitles; translatewiki text is Sutton SignWriting symbol strings, not orthographic words"
+ayl,Libyan Arabic,OPUS,best mono candidate Tatoeba v2020-11-09 code ayl has 8 API tokens; below 100-word minimum / no usable mono text
+bft,Balti,OPUS,best mono candidate translatewiki v2025-01-01 code bft has 1 API tokens; below 100-word minimum / no usable mono text
+bnn,Bunun,OPUS translatewiki v2026-07-01,only 22 words after cleaning/dedup (raw 124 words); below 100-word minimum
+bwr,Bura-Pabir,OPUS,best mono candidate translatewiki v2026-07-01 code bwr has 78 API tokens; below 100-word minimum / no usable mono text
+byn,Bilin,OPUS,best mono candidate no mono file has 0 API tokens; below 100-word minimum / no usable mono text
+bzs,Brazilian Sign Language,OPUS,best mono candidate translatewiki v2026-07-01 code bzs has 66 API tokens; below 100-word minimum / no usable mono text
+cja,Western Cham,OPUS,best mono candidate translatewiki v2025-01-01 code cja_arab has 4 API tokens; below 100-word minimum / no usable mono text
+cjm,Eastern Cham,OPUS,best mono candidate translatewiki v2025-01-01 code cjm_arab has 4 API tokens; below 100-word minimum / no usable mono text
+cku,Koasati,OPUS,"QED code cku text is Portuguese, not Koasati (QED codes are not ISO 639-3)"
+crg,Heritage Michif,OPUS,best mono candidate translatewiki v2026-07-01 code crg has 1 API tokens; below 100-word minimum / no usable mono text
+cyo,Cuyonon,OPUS,best mono candidate Tatoeba v2026-07-08 code cyo has 50 API tokens; below 100-word minimum / no usable mono text
+elm,Eleme,OPUS,best mono candidate translatewiki v2025-01-01 code elm has 1 API tokens; below 100-word minimum / no usable mono text
+emx,Erromintxela,OPUS,best mono candidate Tatoeba v2020-05-31 code emx has 62 API tokens; below 100-word minimum / no usable mono text
+fuc,Pulaar,OPUS,best mono candidate Tatoeba v2026-07-08 code fuc has 49 API tokens; below 100-word minimum / no usable mono text
+hai,Haida,OPUS,"QED code hai text is Turkish/Portuguese, not Haida"
+hax,Southern Haida,OPUS,best mono candidate Tatoeba v2020-11-09 code hax has 4 API tokens; below 100-word minimum / no usable mono text
+haz,Hazaragi,OPUS,best mono candidate QED v2.0a code haz has 24 API tokens; below 100-word minimum / no usable mono text
+hdn,Northern Haida,OPUS,best mono candidate Tatoeba v2020-11-09 code hdn has 20 API tokens; below 100-word minimum / no usable mono text
+hup,Hupa-Chilula,OPUS,"QED code hup text is Spanish, not Hupa-Chilula"
+igb,Ebira,OPUS,best mono candidate translatewiki v2025-01-01 code igb has 1 API tokens; below 100-word minimum / no usable mono text
+jab,Hyam,OPUS,best mono candidate translatewiki v2026-07-01 code jab has 39 API tokens; below 100-word minimum / no usable mono text
+jak,Jakun,OPUS,"bible-uedin code jak text is Jakalteko (Maya), not Jakun"
+jap,Jaruára,OPUS,"bible-uedin code jap text is Japanese, not Jaruará"
+jdt,Judeo-Tat,OPUS,best mono candidate Tatoeba v20190709 code jdt has 41 API tokens; below 100-word minimum / no usable mono text
+juk,Wapan,OPUS translatewiki v2026-07-01,only 84 words after cleaning/dedup (raw 83 words); below 100-word minimum
+klj,Khalaj Turkic,OPUS Tatoeba v2026-07-08,only 60 words after cleaning/dedup (raw 60 words); below 100-word minimum
+kok,Konkani (macrolanguage),OPUS,best mono candidate no mono file has 0 API tokens; below 100-word minimum / no usable mono text
+kxi,Keningau Murut,OPUS,best mono candidate Tatoeba v2020-05-31 code kxi has 9 API tokens; below 100-word minimum / no usable mono text
+mnr,Mono (USA),OPUS,best mono candidate Tatoeba v2026-07-08 code mnr has 32 API tokens; below 100-word minimum / no usable mono text
+ngt,Kriang-Khlor,OPUS Tatoeba v2026-07-08,only 73 words after cleaning/dedup (raw 73 words); below 100-word minimum
+pai,Pye,OPUS,"Mozilla-I10n code pai text is Paipai (Baja California, with Spanish), not Pye (Côte d’Ivoire)"
+pwo,Pwo Western Karen,OPUS translatewiki v2026-07-01,only 80 words after cleaning/dedup (raw 143 words); below 100-word minimum
+pzh,Pazeh-Kahabu,OPUS translatewiki v2026-07-01,only 63 words after cleaning/dedup (raw 155 words); below 100-word minimum
+qxp,Puno Quechua,OPUS,best mono candidate translatewiki v2026-07-01 code qxp has 2 API tokens; below 100-word minimum / no usable mono text
+qxq,Qashqa'i,OPUS Tatoeba v2026-07-08,only 83 words after cleaning/dedup (raw 83 words); below 100-word minimum
+rag,Logooli,OPUS,best mono candidate translatewiki v2025-01-01 code rag has 64 API tokens; below 100-word minimum / no usable mono text
+scc,Serbian,OPUS,best mono candidate no mono file has 0 API tokens; below 100-word minimum / no usable mono text
+scr,Croatian,OPUS,best mono candidate no mono file has 0 API tokens; below 100-word minimum / no usable mono text
+tmp,Tai Mène,OPUS,"GNOME code tmp text is isiZulu-like, not Tai Mène"
+tmw,Temuan,OPUS,best mono candidate Tatoeba v2020-05-31 code tmw has 30 API tokens; below 100-word minimum / no usable mono text
+tmx,Tomyang,OPUS,best mono candidate no mono file has 0 API tokens; below 100-word minimum / no usable mono text
+trw,Torwali,OPUS,best mono candidate translatewiki v2025-01-01 code trw has 2 API tokens; below 100-word minimum / no usable mono text
+tsd,Tsakonian,OPUS,best mono candidate translatewiki v2025-01-01 code tsd has 2 API tokens; below 100-word minimum / no usable mono text
+tts,Northeastern Thai,OPUS Tatoeba v2026-07-08,only 56 words after cleaning/dedup (raw 56 words); below 100-word minimum
+twd,Twents,OPUS,best mono candidate translatewiki v2025-01-01 code twd has 4 API tokens; below 100-word minimum / no usable mono text
+xnz,Kenuzi,OPUS,"GlobalVoices xnz file is English site-setup text only (103 words), no Kenuzi text"
+xqa,Qarakhanid,OPUS Tatoeba v2026-07-08,only 83 words after cleaning/dedup (raw 83 words); below 100-word minimum
+bsb,Brunei Bisaya-Dusun,Glot500 (cis-lmu/Glot500 bsb_Latn),"identity mismatch: sampled rows (datasets-server, first 100, all dataset=mtdata) are Cebuano web text, not Brunei Bisaya-Dusun; excluded to avoid mislabelled corpus"

@@ -1,0 +1,3 @@
+category,records,distinct_iso,rule
+remaining_with_iso_no_bulk_source_found_yet,6004,5648,"has ISO; no corpus >=100 words found yet in probed catalogues (eBible/BibleNLP Kaikki Tatoeba FineWeb-2 FLORES OPUS MADLAD-400 Glot500 CulturaX Wikipedia/Incubator/Wikisource UD); stays in list for search - no exclusion"
+remaining_no_iso_dialect_family_other,19190,0,"no ISO key; dialect/family/other; stays in list for search by name/glottocode - no exclusion (Nora 2026-12-30: no reason to exclude any language)"
