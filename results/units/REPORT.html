@@ -1,49 +1,34 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>تثبيت وحدة الرمز — التقرير النهائي</title><style>
-    @page { size: A4; margin: 16mm 14mm 16mm 14mm; }
-    body { direction: rtl; text-align: right;
-           font-family: 'Noto Naskh Arabic','Noto Sans Arabic',serif;
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>وحدة الرمز على سبع صفحات</title><style>
+    @page { size: A4; margin: 16mm 14mm; }
+    body { direction: rtl; text-align: right; font-family: 'Noto Naskh Arabic', serif;
            font-size: 10.5pt; line-height: 1.65; color: #111; }
-    h1 { font-size: 19pt; margin: 0 0 10pt 0; line-height: 1.4; }
-    h2 { font-size: 13.5pt; margin: 16pt 0 6pt 0; border-bottom: 1px solid #bbb; padding-bottom: 3pt; }
-    h3 { font-size: 11.5pt; margin: 12pt 0 4pt 0; }
+    h1 { font-size: 17pt; margin: 0 0 10pt 0; line-height: 1.4; }
+    h2 { font-size: 13pt; margin: 15pt 0 6pt 0; border-bottom: 1px solid #bbb; padding-bottom: 3pt; }
     p { margin: 0 0 7pt 0; }
-    .warn { background: #fff4e0; border: 1px solid #d08a1d; border-right: 4px solid #d08a1d;
-            padding: 5pt 8pt; margin: 0 0 10pt 0; }
-    .warn p { margin: 0 0 3pt 0; }
-    .warn a { color: #0b5cad; }
-    ul { margin: 0 0 8pt 0; padding-right: 16pt; }
-    table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt 0; font-size: 8.4pt; }
-    th, td { border: 1px solid #999; padding: 2.5pt 3.5pt; text-align: center; vertical-align: middle; }
-    th { background: #ececec; font-weight: bold; }
+    table { width: 100%; border-collapse: collapse; margin: 6pt 0 10pt 0; font-size: 8.6pt; }
+    th, td { border: 1px solid #999; padding: 2.5pt 3.5pt; text-align: center; }
+    th { background: #ececec; }
     tr { page-break-inside: avoid; }
-    table.keep { page-break-inside: avoid; }
-    h2, h3 { page-break-after: avoid; }
     thead { display: table-header-group; }
-    code { font-family: 'DejaVu Sans Mono',monospace; font-size: 8.6pt;
-           direction: ltr; unicode-bidi: embed; white-space: nowrap; }
-    pre { direction: ltr; text-align: left; background: #f4f4f4; padding: 6pt;
-          border: 1px solid #ccc; font-size: 9pt; }
-    </style></head><body><h1>التقرير النهائي: حالة تثبيت وحدة الرمز</h1>
-<p>٢٩ ديسمبر ٢٠٢٦ — مفيش أرقام معجم جديدة. الأرقام القديمة لسه منشورة، لكن أساسها اتكشف.</p>
-<h2>١. اللي اتأكد</h2>
-<p>مكوّنات الكود الـ١٢٬٨٨٤ <b>مش حروف</b>. عينة ١٠٠ مكوّن عشوائي من <code dir="ltr">component_annotations.csv</code> على الصور بالدقة الأصلية بتوري: ألوان (أخضر وأحمر وأزرق)، سيقان نبات، نسيج رق، وحدود صفحة. الحروف الكاملة نسبة صغيرة: في أحسن نسخة (فصل باللون + عتبة سوفولا) طلعت ٨–١٠ من ١٠٠.</p>
-<h2>٢. الطرق الست اللي اتجربت</h2>
-<table class="keep"><thead><tr><th>الطريقة</th><th>الرقم</th><th>النتيجة</th></tr></thead><tbody>
-<tr><td>التقطيع القديم (خط الأساس)</td><td>٧٤ من ١٨٩٣ = ٣٫٩٪</td><td>مكوّنات مش حروف</td></tr>
-<tr><td>تعريف وحدة جديد: حبر متصل بعد إغلاق ١px، الفاصل = انقطاع الحبر</td><td>٩٨٨ من ١٨٩٣ = ٥٢٫٢٪، ٣٫١٢ وحدة/حرف</td><td>بيتحقق من مكان الحبر الأفقي مش من حد الحرف؛ ٤٬٧٨١ وحدة زيادة</td></tr>
-<tr><td>نصف قطر إغلاق ٢</td><td>١٬٠٤٥ = ٥٥٫٢٪</td><td>أحسن رقم، لكن لسه ٣ وحدات لكل حرف</td></tr>
-<tr><td>قاعدة متعلَّمة (انحدار لوجستي على بروفايل العمود، leave-one-page-out)</td><td>٩٧٢ = ٥١٫٣٪، ١٫٠٤ وحدة/حرف</td><td>نجاح جزئي: وحدة لكل حرف وزيادة أقل ٤×؛ لكن المدى بين الصفحات ٠٫٥٤–١٫٧٣ فمش أساس سليم</td></tr>
-<tr><td>سطور مستخرجة من الصورة + فلتر حرف واحد</td><td>٧ من ١٧٠ = ٤٪</td><td>السطور نجحت (٢٨ سطراً)، والسبعة المقبولين كلهم ضوضاء: بلوكات داكنة وخطوط ورسم</td></tr>
-<tr><td>فصل الكتابة عن الرسم باللون</td><td>حبر ٣٪ من البكسلات، ١٬٠٨٧ مكوّن</td><td>الرسم الأخضر والأحمر اختفى تقريباً، لكن فضل حد الصفحة والورق الغامق؛ ٨–١٠٪ حروف كاملة</td></tr>
-</tbody></table>
-<p>معايرة العتبة تجربة منفصلة عن القاعدة المتعلَّمة: عند العتبة ١٫٠ بتدي ١٨٩٧ وحدة مقابل ١٨٩٣ مستطيلاً، يعني ١٫٠٠ في المتوسط، بمدى ٠٫٥٩–١٫٩٣ بين الصفحات.</p>
-<p>كل الطرق فشلت في نفس النقطة: <b>مكوّن الحبر مش حرف</b>، وحد الحرف مش في الإشارات الهندسية ولا اللونية اللي اتقاست (الاتصال، الفجوة، السماكة، العتمة، بروفايل العمود، اللون).</p>
-<h2>٣. السقف</h2>
-<p>أقصى دقة عند Yale للمخطوط: ٢٦٧٦×٣٧٥٦ (<code dir="ltr">full/full</code> بيرجّع خطأ ٥٠٠؛ <code dir="ltr">full/2676,</code> بيرجّع الصورة كاملة). كل الأرقام فوق اتحسبت على صور بعرض ٢٠٠٠ بكسل، أي ٧٥٪ من الأصل. الحرف الواحد ارتفاعه ٢٥–٣٠ بكسل في الأصل، ونحو ٢٠ بكسل في الصور المستخدمة.</p>
-<h2>٤. اللي بيسقط</h2>
-<p>الأرقام دي كلها مبنية على تقطيع آلي، وأساسها <b>قطع مش حروف</b>. لازم تتقرأ وتتكتب كده:</p>
-<ul><li>٣٬٥٤٤ كلمة / ٢٬٢٣٩ مختلفة / ١١٦ عابرة للأقسام</li><li>١٥٩ شكلاً</li><li>٣٫٩٪ تطابق التقطيع القديم</li><li>٥٢٫٢٪ و٥٥٫٢٪ و٥١٫٣٪ (مقاييس التقطيع الجديدة)</li><li>٢٨٦ شكلاً بمقياس chamfer ٠٫٠٤</li></ul>
-<p>كل رقم منها بيقيس تطابق وحدات آلية مع مرجع أفقي (manual.csv مفيهوش y)، أو تطابق وحدات آلية مع بعضها. مفيش رقم واحد منها بيقيس حروف.</p>
-<h2>٥. الطريق الوحيد الباقي</h2>
-<p>تقطيع يدوي لعينة صغيرة: ٢٠٠–٣٠٠ حرف على صفحتين، بإحداثيات كاملة (x0,x1,y0,y1) واسم الشكل لكل حرف. ده المرجع الوحيد اللي يتحاسب عليه أي تقطيع آلي، ومنه يتبني المعجم.</p>
-<p>أي شغل تاني قبل العينة دي هيدور في نفس الدايرة: تقطيع آلي يتقاس على مرجع مش حروف، أو معجم مبني على مكوّنات مش حروف.</p></body></html>
+    table.keep { page-break-inside: avoid; }
+    code { font-family: 'DejaVu Sans Mono', monospace; font-size: 8.8pt; direction: ltr; unicode-bidi: embed; }
+    hr { border: 0; border-top: 1px solid #bbb; margin: 12pt 0; }
+    p.en { text-align: left; }
+</style></head><body><h1>تثبيت وحدة الرمز في مخطوط فوينيتش: كل الطرق، أرقامها، وسبب النتيجة</h1>
+<p>المقياس في كل الجداول: مطابقة تامة بين الوحدة ومستطيل الإيد في <code dir="ltr">prepared/manual.csv</code> عند IoU ≥ الحد، على ١٬٨٩٣ مستطيلاً في ٥٠ سطراً على ٦ صفحات (f2r, f17r, f78r, f100r, f103r, f111r). خط الأساس القديم (تقطيع <code dir="ltr">prepared/component_annotations.csv</code>) هو ٧٤/١٨٩٣ = ٣٫٩٪.</p>
+<h2>الجدول الكبير</h2>
+<table class="keep"><thead><tr><th>#</th><th>الطريقة</th><th>التطابق</th><th>وحدة/مستطيل</th><th>الزائد</th><th>النتيجة والسبب</th></tr></thead><tbody><tr><td>٠</td><td>التقطيع القديم (خط الأساس)</td><td>٧٤ من ١٨٩٣</td><td>٦٫٨</td><td>٧٠٧</td><td>بيقطع مكوّنات، مش مستطيلات متعلّمة بإيد</td></tr><tr><td>١</td><td>التعريف المباشر: حبر سوفولا + مكوّن متصل + إغلاق ١px + تقسيم العريض</td><td><b>٩٨٨ (٥٢٫٢٪)</b></td><td>٣٫١٢</td><td>٤٬٧٨١</td><td>أفضل تعريف ثابت؛ الرقم بيتحقق من مكان الحبر، مش من حدود المستطيل المتعلّم بإيد</td></tr><tr><td>٢</td><td>فلتر نصي (ارتفاع/عرض نسبي)</td><td>٦٤٥ (٣٤٪)</td><td>—</td><td>١٬١٦٥</td><td>بيقلل الزائد لكن بيخسر ٣٤٣ مستطيل</td></tr><tr><td>٣</td><td>دمج بفجوة أفقية ٤–١٠px</td><td>٨٤٢ (٤٤٫٥٪)</td><td>٢٫٧٠</td><td>٤٬٢١٨</td><td>الصندوق المدموج أكبر من المستطيل</td></tr><tr><td>٤</td><td>تقسيم أشد (نسبة ١٫٤–١٫٠)</td><td>١٬٠٠٠ (٥٢٫٨٪)</td><td>٣٫١٨</td><td>٤٬٨٧٠</td><td>كسب ١٥ مستطيلاً فقط</td></tr><tr><td>٥</td><td>تقسيم عند كل قاع حبر عميق</td><td>٨٧٧ (٤٦٫٣٪)</td><td>١٫٦٦</td><td>٢٬٢٥٥</td><td>نزّل الوحدات لكن قطع الحروف نفسها</td></tr><tr><td>٦</td><td>نصف قطر إغلاق ٢</td><td>١٬٠٤٥ (٥٥٫٢٪)</td><td>٣٫٠٥</td><td>٤٬٥٨٤</td><td>أحسن رقم، لكن لسه ٣ وحدات لكل مستطيل متعلّم بإيد</td></tr><tr><td>٧</td><td>نصف قطر إغلاق ٣</td><td>٧٨٧ (٤١٫٦٪)</td><td>٣٫١٧</td><td>٥٬٠٦٥</td><td>بينهار</td></tr><tr><td>٨</td><td>فصل الرسم بالحبر (سماكة + عتمة)</td><td>٩٤٦ (٥٠٫٠٪)</td><td>—</td><td>٤٬٩٠٣</td><td>مش بيفصل: وسيط سماكة الخط ٤–٦px على كل الصفحات</td></tr><tr><td>٩</td><td>قيد بمناطق التقطيع القديم</td><td>—</td><td>٤–٦×</td><td>—</td><td>الكلمات انهارت لـ٣٣٤ بدل ٣٬١٧١</td></tr><tr><td>١٠</td><td>قاعدة متعلَّمة على بروفايل العمود (leave-one-page-out)</td><td>٩٧٢ (٥١٫٣٪)</td><td><b>١٫٠٤</b></td><td>١٬١٨٩</td><td>نجاح جزئي: ١٫٠٤ وحدة لكل مستطيل متعلّم بإيد، والزائد أقل ٤×؛ ومدى الصفحات في نفس التجربة ٠٫٥٤–١٫٧٣</td></tr><tr><td>١١</td><td>عتبة من توزيع عرض الفجوات (حبر خام)</td><td>—</td><td>—</td><td>—</td><td>٥ من ٦ صفحات غير قابلة للمعايرة (قمة واحدة)؛ f78r ٠٫٤٢ وحدة/حرف</td></tr><tr><td>١٢</td><td>نفسها بعد دمج الشظايا ≤٢px</td><td>—</td><td>—</td><td>—</td><td>٥ من ٦ غير قابلة؛ f78r ١٢ وحدة من ٣٣٧</td></tr><tr><td>١٣</td><td>مخزون الأشكال بمقياس القديم (chamfer ٠٫٠٤)</td><td>—</td><td>—</td><td>—</td><td>٢٨٦ شكلاً مقابل ١٥٩؛ الأشكال الجديدة على صفحة محجوبة ٤٫٧–٥٥٫٣٪</td></tr></tbody></table>
+<h2>تصنيف الـ٧٨٠ حرفاً التي لم تجد وحدة (فرضية، مش قياس)</h2>
+<table class="keep"><thead><tr><th>الفئة</th><th>العدد</th><th>النسبة</th></tr></thead><tbody><tr><td>فرضية: اتدمج مع جاره في وحدة أكبر — ٤٢٩ من ٧٨٠</td><td>٤٢٩</td><td>٥٥٪</td></tr><tr><td>حبر موجود بلا وحدة مطابقة</td><td>٢٦٣</td><td>٣٤٪</td></tr><tr><td>مستطيل على فراغ (لا حبر داكن)</td><td>٨٨</td><td>١١٪</td></tr><tr><td>حبر فاتح شالته العتبة</td><td>٠</td><td>٠٪</td></tr></tbody></table>
+<p>الجدول ده تصنيف بالنظر مش قياس: «اتدمج مع جاره» معناها إن الوحدة اللي اتقطعت أكبر من الحرف وغطّت اللي جنبه، وده استنتاج من شكل الصندوق، مش إثبات إن الحبر متصل. الرقم المؤكد هو إن ٤٢٩ من ٧٨٠ (٥٥٪) اتقال إنهم مدموجين مع الجار.</p>
+<h2>الحد النهائي</h2>
+<p>حد الحرف ليس في بنية الحبر التي قيست هنا: الاتصال، الفجوة، السماكة، العتمة، بروفايل العمود. أعلى رقم ثابت ٥٢٫٢٪ (و٥٥٫٢٪ عند إغلاق ٢)، وأقرب عدد وحدات لكل مستطيل متعلّم بإيد ١٫٠٤ بقاعدة متعلَّمة، لكنها غير مستقرة بين الصفحات (٠٫٥٤–١٫٧٣). ومعايرة العتبة تجربة تانية: عند العتبة ١٫٠ بتدي ١٨٩٧ وحدة مقابل ١٨٩٣ مستطيلاً، يعني ١٫٠٠ في المتوسط، بمدى ٠٫٥٩–١٫٩٣ بين الصفحات. الأرقام المنشورة في <code dir="ltr">results/words/</code> (٣٥٤٤ كلمة، ٢٢٣٩ مختلفة، ١١٦ عابرة للأقسام، ١٥٩ شكلاً) تبقى المرجع، ولم يُبنَ معجم جديد.</p>
+<h2>إعادة التوليد</h2>
+<p><code dir="ltr">bash run_all.sh</code> يعيد كل الأرقام في <code dir="ltr">numbers/</code> من الصور في <code dir="ltr">data/units/</code> ومن <code dir="ltr">prepared/</code>. ما لا يُعاد: تقرير PDF (يُبنى من HTML عبر WeasyPrint)، وقرارات التصنيف اليدوية.</p>
+<hr>
+<h1 dir="ltr" style="text-align:left">English summary</h1>
+<p class="en" dir="ltr">Every table above measures exact-box agreement between a segmented unit and a hand-drawn glyph box (IoU threshold) over 1,893 boxes in 50 lines on six pages. The old component pipeline scores 74 of 1,893 (3.9%).</p>
+<p class="en" dir="ltr">A fixed definition (Sauvola ink, 8-connected component, 1px closing, split wide blobs at the ink minimum) reaches 52.2% (55.2% with a 2px closing radius) but produces 3.12 units per hand-drawn box: it verifies ink *location*, not the box boundaries.</p>
+<p class="en" dir="ltr">A learned column-profile boundary model (leave-one-page-out) reaches 51.3% with 1.04 units per hand-drawn box and 4x fewer spurious units, but its own per-page range (0.54-1.73 units per box) is too wide to support a lexicon. Threshold calibration is a separate experiment: at threshold 1.0 it gives 1,897 units for 1,893 boxes (1.00 on average) with a per-page range of 0.59-1.93.</p>
+<p class="en" dir="ltr">Gap-width distributions, ink-thickness/darkness separation, merge rules, and minimum-based splitting all fail, with numbers in the table. The shape inventory under the old chamfer 0.04 metric gives 286 shapes (vs 159) with 4.7-55.3% novel shapes on a held-out page.</p>
+<p class="en" dir="ltr"><b>Conclusion:</b> the glyph boundary is not recoverable from ink geometry by these methods on this material. The published lexicon (3,544 / 2,239 / 116) remains the reference; no new lexicon was produced.</p></body></html>
